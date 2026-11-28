@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRk44MTIta0h5dUxHa1dGSXpwTGhzOFk5bE5FVTNSREN5eDVkMEFrcXU2ZGZ5TkZTTmhqM1NadHpSbVM5RnZBQk1TaDd4ZUwxUmF1SGtWbFFVYkNZZkhpYjVoMTZHU3o3WGFNcmJxTktWcWJyZXdOZVM3Um4xZ2FGNEY1Qmk1VlRjbjg0dnMzS284bnpFSEtEQW5ITE1YcTR4RDJ1TC1NV0ZLV1lf?oc=5",
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQkpzUHk1UlNQLXczR3FFSlk5SlhJYkdDcXlhNFpCSzBQV1owYzN1TWhLcGRITFdZVEg1QjdaNFdkOHJwMVVVcTlNZ3NXWUFBNkZYQ2tzUHdnbDF5clJVQllEdEszZDlzai1oTE5yRTJBTzdSSE9ZNm5nWTlCbHV3QXNETnQyRUpsMG9waHU3Rl9xYl9FUlBZWU1nSnUwMmhPcWc5NV8xWVBudkprNFpkWDhPYmlNTlNQNTU2WFdSbFlUYXVJckJnNUt1dFFNdw?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTGMwQ3dOMERyZmpMdFRUOEoyV1BZNE1aNlhTV2RMbUpXZHluUGFEdGVFMy15UzI4SFJlekh0V2JhLXpGX1RRVTJmTUNkRDdqUDE3RHQ4OGhkUHZsUGV4S3EwTmhWN2tWb0FRTUZaUl85dklOQXFZWU1ZSXYybkdCWWRkTGZPOUpEaVRMN0lLZ2tSUGQwR2tybmlPbnMza19LNVBuekU5NVhaLVl5SEFTaQ?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQkN2cndoQ205eUlLU1JKU1E2bDRwZXBNckFMZFpicHJ0ZDFDVFhPd1ZlNnJXNHkwUVo2dkRVTXJlb0Ytb0VxN1NLZUI5aGNWOGhzdHBqY2JXZk1VU1pndW5rNHlHX2ZvWU9PODZ6aXVuV0NjLUJOcl85Zko3UUdUUWJyV0w1c0U0WERVcnU0b3hNSmFpMUphWThXT3hkRHVKeGlmbg?oc=5",
     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMVJvRFo4QWtkQ0M2bDZLdVI0aHg5T0N1c0RGQjdfR1EweE5UZXVBcm1tWG1WZGVOdUVXSlVJczZSM0NOSkVnaVV4d0ZoX0o0WGR1UG9MOFZYd2NPeUdfY2kxRVRzUnQyVFhTX1QtenV0bWMzR2dOaFJtZ2E4b3E1VFdOTFIxSU0ySTVHR2xmUDEtVXVUeVlWWWRnMHpBYU9uSmFGSXBsR2xCdndkNnJkZEFTNTI5akxwclFJSGx1elgwbW1pendLb2FYR2tzTXhnd2RsTDdtOGRxNUk?oc=5",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVEljUkR2RDRlSGFVNXpDRkNWdGt6cXU4UUs1bHR1TVZSbnBka3JoT0JMQnBWM0hvcEVPbGdYTy1LUU90QnBfLW9YdFl3a3FoVVh3V1FDaWt6SHlMSHRUYXhXN2hYMWJDQmpOajgydV82VWNCYVBHclhsT181eGlqWkJjMTBNS2wtWGduYWJTLVJncGE0OFAyVmNVZlBiZkdvUFRZUFBNeFhoTzNqTHFLWGRpbV9FUmtPQm9WXzh3?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxPXzZlSUdJOVFZcFlDVlpCXzBnTGUzV2N3VzBQY1UwX1RKcjAwRFdocC1pNWRaVVFMNllmU0YtQkk3Q1RYRG1TbFRXYVp1UnJYYS1oejhWLXlTc1hXdHk1VGlqZUFJRWpjbUVTN18xNUxHcHF2dDZmTkd1QlVnb2EyZW1QT0tRVlJIMUFSVnFUSUpMcFBZMlZzaVBESEF2WmxnWloxX3FJbmVUd2N6VGtWTnR3V0d2Szg?oc=5",
@@ -1199,37 +1195,13 @@
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSHJqVDBYRDZGX1JSUFlUOHFrVWIzSmVySUFPMGxmanp2YjR1SWtfdzU1SEt5Y3lPamRXR1R3Ni1BWkJYNkVMZXJHZGxWTk42WF9jRGRVSTdrbjZsNlFBeC1rQUVlblBNZ2hpVWNfaXVEUi1DbTMxOG9yWVZxTFBxRDlMaWhrZFV3OUg5dUh0bVlaekswM3gtOXhSMVhRUEoxaGRtUUp1aVR0NFBRMkl6a1lfcTRDeVRNNDFV?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvcmdFM3g2MW45dUU0aE1FcGx4eGk1ZTZhTTNrVnJ3encxdWpCREl1LVVEMUgydi04cmY3TzFxU3lpZzVqWFBzRzlqNXdmby1uMW4zSGVzX3NHM21FWThIUDExXy1TR2t6S29ZVjlOV2U5MWJjSUhyYQ?oc=5",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUWxOYVhWeVIySGo3VkJObjJXU3QwRUV6MXZkOWp0Wkc3UTczRFFNc0FZS25FX1Y2akt2Z2NRYUxzb2lEQzE2MjZ3bUM2eFhsZkJ5M1plcmk3WW9Oa1NmWjRDRW1yWkRhb1NsSXRYenI2SFRzai1PTHh6VW8xS0I0ajNn?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWGhEeUgySW5BZkptWTdfbkRuWWdSRl9UU3dtM01HemRTY1RBUXFxLVRnWGN2S2dieWJ6V2tfY21SMEp0RGdQLXVQcXVTaVIzT0RLdXhSWTdzMnZ1TTZueXliM0hsSmo4X1dwZEloZEREV3l4VnB4WnoyeW9BY0FnY2lIVW5UWVZVR1BnYlNKR3psUk5rdThoZFU4MW94d0tJYTBfRFdqVV8ycHhDMDBubFAzcEs5X0Nv?oc=5"
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWGhEeUgySW5BZkptWTdfbkRuWWdSRl9UU3dtM01HemRTY1RBUXFxLVRnWGN2S2dieWJ6V2tfY21SMEp0RGdQLXVQcXVTaVIzT0RLdXhSWTdzMnZ1TTZueXliM0hsSmo4X1dwZEloZEREV3l4VnB4WnoyeW9BY0FnY2lIVW5UWVZVR1BnYlNKR3psUk5rdThoZFU4MW94d0tJYTBfRFdqVV8ycHhDMDBubFAzcEs5X0Nv?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS2NJaTlYNEg2eUhPS2dRV1J4aEdyQUVPQ3V2WTNEd2VIMWkybG5SbmZUeEJzX3AyVlpSVVFHX1pBX1lhb0I5OHVLZEZ5S3E2V0JsNzRnN0paN2VGVW1JWGlFQ3QtUEhhS2JxTlNoVTB1TmVmT1lpcWRVYUtYRUlNQUd6Q2pQZGhMNVpBS0RvNlg3UVMzYTZtWWNLOXNEblg2ak9MUXg4WGd4NFZaSGhqTTNRNnNiVkY3V0s0MURBZVBSanctUDdz0gHMAUFVX3lxTE1lQzJxS3pSWWM2YUU5RFhnZzhidFpBVlhFUy1vRnROZ1VidWRBZjQzTFc0eERyellKeXh3NnpVdUpiU3JUVWh2Zk10TkNHeDB1NUd0QXJ5S3ozQ3VJS2JHTkFZTVV4ajQzTmtINHZnZ3dYZVh2UndiT3V4S2pKNmxQRUZrYlpzczZlZVNOSmlvTFIxbzZtZkREeEhLRjlvSUJxZ0FpNzNQdjZYTWhnYnVRdkRzek11T2JGM0tSZktpZlRvbDhPRmtqaVcweQ?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM1IyNnlXLVdYUmI2Wi1FRUZXWnI5VGFWTUFsSFBuOVhkYU5RZGZHaG9CNE1XaWpqQkVJemdGT0NQSVVBTXQ3aXBWY0d6YlNNLVpCSWMzNmYwZDlrazFCa0ZKRGRrZmRLT2VBSFRIdm9IcDRlZ2xEeWhQUFJnODRNdHRQbXRJTkphQ1F2M3RZSTJMQW1WSi11aWtEQ2J6MVpBcUdnb3VWeGFHZTNVM01MQTF5aFhrS2NTMXF3aXpBMTI3WkRJMUtjTW9pY2s?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxObzdrNUhiZEpKUnA4TVJSY0xnUTAtVDdCeWlEc01aODMxaDBTV2F4NnN3RDFaTnU3V2lod3VQVHJqMzZ1NHh4R1lYWGJoMU9uYm5USWtOOXJFM2xIVkFpSjZxNGZ5UVpwQ0ROUktsMHdqRHBaVXBYbU5UNlV2QkRLWjZHaDFPbE5MNUxfQkhmdWlUQkluVFJralV0dy1SeDZibkxhS25VWnF0bDFfTktRTE9IVlhZd1dhbGdRTnJQSVN6X0NiUVF5YkhRSkI?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVExYRWZvRjZuSXhRRTZkeFBLVHBsTGRpTEJnSXN5OVloLXZieHlMa0hIbW15TUEzdC1PY2tibGpWbEJISUF6M0U2VV9VZ1IwSzBFdlRmLUpsdGE1eDVXbXFSRUpjWXYyTnlmWC1sVXpLOF94TmlVLWxrS3gxMkU4NUwtLWxrZmJTOXphcDhCQkJRTGxLalF4RE9zUThlX3FmRGtB?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "США планують підвищити тарифи на Китай, ЄС і Бразилію через субсидоване виробництво",
-      "original_title": "U.S. plans to hike tariffs on China, EU, Brazil and others over subsidized production - BNN Bloomberg",
-      "summary": "США оголосили про намір підвищити митні збори на товари з Китаю, Європейського Союзу, Бразилії та інших країн, посилаючись на їх субсидоване виробництво. Це рішення передбачає посилення торгових бар’єрів і може вплинути на двосторонні економічні відносини з зазначеними регіонами.",
-      "source": "ЄС · торгівля, угоди й економічна безпека",
-      "publisher": "BNN Bloomberg"
-    },
-    {
-      "title": "Biden Praises India-Europe Trade Corridor",
-      "original_title": "Biden Praises India-Europe Trade Corridor, Credits Quad With Strengthening U.S.-India Relations - INDIA New England News",
-      "summary": "Президент Джо Байден висловив схвалення щодо Індо-Європейського торгового коридору, підкресливши його значення для глобальної торгівлі. Він також зазначив, що співпраця в рамках Quad (США, Індія, Японія, Австралія) зміцнила зв’язки між США та Індією.",
-      "source": "США · економіка, торгівля й державна політика",
-      "publisher": "INDIA New England News"
-    },
-    {
-      "title": "Член Банку Японії закликає швидко підвищити ставки",
-      "original_title": "Hawkish Bank of Japan Member Seeks Quick Rate Hikes On Inflation - Bloomberg",
-      "summary": "Член Банку Японії виступив за швидке підвищення процентних ставок у відповідь на інфляційний тиск. Це свідчить про можливе посилення монетарної жорсткості в Японії, що може вплинути на вартість кредитів і курс ієни.",
-      "source": "Японія · монетарна політика",
-      "publisher": "Bloomberg"
-    },
-    {
-      "title": "Китай стикається з дефіцитом міді та крихким попитом",
-      "original_title": "China’s Copper Crunch Hides a Fragile Demand Outlook - Bloomberg.com",
-      "summary": "У Китаї спостерігається дефіцит міді, що приховує крихкий попит на цей метал. За даними Bloomberg, ситуація вказує на нестабільність споживчого та промислового попиту, що може вплинути на імпорт та ціни.",
-      "source": "Китай · макроекономіка та монетарна політика",
-      "publisher": "Bloomberg.com"
-    },
     {
       "title": "EU може виключити китайську компанію, відкриваючи шлях до розширення санкційної пом’якшення",
       "original_title": "Could EU delisting of Chinese firm pave way for wider sanctions relief? - South China Morning Post",
@@ -1341,6 +1313,34 @@
       "summary": "Європейська комісія заявила, що запропонований штраф проти Болгарії не пов’язаний з процесом переходу країни до євро. Це роз’яснення виключає використання штрафу як інструмент тиску щодо валютної інтеграції.",
       "source": "ЄС · макроекономіка та промисловість",
       "publisher": "BGNES"
+    },
+    {
+      "title": "Китай планує контролювати західноазійські енергоресурси",
+      "original_title": "Guns for oil: China’s plan to control West Asian energy supplies in a crisis - The Sunday Guardian",
+      "summary": "У статті The Sunday Guardian зазначається, що Китай розробляє план щодо контролю постачань енергії з Західної Азії у випадку кризової ситуації. Це свідчить про стратегічну орієнтацію Пекіна на забезпечення енергетичної безпеки та впливу в регіоні.",
+      "source": "Китай · економіка, торгівля й промисловість",
+      "publisher": "The Sunday Guardian"
+    },
+    {
+      "title": "Україна заявила про удари по російській нафтопереробці та трубопроводах",
+      "original_title": "Ukraine says it hit Russian refinery, Transneft pipeline units in fresh strikes - Investing.com",
+      "summary": "Україна повідомила про нові удари по російській нафтопереробній установці та об’єктах Транснефту. Це свідчить про продовження атак на енергетичну інфраструктуру РФ, що може вплинути на обсяги видобутку та транспортування нафти в країні.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "Investing.com"
+    },
+    {
+      "title": "USD/JPY підходить до 160, йєн отримує підтримку",
+      "original_title": "Yen Finds Support as USD/JPY Nears 160 and BoJ Bets Build Ahead of December Meeting - VT Markets",
+      "summary": "Курс USD/JPY наближається до рівня 160, при цьому йєн демонструє підтримку. На тлі цього зростають очікування учасників ринку щодо можливих дій Банку Японії перед грудневим засіданням.",
+      "source": "Японія · монетарна політика",
+      "publisher": "VT Markets"
+    },
+    {
+      "title": "Єгипет планує використати AfCFTA для інвестицій і торгівлі",
+      "original_title": "Egypt seeks to turn AfCFTA into investment, trade opportunities - Dailynewsegypt",
+      "summary": "Єгипет оголосив про намір перетворити Африканську континентальну вільну торгову зону (AfCFTA) на інвестиційні та торгові можливості. Це свідчить про прагнення країни активізувати економічну інтеграцію в регіоні та залучити іноземний капітал.",
+      "source": "Глобальна торгівля, СОТ і торговельні угоди",
+      "publisher": "Dailynewsegypt"
     }
   ]
 }

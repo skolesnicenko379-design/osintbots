@@ -2,15 +2,14 @@
   "links": [
     "https://army-technology.com/news/bae-systems-denmark-cv90-simulators",
     "https://army-technology.com/news/india-bhagavastra-counter-dronetrial",
-    "https://army-technology.com/sponsored/why-do-guardrails-matter-as-the-cloud-and-ai-adoption-quietly-rewrite-the-rules-of-modern-warfare",
     "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations",
-    "https://defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts",
-    "https://defensenews.com/global/europe/2026/11/27/leonardo-rolls-out-first-m-346-jet-for-italys-air-force-stunt-flying-unit",
     "https://defensenews.com/pentagon/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform",
     "https://defensenews.com/video/2026/11/27/a-race-for-lifesaving-battlefield-drones-defense-news-weekly-full-episode-11-24-26",
     "https://gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general",
     "https://gov.uk/government/news/uk-education-support-in-syria-reaches-one-million-children",
     "https://middleeasteye.net/live-blog/live-blog-update/eight-countries-urge-palestinian-authority-hold-elections-early-2027",
+    "https://militarnyi.com/uk/news/argentyna-obrala-izrayilski-sau-atmos",
+    "https://militarnyi.com/uk/news/atakuvaly-promyslovyj-rajon-nyzhnokamska",
     "https://militarnyi.com/uk/news/moldova-otrymaye-20-mln-yevro-rozvytok-ppo",
     "https://militarnyi.com/uk/news/nimechchyni-rozrobyly-modulnyj-komplekt-mlk",
     "https://militarnyi.com/uk/news/paragvaj-vidnovyt-reaktyvnu-bojovu-aviatsiy",
@@ -27,11 +26,9 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iMWZRb0VPc3ZrYnpLWC1nWVo4eGk1TzlHS1dCUVNMRW9zeTBOd0JHbDNLeEVDblVrcWZpN2xzeUdDLXd4MlF6cWtIbUFjRU9a",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xMm9VTXdCQVdkQlRZM1JBc3J4RVZUM0pPcENaR09SNzJaWDJzQ0d1Z25yaWNGclYteWZTYWRHQmd6Y3NzMWxPT1ZkNEhqY1NwZVVVc09iUnd6TjVqYTRRNmFxd9IBXEFVX3lxTE8zQUYxdTVMMy15SjM0bW5fTFIyZTN1NnpIN0cyM1RoV0JqUGsyWG1lQ1FJcEFXWURTWHlmZTlJWWhtajczXzNYTjVCdWM2QVFYMWY5cS1LZllteVUy",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVZW9wdXcxUU85cVlqbFBGbEVqR3RHaXc3WVg2blhpZmRIaUs0NTFYTjFpVW5RMUlXVHU0enhmRFo4cHBHc3ZkMnp1RDhWN01IVW1MZGhGbHVBTTNHV1FhUXZDR2Racmsz",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOX2tOY1dyUWRIQWZEbDBiMFhvdER5cjJJYVV4TFVjS01kRkFXNDZHbkE5S0xMaHh6dU9tYXh1YVU4TG1lWUxRdGRUUGZnVElrUmczeGZkRVBHN0dBbmt4RXFDdFRhNjR4d3VuSVZXemZOalBzY3c",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvcmdFM3g2MW45dUU0aE1FcGx4eGk1ZTZhTTNrVnJ3encxdWpCREl1LVVEMUgydi04cmY3TzFxU3lpZzVqWFBzRzlqNXdmby1uMW4zSGVzX3NHM21FWThIUDExXy1TR2t6S29ZVjlOV2U5MWJjSUhyYQ",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaTlIXzFEcmJmY2NNTGxRWFBaY25wYUpFTmNKQ0xZV2lfTlBrU1RzcnhtMXJwQ1VLOFNsWWdVNTV4ajdudEU1cFBqZy1lZThfMWZJd25FaFhfVklNcm5UaUg3V01aazY1Unpmd3Fsc0dpRGZuLXVpV3lCZDc1b0VVcg",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxObXF3aUxvTHh6ODdkNjZPRGpmeUhaa3ItNWN4M3g1cE56dGxXZnJNZUpDZ3dud0lpWUNSaUhQUk9JbTQxc0Ffb2M1MF9LbmQtUzRFREItdjVldHQ3a3ExV1U0MzdBZTZWZkRuR0FnLWdOUS0tSlRoekM1Q000NGhYQVNicjBJMTNya2txcldZckh6ZFhqcnFzc0NyWnJLUQ",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWXQ5MmpGNGw1N2R1NW9ZMmozaUpwZjFyQjdaN2VzdzRvZndTSHNBeGNtcWFORGFnRUVoclFucGhDaW9wVFhReXhaZ2U3LVhBMlVMd0RrYkt2UkhEZlk1Uk9MaFNRMjFheENKZVhBN2ttZWUxNmdBdDc1ZDFTbzVvZ2EtSFFfdmdEUzhZa3ZCaWxxTWM1Z21MTVYyYWxUdVk",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVExYRWZvRjZuSXhRRTZkeFBLVHBsTGRpTEJnSXN5OVloLXZieHlMa0hIbW15TUEzdC1PY2tibGpWbEJISUF6M0U2VV9VZ1IwSzBFdlRmLUpsdGE1eDVXbXFSRUpjWXYyTnlmWC1sVXpLOF94TmlVLWxrS3gxMkU4NUwtLWxrZmJTOXphcDhCQkJRTGxLalF4RE9zUThlX3FmRGtB",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWY1bkJ6c0xZNkkyeE1QX2Nwb1hXcmJxYzZxS2ktbE9mWTgxVFhqUHlhdF9hTnBQUS1RM3llUXE0azI5T214SGE5X0Z4enVJd3NLeldvTzNfOUFTZzlvaUN5TkxzQk5qUm9aSk5aLUN6M2tPY29GeHplaTZXcDZMMkxnemdodjFBREpKLTVLWWxFektlNzJHeV9lZkNOUnhURGNTM3J3",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMld1Y0tGRjdiN1puMjVCWjN4TDNIWlVUQzNmM05kdk1xUVVGSW5TS0R4azUxeDZzRGI3bXJrZGxyY1dMVDZCSGMxVTlxV2FCRlBhWS1oR2VKanlBNDhXb3JySU9ZRGhaN3NyUkxocHU0eEp6TkNnTmRLNU1zTUV5SDJDU0wzT3kxQVdCRkhKU0pBNFJpNjNyTDlNMUd0cjNfVjdheXlFbTJjOUU",
@@ -47,56 +44,6 @@
     "https://twz.com/uncategorized/sneak-down-the-chimney-undetected-in-this-newly-upgraded-very-stealthy-christmas-tree-t-shirt"
   ],
   "recent_posts": [
-    {
-      "title": "Франція стартувала угоду з оборонною промисловістю щодо протидії дронам",
-      "original_title": "France kicks off defense-industry pact to build up counter-drone efforts",
-      "summary": "Уряд Франції та оборонна галузь розпочали нову угоду, спрямовану на розробку систем протидії безпілотникам, включаючи авіаційні, морські та наземні дрони, термін дії якої – до літа 2027 року. Пакт об'єднує близько 200 учасників, спрощує закупівлі та прискорює випробування і постачання, реагуючи на інциденти з проникненням дронів над стратегічними об'єктами. Це має підвищити обороноздатність французьких сил, забезпечивши швидше розгортання ефективних засобів протидії ворожим безпілотникам.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/global/europe/2026/11/27/france-kicks-off-defense-industry-pact-to-build-up-counter-drone-efforts",
-      "published": "2026-11-27T11:12:42+00:00"
-    },
-    {
-      "title": "Leonardo представив перший літак M-346 для італійської авіаційної команди",
-      "original_title": "Leonardo rolls out first M-346 jet for Italy’s Air Force stunt flying unit",
-      "summary": "Leonardo випустив перший з 15 літаків M‑346, що призначений для аеробатичної команди італійської армії. Модель, що поєднує тренерські та легкі бойові характеристики, замінить MB‑339, забезпечуючи кращу маневреність, а також обладнана системами диму, відео‑стрімінгу та доповненими авіоніками. Це підвищить якість аеробатичних виступів і відкриє нові можливості для комерційної співпраці у сфері авіації.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/global/europe/2026/11/27/leonardo-rolls-out-first-m-346-jet-for-italys-air-force-stunt-flying-unit",
-      "published": "2026-11-27T11:32:10+00:00"
-    },
-    {
-      "title": "Прогноз USD/JPY: інфляція в Токіо та підвищення ставок",
-      "original_title": "USD/JPY Forecast: Tokyo Inflation and BoJ Rate Hikes - Equiti Global",
-      "summary": "Equiti Global прогнозує, що інфляція в Токіо та подальші підвищення процентних ставок Банку Японії вплинуть на курс долара США до ієни (USD/JPY). Це вказує на можливе зміцнення ієни у відповідь на монетарні кроки Японії.",
-      "source": "Японія · монетарна політика",
-      "publisher": "Equiti Global",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWXQ5MmpGNGw1N2R1NW9ZMmozaUpwZjFyQjdaN2VzdzRvZndTSHNBeGNtcWFORGFnRUVoclFucGhDaW9wVFhReXhaZ2U3LVhBMlVMd0RrYkt2UkhEZlk1Uk9MaFNRMjFheENKZVhBN2ttZWUxNmdBdDc1ZDFTbzVvZ2EtSFFfdmdEUzhZa3ZCaWxxTWM1Z21MTVYyYWxUdVk",
-      "published": "2026-11-27T12:00:43+00:00"
-    },
-    {
-      "title": "USTR оголосив нові тарифи, що торкнуться агроринку",
-      "original_title": "USTR's New Tariffs Would Hit Ag Markets - Western Ag Network",
-      "summary": "USTR повідомив про введення нових митних зборів, які, за даними Western Ag Network, вплинуть на аграрний ринок США. Деталі щодо ставок, товарних груп чи обсягів не зазначені.",
-      "source": "США · економіка, торгівля й державна політика",
-      "publisher": "Western Ag Network",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOX2tOY1dyUWRIQWZEbDBiMFhvdER5cjJJYVV4TFVjS01kRkFXNDZHbkE5S0xMaHh6dU9tYXh1YVU4TG1lWUxRdGRUUGZnVElrUmczeGZkRVBHN0dBbmt4RXFDdFRhNjR4d3VuSVZXemZOalBzY3c",
-      "published": "2026-11-27T13:08:44+00:00"
-    },
-    {
-      "title": "Чому важливі обмеження при впровадженні хмари та ШІ у сучасну війну",
-      "original_title": "Why do guardrails matter as the Cloud and AI adoption quietly rewrite the rules of modern warfare?",
-      "summary": "У статті розглядається, як цифрова інфраструктура, хмарні сервіси та штучний інтелект проникають у бойові дії, підвищуючи швидкість прийняття рішень. Автор підкреслює ризик втрати людського контролю над автоматизованими системами та необхідність «guardrails» — технічних і етичних обмежень. Це може змінити тактику та стратегію, роблячи війни більш динамічними, але й більш вразливими до помилок і кібератак.",
-      "source": "Army Technology",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://army-technology.com/sponsored/why-do-guardrails-matter-as-the-cloud-and-ai-adoption-quietly-rewrite-the-rules-of-modern-warfare",
-      "published": "2026-11-27T13:38:03+00:00"
-    },
     {
       "title": "Румунія замовила 66 бойових машин Lynx у Rheinmetall на €738 млн",
       "original_title": "Румунія дозамовила 66 БМП Lynx, які вже застосовують в Україні",
@@ -496,6 +443,26 @@
       "channel": "diplomacy",
       "link": "https://middleeasteye.net/live-blog/live-blog-update/eight-countries-urge-palestinian-authority-hold-elections-early-2027",
       "published": "2026-11-29T03:43:01+00:00"
+    },
+    {
+      "title": "Українські дрони атакували промисловий район Нижньокамська в Татарстані",
+      "original_title": "Дрони атакували промисловий район Нижньокамська в Татарстані",
+      "summary": "Українські безпілотники здійснили удар по промисловому району Нижньокамська, одному з найбільших центрів нафтохімічної промисловості Росії. За повідомленнями, атака була зафіксована у відео, а місцева влада спочатку оголосила загрозу, а потім скасувала її, залишивши діючим режим «безпілотна небезпека». Така атака може тимчасово порушити роботу великих нафтопереробних комплексів і вплинути на постачання хімічної продукції.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/atakuvaly-promyslovyj-rajon-nyzhnokamska",
+      "published": "2026-11-29T06:16:13+00:00"
+    },
+    {
+      "title": "Аргентина закупить 36 ізраїльських САУ ATMOS 2000 для оновлення артилерії",
+      "original_title": "Аргентина обрала ізраїльську САУ ATMOS для оновлення артилерійського парку",
+      "summary": "Міністерство оборони Аргентини підписало угоду про постачання 36 самохідних артилерійських установок ATMOS 2000 калібру 155 мм з довжиною ствола 52 калібри. Система забезпечує дальність стрільби понад 40 км звичайними снарядами і до 50 км реактивними, темп вогню 6‑7 пострілів за хвилину та оснащена бортовою електронікою, інерційною та GPS/GNSS навігацією. Це значно підвищить вогневу підтримку 10‑ї механізованої бригади та розширить можливості аргентинської артилерії у довготривалих та точних ударах.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/argentyna-obrala-izrayilski-sau-atmos",
+      "published": "2026-11-29T07:03:07+00:00"
     }
   ]
 }

@@ -1,17 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLXhRTFk2aHFYY3VOMWFGdmFySFR5MTNxeWRRU1ZQM3RaWjg4ZFZlOTJHNDZjYmdCVjBOX0RweVAyWEI4T2dZMVFSbUt4bTc4NGlibnlTaDh2TUNydEdOQjZJSmt3RnRIbk1LNVJ4SlNkR0M3QWs3NnZwQ0JlMW5Ud0FaN29PaGcwdk1CbTZ1UUhjYkg5XzZwVmdwWGNnRnladzZVUEhBeTZScEZIMl9YZ0hUT01GcDdkMXFwcXF0Q3hkTEluSnpnb3F5RFA?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcHg1TzJIbXNhYlFoOUJHZ1NBLUV1X00zQlZabmJDa2lpOUtCY0dpbUZxNmRPSXJUcnVHZ3JOc19MamxqUnpDNl9qT2FQbmppZ09qSnhRbnNGSFZxeGJYSlZqd1prMlktb0xkajhGMkpKTDNXcFZOcjZHVUFzRnpnNHExR2Fub1N0REhjZXVKUDVGanBacjFreWVNODNGc0xBd0xxTWotR2g2a0wtbzI1NTltZWJjX2h6WmV6UWFWUDJxLTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdEo0RlpfTEE0Yzl3QXFWeFRVMm95S1MwQWFLYUpKd3VVN2hEODFwYmJsWWMzSUxfcXFRRzdkckM4RnJtSmUySkQxbXd6ZWc0UkN1bXc0WWdHakhUSG4wdWp4ODQ4TWg5eVZhVWo0bzgzZUlSdlhCckptOVlONkR6bDNSdE0tUEhhTWNhUzVFY2dOc0x3Umh5bG1lR0VtR1E?oc=5",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQnR6VktfVzF3UU15ZnlQY041SkdHOGI1Q2g3MXQzWkcza19pNWotQUg1RXk4eWRqb0M4N0ljY0pQeHdqaFo0U0pGWlROU2JIdHJlLXVZRjBiZktvSlZpV3dRc20wQW5QSjh5dXd4UElOYUYwS0w4OTZFTXVJbllCTC1GWHBXLVBmQmZtbXZzNGhaYzdIMklkN1BMQ2pQdGhkT0RHUTJnay1tTmYweE9VSzBCclJsMEdvc1E?oc=5",
-    "http://www.africanews.com/2026/11/02/at-least-4-dead-and-16-injured-following-explosion-at-cameroon-steel-plant/",
-    "http://www.africanews.com/2026/11/02/south-africa-and-rwanda-to-be-excluded-from-us-africa-trade-deal/",
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWmt2U1ZKR3hydGVTX3drZjJtWkFMVWRQMHJtSFJvZmdwYmRkVlU4aHB6cWhzekE3M1ZsVXYtOXZ3Tk9tZ29IekpNRTE4djAxVzVzdC00eDlJWnVxcWNzUzlrMG1nd1hLN2ROY3lBUzVTclppZXFOMHdPYkNaNUtVbzM4RUhqcVNIdWFyd3RPVVkwdHBoUmhVdlBtTXAzVkFydDdqbEtpVlg1dXVXOVBZQXU4ZWE3OVF6c1pCR2JjUGVDQVJadHY4SlFITktlQm0wR0JCb3FiM08xRnoteUNNYkdxV0M?oc=5",
-    "https://www.consilium.europa.eu/en/press/press-releases/2026/11/02/statement-of-the-high-representative-on-behalf-of-the-eu-on-the-situation-in-yemen/",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3TGdGRTRuUmFuNlh0UEVVSktMM1JIdndOSl90QUl1c1E4V1NXUmxVM1pCV3F6WXZXdTQ4a04zTjJiYVZ0S3hYTXlqM25iZkpoQzE2SVRjVXRzWVFiS2VyYzRfVEdVaUVCWlFTYUVDTmNXdUJtQk1Z?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4ZXNra0ZNTGxhUkNzbWhMMll3cVkyV3E3MWFUa3JRZFpQeGRSZjgtdnBNUlVJVm5hUWVMMHZfR3Y3ZjZqNEVTaFBjT3lvSy1YQTRiSFlHdER4VTZzWW5ITUlTdjhDWFVpbTZ4RllSMlhnSlZNZEE?oc=5",
-    "https://news.google.com/rss/articles/CBMijwJBVV95cUxQN2k3NzVNWHNndnZmLTlaMHlZT0ZVWlJBdE1MNHdpckJka3dfSUFoakRJT19ENzBscWc2M1l6QmlWUW9aU3JOM3BfQWMtYmlIcXZyNHBjSkVkOTJlZzhKdldHaWYtamFxZFdWTTdLRU56ZnR6bjFEbElENG90R2JqNUxVQ3JFaUxGLXBESUpFVGlOWDN1czg1SDZmLTBvZkZzQTQwV1JzOURWQzRnaU5tMS1RaFVnVWdobmNrVF9tclFPVHc2WXFLalFqYlktY3ZFLTFSVmMtMmF6bS1HN2pyWVFOWkJFSndVQmpnQXhZRGxobzNFWjRzQlZ6UFpkeGJLbGJzcEVULUlhendyYmxj0gHaAUFVX3lxTE1ZLUNUYk1hWE5SVHFNWm1DR0hIRGlBaFVKTEFGdm1fOG5TM3diTWhqdjFMbmFpUWNTYi02T1BSY3l1dHBnMGNmYzlkZ21DR21VR0hDWkZXTUZSTktzci01enUxUi1RRTQ1U2RoYXNCR1N2ek96SkRSWVphUzdVUk5GUmwtRzVCNXFTU1FJRUE2ekZISUdqRElpNFNZMjNqMEJuc3U4RF9HeThTalhDbm9OQjRycHlJb2FtQjFqRWpkNS1GOUJ0eGIzRnUtNXdLbW02ZGY4Z0d0dzBR?oc=5",
-    "https://www.consilium.europa.eu/en/press/press-releases/2026/11/03/press-briefing-eurogroup-meeting-of-9-november-2026/",
     "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-man-succumbs-injuries-sustained-israeli-attack-khan-younis",
     "http://www.africanews.com/2026/11/03/two-found-guilty-in-theft-from-south-african-presidents-farmhouse/",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfcklNaWR1ck14OHVLRnJCY2pnWkpGMWtDRWRVR1RFMXFhNVloMEFyR2duSG5UY1Y4R2JMeFJjVGpzRTdLU2JDVUVfZEpMTjlHMTZwN0c1MXU5cjA0clhFTktGbzBzMnhOWXcxTm0xOXo3czJRNDRJQzNad2o?oc=5",
@@ -1199,16 +1187,21 @@
     "https://news.google.com/rss/articles/CBMinAJBVV95cUxNc05Jb0VRTFQybm1zOWZYcDJPNHF0MFgzanktM29TZElCSGRPcDR0QXRlRGV4RzVSS01RaW15bng2RFpJTXU1OHZqcFJ1bG9NODdudDlmaDZhb2xCa3VGVEN1NXU0Q094Y3EwWXdZSW1IQXVUbnQtb0hKNmFQUWpZN2ROUUdUWUpQVE41NlpRMDlnMGVqaTNnRXNxY2xmT3o5ZjFyYi1sUmJ4MVNnUUJjV1pmdTBWQV9mY2gxaTN0aDFYay1WaHBXSHdyLW5VSmF4NHNFb3BkQ25YbzRTRExrN2dSd01BTTItWFpkNzYzMk5aWk5jbUVHTWNTRTg4TjVRQnI1WTQ4ZDFsc1pSbG5ZSVBrMXN3VFhRS1lDYg?oc=5",
     "http://www.africanews.com/2026/11/29/netanyahu-offers-rotation-deal-as-israeli-unity-talks-intensify/",
     "http://www.africanews.com/2026/11/29/tiny-hotels-offer-bees-a-place-to-live-in-south-africa/",
-    "https://www.theafricareport.com/437573/britains-africa-agenda-who-has-andy-burnhams-ear/"
+    "https://www.theafricareport.com/437573/britains-africa-agenda-who-has-andy-burnhams-ear/",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0hHZmE3SHdzbzBTX0xha0I0QndQbE81M0ttOVUxdS1RTWQ0S1NEanJzSDhrZ0ktcWZELWxXRXhXY1M1eU1NeVBiaEVBOGdQWFp1aW9EZVZxVmQ3RTV4RURtTEkzNmZubkk2dlYyd0ZIQlphWGY1ZV8tSHVPdWN0QkdpSExRV1lBNlZJYjNaMmc5c1VneG54Q010N3pWUF8wdWE1c2cySjg0NlVGeENLbnQwYw?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yZlkyaVlTQnRyMkg2TFVINkprY0lnbVV0bDZKVW8yM3A2d1l2bEY2TjU2bF9XWUY5b2MxOHRpN3ZIYTRtMDAxdG0yOFJRT0dtandVQy1kSmJ1SFdRRjB2Q2tFNHZRTWZhYnd2Mmhxb2ZTWG9qSlJvcElqaWVGZw?oc=5",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-saudi-led-coalition-launched-100-air-attacks-yemen-24-hours",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPODY1OHczYVlFaTNkVXc1dTg3bEsxVW96cHhudUV1cHh0RnNaM2NqLXd2VjJNWk1QNWdqbnVySDRSdGFoOUZXcWlfeVJ0bVZQN1FURXJBdmNseHF4alQ5SHN4M193SDZ5WXk1c01jbGVYb2RYNXE0aUhhNGNZV1pwU1pLLUhFVWxmSEVWUURuZy0xT0dQSFVjeGx4eEhDRkVsU3JvdVJ6TTFWaS15eGtQOGR1eDdFSWNHMWJFTTM4eVFIa2pkZ19OeUpBZEl6QUVadXotbtIB1AFBVV95cUxPODY1OHczYVlFaTNkVXc1dTg3bEsxVW96cHhudUV1cHh0RnNaM2NqLXd2VjJNWk1QNWdqbnVySDRSdGFoOUZXcWlfeVJ0bVZQN1FURXJBdmNseHF4alQ5SHN4M193SDZ5WXk1c01jbGVYb2RYNXE0aUhhNGNZV1pwU1pLLUhFVWxmSEVWUURuZy0xT0dQSFVjeGx4eEhDRkVsU3JvdVJ6TTFWaS15eGtQOGR1eDdFSWNHMWJFTTM4eVFIa2pkZ19OeUpBZEl6QUVadXotbg?oc=5",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/ahmad-tibi-withdraws-signature-7-october-inquiry-bill-over-hamas-wording",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jODNQb3FIaExPTWJJUjgxbkpBRkZsQzhwMTAxa1d1bm53b25rU0l2eWI1bGtaaEJiVDdNeERHZUk0b004czFOaXJJdXVWQ19aWXY4RWF6NA?oc=5",
+    "https://www.middleeasteye.net/news/ahmad-tibi-withdraws-signature-7-october-inquiry-bill-over-hamas-wording-report-says",
+    "https://news.google.com/rss/articles/CBMiSEFVX3lxTE8wV3A1a3k5SGt4OW5IaExRdmtaV2w3dk9iMjlZblhBbENKN1o0X2FBdkVFSHcxZWFVZTlyU0pVNUo2TkR4NTBOUQ?oc=5",
+    "http://www.africanews.com/2026/11/29/ukraine-deadly-attacks-hit-residential-buildings-in-zaporizhzhia-and-odesa/",
+    "http://www.africanews.com/2026/11/29/baby-hema-survives-ebola-after-being-born-in-treatment-center/",
+    "http://www.africanews.com/2026/11/29/rights-group-urges-african-nation-members-to-stand-by-the-icc/",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRVFweldIaHhSdlJNeC1wbnk4amlLcXdQaTdydFpWUHdPNEFhb2NYUTFQVnZpM3pCLWdvckJsaEVBV3IzckZBbnEtUXZ4Z3hxLVRUYkczNjFJbVRDM0ZPVDhGSXlDMWlLTVZGdUhXdlZrS0JScDEycXVoMjJoV1l4TkRNSHB4SlZtQ0hzNVFYUWVDQTk2Y25hYjVWNWc?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "Міністр закордонних справ Нідерландів прибув до Індії для перших двосторонніх переговорів",
-      "summary": "Міністр закордонних справ Нідерландів прибув до Індії, щоб провести перші офіційні двосторонні переговори з індійським міністром закордонних справ Субраманьямом Джайшанкаром. Ця подія фіксує початок формального дипломатичного діалогу між країнами на рівні керівників зовнішньополітичних відомств. Текст підтверджує факт прибуття та мета візиту — проведення інавгураційних консультацій, що є конкретним міжнародним дипломатичним кроком.",
-      "source": "Bilateral Meetings",
-      "publisher": "DD News",
-      "published": "2026-11-22T10:52:04+00:00"
-    },
     {
       "title": "ОАЕ засудили атаку Ірану на Бахрейн та висловили солідарність",
       "summary": "Об'єднані Арабські Емірати офіційно засудили іранську атаку на Бахрейн, назвавши її «грубим порушенням» суверенітету країни. У заяві Абу-Дабі підтверджено повну солідарність із королівством Бахрейн та підтримку всіх заходів задля гарантування його безпеки і стабільності. Раніше міністерство внутрішніх справ Бахрейну повідомило про напад Ірану на цивільний промисловий об'єкт поблизу столиці Манами, тоді як Іран заявив про удар по системах ППО на двох американських військових базах.",
@@ -1411,6 +1404,13 @@
       "source": "Bilateral Meetings",
       "publisher": "Myanmar International TV",
       "published": "2026-11-29T03:36:17+00:00"
+    },
+    {
+      "title": "Трамп завершив поїздку у Флориді: гольф, переговори з НАТО",
+      "summary": "Президент США Дональд Трамп завершив п’ятиденну поїздку в Пальм-Біч, Флорида, поєднавши відпочинок на полі для гольфу з офіційними дипломатичними заходами. Під час візиту він провів переговори з представниками НАТО, обговорюючи питання безпеки та співпраці альянсу. Також Трамп відвідав об’єкти допомоги, пов’язані з реагуванням на стихійні лиха у Флориді, підкресливши підтримку федеральних ресурсів для постраждалих.",
+      "source": "Bilateral Meetings",
+      "publisher": "WPEC",
+      "published": "2026-11-29T21:34:24+00:00"
     }
   ]
 }

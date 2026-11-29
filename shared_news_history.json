@@ -1,87 +1,36 @@
 {
   "links": [
-    "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations",
     "https://gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general",
     "https://middleeasteye.net/live-blog/live-blog-update/eight-countries-urge-palestinian-authority-hold-elections-early-2027",
     "https://militarnyi.com/uk/news/argentyna-obrala-izrayilski-sau-atmos",
     "https://militarnyi.com/uk/news/atakuvaly-promyslovyj-rajon-nyzhnokamska",
+    "https://militarnyi.com/uk/news/jnim-zayavylo-pro-ponad-40-rosiyan-u-mali",
     "https://militarnyi.com/uk/news/moldova-otrymaye-20-mln-yevro-rozvytok-ppo",
     "https://militarnyi.com/uk/news/paragvaj-vidnovyt-reaktyvnu-bojovu-aviatsiy",
     "https://militarnyi.com/uk/news/polska-armiya-otrymaye-maven-vid-palantir",
     "https://militarnyi.com/uk/news/povernys-zhyvym-peredav-shark-m-ta-ram-2x",
-    "https://militarnyi.com/uk/news/pryvatna-ppo-zbyla-reaktyvnu-geran-lazerom",
     "https://militarnyi.com/uk/news/syly-oborony-urazyly-nurlyno-bilya-ufy",
     "https://militarnyi.com/uk/news/u-peru-v-rajoni-zitknen-iz-sendero-luminoso-rozbyvsya-my-17-zagynuly-8-vijskovyh",
+    "https://navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back",
     "https://navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security",
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbHVaOWI3eVE0dWFFaWp0N3BIR3FRT3VCdWxPVzdGb3FuUGRIanhSNU14Zmdoc2pfTkFyeGFWX3NUZUtmUVcyT2xnMFI3TVBfdjdNMXRrOC1fRTFIZGJxbDFuSW1LaTFaYTA0QmJBYW5ka0VEMnZaZldBUnUtRjZMSHE4YllXQmZBRUhlRV90YzZPN3lpRUpTcGR1X2FHNlhDelJXM290VU9kblVnV3IxcWxPekRhWlBBV0htSHZFLXc3YkFIbkVSWHZIWGs1RFlKMGt1Yzd0Si1FalNiZzNvTzhn",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVZW9wdXcxUU85cVlqbFBGbEVqR3RHaXc3WVg2blhpZmRIaUs0NTFYTjFpVW5RMUlXVHU0enhmRFo4cHBHc3ZkMnp1RDhWN01IVW1MZGhGbHVBTTNHV1FhUXZDR2Racmsz",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvcmdFM3g2MW45dUU0aE1FcGx4eGk1ZTZhTTNrVnJ3encxdWpCREl1LVVEMUgydi04cmY3TzFxU3lpZzVqWFBzRzlqNXdmby1uMW4zSGVzX3NHM21FWThIUDExXy1TR2t6S29ZVjlOV2U5MWJjSUhyYQ",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaTlIXzFEcmJmY2NNTGxRWFBaY25wYUpFTmNKQ0xZV2lfTlBrU1RzcnhtMXJwQ1VLOFNsWWdVNTV4ajdudEU1cFBqZy1lZThfMWZJd25FaFhfVklNcm5UaUg3V01aazY1Unpmd3Fsc0dpRGZuLXVpV3lCZDc1b0VVcg",
+    "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWUN0UC1xenJDRHRqOTRjeVRhdF9vSV9OWHJkOV9vUHM3VGFxMzV4M1hXTDQ2bFk1R0s1Nm91Y0wxMlRLaEpXMmZlRUkzRTNCWU5rS1JyUlYzS0JsSUpPUENNQWZ6LWF1YS1KTHdNbk9nSWJSUktZc1RRaV9JTE9DdlZGMHQzTTMtbVFqdjJPSTIwN2dsUVBTRFQ2UGE2R19QUW9GaDdZdkZLYzVmQXBBTTJoVmd6VXl4eFBTcTVSSjFLLU1nUEtlc2JLaTlVNkc0NmFQY3pBY3Y4dWNhUXZJelByM3k4SHZaVGdZR3RvVWpLT2xsMFNvX2Z3S2R6TFk5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxObXF3aUxvTHh6ODdkNjZPRGpmeUhaa3ItNWN4M3g1cE56dGxXZnJNZUpDZ3dud0lpWUNSaUhQUk9JbTQxc0Ffb2M1MF9LbmQtUzRFREItdjVldHQ3a3ExV1U0MzdBZTZWZkRuR0FnLWdOUS0tSlRoekM1Q000NGhYQVNicjBJMTNya2txcldZckh6ZFhqcnFzc0NyWnJLUQ",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVExYRWZvRjZuSXhRRTZkeFBLVHBsTGRpTEJnSXN5OVloLXZieHlMa0hIbW15TUEzdC1PY2tibGpWbEJISUF6M0U2VV9VZ1IwSzBFdlRmLUpsdGE1eDVXbXFSRUpjWXYyTnlmWC1sVXpLOF94TmlVLWxrS3gxMkU4NUwtLWxrZmJTOXphcDhCQkJRTGxLalF4RE9zUThlX3FmRGtB",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWY1bkJ6c0xZNkkyeE1QX2Nwb1hXcmJxYzZxS2ktbE9mWTgxVFhqUHlhdF9hTnBQUS1RM3llUXE0azI5T214SGE5X0Z4enVJd3NLeldvTzNfOUFTZzlvaUN5TkxzQk5qUm9aSk5aLUN6M2tPY29GeHplaTZXcDZMMkxnemdodjFBREpKLTVLWWxFektlNzJHeV9lZkNOUnhURGNTM3J3",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMld1Y0tGRjdiN1puMjVCWjN4TDNIWlVUQzNmM05kdk1xUVVGSW5TS0R4azUxeDZzRGI3bXJrZGxyY1dMVDZCSGMxVTlxV2FCRlBhWS1oR2VKanlBNDhXb3JySU9ZRGhaN3NyUkxocHU0eEp6TkNnTmRLNU1zTUV5SDJDU0wzT3kxQVdCRkhKU0pBNFJpNjNyTDlNMUd0cjNfVjdheXlFbTJjOUU",
+    "https://news.google.com/rss/articles/CBMirAJBVV95cUxPVFhnUlRzaVlHQ3A5T2JteHh6NF9Jd3N1T19SY1FCdm5lSEpjbENPY19Zd05vLTZHU3R2MFJrejFwVjFudkx0WWdYTkRka1E2Wlo0Z0oxZlRkc1FiNkN2RjZLdmdsTTJDN2hzVkJoZXMzTGxnWG5GdHFRTWxOU3pFTGhEX3Zsb2QwOWJzZnlaa1RqeHRsdG90c2FiTG1rRXotZHNaeGhVaWFpQnBOUXNGMmhfa2h2MFk0bjdaaHVPd3V6eEo5dEZzTGd2UEwwWGMzTW5NeXdHemVJb1Z1YTlkZ3JwTTZHb1l4dHNnSWZaLTQwSFUtTTNPLVdWU3FiTEtKVmlVUUp1cXBoNWVXc3NkUG5wZTdlaHRQUFE0SHRnc2ZlRktFaWxkNk5Za1A",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQblphM19ZNXZlV0lvTFpiWi16VkxuZDZMeUFtR1ctbUhpNDlFam5CcDVNQnF0T1pBWU85NlBuUGdIbVREQ2t1UjdtTzJEcnk5a0dXSU9OSWZ0cVNkRlc3V3dDMU55VldacmRCV3pteXh5NjAwMXktTmJRek1FNkhsVFh1VDZWM0dIcklJbUFza0RGMV9XVGc5bHNTNW1raWdWMHE4T3FMbjhrLWtXS3h3",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMEp4M2ltS0lhc1FEX0UzQlBEYjJVQ2U1YUpRYlRiRHhwY0xmbGl0LUZCVEdNYjlnSUFKYTNLbGw3TUhrb1paTnRFZzVnTlUwMU1mT0J4MFVPT2ZaRXkwUk5QT1p0QXhLbWVJamRwQTBDd2lRSjJ1LW1oTzBzY0VnZFpydXFQR3Y3UGlmTEJHTEVGQ2hZMm9Pc245SHJyQm9QaEVQZ0E0ZnVXaDAtZ053NA",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWGhEeUgySW5BZkptWTdfbkRuWWdSRl9UU3dtM01HemRTY1RBUXFxLVRnWGN2S2dieWJ6V2tfY21SMEp0RGdQLXVQcXVTaVIzT0RLdXhSWTdzMnZ1TTZueXliM0hsSmo4X1dwZEloZEREV3l4VnB4WnoyeW9BY0FnY2lIVW5UWVZVR1BnYlNKR3psUk5rdThoZFU4MW94d0tJYTBfRFdqVV8ycHhDMDBubFAzcEs5X0Nv",
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS2NJaTlYNEg2eUhPS2dRV1J4aEdyQUVPQ3V2WTNEd2VIMWkybG5SbmZUeEJzX3AyVlpSVVFHX1pBX1lhb0I5OHVLZEZ5S3E2V0JsNzRnN0paN2VGVW1JWGlFQ3QtUEhhS2JxTlNoVTB1TmVmT1lpcWRVYUtYRUlNQUd6Q2pQZGhMNVpBS0RvNlg3UVMzYTZtWWNLOXNEblg2ak9MUXg4WGd4NFZaSGhqTTNRNnNiVkY3V0s0MURBZVBSanctUDdz0gHMAUFVX3lxTE1lQzJxS3pSWWM2YUU5RFhnZzhidFpBVlhFUy1vRnROZ1VidWRBZjQzTFc0eERyellKeXh3NnpVdUpiU3JUVWh2Zk10TkNHeDB1NUd0QXJ5S3ozQ3VJS2JHTkFZTVV4ajQzTmtINHZnZ3dYZVh2UndiT3V4S2pKNmxQRUZrYlpzczZlZVNOSmlvTFIxbzZtZkREeEhLRjlvSUJxZ0FpNzNQdjZYTWhnYnVRdkRzek11T2JGM0tSZktpZlRvbDhPRmtqaVcweQ",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxObzdrNUhiZEpKUnA4TVJSY0xnUTAtVDdCeWlEc01aODMxaDBTV2F4NnN3RDFaTnU3V2lod3VQVHJqMzZ1NHh4R1lYWGJoMU9uYm5USWtOOXJFM2xIVkFpSjZxNGZ5UVpwQ0ROUktsMHdqRHBaVXBYbU5UNlV2QkRLWjZHaDFPbE5MNUxfQkhmdWlUQkluVFJralV0dy1SeDZibkxhS25VWnF0bDFfTktRTE9IVlhZd1dhbGdRTnJQSVN6X0NiUVF5YkhRSkI",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM1IyNnlXLVdYUmI2Wi1FRUZXWnI5VGFWTUFsSFBuOVhkYU5RZGZHaG9CNE1XaWpqQkVJemdGT0NQSVVBTXQ3aXBWY0d6YlNNLVpCSWMzNmYwZDlrazFCa0ZKRGRrZmRLT2VBSFRIdm9IcDRlZ2xEeWhQUFJnODRNdHRQbXRJTkphQ1F2M3RZSTJMQW1WSi11aWtEQ2J6MVpBcUdnb3VWeGFHZTNVM01MQTF5aFhrS2NTMXF3aXpBMTI3WkRJMUtjTW9pY2s",
-    "https://twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east",
-    "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-217",
     "https://twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report"
   ],
   "recent_posts": [
-    {
-      "title": "BAE Hägglunds уклав рекордний контракт на $6 млрд за понад 400 CV90 від п'яти країн НАТО",
-      "original_title": "BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations",
-      "summary": "Фінляндія, Литва, Нідерланди, Норвегія та Швеція спільно закупили понад 400 бойових машин CV90 у BAE Hägglunds на суму $6 млрд, що є найбільшим замовленням для цієї платформи. CV90 — модульна бойова машина піхоти з високим рівнем захисту, мобільністю та можливістю підключення різноманітних озброєнь. Така масштабна закупка підкреслює посилення обороноздатності Північної Європи у відповідь на загрозу з боку Росії.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations",
-      "published": "2026-11-27T19:57:02+00:00"
-    },
-    {
-      "title": "Катар і Канада підписали угоду про заохочення та захист інвестицій",
-      "original_title": "Qatar, Canada Sign Agreement on Promotion, Protection of Investment - Fana News -",
-      "summary": "Катар та Канада офіційно підписали угоду про заохочення та захист інвестицій. Документ спрямований на розвиток двосторонніх економічних відносин між двома країнами та зміцнення співпраці у сфері інвестиційної діяльності. Офіційне підтвердження домовленості надійшло від інформаційних агентств, які зафіксували укладення цього важливого двостороннього дипломатичного та економічного документа.",
-      "source": "Treaties & Agreements",
-      "publisher": "Fana News -",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbWY1bkJ6c0xZNkkyeE1QX2Nwb1hXcmJxYzZxS2ktbE9mWTgxVFhqUHlhdF9hTnBQUS1RM3llUXE0azI5T214SGE5X0Z4enVJd3NLeldvTzNfOUFTZzlvaUN5TkxzQk5qUm9aSk5aLUN6M2tPY29GeHplaTZXcDZMMkxnemdodjFBREpKLTVLWWxFektlNzJHeV9lZkNOUnhURGNTM3J3",
-      "published": "2026-11-27T20:26:25+00:00"
-    },
-    {
-      "title": "Білі AIM‑9X Sidewinder на F‑35A США в Середньому Сході",
-      "original_title": "Unique AIM-9X Sidewinders Now Seen On USAF F-35As In The Middle East",
-      "summary": "У США F‑35A, що діють у зоні відповідальності CENTCOM, почали нести ракету AIM‑9X Sidewinder з майже білим або світло-сірим покриттям. Така схема фарбування, ймовірно, пов'язана з новою модифікацією Block II+, яка має спеціальні зовнішні матеріали для зменшення радарного перехоплення та підвищення виживаності платформи. Якщо підтвердиться, це підвищить ефективність F‑35 у регіоні, забезпечуючи кращу стелс‑характеристику ракетних боєприпасів.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/air/unique-aim-9x-sidewinders-now-seen-on-usaf-f-35as-in-the-middle-east",
-      "published": "2026-11-27T20:28:44+00:00"
-    },
-    {
-      "title": "Українська приватна ППО збила реактивний дрон «Герань» лазером «Блиск»",
-      "original_title": "Приватна ППО збила реактивну «Герань» українським лазером",
-      "summary": "Лазерна установка «Блиск» потужністю 4 кВт, розгорнута в Києві, вперше у світі знищила реактивний дрон типу «Шахед» («Герань»). Це підтверджує ефективність приватних ППО‑команд, які працюють під керівництвом ВПС і використовують дешеві лазерні постріли, хоча система ще залишається експериментальною. Такий успіх може підвищити захист критичної інфраструктури від ударних безпілотників.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/pryvatna-ppo-zbyla-reaktyvnu-geran-lazerom",
-      "published": "2026-11-27T22:09:08+00:00"
-    },
-    {
-      "title": "Bunker Talk: відкритий обговорення тижневих подій та нових тем",
-      "original_title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
-      "summary": "У Bunker Talk створено відкриту суботню дискусію для учасників спільноти, де можна обговорювати події тижня, які не потрапили у основні матеріали, а також інші цікаві теми. Така платформа сприяє обміну думками між експертами та підвищує інформованість про менш висвітлені аспекти військових та технологічних новин.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-217",
-      "published": "2026-11-27T22:31:00+00:00"
-    },
     {
       "title": "Президент Греції зустріне Ердогана під час візиту до Стамбула",
       "original_title": "Greek President to Meet Erdoğan During Official Visit to Istanbul on Saturday - GreekReporter.com",
@@ -213,6 +162,16 @@
       "published": "2026-11-28T16:34:53+00:00"
     },
     {
+      "title": "Пентагон обирає Bombardier ARTEMIS II для стеження за російськими військами в екстрених випадках",
+      "original_title": "Від України до Лівії: чому в екстрених випадках Пентагон у стеженні за російськими військами покладається саме на Bombardier ARTEMIS II - Defense Express",
+      "summary": "У випадку раптових бойових ситуацій Пентагон планує використовувати безпілотний розвідувальний комплекс Bombardier ARTEMIS II, який оснащений високочутливими електрооптично‑інфрачервоними сенсорами та системою штучного інтелекту для автоматичного розпізнавання цілей. Пристрій здатний працювати в умовах електронної боротьби, передавати дані у реальному часі та забезпечувати точне позиціонування ворожих підрозділів. Це підвищить швидкість прийняття рішень та ефективність ударних операцій у регіонах, де традиційна розвідка ускладнена.",
+      "source": "Defense Express",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPVFhnUlRzaVlHQ3A5T2JteHh6NF9Jd3N1T19SY1FCdm5lSEpjbENPY19Zd05vLTZHU3R2MFJrejFwVjFudkx0WWdYTkRka1E2Wlo0Z0oxZlRkc1FiNkN2RjZLdmdsTTJDN2hzVkJoZXMzTGxnWG5GdHFRTWxOU3pFTGhEX3Zsb2QwOWJzZnlaa1RqeHRsdG90c2FiTG1rRXotZHNaeGhVaWFpQnBOUXNGMmhfa2h2MFk0bjdaaHVPd3V6eEo5dEZzTGd2UEwwWGMzTW5NeXdHemVJb1Z1YTlkZ3JwTTZHb1l4dHNnSWZaLTQwSFUtTTNPLVdWU3FiTEtKVmlVUUp1cXBoNWVXc3NkUG5wZTdlaHRQUFE0SHRnc2ZlRktFaWxkNk5Za1A",
+      "published": "2026-11-28T18:13:00+00:00"
+    },
+    {
       "title": "Український «материнський корабель», що запускав морські дрони в Бенгазі, виявлений Росією",
       "original_title": "Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report",
       "summary": "Росія посилює пошуки українського «материнського корабля», який, за даними СБУ, використовувався для запуску безпілотних морських суден (USV) під час атак у порту Бенгази. За повідомленнями, безпілотники вразили корвет «Меркурій» класу Стерегущій та сухогруз MV Angara, продемонструвавши здатність України дистанційно уражати морські цілі у Північній Африці. Це підвищує ризики для російської логістики в Лівії та змушує Москву посилювати охорону своїх об'єктів у регіоні.",
@@ -323,6 +282,16 @@
       "published": "2026-11-29T06:16:13+00:00"
     },
     {
+      "title": "Німеччина створила багатофункціональний НРК‑конструктор CUON",
+      "original_title": "Дешевий та багатофункціональний: як Німеччина прийшла до створення НРК-конструктора CUON та який функціонал отримає натомість - Defense Express",
+      "summary": "Німеччина представила новий модульний 155‑мм (52 калибр) артилерійський комплекс CUON, який поєднує низьку вартість, швидку заміну ствола та універсальність монтажу на різних платформах. Система включає сучасну електроніку управління вогнем, автоматичну зарядку та можливість роботи з різними типами боєприпасів, що підвищує її бойову гнучкість. Така багатофункціональність дозволить арміям швидко адаптуватися до різних бойових сценаріїв та знизити логістичні витрати.",
+      "source": "Defense Express",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWUN0UC1xenJDRHRqOTRjeVRhdF9vSV9OWHJkOV9vUHM3VGFxMzV4M1hXTDQ2bFk1R0s1Nm91Y0wxMlRLaEpXMmZlRUkzRTNCWU5rS1JyUlYzS0JsSUpPUENNQWZ6LWF1YS1KTHdNbk9nSWJSUktZc1RRaV9JTE9DdlZGMHQzTTMtbVFqdjJPSTIwN2dsUVBTRFQ2UGE2R19QUW9GaDdZdkZLYzVmQXBBTTJoVmd6VXl4eFBTcTVSSjFLLU1nUEtlc2JLaTlVNkc0NmFQY3pBY3Y4dWNhUXZJelByM3k4SHZaVGdZR3RvVWpLT2xsMFNvX2Z3S2R6TFk5",
+      "published": "2026-11-29T06:51:00+00:00"
+    },
+    {
       "title": "Аргентина закупить 36 ізраїльських САУ ATMOS 2000 для оновлення артилерії",
       "original_title": "Аргентина обрала ізраїльську САУ ATMOS для оновлення артилерійського парку",
       "summary": "Міністерство оборони Аргентини підписало угоду про постачання 36 самохідних артилерійських установок ATMOS 2000 калібру 155 мм з довжиною ствола 52 калібри. Система забезпечує дальність стрільби понад 40 км звичайними снарядами і до 50 км реактивними, темп вогню 6‑7 пострілів за хвилину та оснащена бортовою електронікою, інерційною та GPS/GNSS навігацією. Це значно підвищить вогневу підтримку 10‑ї механізованої бригади та розширить можливості аргентинської артилерії у довготривалих та точних ударах.",
@@ -331,6 +300,26 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/argentyna-obrala-izrayilski-sau-atmos",
       "published": "2026-11-29T07:03:07+00:00"
+    },
+    {
+      "title": "Російський середземноморський конвой повернувся, залишивши криптографічне обладнання",
+      "original_title": "Russian Mediterranean Convoy Turns Back, Cryptographic Gear Abandoned",
+      "summary": "Конвой, що йшов Середземним морем під ескортом фрегата «Адмірал Головко», відмовився від подальшого руху після удару в Бенгазі. При цьому на борту залишено невідновлене криптографічне обладнання, що свідчить про можливу втрату засобів захищеної зв'язковості. Така подія може ускладнити координацію російських морських сил у регіоні та підвищити ризик розкриття їхніх комунікацій.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back",
+      "published": "2026-11-29T12:39:36+00:00"
+    },
+    {
+      "title": "JNIM вбив понад 40 російських найманців у Малі за два тижні",
+      "original_title": "Джихадисти JNIM ліквідували та пораниди 40 російських найманців у Малі",
+      "summary": "Угруповання JNIM повідомило про понад 40 загиблих і поранених російських найманців у результаті серії атак, зокрема під час ранкового бою 27 листопада поблизу Майсами, коли застосовано два вибухові пристрої проти російського патрулю. За даними, втрати зазнали підрозділи російського «Африканського корпусу», що підсилює їхню присутність у Малі, а подальші бої у північних регіонах ускладнюють їхню операційну ефективність.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/jnim-zayavylo-pro-ponad-40-rosiyan-u-mali",
+      "published": "2026-11-29T16:59:43+00:00"
     }
   ]
 }

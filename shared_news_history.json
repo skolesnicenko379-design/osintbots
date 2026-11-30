@@ -12,10 +12,8 @@
     "https://militarnyi.com/uk/news/povernys-zhyvym-peredav-shark-m-ta-ram-2x",
     "https://militarnyi.com/uk/news/povitryani-syly-predstavyly-drlv-asc-890",
     "https://militarnyi.com/uk/news/syly-oborony-urazyly-nurlyno-bilya-ufy",
-    "https://militarnyi.com/uk/news/u-peru-v-rajoni-zitknen-iz-sendero-luminoso-rozbyvsya-my-17-zagynuly-8-vijskovyh",
     "https://navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back",
     "https://navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm",
-    "https://navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security",
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcWlheWpwYmVKSm9XbGRMaVZoSGxITy1UTFVuMlBVQ25wb3VDSW84MnAzYnBDY3puSlFqZ1JzOGhEWm9TX0VnQTdsQzUxcHhWcHpDMmVBdnZaS25MN2VHeUxJTlBYSDdfSWxUTGNFbGlfendEY2s4MjBSV1h6cFgyUlJZUGZzTUdoMTVIM3lvMmhjVmZ4d0l5aXhTWndLWVpBV05fS0pmYnVsbXBQZERjRlVsQkx4VE1HamZTUFJ0YnJtMDFUM3dIVTJqMmNEODVNanhhS1RPNA",
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbHVaOWI3eVE0dWFFaWp0N3BIR3FRT3VCdWxPVzdGb3FuUGRIanhSNU14Zmdoc2pfTkFyeGFWX3NUZUtmUVcyT2xnMFI3TVBfdjdNMXRrOC1fRTFIZGJxbDFuSW1LaTFaYTA0QmJBYW5ka0VEMnZaZldBUnUtRjZMSHE4YllXQmZBRUhlRV90YzZPN3lpRUpTcGR1X2FHNlhDelJXM290VU9kblVnV3IxcWxPekRhWlBBV0htSHZFLXc3YkFIbkVSWHZIWGs1RFlKMGt1Yzd0Si1FalNiZzNvTzhn",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvcmdFM3g2MW45dUU0aE1FcGx4eGk1ZTZhTTNrVnJ3encxdWpCREl1LVVEMUgydi04cmY3TzFxU3lpZzVqWFBzRzlqNXdmby1uMW4zSGVzX3NHM21FWThIUDExXy1TR2t6S29ZVjlOV2U5MWJjSUhyYQ",
@@ -27,32 +25,13 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQblphM19ZNXZlV0lvTFpiWi16VkxuZDZMeUFtR1ctbUhpNDlFam5CcDVNQnF0T1pBWU85NlBuUGdIbVREQ2t1UjdtTzJEcnk5a0dXSU9OSWZ0cVNkRlc3V3dDMU55VldacmRCV3pteXh5NjAwMXktTmJRek1FNkhsVFh1VDZWM0dIcklJbUFza0RGMV9XVGc5bHNTNW1raWdWMHE4T3FMbjhrLWtXS3h3",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0hHZmE3SHdzbzBTX0xha0I0QndQbE81M0ttOVUxdS1RTWQ0S1NEanJzSDhrZ0ktcWZELWxXRXhXY1M1eU1NeVBiaEVBOGdQWFp1aW9EZVZxVmQ3RTV4RURtTEkzNmZubkk2dlYyd0ZIQlphWGY1ZV8tSHVPdWN0QkdpSExRV1lBNlZJYjNaMmc5c1VneG54Q010N3pWUF8wdWE1c2cySjg0NlVGeENLbnQwYw",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWGhEeUgySW5BZkptWTdfbkRuWWdSRl9UU3dtM01HemRTY1RBUXFxLVRnWGN2S2dieWJ6V2tfY21SMEp0RGdQLXVQcXVTaVIzT0RLdXhSWTdzMnZ1TTZueXliM0hsSmo4X1dwZEloZEREV3l4VnB4WnoyeW9BY0FnY2lIVW5UWVZVR1BnYlNKR3psUk5rdThoZFU4MW94d0tJYTBfRFdqVV8ycHhDMDBubFAzcEs5X0Nv",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSXdzWW84RnRHOFZqamhFSWllbGt2OGhNWldGTDRWamsxWGwtMGVuWUZyYTRBaWxUdmlZd1AyMy1DODhrS19USHJrV25UUl9WczFNYm94c0dtMUl4NjlhblZyV3NIdi1mSG9jZ1NkR3YzckxTY054UzFwc3IzYzllZF84UzBsTkRrUndNQmRYcWpINUhZb2pYS0J2MVY1MUp0bUttaVF2RElBWmNleDJnSVN0MFJvTTdYY1E",
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS2NJaTlYNEg2eUhPS2dRV1J4aEdyQUVPQ3V2WTNEd2VIMWkybG5SbmZUeEJzX3AyVlpSVVFHX1pBX1lhb0I5OHVLZEZ5S3E2V0JsNzRnN0paN2VGVW1JWGlFQ3QtUEhhS2JxTlNoVTB1TmVmT1lpcWRVYUtYRUlNQUd6Q2pQZGhMNVpBS0RvNlg3UVMzYTZtWWNLOXNEblg2ak9MUXg4WGd4NFZaSGhqTTNRNnNiVkY3V0s0MURBZVBSanctUDdz0gHMAUFVX3lxTE1lQzJxS3pSWWM2YUU5RFhnZzhidFpBVlhFUy1vRnROZ1VidWRBZjQzTFc0eERyellKeXh3NnpVdUpiU3JUVWh2Zk10TkNHeDB1NUd0QXJ5S3ozQ3VJS2JHTkFZTVV4ajQzTmtINHZnZ3dYZVh2UndiT3V4S2pKNmxQRUZrYlpzczZlZVNOSmlvTFIxbzZtZkREeEhLRjlvSUJxZ0FpNzNQdjZYTWhnYnVRdkRzek11T2JGM0tSZktpZlRvbDhPRmtqaVcweQ",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxObzdrNUhiZEpKUnA4TVJSY0xnUTAtVDdCeWlEc01aODMxaDBTV2F4NnN3RDFaTnU3V2lod3VQVHJqMzZ1NHh4R1lYWGJoMU9uYm5USWtOOXJFM2xIVkFpSjZxNGZ5UVpwQ0ROUktsMHdqRHBaVXBYbU5UNlV2QkRLWjZHaDFPbE5MNUxfQkhmdWlUQkluVFJralV0dy1SeDZibkxhS25VWnF0bDFfTktRTE9IVlhZd1dhbGdRTnJQSVN6X0NiUVF5YkhRSkI",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQM1IyNnlXLVdYUmI2Wi1FRUZXWnI5VGFWTUFsSFBuOVhkYU5RZGZHaG9CNE1XaWpqQkVJemdGT0NQSVVBTXQ3aXBWY0d6YlNNLVpCSWMzNmYwZDlrazFCa0ZKRGRrZmRLT2VBSFRIdm9IcDRlZ2xEeWhQUFJnODRNdHRQbXRJTkphQ1F2M3RZSTJMQW1WSi11aWtEQ2J6MVpBcUdnb3VWeGFHZTNVM01MQTF5aFhrS2NTMXF3aXpBMTI3WkRJMUtjTW9pY2s",
     "https://twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report"
   ],
   "recent_posts": [
-    {
-      "title": "У Перу розбився військовий Мі-17: загинуло 8 військових",
-      "original_title": "У Перу в районі зіткнень із «Сендеро Луміносо» розбився Mи-17: загинули 8 військових",
-      "summary": "Під час нічної посадки біля села Санабамба в Перу розбився військовий гелікоптер Мі-17, на борту якого були дев'ять військових; вижив лише пілот. Авіація Південної Америки вела операції у районі VRAEM проти залишків угруповання «Сендеро Луміносо», і втрата транспортного засобу зменшує можливості швидкого перебезпекування підрозділів у важкодоступних джунглях.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/u-peru-v-rajoni-zitknen-iz-sendero-luminoso-rozbyvsya-my-17-zagynuly-8-vijskovyh",
-      "published": "2026-11-28T07:49:01+00:00"
-    },
-    {
-      "title": "Stark представив безпілотний надводний апарат Vanta 24 для безпеки підводної інфраструктури Балтійського моря",
-      "original_title": "Stark Unveils Vanta 24 USV to Bolster Baltic Undersea Security",
-      "summary": "Stark оголосив про випуск USV Vanta 24, призначеного для охорони підводних кабелів і труб у Балтійському регіоні, а також супроводу кораблів і моніторингу ворожих флотилій. Апарату властиві автономна навігація, модульна система сенсорів та можливість працювати у складних морських умовах, що підвищує спроможність НАТО захищати критичну інфраструктуру. Така платформа розширює можливості швидкого реагування та розвідки підводного простору, посилюючи обороноздатність регіону.",
-      "source": "Naval News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security",
-      "published": "2026-11-28T09:16:16+00:00"
-    },
     {
       "title": "Британія привітала рішення Міжнародного трибуналу з морського права щодо Фолклендських островів",
       "original_title": "Joint statement on the Falkland Islands from the Foreign Secretary and Attorney General",
@@ -342,6 +321,16 @@
       "channel": "diplomacy",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0hHZmE3SHdzbzBTX0xha0I0QndQbE81M0ttOVUxdS1RTWQ0S1NEanJzSDhrZ0ktcWZELWxXRXhXY1M1eU1NeVBiaEVBOGdQWFp1aW9EZVZxVmQ3RTV4RURtTEkzNmZubkk2dlYyd0ZIQlphWGY1ZV8tSHVPdWN0QkdpSExRV1lBNlZJYjNaMmc5c1VneG54Q010N3pWUF8wdWE1c2cySjg0NlVGeENLbnQwYw",
       "published": "2026-11-29T21:34:24+00:00"
+    },
+    {
+      "title": "Кім Чен Ин планує візит до Китаю за запрошенням Сі Цзіньпіна",
+      "original_title": "Kim Jong Un to visit China at the invitation of President Xi Jinping - Los Angeles Times",
+      "summary": "За даними Los Angeles Times, лідер Північної Кореї Кім Чен Ин має відвідати Китай за запрошенням президента КНР Сі Цзіньпіна. Матеріал фіксує намір проведення двосторонньої зустрічі на найвищому рівні, що є конкретним дипломатичним кроком між Пхеньяном і Пекіном. У тексті відсутні додаткові деталі щодо дати, тривалості чи конкретної програми візиту, тому подання обмежується підтвердженим фактом запрошення та очікуваної поїздки.",
+      "source": "Bilateral Meetings",
+      "publisher": "Los Angeles Times",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSXdzWW84RnRHOFZqamhFSWllbGt2OGhNWldGTDRWamsxWGwtMGVuWUZyYTRBaWxUdmlZd1AyMy1DODhrS19USHJrV25UUl9WczFNYm94c0dtMUl4NjlhblZyV3NIdi1mSG9jZ1NkR3YzckxTY054UzFwc3IzYzllZF84UzBsTkRrUndNQmRYcWpINUhZb2pYS0J2MVY1MUp0bUttaVF2RElBWmNleDJnSVN0MFJvTTdYY1E",
+      "published": "2026-11-30T02:51:00+00:00"
     }
   ]
 }

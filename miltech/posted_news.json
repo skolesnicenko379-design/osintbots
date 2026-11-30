@@ -1,8 +1,4 @@
 [
-  "https://www.defensenews.com/global/europe/2026/11/10/ukraine-urges-us-to-speed-up-interceptor-deliveries-as-russia-targets-power-grid/",
-  "https://www.twz.com/news-features/autonomous-cessna-caravan-air-ambulance-to-be-tested-by-u-s-military",
-  "https://militarnyi.com/uk/news/banderol-porushyly-povitryanyj-moldovy/?utm_source=rss&utm_medium=rss&utm_campaign=banderol-porushyly-povitryanyj-moldovy",
-  "https://breakingdefense.com/2026/11/australian-armys-littoral-transformation-is-the-right-move-experts-say/",
   "https://www.defensenews.com/industry/techwatch/2026/11/11/inside-warhounds-plan-to-engineer-a-better-military-working-dog/",
   "https://militarnyi.com/uk/news/npz-rosiyi-atakuyut-uzhe-somu-godynu/?utm_source=rss&utm_medium=rss&utm_campaign=npz-rosiyi-atakuyut-uzhe-somu-godynu",
   "https://www.twz.com/air/f-35s-train-in-india-for-red-flag-of-the-east",
@@ -298,5 +294,9 @@
   "https://militarnyi.com/uk/news/jnim-zayavylo-pro-ponad-40-rosiyan-u-mali/?utm_source=rss&utm_medium=rss&utm_campaign=jnim-zayavylo-pro-ponad-40-rosiyan-u-mali",
   "https://www.navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back/",
   "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWUN0UC1xenJDRHRqOTRjeVRhdF9vSV9OWHJkOV9vUHM3VGFxMzV4M1hXTDQ2bFk1R0s1Nm91Y0wxMlRLaEpXMmZlRUkzRTNCWU5rS1JyUlYzS0JsSUpPUENNQWZ6LWF1YS1KTHdNbk9nSWJSUktZc1RRaV9JTE9DdlZGMHQzTTMtbVFqdjJPSTIwN2dsUVBTRFQ2UGE2R19QUW9GaDdZdkZLYzVmQXBBTTJoVmd6VXl4eFBTcTVSSjFLLU1nUEtlc2JLaTlVNkc0NmFQY3pBY3Y4dWNhUXZJelByM3k4SHZaVGdZR3RvVWpLT2xsMFNvX2Z3S2R6TFk5?oc=5",
-  "https://news.google.com/rss/articles/CBMirAJBVV95cUxPVFhnUlRzaVlHQ3A5T2JteHh6NF9Jd3N1T19SY1FCdm5lSEpjbENPY19Zd05vLTZHU3R2MFJrejFwVjFudkx0WWdYTkRka1E2Wlo0Z0oxZlRkc1FiNkN2RjZLdmdsTTJDN2hzVkJoZXMzTGxnWG5GdHFRTWxOU3pFTGhEX3Zsb2QwOWJzZnlaa1RqeHRsdG90c2FiTG1rRXotZHNaeGhVaWFpQnBOUXNGMmhfa2h2MFk0bjdaaHVPd3V6eEo5dEZzTGd2UEwwWGMzTW5NeXdHemVJb1Z1YTlkZ3JwTTZHb1l4dHNnSWZaLTQwSFUtTTNPLVdWU3FiTEtKVmlVUUp1cXBoNWVXc3NkUG5wZTdlaHRQUFE0SHRnc2ZlRktFaWxkNk5Za1A?oc=5"
+  "https://news.google.com/rss/articles/CBMirAJBVV95cUxPVFhnUlRzaVlHQ3A5T2JteHh6NF9Jd3N1T19SY1FCdm5lSEpjbENPY19Zd05vLTZHU3R2MFJrejFwVjFudkx0WWdYTkRka1E2Wlo0Z0oxZlRkc1FiNkN2RjZLdmdsTTJDN2hzVkJoZXMzTGxnWG5GdHFRTWxOU3pFTGhEX3Zsb2QwOWJzZnlaa1RqeHRsdG90c2FiTG1rRXotZHNaeGhVaWFpQnBOUXNGMmhfa2h2MFk0bjdaaHVPd3V6eEo5dEZzTGd2UEwwWGMzTW5NeXdHemVJb1Z1YTlkZ3JwTTZHb1l4dHNnSWZaLTQwSFUtTTNPLVdWU3FiTEtKVmlVUUp1cXBoNWVXc3NkUG5wZTdlaHRQUFE0SHRnc2ZlRktFaWxkNk5Za1A?oc=5",
+  "https://militarnyi.com/uk/news/na-pivnochi-izrayilyu-drugu-batareyu-thaad/?utm_source=rss&utm_medium=rss&utm_campaign=na-pivnochi-izrayilyu-drugu-batareyu-thaad",
+  "https://militarnyi.com/uk/news/povitryani-syly-predstavyly-drlv-asc-890/?utm_source=rss&utm_medium=rss&utm_campaign=povitryani-syly-predstavyly-drlv-asc-890",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcWlheWpwYmVKSm9XbGRMaVZoSGxITy1UTFVuMlBVQ25wb3VDSW84MnAzYnBDY3puSlFqZ1JzOGhEWm9TX0VnQTdsQzUxcHhWcHpDMmVBdnZaS25MN2VHeUxJTlBYSDdfSWxUTGNFbGlfendEY2s4MjBSV1h6cFgyUlJZUGZzTUdoMTVIM3lvMmhjVmZ4d0l5aXhTWndLWVpBV05fS0pmYnVsbXBQZERjRlVsQkx4VE1HamZTUFJ0YnJtMDFUM3dIVTJqMmNEODVNanhhS1RPNA?oc=5",
+  "https://www.navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm/"
 ]

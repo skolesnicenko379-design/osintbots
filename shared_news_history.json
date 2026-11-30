@@ -6,13 +6,17 @@
     "https://militarnyi.com/uk/news/atakuvaly-promyslovyj-rajon-nyzhnokamska",
     "https://militarnyi.com/uk/news/jnim-zayavylo-pro-ponad-40-rosiyan-u-mali",
     "https://militarnyi.com/uk/news/moldova-otrymaye-20-mln-yevro-rozvytok-ppo",
+    "https://militarnyi.com/uk/news/na-pivnochi-izrayilyu-drugu-batareyu-thaad",
     "https://militarnyi.com/uk/news/paragvaj-vidnovyt-reaktyvnu-bojovu-aviatsiy",
     "https://militarnyi.com/uk/news/polska-armiya-otrymaye-maven-vid-palantir",
     "https://militarnyi.com/uk/news/povernys-zhyvym-peredav-shark-m-ta-ram-2x",
+    "https://militarnyi.com/uk/news/povitryani-syly-predstavyly-drlv-asc-890",
     "https://militarnyi.com/uk/news/syly-oborony-urazyly-nurlyno-bilya-ufy",
     "https://militarnyi.com/uk/news/u-peru-v-rajoni-zitknen-iz-sendero-luminoso-rozbyvsya-my-17-zagynuly-8-vijskovyh",
     "https://navalnews.com/naval-news/2026/11/russian-mediterranean-convoy-turns-back",
+    "https://navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm",
     "https://navalnews.com/naval-news/2026/11/stark-vanta-24-usv-baltic-undersea-security",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcWlheWpwYmVKSm9XbGRMaVZoSGxITy1UTFVuMlBVQ25wb3VDSW84MnAzYnBDY3puSlFqZ1JzOGhEWm9TX0VnQTdsQzUxcHhWcHpDMmVBdnZaS25MN2VHeUxJTlBYSDdfSWxUTGNFbGlfendEY2s4MjBSV1h6cFgyUlJZUGZzTUdoMTVIM3lvMmhjVmZ4d0l5aXhTWndLWVpBV05fS0pmYnVsbXBQZERjRlVsQkx4VE1HamZTUFJ0YnJtMDFUM3dIVTJqMmNEODVNanhhS1RPNA",
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbHVaOWI3eVE0dWFFaWp0N3BIR3FRT3VCdWxPVzdGb3FuUGRIanhSNU14Zmdoc2pfTkFyeGFWX3NUZUtmUVcyT2xnMFI3TVBfdjdNMXRrOC1fRTFIZGJxbDFuSW1LaTFaYTA0QmJBYW5ka0VEMnZaZldBUnUtRjZMSHE4YllXQmZBRUhlRV90YzZPN3lpRUpTcGR1X2FHNlhDelJXM290VU9kblVnV3IxcWxPekRhWlBBV0htSHZFLXc3YkFIbkVSWHZIWGs1RFlKMGt1Yzd0Si1FalNiZzNvTzhn",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvcmdFM3g2MW45dUU0aE1FcGx4eGk1ZTZhTTNrVnJ3encxdWpCREl1LVVEMUgydi04cmY3TzFxU3lpZzVqWFBzRzlqNXdmby1uMW4zSGVzX3NHM21FWThIUDExXy1TR2t6S29ZVjlOV2U5MWJjSUhyYQ",
     "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWUN0UC1xenJDRHRqOTRjeVRhdF9vSV9OWHJkOV9vUHM3VGFxMzV4M1hXTDQ2bFk1R0s1Nm91Y0wxMlRLaEpXMmZlRUkzRTNCWU5rS1JyUlYzS0JsSUpPUENNQWZ6LWF1YS1KTHdNbk9nSWJSUktZc1RRaV9JTE9DdlZGMHQzTTMtbVFqdjJPSTIwN2dsUVBTRFQ2UGE2R19QUW9GaDdZdkZLYzVmQXBBTTJoVmd6VXl4eFBTcTVSSjFLLU1nUEtlc2JLaTlVNkc0NmFQY3pBY3Y4dWNhUXZJelByM3k4SHZaVGdZR3RvVWpLT2xsMFNvX2Z3S2R6TFk5",
@@ -21,7 +25,6 @@
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMld1Y0tGRjdiN1puMjVCWjN4TDNIWlVUQzNmM05kdk1xUVVGSW5TS0R4azUxeDZzRGI3bXJrZGxyY1dMVDZCSGMxVTlxV2FCRlBhWS1oR2VKanlBNDhXb3JySU9ZRGhaN3NyUkxocHU0eEp6TkNnTmRLNU1zTUV5SDJDU0wzT3kxQVdCRkhKU0pBNFJpNjNyTDlNMUd0cjNfVjdheXlFbTJjOUU",
     "https://news.google.com/rss/articles/CBMirAJBVV95cUxPVFhnUlRzaVlHQ3A5T2JteHh6NF9Jd3N1T19SY1FCdm5lSEpjbENPY19Zd05vLTZHU3R2MFJrejFwVjFudkx0WWdYTkRka1E2Wlo0Z0oxZlRkc1FiNkN2RjZLdmdsTTJDN2hzVkJoZXMzTGxnWG5GdHFRTWxOU3pFTGhEX3Zsb2QwOWJzZnlaa1RqeHRsdG90c2FiTG1rRXotZHNaeGhVaWFpQnBOUXNGMmhfa2h2MFk0bjdaaHVPd3V6eEo5dEZzTGd2UEwwWGMzTW5NeXdHemVJb1Z1YTlkZ3JwTTZHb1l4dHNnSWZaLTQwSFUtTTNPLVdWU3FiTEtKVmlVUUp1cXBoNWVXc3NkUG5wZTdlaHRQUFE0SHRnc2ZlRktFaWxkNk5Za1A",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQblphM19ZNXZlV0lvTFpiWi16VkxuZDZMeUFtR1ctbUhpNDlFam5CcDVNQnF0T1pBWU85NlBuUGdIbVREQ2t1UjdtTzJEcnk5a0dXSU9OSWZ0cVNkRlc3V3dDMU55VldacmRCV3pteXh5NjAwMXktTmJRek1FNkhsVFh1VDZWM0dIcklJbUFza0RGMV9XVGc5bHNTNW1raWdWMHE4T3FMbjhrLWtXS3h3",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMEp4M2ltS0lhc1FEX0UzQlBEYjJVQ2U1YUpRYlRiRHhwY0xmbGl0LUZCVEdNYjlnSUFKYTNLbGw3TUhrb1paTnRFZzVnTlUwMU1mT0J4MFVPT2ZaRXkwUk5QT1p0QXhLbWVJamRwQTBDd2lRSjJ1LW1oTzBzY0VnZFpydXFQR3Y3UGlmTEJHTEVGQ2hZMm9Pc245SHJyQm9QaEVQZ0E0ZnVXaDAtZ053NA",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0hHZmE3SHdzbzBTX0xha0I0QndQbE81M0ttOVUxdS1RTWQ0S1NEanJzSDhrZ0ktcWZELWxXRXhXY1M1eU1NeVBiaEVBOGdQWFp1aW9EZVZxVmQ3RTV4RURtTEkzNmZubkk2dlYyd0ZIQlphWGY1ZV8tSHVPdWN0QkdpSExRV1lBNlZJYjNaMmc5c1VneG54Q010N3pWUF8wdWE1c2cySjg0NlVGeENLbnQwYw",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWGhEeUgySW5BZkptWTdfbkRuWWdSRl9UU3dtM01HemRTY1RBUXFxLVRnWGN2S2dieWJ6V2tfY21SMEp0RGdQLXVQcXVTaVIzT0RLdXhSWTdzMnZ1TTZueXliM0hsSmo4X1dwZEloZEREV3l4VnB4WnoyeW9BY0FnY2lIVW5UWVZVR1BnYlNKR3psUk5rdThoZFU4MW94d0tJYTBfRFdqVV8ycHhDMDBubFAzcEs5X0Nv",
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOS2NJaTlYNEg2eUhPS2dRV1J4aEdyQUVPQ3V2WTNEd2VIMWkybG5SbmZUeEJzX3AyVlpSVVFHX1pBX1lhb0I5OHVLZEZ5S3E2V0JsNzRnN0paN2VGVW1JWGlFQ3QtUEhhS2JxTlNoVTB1TmVmT1lpcWRVYUtYRUlNQUd6Q2pQZGhMNVpBS0RvNlg3UVMzYTZtWWNLOXNEblg2ak9MUXg4WGd4NFZaSGhqTTNRNnNiVkY3V0s0MURBZVBSanctUDdz0gHMAUFVX3lxTE1lQzJxS3pSWWM2YUU5RFhnZzhidFpBVlhFUy1vRnROZ1VidWRBZjQzTFc0eERyellKeXh3NnpVdUpiU3JUVWh2Zk10TkNHeDB1NUd0QXJ5S3ozQ3VJS2JHTkFZTVV4ajQzTmtINHZnZ3dYZVh2UndiT3V4S2pKNmxQRUZrYlpzczZlZVNOSmlvTFIxbzZtZkREeEhLRjlvSUJxZ0FpNzNQdjZYTWhnYnVRdkRzek11T2JGM0tSZktpZlRvbDhPRmtqaVcweQ",
@@ -30,16 +33,6 @@
     "https://twz.com/news-features/ukrainian-mothership-that-launched-benghazi-sea-drone-attacks-hunted-by-russia-report"
   ],
   "recent_posts": [
-    {
-      "title": "Лукашенко анонсував четвертий візит до В'єтнаму",
-      "original_title": "Belarusian President Aleksandr Lukashenko to make fourth visit to Vietnam - Báo VietNamNet",
-      "summary": "Президент Білорусі Олександр Лукашенко оголосив про плани здійснити свій четвертий візит до В'єтнаму. Ця інформація була оприлюднена в'єтнамським виданням Báo VietNamNet. Матеріал містить лише анонс майбутньої події без конкретних дат, місця проведення чи переліку обговорюваних питань. Оскільки візит ще не відбувся, це є офіційним дипломатичним наміром, а не завершеною зустріччю чи підписаною угодою.",
-      "source": "Bilateral Meetings",
-      "publisher": "Báo VietNamNet",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMEp4M2ltS0lhc1FEX0UzQlBEYjJVQ2U1YUpRYlRiRHhwY0xmbGl0LUZCVEdNYjlnSUFKYTNLbGw3TUhrb1paTnRFZzVnTlUwMU1mT0J4MFVPT2ZaRXkwUk5QT1p0QXhLbWVJamRwQTBDd2lRSjJ1LW1oTzBzY0VnZFpydXFQR3Y3UGlmTEJHTEVGQ2hZMm9Pc245SHJyQm9QaEVQZ0E0ZnVXaDAtZ053NA",
-      "published": "2026-11-28T04:44:00+00:00"
-    },
     {
       "title": "У Перу розбився військовий Мі-17: загинуло 8 військових",
       "original_title": "У Перу в районі зіткнень із «Сендеро Луміносо» розбився Mи-17: загинули 8 військових",
@@ -281,6 +274,16 @@
       "published": "2026-11-29T07:03:07+00:00"
     },
     {
+      "title": "Російський флот ввів у експлуатацію підводний човен «Перем» з ракетами «Циркон»",
+      "original_title": "Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm",
+      "summary": "У Севмаші російський флот ввів у службу підводний човен «Перем», перший з серії 885M, здатний запускати гіперзвукові ракети 3M22 «Циркон». Це підвищує можливості підводних сил у дальньому ураженні, оскільки «Циркон» має дальність понад 1 000 км і швидкість понад Мах 5. Новий субмаринний клас розширює стратегічний потенціал Росії у морській зоні.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/11/russian-navy-commissions-yasen-m-submarine-perm",
+      "published": "2026-11-29T08:39:03+00:00"
+    },
+    {
       "title": "Російський середземноморський конвой повернувся, залишивши криптографічне обладнання",
       "original_title": "Russian Mediterranean Convoy Turns Back, Cryptographic Gear Abandoned",
       "summary": "Конвой, що йшов Середземним морем під ескортом фрегата «Адмірал Головко», відмовився від подальшого руху після удару в Бенгазі. При цьому на борту залишено невідновлене криптографічне обладнання, що свідчить про можливу втрату засобів захищеної зв'язковості. Така подія може ускладнити координацію російських морських сил у регіоні та підвищити ризик розкриття їхніх комунікацій.",
@@ -291,6 +294,16 @@
       "published": "2026-11-29T12:39:36+00:00"
     },
     {
+      "title": "США шукають способи захисту танків Abrams від FPV‑дронів",
+      "original_title": "США шукають способи врятувати свої Abrams від дронів, або як танку витримати атаки понад 40 FPV як в Україні - Defense Express",
+      "summary": "У США розглядають нові рішення для підвищення захисту бойових машин M1 Abrams проти безпілотних летальних систем, зокрема системи активного захисту, електронної боротьби та удосконаленого бронювання. У статті зазначено, що в Україні вже зафіксовано понад 40 атак FPV‑дронів на танки, що підкреслює актуальність розробок. Запропоновані технології можуть значно підвищити стійкість Abrams до сучасних безпілотних загроз і продовжити їх оперативну ефективність на полі бою.",
+      "source": "Defense Express",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcWlheWpwYmVKSm9XbGRMaVZoSGxITy1UTFVuMlBVQ25wb3VDSW84MnAzYnBDY3puSlFqZ1JzOGhEWm9TX0VnQTdsQzUxcHhWcHpDMmVBdnZaS25MN2VHeUxJTlBYSDdfSWxUTGNFbGlfendEY2s4MjBSV1h6cFgyUlJZUGZzTUdoMTVIM3lvMmhjVmZ4d0l5aXhTWndLWVpBV05fS0pmYnVsbXBQZERjRlVsQkx4VE1HamZTUFJ0YnJtMDFUM3dIVTJqMmNEODVNanhhS1RPNA",
+      "published": "2026-11-29T12:43:00+00:00"
+    },
+    {
       "title": "JNIM вбив понад 40 російських найманців у Малі за два тижні",
       "original_title": "Джихадисти JNIM ліквідували та пораниди 40 російських найманців у Малі",
       "summary": "Угруповання JNIM повідомило про понад 40 загиблих і поранених російських найманців у результаті серії атак, зокрема під час ранкового бою 27 листопада поблизу Майсами, коли застосовано два вибухові пристрої проти російського патрулю. За даними, втрати зазнали підрозділи російського «Африканського корпусу», що підсилює їхню присутність у Малі, а подальші бої у північних регіонах ускладнюють їхню операційну ефективність.",
@@ -299,6 +312,26 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/jnim-zayavylo-pro-ponad-40-rosiyan-u-mali",
       "published": "2026-11-29T16:59:43+00:00"
+    },
+    {
+      "title": "Повітряні сили України офіційно представили шведські літаки дальнього радіолокаційного виявлення ASC 890",
+      "original_title": "Повітряні сили вперше офіційно представили українські ДРЛВ ASC 890",
+      "summary": "Україна отримала два літаки AEW&C ASC 890, створені на базі Saab 340 і оснащені радаром Erieye з діапазоном виявлення близько 450 км та системою Link 16. Модифіковані F‑16 можуть обмінюватися даними з цими літаками, що підвищує спільну бойову обізнаність і координацію ППО. Запуск їх у бойове застосування у вересні 2026 р. дозволить українським ВПС ефективніше виявляти низьколітні цілі, зокрема крилаті ракети.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/povitryani-syly-predstavyly-drlv-asc-890",
+      "published": "2026-11-29T18:43:43+00:00"
+    },
+    {
+      "title": "США розгорнули другу батарею протиракетної системи THAAD на півночі Ізраїлю",
+      "original_title": "На півночі Ізраїлю виявили другу американську батарею THAAD",
+      "summary": "Супутникові знімки показали розташування другої батареї THAAD біля Афули, включаючи шість мобільних пускових установок, 48 перехоплювальних ракет та радар AN/TPY‑2. Така система здатна виявляти балістичні цілі на відстані до 1000 км і перехоплювати їх у діапазоні 200 км, що суттєво підсилює багаторівневу протиракетну оборону Ізраїлю разом із Iron Dome, David’s Sling та Arrow. Додаткова батарея підвищує стійкість проти потенційних ракетних ударів з Ірану та посилює стратегічне партнерство США‑Ізраїль.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/na-pivnochi-izrayilyu-drugu-batareyu-thaad",
+      "published": "2026-11-29T20:02:42+00:00"
     },
     {
       "title": "Трамп завершив поїздку у Флориді: гольф, переговори з НАТО",

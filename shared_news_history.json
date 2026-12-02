@@ -3,6 +3,7 @@
     "https://army-technology.com/news/team-grenadier-other-lmv-bidders-did-not-conform-to-programme-criteria",
     "https://breakingdefense.com/2026/11/italy-assessing-the-m-346f-light-fighter-for-drone-warfare",
     "https://breakingdefense.com/2026/12/military-training-environments-are-spotty-at-best-creating-cognitive-burden-officials",
+    "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules",
     "https://defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill",
     "https://defensenews.com/news/pentagon-congress/2026/11/30/majority-of-listings-in-tricare-provider-directories-are-inaccurate-watchdog-finds",
@@ -11,23 +12,20 @@
     "https://defensescoop.com/2026/12/01/marine-corps-software-factory-transition-digital-operations-group",
     "https://gov.uk/government/news/uk-commits-new-support-for-palestinian-refugees-as-winter-floods-hit-gaza",
     "https://militarnyi.com/uk/news/estoniya-zakryla-punkty-propusku-z-rf",
+    "https://militarnyi.com/uk/news/pershyj-nrk-amfibiya-tryton-projshov-kodyfikatsiyu-v-ukrayini",
     "https://navalnews.com/naval-news/2026/11/philippine-coast-guard-commissions-two-ex-us-patrol-boats-and-research-vessel",
-    "https://navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard",
+    "https://navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0VRaTRwVF9OMi1oajdtemg0NEgxMU1WZ2F1MnA1VWJXWWRUREtFV2hUT1RoWDR0cFh6ei1tN0ZnWjlJMEVUVTYwS1QzbWUzNXhYemRpd1htWFZqNEFITUJMc2hkS1FOUFI5eV9pNlk4WXowUHZ3b1BDQ2laSUZUVEt1NmxjeVgzMWo3eGJHcHBsTkU",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXR3TnZiODBXa1luVENwR1NkMWhqc2xldlR3VkVCdlp5WGdqdXgyZU1IdjlEMVRONDJxVGVzZzZaVVo1QmY4bllCcEhULWZERWpPZHBUbU44QmtJRVl6Ym55M2RTV2FWTXB2X2NCSFFGS0xVeGp1VXU2RHdpQ2dDUDhKVHZOVjRvb0dXemRZdGllbTdMWk9WOUVn0gGfAUFVX3lxTE1Kb3JCa1Q3Y01QQlZ5dU1tWkVBemZwWENXWDlCLTRsM0ZuOW1aTE1QbjZvSlYzMGh1eWtKdTVXMTFQcXJIcVA0bl9RRTk2ZWJDSzRuam1vYjRiZWdEYVI1elZzalZKR2ZCOUg3bGdqQUdfeGZiY2ZvMENmeEVBelVCZUpkeHl3ZWJ6RXg0S1VrZC13MHpWMFNtNHV5RXhGRQ",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOHpGWDdhU1lxSTVEM0ZjbTE4ZkoySXpodm9veDdHSXZGRlVaZG51QktqMkZwUk5lcGYyYnV0ejY2eHB5b2tZOU51WlYwZ24tUmlMenN3M3J6c09NbU5GdWk3bW1ENDdlVHh6NFJveEVpTWN2amN1blRYVXV1TktaNGtvRE1MVXAzVHNQMnJlekVfckcyM1FRNWlVTG5pd1F0OGVUQzdSZ3lBUdIBqgFBVV95cUxQOHpGWDdhU1lxSTVEM0ZjbTE4ZkoySXpodm9veDdHSXZGRlVaZG51QktqMkZwUk5lcGYyYnV0ejY2eHB5b2tZOU51WlYwZ24tUmlMenN3M3J6c09NbU5GdWk3bW1ENDdlVHh6NFJveEVpTWN2amN1blRYVXV1TktaNGtvRE1MVXAzVHNQMnJlekVfckcyM1FRNWlVTG5pd1F0OGVUQzdSZ3lBUQ",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxONVNvOFRwOTdTdEY5X3pma0pTSGltRnpIdUZkQ2cyQWkyQjBvVGx5anVNS2w1azl4ZFhwR3p1VXJCRm9qQ1E0NlIzbGZ5ZHpEUThSbWpPWEhCR1FuMnBSSkFUcHp1aTQ3OFNMdE9tNTU1RFo1aDJxRERpZkNsR01CSTBzX09takZPRTJUamIwMUxuQ3FWXzlBbkNjLUhnTkl6ODZqMkNKdEFfUVVUclE",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQazRYVEdGazlNTllmbVhXdktuY1hLNWpMSFc5VE54d211WmFyNWhhODFuLTFSZ0ViMDJJTFBRdEhEQ0pmWlJWSG1BYkRDanM2VXh4cTBNcUpvWWVLRDlRQ0FnYjBodEIyaWoyZV9NUjNLU0JkV3k4QjI1MVRHMWdUVHVkYzR6RDdvZlJiRkc1Wkw5aDVlV044dGtReWRlQWFieFIyQ1Z2TkdnVmZCNlh0Rk53NHFoUG5FZEZocWI5UndyNGxjV0tSS0JB0gHKAUFVX3lxTFBENVZKemJSSHZQVGhrUWJmc0o5Z2RFRjZ0OXBiclVMRWJZTV9xeEZLS3czZWxJM0lIbVpVOWlaVGI2b2JCdURxUFNma2lBQTVTamRCYTlGV29tMUxYLTlvSnlTMDFfZEFfQkVnRnZtRXlEejJUTjNFWUk3dWdXMGhyelEyLTFIckt3U1Jsd01MZFBza2xuSENqUjROeWZ6WlJ2YUNiS1hQWU5TSlhMaDNBVmxtUFMzYWQ3a09hQldsMHBFMU5iamRSbXc",
     "https://twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges",
     "https://twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay",
-    "https://twz.com/sea/new-mh-60r-cg-u-s-coast-guard-helicopter-unveiled"
+    "https://twz.com/sea/new-mh-60r-cg-u-s-coast-guard-helicopter-unveiled",
+    "https://twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test"
   ],
   "recent_posts": [
-    {
-      "title": "У Шанхайському верфі Jiangnan виявлено незвичний китайський тримаран з вертикальними пусковими установками",
-      "original_title": "Unusual Warship Spotted in Major Chinese Shipyard",
-      "summary": "Супутникові знімки показали низькопрофільний тримаран у Шанхайській верфі Jiangnan, озброєний вертикальними пусковими установками. Така конструкція, рідкісна для китайського флоту, свідчить про можливість розгортання нових типів крилатих ракет або ППО. Це підвищує потенціал швидкого реагування Китаю та ускладнює оцінку його морської сили.",
-      "source": "Naval News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://navalnews.com/naval-news/2026/11/unusual-warship-spotted-chinese-shipyard",
-      "published": "2026-11-30T09:29:00+00:00"
-    },
     {
       "title": "Команда Grenadier: інші учасники LMV не відповідали вимогам програми",
       "original_title": "Team Grenadier: other LMV bidders ‘did not conform’ to programme criteria",
@@ -139,6 +137,26 @@
       "published": "2026-12-01T06:42:45+00:00"
     },
     {
+      "title": "Військово-морські сили США отримали 500‑й ракетний комплект LRASM",
+      "original_title": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
+      "summary": "У США доставлено 500‑й ракетний комплект AGM-158C LRASM, що є останньою одиницею у серії. Ракета LRASM — це високоточна, стелс-ракета проти кораблів з дальністю понад 300 км і можливістю автономного наведення на ціль. Інтеграція її на винищувачі F‑15E та F‑15EX підвищить можливості ВПС у протиморській боротьбі, розширюючи спектр ударних засобів надводних цілей.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm",
+      "published": "2026-12-01T20:53:47+00:00"
+    },
+    {
+      "title": "Перший український наземний роботизований комплекс-амфібія «Тритон» пройшов кодифікацію",
+      "original_title": "Перший НРК-амфібія «Тритон» пройшов кодифікацію в Україні",
+      "summary": "Нова платформа «Тритон» здатна пересуватися по воді і суходолу до 8 км і 60 км відповідно, перевозить вантаж до 200 кг, оснащена 8‑колісним шасі, водними рушіями та системою самовідкачування. У військових діях вже використана для доставки провізії та боєприпасів, що підвищує логістичну автономію підрозділів у важкодоступних районах.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/pershyj-nrk-amfibiya-tryton-projshov-kodyfikatsiyu-v-ukrayini",
+      "published": "2026-12-01T21:13:12+00:00"
+    },
+    {
       "title": "Недостатня інтеграція даних у військових симуляціях створює когнітивне навантаження",
       "original_title": "Military training environments are ‘spotty at best,’ creating cognitive burden: Officials",
       "summary": "На конференції I/ITSEC представники Міністерства оборони заявили, що розрізнені дані у симуляційних середовищах створюють значне когнітивне навантаження на військових. Відсутність уніфікованих протоколів обміну ускладнює інтеграцію даних між родами військ, що знижує ефективність підготовки. Запропоновано впровадження стандартизації даних та штучного інтелекту для автоматичного тегування, що має прискорити аналіз і підвищити бойову готовність.",
@@ -177,6 +195,76 @@
       "channel": "miltech",
       "link": "https://twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges",
       "published": "2026-12-01T22:40:37+00:00"
+    },
+    {
+      "title": "Росія стикається з гострим дефіцитом робочої сили",
+      "original_title": "Russia Faces an Acute Labor Shortage Due to Deportation and Emigration - Modern Diplomacy",
+      "summary": "У Росії спостерігається різкий дефіцит робочої сили, який, за даними Modern Diplomacy, зумовлений масовими депортаціями та еміграцією. Це створює негайні проблеми для ринку праці країни.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "Modern Diplomacy",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONVNvOFRwOTdTdEY5X3pma0pTSGltRnpIdUZkQ2cyQWkyQjBvVGx5anVNS2w1azl4ZFhwR3p1VXJCRm9qQ1E0NlIzbGZ5ZHpEUThSbWpPWEhCR1FuMnBSSkFUcHp1aTQ3OFNMdE9tNTU1RFo1aDJxRERpZkNsR01CSTBzX09takZPRTJUamIwMUxuQ3FWXzlBbkNjLUhnTkl6ODZqMkNKdEFfUVVUclE",
+      "published": "2026-12-01T23:00:16+00:00"
+    },
+    {
+      "title": "Демократи Сенату пропонують обмежити фінансування війни в Ірані у CR",
+      "original_title": "Senate Democrats propose adding Iran War funding restrictions to CR",
+      "summary": "Сенатор Тім Кейн заявив, що демократи розглядають можливість отримання підтримки республіканців щодо обмежень фінансування війни в Ірані у продовженні бюджету (CR). Якщо схвалено, це обмежить американські кошти, що надходять до Ірані, що може вплинути на баланс сил у регіоні та зменшити фінансову підтримку Ірану для радянських дій. Таке рішення також підвищить політичну напруженість у Конгресі щодо зовнішньої політики США.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr",
+      "published": "2026-12-02T00:03:48+00:00"
+    },
+    {
+      "title": "Russia‑Pakistan economic cooperation faces real‑world challenges",
+      "original_title": "Why Russia Pakistan Economic Cooperation Still Hits Real-wor - ИФЗ РАН",
+      "summary": "Стаття зазначає, що, незважаючи на спроби, економічна співпраця між Росією та Пакистаном продовжує зустрічатися з практичними труднощами.",
+      "source": "РФ · економіка, бюджет і зовнішня торгівля",
+      "publisher": "ИФЗ РАН",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0VRaTRwVF9OMi1oajdtemg0NEgxMU1WZ2F1MnA1VWJXWWRUREtFV2hUT1RoWDR0cFh6ei1tN0ZnWjlJMEVUVTYwS1QzbWUzNXhYemRpd1htWFZqNEFITUJMc2hkS1FOUFI5eV9pNlk4WXowUHZ3b1BDQ2laSUZUVEt1NmxjeVgzMWo3eGJHcHBsTkU",
+      "published": "2026-12-02T00:18:36+00:00"
+    },
+    {
+      "title": "Пентагон підтвердив тест Китаю космічної зброї у низькій орбіті",
+      "original_title": "Pentagon “Aware” Of Chinese Space-Based Weapon Test",
+      "summary": "У жовтні Китай провів випробування космічної зброї в низькій орбіті, ймовірно, кинетичної системи, здатної уражати супутники без створення небезпечного сміттєвого поля. Це свідчить про активний розвиток антисупутникових можливостей Китаю та підкреслює зростаючу роль простору як зони бойових дій. США у відповідь наголошують на наявності власних орбітальних зброї та посиленні ролі Space Force для стримування таких загроз.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test",
+      "published": "2026-12-02T00:59:37+00:00"
+    },
+    {
+      "title": "Аргентина інвестує $51 млрд у LNG для Азії",
+      "original_title": "Argentina's $51 Billion LNG Gamble Is a Bet on Asian Demand - Crude Oil Prices Today | OilPrice.com",
+      "summary": "Аргентина планує інвестувати 51 мільярд доларів у проєкт зрідженого природного газу, орієнтований на попит азійських країн. Це свідчить про спробу країни розширити експорт енергоносіїв у напрямку Азії.",
+      "source": "Енергетика та LNG",
+      "publisher": "Crude Oil Prices Today | OilPrice.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOHpGWDdhU1lxSTVEM0ZjbTE4ZkoySXpodm9veDdHSXZGRlVaZG51QktqMkZwUk5lcGYyYnV0ejY2eHB5b2tZOU51WlYwZ24tUmlMenN3M3J6c09NbU5GdWk3bW1ENDdlVHh6NFJveEVpTWN2amN1blRYVXV1TktaNGtvRE1MVXAzVHNQMnJlekVfckcyM1FRNWlVTG5pd1F0OGVUQzdSZ3lBUdIBqgFBVV95cUxQOHpGWDdhU1lxSTVEM0ZjbTE4ZkoySXpodm9veDdHSXZGRlVaZG51QktqMkZwUk5lcGYyYnV0ejY2eHB5b2tZOU51WlYwZ24tUmlMenN3M3J6c09NbU5GdWk3bW1ENDdlVHh6NFJveEVpTWN2amN1blRYVXV1TktaNGtvRE1MVXAzVHNQMnJlekVfckcyM1FRNWlVTG5pd1F0OGVUQzdSZ3lBUQ",
+      "published": "2026-12-02T01:00:00+00:00"
+    },
+    {
+      "title": "Саудівська Аравія та Катар підписали оборонну угоду",
+      "original_title": "Saudi Arabia, Qatar sign defence cooperation agreement - Al Jazeera",
+      "summary": "Саудівська Аравія та Катар офіційно підписали угоду про оборонне співробітництво, що зафіксовано джерелом Al Jazeera. Ця подія є конкретним міжнародним дипломатичним кроком, що передбачає формалізацію взаємодії двох держав у сфері безпеки. Текст підтверджує факт підписання документа, що відповідає критеріям публікації офіційних міжнародних угод.",
+      "source": "Treaties & Agreements",
+      "publisher": "Al Jazeera",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXR3TnZiODBXa1luVENwR1NkMWhqc2xldlR3VkVCdlp5WGdqdXgyZU1IdjlEMVRONDJxVGVzZzZaVVo1QmY4bllCcEhULWZERWpPZHBUbU44QmtJRVl6Ym55M2RTV2FWTXB2X2NCSFFGS0xVeGp1VXU2RHdpQ2dDUDhKVHZOVjRvb0dXemRZdGllbTdMWk9WOUVn0gGfAUFVX3lxTE1Kb3JCa1Q3Y01QQlZ5dU1tWkVBemZwWENXWDlCLTRsM0ZuOW1aTE1QbjZvSlYzMGh1eWtKdTVXMTFQcXJIcVA0bl9RRTk2ZWJDSzRuam1vYjRiZWdEYVI1elZzalZKR2ZCOUg3bGdqQUdfeGZiY2ZvMENmeEVBelVCZUpkeHl3ZWJ6RXg0S1VrZC13MHpWMFNtNHV5RXhGRQ",
+      "published": "2026-12-02T03:00:50+00:00"
+    },
+    {
+      "title": "US tariffs push Indonesia to reassess Chinese capital",
+      "original_title": "How new US tariffs are forcing Indonesia to rethink reliance on Chinese capital - South China Morning Post",
+      "summary": "Нові тарифні обмеження США змушують індонезійський уряд переглянути залежність від китайського капіталу. Це може вплинути на структуру іноземних інвестицій у країні, оскільки індонезійські інвестори шукають альтернативні джерела фінансування.",
+      "source": "Китай · макроекономіка та монетарна політика",
+      "publisher": "South China Morning Post",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQazRYVEdGazlNTllmbVhXdktuY1hLNWpMSFc5VE54d211WmFyNWhhODFuLTFSZ0ViMDJJTFBRdEhEQ0pmWlJWSG1BYkRDanM2VXh4cTBNcUpvWWVLRDlRQ0FnYjBodEIyaWoyZV9NUjNLU0JkV3k4QjI1MVRHMWdUVHVkYzR6RDdvZlJiRkc1Wkw5aDVlV044dGtReWRlQWFieFIyQ1Z2TkdnVmZCNlh0Rk53NHFoUG5FZEZocWI5UndyNGxjV0tSS0JB0gHKAUFVX3lxTFBENVZKemJSSHZQVGhrUWJmc0o5Z2RFRjZ0OXBiclVMRWJZTV9xeEZLS3czZWxJM0lIbVpVOWlaVGI2b2JCdURxUFNma2lBQTVTamRCYTlGV29tMUxYLTlvSnlTMDFfZEFfQkVnRnZtRXlEejJUTjNFWUk3dWdXMGhyelEyLTFIckt3U1Jsd01MZFBza2xuSENqUjROeWZ6WlJ2YUNiS1hQWU5TSlhMaDNBVmxtUFMzYWQ3a09hQldsMHBFMU5iamRSbXc",
+      "published": "2026-12-02T04:00:13+00:00"
     }
   ]
 }

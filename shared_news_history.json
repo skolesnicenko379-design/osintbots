@@ -3,44 +3,35 @@
     "https://breakingdefense.com/2026/12/military-training-environments-are-spotty-at-best-creating-cognitive-burden-officials",
     "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems",
     "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr",
-    "https://consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules",
+    "https://breakingdefense.com/2026/12/trading-dragons-for-tanks-skyral-once-aspiring-videogame-firm-aids-british-army-virtual-training",
+    "https://defensenews.com/industry/techwatch/2026/12/02/us-army-to-test-robots-for-hauling-supplies-in-the-arctic",
     "https://defensenews.com/video/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops",
     "https://defensescoop.com/2026/12/01/marine-corps-software-factory-transition-digital-operations-group",
     "https://defensescoop.com/2026/12/02/pentagon-memo-autonomous-warfare-command-deadlines",
+    "https://middleeasteye.net/live-blog/live-blog-update/trump-clears-syria-receive-defence-equipment-and-military-assistance",
+    "https://middleeasteye.net/live-blog/live-blog-update/un-official-says-380000-yemenis-displaced-august-fighting-escalates",
     "https://militarnyi.com/uk/news/59-ta-brygada-perejshla-do-9-go-korpusu",
-    "https://militarnyi.com/uk/news/estoniya-zakryla-punkty-propusku-z-rf",
+    "https://militarnyi.com/uk/news/nimechchyna-vydilyt-ukrayini-33-miljony",
     "https://militarnyi.com/uk/news/pershyj-nrk-amfibiya-tryton-projshov-kodyfikatsiyu-v-ukrayini",
     "https://navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX2d3TXZodW4wN1lUWVVaSUtCR2VzUm5wYmdrZWNRcDJsd3FSNDBlSU85aWRRbGVPUWkzNVVoOEtoRFZTWTlOc0NuY2x5QzJ0X1ItWDc0SjE0aVFCRmYyZGxZOGF6SFpvdzJ6eUJFU05SeF96YktVNmtYQVRFWVZIdG5pb1h0S3l4azRJOFZKRXhlUzVpQ19vQWlkNF9OZDRwWTZMUVlza01hZzREV3A1aEtlN0lieTlMRzBxMkFEZlhlU09nQ0RKNDljRVBLc3U5M2Jv",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ubjloXzItUnl0ZGwwSXRia1h2OElUaDJ1MWFXcldxb19uT3dQalV2OE5nVjF6R1F3WUVBMnM0UjFZeVRmWTk1NDVHeWlVOERoUUwzTFVTMTBFbnI1OTNyXw",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LWmZuSlp5U185WDhhNmNvVFdwN20xYTJMXzZJVlhETFNwR2N6MWFVbXJDOHJuRlRiUmU1UXE4WWo1SHgtNHRZcjRwd2pEc2xUcEdwMGhBNF9VTl9VUEI4YQ",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTRnWFNmN3NqOE5zMnoxTkpabnNSc3Q3MEc1VzBWTXRrX0FWTm5kUG5EZ3ZxR3J0UEF4YURRMWlQWDRyUThBTnlGbTVTVzRrQUNfYTJsRjFFTGx2TUZ6dm15WHpxZnlnZXZHYWR5ZTNNXzlreTNTa0ZvbzVkNmxWOUk4aw",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnp1V3Z1UmRXcEZmSzBpN2dkelZnVk5XT0lObzM4NkVKdEZvajlUQW55Uk5zSWRRenJuWUQ5Q1pvb0dzcFZib1FSeG5kUV9Oc0xPWkFKbThrMld5TUl2TWtZRXZEQU8tWHRtcFpZY1dmblI2cm5ZYUJuVXQyMWFCWS1LZmdmN00",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa0VRaTRwVF9OMi1oajdtemg0NEgxMU1WZ2F1MnA1VWJXWWRUREtFV2hUT1RoWDR0cFh6ei1tN0ZnWjlJMEVUVTYwS1QzbWUzNXhYemRpd1htWFZqNEFITUJMc2hkS1FOUFI5eV9pNlk4WXowUHZ3b1BDQ2laSUZUVEt1NmxjeVgzMWo3eGJHcHBsTkU",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMXR3TnZiODBXa1luVENwR1NkMWhqc2xldlR3VkVCdlp5WGdqdXgyZU1IdjlEMVRONDJxVGVzZzZaVVo1QmY4bllCcEhULWZERWpPZHBUbU44QmtJRVl6Ym55M2RTV2FWTXB2X2NCSFFGS0xVeGp1VXU2RHdpQ2dDUDhKVHZOVjRvb0dXemRZdGllbTdMWk9WOUVn0gGfAUFVX3lxTE1Kb3JCa1Q3Y01QQlZ5dU1tWkVBemZwWENXWDlCLTRsM0ZuOW1aTE1QbjZvSlYzMGh1eWtKdTVXMTFQcXJIcVA0bl9RRTk2ZWJDSzRuam1vYjRiZWdEYVI1elZzalZKR2ZCOUg3bGdqQUdfeGZiY2ZvMENmeEVBelVCZUpkeHl3ZWJ6RXg0S1VrZC13MHpWMFNtNHV5RXhGRQ",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTFktUXVBMHFMN00yUThZZFp0b01nbXVGeWFuRWR4dDc1SVg4a19tOHZNS2gzVHBLYTNWX3NqcVpkUHlCdmZPY3VJVWtUbWhMZ0YzMm5NSml4VEVLZVlUOGJSUlJxNmFxU090RExVVFpLeTlJTHNhOWJmNlExZUFnQ3RVR0JkYUxVcER4b25wYmhOcnZURWpNcWg1WQ",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVVZFRnFFWFpBeno3SmJrbjZfSDhiaC0zN2gtM3hVbUNnZnV5S3VwZUZUcEd0V1B6THdVdjRYMlRXUkMyTlRXbUZPc0dBemNnVE9ncVlybFQ2SThuRVF0M254cEN2VXhZU2VoZUF5eWFNNDdfYkZsNHVyNVYzR0luS2RkWFgzbEJESUN0RERNS1p5MGNiN1FUWlB0ZEctamdCVGtuYTln0gGrAUFVX3lxTE1aZW9ZLXdzMmxjWURiNXllejJSLXZpcHFUbklpYWRrTDY1MlJveFRpWTVVTEVmLTJEem1OU3I3ZjhNVGlpVUlzdnZTVnVycGpoWmVhekhPcWgxc3BCcEJGRWRzbTdqTTVhUXUyYS14bWZXa3Z3TUlXZFFDZnIwOVJac3dvMlZqYUxOeVV6dWkwZ3ZocTNsODhxNE5MT2ZMMDFEcXN0YUpud0J0NA",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOHpGWDdhU1lxSTVEM0ZjbTE4ZkoySXpodm9veDdHSXZGRlVaZG51QktqMkZwUk5lcGYyYnV0ejY2eHB5b2tZOU51WlYwZ24tUmlMenN3M3J6c09NbU5GdWk3bW1ENDdlVHh6NFJveEVpTWN2amN1blRYVXV1TktaNGtvRE1MVXAzVHNQMnJlekVfckcyM1FRNWlVTG5pd1F0OGVUQzdSZ3lBUdIBqgFBVV95cUxQOHpGWDdhU1lxSTVEM0ZjbTE4ZkoySXpodm9veDdHSXZGRlVaZG51QktqMkZwUk5lcGYyYnV0ejY2eHB5b2tZOU51WlYwZ24tUmlMenN3M3J6c09NbU5GdWk3bW1ENDdlVHh6NFJveEVpTWN2amN1blRYVXV1TktaNGtvRE1MVXAzVHNQMnJlekVfckcyM1FRNWlVTG5pd1F0OGVUQzdSZ3lBUQ",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxONVNvOFRwOTdTdEY5X3pma0pTSGltRnpIdUZkQ2cyQWkyQjBvVGx5anVNS2w1azl4ZFhwR3p1VXJCRm9qQ1E0NlIzbGZ5ZHpEUThSbWpPWEhCR1FuMnBSSkFUcHp1aTQ3OFNMdE9tNTU1RFo1aDJxRERpZkNsR01CSTBzX09takZPRTJUamIwMUxuQ3FWXzlBbkNjLUhnTkl6ODZqMkNKdEFfUVVUclE",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxQazRYVEdGazlNTllmbVhXdktuY1hLNWpMSFc5VE54d211WmFyNWhhODFuLTFSZ0ViMDJJTFBRdEhEQ0pmWlJWSG1BYkRDanM2VXh4cTBNcUpvWWVLRDlRQ0FnYjBodEIyaWoyZV9NUjNLU0JkV3k4QjI1MVRHMWdUVHVkYzR6RDdvZlJiRkc1Wkw5aDVlV044dGtReWRlQWFieFIyQ1Z2TkdnVmZCNlh0Rk53NHFoUG5FZEZocWI5UndyNGxjV0tSS0JB0gHKAUFVX3lxTFBENVZKemJSSHZQVGhrUWJmc0o5Z2RFRjZ0OXBiclVMRWJZTV9xeEZLS3czZWxJM0lIbVpVOWlaVGI2b2JCdURxUFNma2lBQTVTamRCYTlGV29tMUxYLTlvSnlTMDFfZEFfQkVnRnZtRXlEejJUTjNFWUk3dWdXMGhyelEyLTFIckt3U1Jsd01MZFBza2xuSENqUjROeWZ6WlJ2YUNiS1hQWU5TSlhMaDNBVmxtUFMzYWQ3a09hQldsMHBFMU5iamRSbXc",
     "https://twz.com/air/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-real-aircraft",
     "https://twz.com/air/chinese-yj-21e-s-air-launched-ballistic-missile-that-can-be-carried-by-a-fighter-emerges",
+    "https://twz.com/air/pilots-risk-drowning-in-data-when-controlling-future-cca-drones-usaf-general",
     "https://twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test"
   ],
   "recent_posts": [
-    {
-      "title": "Рада та Парламент ЄС досягли угоди щодо посилення CBAM",
-      "original_title": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules",
-      "summary": "Рада ЄС і Європейський парламент уклали тимчасову політичну угоду про посилення механізму кордонного коригування викидів вуглецю (CBAM). Це інструмент ЄС для запобігання викидам вуглецю за межами Союзу та підтримки глобальної декарбонізації.",
-      "source": "Рада ЄС",
-      "publisher": "Рада ЄС",
-      "channel": "economy",
-      "link": "https://consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules",
-      "published": "2026-12-01T05:05:00+00:00"
-    },
-    {
-      "title": "Естонія закрила п’ять автомобільних і пішохідних пунктів пропуску на кордоні з Росією",
-      "original_title": "Естонія закрила всі автомобільні та пішохідні пункти пропуску на кордоні з Росією",
-      "summary": "Естонія закрила п’ять автомобільних і пішохідних пунктів пропуску на кордоні з Росією, що набрали чинності 1 грудня і триватимуть щонайменше шість місяців. Рішення було прийняте після розслідування спроби підпалу підприємства Threod Systems, яке виробляє безпілотники, і вказано, що Росія брала участь у цій операції. Закриття обмежує рух усіх транспортних засобів і пішоходів, але залізничне вантажне сполучення продовжує працювати з посиленим митним контролем, що зберігає можливість перевезення вантажів між країнами.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/estoniya-zakryla-punkty-propusku-z-rf",
-      "published": "2026-12-01T06:42:45+00:00"
-    },
     {
       "title": "Військово-морські сили США отримали 500‑й ракетний комплект LRASM",
       "original_title": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
@@ -172,6 +163,36 @@
       "published": "2026-12-02T04:00:13+00:00"
     },
     {
+      "title": "Генерал ВПС: Пілоти можуть задихнутися у даних під час керування дронами CCA",
+      "original_title": "Pilots ‘Risk Drowning In Data’ When Controlling Future CCA Drones: USAF General",
+      "summary": "На конференції I/ITSEC 2026 генерал‑лейтенант Люк Кропсі зазначив, що пілоти ризикують \"задихнутися\" у величезному потоці даних, коли працюватимуть у парі з безпілотними бойовими літаками Collaborative Combat Aircraft (CCA). Він підкреслив необхідність інтуїтивних інтерфейсів і інструментів, які автоматично фільтруватимуть та узагальнюватимуть інформацію з численних сенсорів, щоб не перевантажити когнітивні можливості операторів. Якщо ця проблема не буде вирішена, ефективність CCA у бойових умовах може суттєво знизитися через затримки у прийнятті рішень.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/air/pilots-risk-drowning-in-data-when-controlling-future-cca-drones-usaf-general",
+      "published": "2026-12-02T19:00:56+00:00"
+    },
+    {
+      "title": "Japan Post Bank raises FY2026 profit forecast to ¥700B",
+      "original_title": "【Japan Post Bank FY2026 Q2 Earnings Call】Net Profit of ¥381.5 Billion, 57.8% Progress Rate; Full-Year Forecast Raised to ¥700 Billion; Dividend Hike and Share Buyback Announced on Tailwind of Rising Yen Rates - finance.biggo.com",
+      "summary": "Japan Post Bank reported Q2 FY2026 net profit of ¥381.5 billion, achieving 57.8 % of its annual target. On this basis the bank lifted its full‑year profit outlook to ¥700 billion and announced a higher dividend and a share‑buyback programme, citing the recent rise in yen rates.",
+      "source": "Японія · монетарна політика",
+      "publisher": "finance.biggo.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LWmZuSlp5U185WDhhNmNvVFdwN20xYTJMXzZJVlhETFNwR2N6MWFVbXJDOHJuRlRiUmU1UXE4WWo1SHgtNHRZcjRwd2pEc2xUcEdwMGhBNF9VTl9VUEI4YQ",
+      "published": "2026-12-02T20:04:00+00:00"
+    },
+    {
+      "title": "Обмінюємо драконів на танки: Skyral, колишня відеогейна компанія, допомагає британській армії у віртуальному навчанні",
+      "original_title": "Trading dragons for tanks: Skyral, once aspiring videogame firm, aids British Army virtual training",
+      "summary": "Skyral, колишня відеогейна компанія, розробила віртуальне навчальне середовище для британської армії в рамках контракту £2 млрд з Omnia Training. Система використовує VR-гарнітури, жилети з датчиками, дозволяє тренувати 200–500 солдат одночасно і швидко оновлювати сценарії. Це підвищує реалістичність підготовки, знижує витрати на живі учіночі та швидко адаптується до нових тактичних вимог.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/trading-dragons-for-tanks-skyral-once-aspiring-videogame-firm-aids-british-army-virtual-training",
+      "published": "2026-12-02T21:09:23+00:00"
+    },
+    {
       "title": "Китайський безпілотник FH‑97A з'явився як реальний літак на Airshow China 2026",
       "original_title": "China’s FH-97A Loyal Wingman Drone Reappears As A Real Aircraft",
       "summary": "На виставці Airshow China 2026 у Чжухайі представили повнорозмірний прототип FH‑97A, який відрізняється від попередніх моделей дисплейними прототипами. Новий варіант має два двигуни, змінену форму носа та бокові впуски, що наближає його до американського MQ‑28 Ghost Bat. Це свідчить про просування технології безпілотних бойових літаків у Китаї та потенційне підвищення їхньої ролі у повітряних та наземних бойових завданнях.",
@@ -210,6 +231,106 @@
       "channel": "miltech",
       "link": "https://defensescoop.com/2026/12/02/pentagon-memo-autonomous-warfare-command-deadlines",
       "published": "2026-12-02T21:39:38+00:00"
+    },
+    {
+      "title": "Німеччина виділить €33 млн Україні на протидію дронів, медичне обладнання та зимовий одяг",
+      "original_title": "Антидронові системи, медицина та зимовий одяг: Німеччина виділить Україні €33 мільйони",
+      "summary": "Німеччина через фінансовий механізм НАТО передбачила додаткові €33 млн для України, що покриють закупівлю систем протидії безпілотникам, медичного оснащення для тяжкопоранених та зимового одягу. Цей пакет допоможе підвищити обороноздатність українських сил, забезпечити їх готовність до зимових умов і зменшити вплив дронів на бойові операції. Підтримка підкреслює стратегічну важливість України для безпеки Альянсу і сприяє обміну технологіями між країнами-членами.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/nimechchyna-vydilyt-ukrayini-33-miljony",
+      "published": "2026-12-02T21:53:33+00:00"
+    },
+    {
+      "title": "Kimberley Process Fails to Stop Blood Diamond Trade",
+      "original_title": "Blood Diamonds: Why the Kimberley Process Has Not Ended the Trade - Diplomacy and Law",
+      "summary": "The Kimberley Process, an international certification scheme, has not succeeded in halting the trade of conflict diamonds. Despite its establishment, illicit blood diamond transactions continue, undermining its effectiveness.",
+      "source": "ЄС · торгівля, угоди й економічна безпека",
+      "publisher": "Diplomacy and Law",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ubjloXzItUnl0ZGwwSXRia1h2OElUaDJ1MWFXcldxb19uT3dQalV2OE5nVjF6R1F3WUVBMnM0UjFZeVRmWTk1NDVHeWlVOERoUUwzTFVTMTBFbnI1OTNyXw",
+      "published": "2026-12-02T23:29:40+00:00"
+    },
+    {
+      "title": "Армія США випробує роботизовані системи для транспортування вантажів в Арктиці",
+      "original_title": "US Army to test robots for hauling supplies in the Arctic",
+      "summary": "У рамках заходу NORTH 27-1, запланованого на березень 2027 року в Міннесоті, армія США протестує різноманітні роботизовані засоби – компактні гусеничні або колісні безпілотні наземні транспортери, роботизовані мулі, автономні чи телеговані вантажні сани та системи, що слідують за бойовими машинами. Основна мета – зменшити навантаження на солдатів 11‑ї десантно‑повітряної дивізії під час операцій в арктичних умовах, забезпечивши здатність пересуватись по снігових, схилоподібних та нерівних ділянках з вантажами різного розміру. Технічні вимоги включають вантажопідйомність, швидкість завантаження",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/industry/techwatch/2026/12/02/us-army-to-test-robots-for-hauling-supplies-in-the-arctic",
+      "published": "2026-12-03T00:07:45+00:00"
+    },
+    {
+      "title": "Сі Цзіньпін та Кім Чен Ин домовилися поглибити співпрацю між Китаєм та КНДР",
+      "original_title": "Xi and Kim agree to deepen cooperation between China and North Korea - PBS",
+      "summary": "Лідер Китаю Сі Цзіньпін та керівник Північної Кореї Кім Чен Ин досягли домовленості про поглиблення двосторонньої співпраці між двома державами. Цей дипломатичний крок спрямований на зміцнення зв'язків між Китаєм та КНДР, про що повідомило видання PBS. Жодних додаткових деталей щодо підписаних угод, термінів або конкретних форматів взаємодії у джерелі не наведено.",
+      "source": "Bilateral Meetings",
+      "publisher": "PBS",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVVZFRnFFWFpBeno3SmJrbjZfSDhiaC0zN2gtM3hVbUNnZnV5S3VwZUZUcEd0V1B6THdVdjRYMlRXUkMyTlRXbUZPc0dBemNnVE9ncVlybFQ2SThuRVF0M254cEN2VXhZU2VoZUF5eWFNNDdfYkZsNHVyNVYzR0luS2RkWFgzbEJESUN0RERNS1p5MGNiN1FUWlB0ZEctamdCVGtuYTln0gGrAUFVX3lxTE1aZW9ZLXdzMmxjWURiNXllejJSLXZpcHFUbklpYWRrTDY1MlJveFRpWTVVTEVmLTJEem1OU3I3ZjhNVGlpVUlzdnZTVnVycGpoWmVhekhPcWgxc3BCcEJGRWRzbTdqTTVhUXUyYS14bWZXa3Z3TUlXZFFDZnIwOVJac3dvMlZqYUxOeVV6dWkwZ3ZocTNsODhxNE5MT2ZMMDFEcXN0YUpud0J0NA",
+      "published": "2026-12-03T00:22:27+00:00"
+    },
+    {
+      "title": "Центральний банк РФ відновить щомісячні репо‑аукціони",
+      "original_title": "The Central Bank will hold monthly repo auctions for the first time since March 2025 · EIA - eia.media",
+      "summary": "Центральний банк Росії оголосив про проведення щомісячних репо‑аукціонів – вперше з березня 2025 року. Регулярні аукціони передбачають постачання ліквідності на міжбанківському ринку, що може вплинути на короткострокові процентні ставки та стабільність фінансових умов.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "eia.media",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdnp1V3Z1UmRXcEZmSzBpN2dkelZnVk5XT0lObzM4NkVKdEZvajlUQW55Uk5zSWRRenJuWUQ5Q1pvb0dzcFZib1FSeG5kUV9Oc0xPWkFKbThrMld5TUl2TWtZRXZEQU8tWHRtcFpZY1dmblI2cm5ZYUJuVXQyMWFCWS1LZmdmN00",
+      "published": "2026-12-03T00:49:15+00:00"
+    },
+    {
+      "title": "Трамп дозволив постачання військової допомоги Сирії",
+      "original_title": "Trump clears Syria to receive defence equipment and military assistance",
+      "summary": "Президент США Дональд Трамп підписав президентське визначення від 20 листопада, що робить Сирію придатною для отримання американської військової допомоги та оборонного обладнання. Документ, опублікований у Federal Register, передбачає передачу визначення Конгресу з метою нормалізації військово-дипломатичних відносин між Вашингтоном та Дамаском. Цей крок відбувається на тлі зняття санкцій та виведення американських військ із Сирії у квітні, попри те, що країна залишається під обмеженнями експортного контролю.",
+      "source": "Middle East Eye",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://middleeasteye.net/live-blog/live-blog-update/trump-clears-syria-receive-defence-equipment-and-military-assistance",
+      "published": "2026-12-03T03:22:03+00:00"
+    },
+    {
+      "title": "IMF: Філіппіни мають найслабший позапандемічний ріст за 17 років",
+      "original_title": "Philippine economy faces weakest non-pandemic growth in 17 years, IMF says - Traders Union",
+      "summary": "Міжнародний валютний фонд заявив, що економічне зростання Філіппін є найнижчим позапандемічним за останні 17 років. Це свідчить про уповільнення темпів розвитку країни, що може вплинути на інвестиційний клімат і бюджетні прогнози.",
+      "source": "МВФ, ОЕСР і глобальні макроекономічні прогнози",
+      "publisher": "Traders Union",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTFktUXVBMHFMN00yUThZZFp0b01nbXVGeWFuRWR4dDc1SVg4a19tOHZNS2gzVHBLYTNWX3NqcVpkUHlCdmZPY3VJVWtUbWhMZ0YzMm5NSml4VEVLZVlUOGJSUlJxNmFxU090RExVVFpLeTlJTHNhOWJmNlExZUFnQ3RVR0JkYUxVcER4b25wYmhOcnZURWpNcWg1WQ",
+      "published": "2026-12-03T03:24:29+00:00"
+    },
+    {
+      "title": "УН заявив про 380 тис. переміщених у Ємені",
+      "original_title": "UN official says 380,000 Yemenis displaced since August as fighting escalates",
+      "summary": "Заступник генерального секретаря ООН Мухаммад Яхья повідомив Раді Безпеки ООН, що з серпня в Ємені переміщено понад 380 000 осіб через ескалацію бойових дій. Він зазначив, що ситуація в Тізі є особливо тривожною: запаси їжі критично низькі, ціни зросли вдвічі-втричі, а лікарні стикаються з дефіцитом палива. Також близько 350 000 дітей у Тізі пропустили кампанію вакцинації проти кору та краснухи через активні бої.",
+      "source": "Middle East Eye",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://middleeasteye.net/live-blog/live-blog-update/un-official-says-380000-yemenis-displaced-august-fighting-escalates",
+      "published": "2026-12-03T03:49:31+00:00"
+    },
+    {
+      "title": "US Warns Firms: Six Chinese Decrees Pose Legal Risks",
+      "original_title": "Ahead of Trump-Xi Summit, U.S. Warns Firms Six Chinese Decrees Turn Routine Business Into Legal Liabilities - Latin Times",
+      "summary": "Ahead of the Trump‑Xi summit, the U.S. issued a warning that six newly issued Chinese decrees could turn routine business activities into legal liabilities for companies. The notice signals heightened compliance risks and potential legal exposure for firms operating in China.",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "Latin Times",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTRnWFNmN3NqOE5zMnoxTkpabnNSc3Q3MEc1VzBWTXRrX0FWTm5kUG5EZ3ZxR3J0UEF4YURRMWlQWDRyUThBTnlGbTVTVzRrQUNfYTJsRjFFTGx2TUZ6dm15WHpxZnlnZXZHYWR5ZTNNXzlreTNTa0ZvbzVkNmxWOUk4aw",
+      "published": "2026-12-03T03:58:50+00:00"
+    },
+    {
+      "title": "WP називає нові США тарифи необґрунтованими, підтримує оскарження збору",
+      "original_title": "WP calls proposed US tariffs ‘unjustified’, supports decision to contest new levy in January - The Straits Times",
+      "summary": "WP заявив, що запропоновані США тарифи є необґрунтованими, і висловив підтримку рішення про оскарження нового збору, запланованого на січень. Це позиція партії щодо потенційних торгових обмежень, які можуть вплинути на економічні відносини.",
+      "source": "США · економіка, торгівля й державна політика",
+      "publisher": "The Straits Times",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX2d3TXZodW4wN1lUWVVaSUtCR2VzUm5wYmdrZWNRcDJsd3FSNDBlSU85aWRRbGVPUWkzNVVoOEtoRFZTWTlOc0NuY2x5QzJ0X1ItWDc0SjE0aVFCRmYyZGxZOGF6SFpvdzJ6eUJFU05SeF96YktVNmtYQVRFWVZIdG5pb1h0S3l4azRJOFZKRXhlUzVpQ19vQWlkNF9OZDRwWTZMUVlza01hZzREV3A1aEtlN0lieTlMRzBxMkFEZlhlU09nQ0RKNDljRVBLc3U5M2Jv",
+      "published": "2026-12-03T04:25:00+00:00"
     }
   ]
 }

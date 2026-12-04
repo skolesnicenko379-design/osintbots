@@ -2,86 +2,39 @@
   "links": [
     "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products",
     "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges",
+    "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report",
     "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program",
     "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/04/space-council-agrees-to-strengthen-the-eu-s-space-programme-agency",
+    "https://consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation",
     "https://defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza",
     "https://defensenews.com/video/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show",
+    "https://defensescoop.com/2026/12/04/afwerx-counter-drone-analytics-prototype-base-operations",
     "https://defensescoop.com/2026/12/04/cyber-experts-call-for-accountability-following-cloud-one-breach",
     "https://en.mercopress.com/2026/12/04/mercosur-summit-opens-in-montevideo-with-lula-and-milei-at-the-same-table",
     "https://middleeasteye.net/live-blog/live-blog-update/guterres-calls-israel-remove-all-obstacles-gaza-humanitarian-relief",
-    "https://middleeasteye.net/live-blog/live-blog-update/trump-clears-syria-receive-defence-equipment-and-military-assistance",
-    "https://middleeasteye.net/live-blog/live-blog-update/un-official-says-380000-yemenis-displaced-august-fighting-escalates",
+    "https://middleeasteye.net/live-blog/live-blog-update/qatars-emir-and-trump-discuss-regional-diplomacy-maritime-security-and",
     "https://militarnyi.com/uk/news/98-zagyblyh-za-43-dni-255-go-polku-rf",
+    "https://militarnyi.com/uk/news/izrayilskyj-apache-poshkodyly-striletskym",
     "https://militarnyi.com/uk/news/nato-perekryye-baltijske-more-v-razi-napadu",
     "https://militarnyi.com/uk/news/pershyj-eurofighter-typhoon-debyutnyj-polit",
     "https://militarnyi.com/uk/news/polshha-do-nato-posylyty-shidnyj-flang",
     "https://navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel",
     "https://navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX2d3TXZodW4wN1lUWVVaSUtCR2VzUm5wYmdrZWNRcDJsd3FSNDBlSU85aWRRbGVPUWkzNVVoOEtoRFZTWTlOc0NuY2x5QzJ0X1ItWDc0SjE0aVFCRmYyZGxZOGF6SFpvdzJ6eUJFU05SeF96YktVNmtYQVRFWVZIdG5pb1h0S3l4azRJOFZKRXhlUzVpQ19vQWlkNF9OZDRwWTZMUVlza01hZzREV3A1aEtlN0lieTlMRzBxMkFEZlhlU09nQ0RKNDljRVBLc3U5M2Jv",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fR3NCUVo0bzdCWVdGZDhodE1hSnFSOXRaZlJtV2hKWWE1YTNrdkRoYjgzYzNReHhCRTROQXA0ZlFuczdSLWtKbVVEY3pTcVJiV21z",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hU0lDVVVLS2k2dXBwaHZCV2o4TXZVcjJxaDhNN0FBM3pfT1VwRVpodmVvdzg1YWQ1dHkxQU1CMmVRRExGeFhpUGVUUXc5eEM5Z3BneEQxQUpOc0ZYaUpaLWFEVk9UUDd3X0JSMUdzcFkzbG52QnNrbGQxdTY",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTRnWFNmN3NqOE5zMnoxTkpabnNSc3Q3MEc1VzBWTXRrX0FWTm5kUG5EZ3ZxR3J0UEF4YURRMWlQWDRyUThBTnlGbTVTVzRrQUNfYTJsRjFFTGx2TUZ6dm15WHpxZnlnZXZHYWR5ZTNNXzlreTNTa0ZvbzVkNmxWOUk4aw",
     "https://news.google.com/rss/articles/CBMikgJBVV95cUxNeGFpSmgyNF9ib1FqTXZSRzhsRDRad2NwZnN6SEo5VjlIM0Z6V0YwVE5fUUttaWFreFdkTk1zN0R3RGJ3WVNqSTZvVzJyTXEzZ1hlV3NnZGt3YnRWR3dfMVVXZ3RNZEtpU1Q0OFhIS1V3QV9vZjRTRmFFbTdGNjF4T2gySlpQM05tdFJpS28tOGVSTktsZmdkdlEtUzJZdjFyMG5PR3NlVm9mWTZFYXo3ZWpwSjQyMk50d1BUN1JfOGJsTktHWXRPbjY2WmhJa2VXVGRvenNkNlB1d0lVREdXMVZCSWczcGhMZmp4UHF2Z29pYWJDUEdWTThTcTVZQ1pxRW04N1N6Vld5eU04ZjBHeFVn0gGXAkFVX3lxTE10c1hjVDlsN05oOXpWVXNfSzc3NmtkckxTVzNCMUYwNnF0aDJNSVlIcnNZMVUzZ3NOR2pYWDBmVXByRVRtUXZXRjlXT2lfUlAzOXFzN1VmWE9KRGtCSFUzX1k0V3FkZ2Z0TXVJQ2xFd0FMVUlrVy1MYTJOWVZaeFlGZTBPaDhhUlB2UGlnMjVkaFdPUXpEVV84dkRYWmE1Sk8tbllsRmFOdk9KV09INmZjNFZLcVJmVHRNRUJyX3VVVGJoT0d1N1Rjbmc2LUJfRF81S3lIcl9XeVB6b20wVG5Mdk8zNlhRT2J6aFFlcnlobUIxTjZYdVhyRmFSQ1hPQWVkbDVNdFBScHR0Zk1mUEhleG05cXpoUQ",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSE9wSEp2SmQyTkc4dlQ4UUw4QXBlRzlHcHM1dXF3WWxwdjk2MC1JTXpKMnJkbG51dTEtbDNCOGdqR21DOXFGbml2NWw1T2tPUkhTUGI5UFpqTW5sRVdBMV9Ham5VWlJXWFphdEpYLXEwXzR5WlNDMnV5SWhhZVFoS3Ztc3pGTDBQb2VFQjF2UVZyd2RkZV9J",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlF6aGctN3hRUWxETDhxaUhkZ3RnY01obWJUckRUTW5kM0pITTIwbUpJX3RDeUZGa29UYTUtWk5Pek94VDJoMGZaYjNxaXA0T2ctVVBqTzl5eExZRkp6a2N4NF9uVVRINDRqNmRTZVcwcTFYNks3Y0RweU1tY1Y4N2JpdUxQOEMtMTFTNTNTS2xyUmxDdlZF",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMEVrMlhqU1dwdWVFY2lsVW01SUNPRHdacXFoVlZxSHVnS0hWUXhKWnhzRzRsd0RYUnlKY2NhWUVyMjlHMm0yYk9HM1JGSTd2Y1FfMGJXYVRfYWFSeW5DTW04ejhka3JvcDZYa0p0eng0LVJCb3l6eUdwNzdkYURWZWdjdG5fUHR5OE1GVkhrYUtJc0Z0NmhDdXo2WQ",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTFktUXVBMHFMN00yUThZZFp0b01nbXVGeWFuRWR4dDc1SVg4a19tOHZNS2gzVHBLYTNWX3NqcVpkUHlCdmZPY3VJVWtUbWhMZ0YzMm5NSml4VEVLZVlUOGJSUlJxNmFxU090RExVVFpLeTlJTHNhOWJmNlExZUFnQ3RVR0JkYUxVcER4b25wYmhOcnZURWpNcWg1WQ",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2FxdENVYlMzVlhNSmdScjI3djVWUmE1Q1c1NkpCcTRFdjI4RmZfbVJjcXRXMnFaRlVtX2I2bVkwNlJsVjk3d1R2S3A1WV8wQ2ZQTDJBWmtaWlROMVNiTkZxeDFPRWFCYndBME9JZnFzM1Z0andZQTVodkJYQ2dEaFk2SHFTOFhURHJsa0pQY1Atem1GQURKT3ZEOUQzMVJBVlFtOQ",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWE5YcU16WUJHNzIySW9UMjNVZ3ZlN0lTMVllQlpGY056Z3VsMVZFbU9CS0d4QmEyemt6ZG5oRFR4RkJXb1BZUWdSRGFsSXV1NXhzTkduOU1jRWZUYVZVdTB1d0RnR0JuTk1jWVJ2OGFncjZIclQ4OERtdmdQZ1YtNWtmTGVWaGFGZWMycVNLY3pDVExpRW10ZVFUWDU1aTdrTzZnSHJielRYTjB0UWlxdUprMVR5RzRmTFE",
     "https://twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast",
     "https://twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
-    "https://twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east"
+    "https://twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east",
+    "https://twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report"
   ],
   "recent_posts": [
-    {
-      "title": "Трамп дозволив постачання військової допомоги Сирії",
-      "original_title": "Trump clears Syria to receive defence equipment and military assistance",
-      "summary": "Президент США Дональд Трамп підписав президентське визначення від 20 листопада, що робить Сирію придатною для отримання американської військової допомоги та оборонного обладнання. Документ, опублікований у Federal Register, передбачає передачу визначення Конгресу з метою нормалізації військово-дипломатичних відносин між Вашингтоном та Дамаском. Цей крок відбувається на тлі зняття санкцій та виведення американських військ із Сирії у квітні, попри те, що країна залишається під обмеженнями експортного контролю.",
-      "source": "Middle East Eye",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "https://middleeasteye.net/live-blog/live-blog-update/trump-clears-syria-receive-defence-equipment-and-military-assistance",
-      "published": "2026-12-03T03:22:03+00:00"
-    },
-    {
-      "title": "IMF: Філіппіни мають найслабший позапандемічний ріст за 17 років",
-      "original_title": "Philippine economy faces weakest non-pandemic growth in 17 years, IMF says - Traders Union",
-      "summary": "Міжнародний валютний фонд заявив, що економічне зростання Філіппін є найнижчим позапандемічним за останні 17 років. Це свідчить про уповільнення темпів розвитку країни, що може вплинути на інвестиційний клімат і бюджетні прогнози.",
-      "source": "МВФ, ОЕСР і глобальні макроекономічні прогнози",
-      "publisher": "Traders Union",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTFktUXVBMHFMN00yUThZZFp0b01nbXVGeWFuRWR4dDc1SVg4a19tOHZNS2gzVHBLYTNWX3NqcVpkUHlCdmZPY3VJVWtUbWhMZ0YzMm5NSml4VEVLZVlUOGJSUlJxNmFxU090RExVVFpLeTlJTHNhOWJmNlExZUFnQ3RVR0JkYUxVcER4b25wYmhOcnZURWpNcWg1WQ",
-      "published": "2026-12-03T03:24:29+00:00"
-    },
-    {
-      "title": "УН заявив про 380 тис. переміщених у Ємені",
-      "original_title": "UN official says 380,000 Yemenis displaced since August as fighting escalates",
-      "summary": "Заступник генерального секретаря ООН Мухаммад Яхья повідомив Раді Безпеки ООН, що з серпня в Ємені переміщено понад 380 000 осіб через ескалацію бойових дій. Він зазначив, що ситуація в Тізі є особливо тривожною: запаси їжі критично низькі, ціни зросли вдвічі-втричі, а лікарні стикаються з дефіцитом палива. Також близько 350 000 дітей у Тізі пропустили кампанію вакцинації проти кору та краснухи через активні бої.",
-      "source": "Middle East Eye",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "https://middleeasteye.net/live-blog/live-blog-update/un-official-says-380000-yemenis-displaced-august-fighting-escalates",
-      "published": "2026-12-03T03:49:31+00:00"
-    },
-    {
-      "title": "US Warns Firms: Six Chinese Decrees Pose Legal Risks",
-      "original_title": "Ahead of Trump-Xi Summit, U.S. Warns Firms Six Chinese Decrees Turn Routine Business Into Legal Liabilities - Latin Times",
-      "summary": "Ahead of the Trump‑Xi summit, the U.S. issued a warning that six newly issued Chinese decrees could turn routine business activities into legal liabilities for companies. The notice signals heightened compliance risks and potential legal exposure for firms operating in China.",
-      "source": "Китай · торгівля, угоди й обмеження",
-      "publisher": "Latin Times",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSTRnWFNmN3NqOE5zMnoxTkpabnNSc3Q3MEc1VzBWTXRrX0FWTm5kUG5EZ3ZxR3J0UEF4YURRMWlQWDRyUThBTnlGbTVTVzRrQUNfYTJsRjFFTGx2TUZ6dm15WHpxZnlnZXZHYWR5ZTNNXzlreTNTa0ZvbzVkNmxWOUk4aw",
-      "published": "2026-12-03T03:58:50+00:00"
-    },
-    {
-      "title": "WP називає нові США тарифи необґрунтованими, підтримує оскарження збору",
-      "original_title": "WP calls proposed US tariffs ‘unjustified’, supports decision to contest new levy in January - The Straits Times",
-      "summary": "WP заявив, що запропоновані США тарифи є необґрунтованими, і висловив підтримку рішення про оскарження нового збору, запланованого на січень. Це позиція партії щодо потенційних торгових обмежень, які можуть вплинути на економічні відносини.",
-      "source": "США · економіка, торгівля й державна політика",
-      "publisher": "The Straits Times",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX2d3TXZodW4wN1lUWVVaSUtCR2VzUm5wYmdrZWNRcDJsd3FSNDBlSU85aWRRbGVPUWkzNVVoOEtoRFZTWTlOc0NuY2x5QzJ0X1ItWDc0SjE0aVFCRmYyZGxZOGF6SFpvdzJ6eUJFU05SeF96YktVNmtYQVRFWVZIdG5pb1h0S3l4azRJOFZKRXhlUzVpQ19vQWlkNF9OZDRwWTZMUVlza01hZzREV3A1aEtlN0lieTlMRzBxMkFEZlhlU09nQ0RKNDljRVBLc3U5M2Jv",
-      "published": "2026-12-03T04:25:00+00:00"
-    },
     {
       "title": "Ініціатива армії з тестових ділянок стартує успішно, оцінюється попит на нові ділянки",
       "original_title": "Army’s Permissive Test Range Initiative off to ‘terrific start’ as service evaluates demand for  more ranges",
@@ -303,6 +256,36 @@
       "published": "2026-12-04T20:05:56+00:00"
     },
     {
+      "title": "Китай протестував космічний протиракетний інтерцептор: повідомлення",
+      "original_title": "China tested a space-based interceptor: Report",
+      "summary": "Китай протестував інтерцептор у низькій орбіті, запущений зі супутника Shiyan‑33, проти ракетного об’єкта, що стартував з Землі. Тест, проведений у кінці жовтня, залишився неясним щодо успішності, але викликав занепокоєння американських офіцерів, а Пентагон підтвердив наявність космічної зброї. Цей крок підкреслює активну розробку Китаєм космічних систем протиракетної оборони та підвищує ризики для безпеки США, оскільки космос все частіше розглядається як воєнний простір.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report",
+      "published": "2026-12-04T20:06:30+00:00"
+    },
+    {
+      "title": "France, Britain urge EU to pressure Russia's shadow fleet",
+      "original_title": "Russia's shadow fleet: France and Britain rally the EU and allies to step up pressure on Moscow - Yahoo",
+      "summary": "France and Britain have called on the EU and partner countries to intensify pressure on Moscow over its shadow fleet, a network of vessels used to evade sanctions. The appeal aims to coordinate stricter measures against the fleet, signalling heightened diplomatic and economic pressure on Russia.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "Yahoo",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlF6aGctN3hRUWxETDhxaUhkZ3RnY01obWJUckRUTW5kM0pITTIwbUpJX3RDeUZGa29UYTUtWk5Pek94VDJoMGZaYjNxaXA0T2ctVVBqTzl5eExZRkp6a2N4NF9uVVRINDRqNmRTZVcwcTFYNks3Y0RweU1tY1Y4N2JpdUxQOEMtMTFTNTNTS2xyUmxDdlZF",
+      "published": "2026-12-04T20:16:56+00:00"
+    },
+    {
+      "title": "США планують $3 млрд інвестицій у екуадорську гірничу галузь",
+      "original_title": "US eyes US$3bn for Ecuador mining, where China is already present - BNamericas",
+      "summary": "США розглядають інвестиції у розмірі 3 млрд доларів у гірничодобувний сектор Еквадору, де вже діє китайська компанія. Це свідчить про інтерес США до ресурсних проектів у країні та потенційну конкуренцію з Китаєм у сфері видобутку мінералів.",
+      "source": "Китай · економіка, торгівля й промисловість",
+      "publisher": "BNamericas",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2FxdENVYlMzVlhNSmdScjI3djVWUmE1Q1c1NkpCcTRFdjI4RmZfbVJjcXRXMnFaRlVtX2I2bVkwNlJsVjk3d1R2S3A1WV8wQ2ZQTDJBWmtaWlROMVNiTkZxeDFPRWFCYndBME9JZnFzM1Z0andZQTVodkJYQ2dEaFk2SHFTOFhURHJsa0pQY1Atem1GQURKT3ZEOUQzMVJBVlFtOQ",
+      "published": "2026-12-04T20:17:06+00:00"
+    },
+    {
       "title": "Південнокорейська розвідка: Перший ядерний підводний човен Північної Кореї у фінальній стадії будівництва",
       "original_title": "North Korea’s First Nuclear Submarine In Final Stage Of Construction: South Korean Intel",
       "summary": "Розвідка Південної Кореї повідомляє, що зовнішня конструкція ядерного підводного човна Північної Кореї майже завершена, що свідчить про підготовку до завершення збірки. За даними, його водотоннація становить близько 8 700 тонн, що робить його за розмірами схожим на американський підклас Virginia. Хоча стан реактора та дата введення в експлуатацію залишаються невідомими, успішне завершення корпусу може суттєво підвищити стратегічний потенціал Пхеньяну у регіоні.",
@@ -331,6 +314,56 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/98-zagyblyh-za-43-dni-255-go-polku-rf",
       "published": "2026-12-04T20:44:07+00:00"
+    },
+    {
+      "title": "AFWERX впроваджує прототип аналітики проти дронів через збільшення несанкціонованих проникнень",
+      "original_title": "AFWERX moves to operationalize counter-drone analytics prototype as unauthorized incursions surge",
+      "summary": "Air Force розширив контракт на $2 млн, щоб перетворити прототип аналітики проти дронів у повноцінний інструмент. Платформа обробляє дані про малий безпілотний літальний апарат, автоматизуючи виявлення та оцінку загроз, що підвищує оборонну готовність баз. Це дозволить швидше реагувати на несанкціоновані проникнення і зменшить ручну роботу операторів.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/04/afwerx-counter-drone-analytics-prototype-base-operations",
+      "published": "2026-12-04T21:39:08+00:00"
+    },
+    {
+      "title": "Емір Катару та Трамп обговорили дипломатію та безпеку в Газі",
+      "original_title": "Qatar's emir and Trump discuss regional diplomacy, maritime security and Gaza",
+      "summary": "Емір Катару Шейх Тамім бін Хамад Аль Тхані та президент США Дональд Трамп провели телефонну розмову в п'ятницю. Сторони обговорили дипломатичні зусилля для зменшення регіональних напруженостей, забезпечення свободи морської навігації та зміцнення безпеки. Катар відіграє ключову посередницьку роль у вирішенні конфлікту між США та Іраном, який почався в лютому, використовуючи зв'язки з обома сторонами. Також обговорювали ситуацію в Газі, захист цивільних та доставку гуманітарної допомоги, підкресливши підтримку діалогу.",
+      "source": "Middle East Eye",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://middleeasteye.net/live-blog/live-blog-update/qatars-emir-and-trump-discuss-regional-diplomacy-maritime-security-and",
+      "published": "2026-12-04T21:55:52+00:00"
+    },
+    {
+      "title": "Ізраїльський ударний гелікоптер Apache пошкоджено вогнем у Південній Сирії",
+      "original_title": "Ізраїльський гелікоптер Apache пошкодили стрілецьким вогнем у Сирії",
+      "summary": "У південній Сирії ізраїльський гелікоптер Apache отримав незначні пошкодження внаслідок вогню зі стрілецької зброї, після чого екіпаж завершив місію та здійснив безпечну посадку на Голанських висотах. Apache — це важкий ударний вертоліт, оснащений високоточними ракетами та пушками, проте вразливий до вогню з наземних автоматів при низькій висоті. Інцидент підкреслює підвищений ризик для ізраїльської авіації в буферній зоні та може обмежити частоту повітряних рейдів у цьому регіоні.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/izrayilskyj-apache-poshkodyly-striletskym",
+      "published": "2026-12-04T21:56:39+00:00"
+    },
+    {
+      "title": "EU, E5, NATO та Україна опублікували спільну заяву",
+      "original_title": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
+      "summary": "Після сьогоднішньої консультації з питань миру та безпеки в Україні Європейський Союз, п'ять країн‑учасниць (E5), НАТО та Україна випустили спільну заяву. У документі підкреслюється продовження політичної підтримки та готовність до спільних дій у сфері безпеки, що може вплинути на подальше фінансування оборонних та гуманітарних ініціатив.",
+      "source": "Рада ЄС",
+      "publisher": "Рада ЄС",
+      "channel": "economy",
+      "link": "https://consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation",
+      "published": "2026-12-04T22:05:00+00:00"
+    },
+    {
+      "title": "Цей китайський супутник щойно випустив космічний протиракетний інтерцептор: повідомлення",
+      "original_title": "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report",
+      "summary": "Китайський супутник Shiyan‑33, запущений 27 березня 2024 р., виявився платформою для випуску протиракетного інтерцептора, який, за даними Reuters, спробував знищити суборбітальну ракету, випущену з Тайюань 31 жовтня. Система, що базується на Long March 2C, демонструє можливість супутників вести боєприпаси проти повітряних об’єктів, що підвищує загрозу для американських та союзних космічних платформ.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report",
+      "published": "2026-12-04T22:07:30+00:00"
     }
   ]
 }

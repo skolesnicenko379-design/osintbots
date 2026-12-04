@@ -1,6 +1,7 @@
 {
   "links": [
     "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products",
+    "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges",
     "https://breakingdefense.com/2026/12/nsa-urges-immediate-shift-to-post-quantum-encryption-for-national-security-systems",
     "https://breakingdefense.com/2026/12/trading-dragons-for-tanks-skyral-once-aspiring-videogame-firm-aids-british-army-virtual-training",
     "https://defensenews.com/industry/techwatch/2026/12/02/us-army-to-test-robots-for-hauling-supplies-in-the-arctic",
@@ -12,6 +13,8 @@
     "https://militarnyi.com/uk/news/59-ta-brygada-perejshla-do-9-go-korpusu",
     "https://militarnyi.com/uk/news/nimechchyna-vydilyt-ukrayini-33-miljony",
     "https://militarnyi.com/uk/news/pershyj-eurofighter-typhoon-debyutnyj-polit",
+    "https://militarnyi.com/uk/news/polshha-do-nato-posylyty-shidnyj-flang",
+    "https://navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel",
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX2d3TXZodW4wN1lUWVVaSUtCR2VzUm5wYmdrZWNRcDJsd3FSNDBlSU85aWRRbGVPUWkzNVVoOEtoRFZTWTlOc0NuY2x5QzJ0X1ItWDc0SjE0aVFCRmYyZGxZOGF6SFpvdzJ6eUJFU05SeF96YktVNmtYQVRFWVZIdG5pb1h0S3l4azRJOFZKRXhlUzVpQ19vQWlkNF9OZDRwWTZMUVlza01hZzREV3A1aEtlN0lieTlMRzBxMkFEZlhlU09nQ0RKNDljRVBLc3U5M2Jv",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ubjloXzItUnl0ZGwwSXRia1h2OElUaDJ1MWFXcldxb19uT3dQalV2OE5nVjF6R1F3WUVBMnM0UjFZeVRmWTk1NDVHeWlVOERoUUwzTFVTMTBFbnI1OTNyXw",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LWmZuSlp5U185WDhhNmNvVFdwN20xYTJMXzZJVlhETFNwR2N6MWFVbXJDOHJuRlRiUmU1UXE4WWo1SHgtNHRZcjRwd2pEc2xUcEdwMGhBNF9VTl9VUEI4YQ",
@@ -22,7 +25,8 @@
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVVZFRnFFWFpBeno3SmJrbjZfSDhiaC0zN2gtM3hVbUNnZnV5S3VwZUZUcEd0V1B6THdVdjRYMlRXUkMyTlRXbUZPc0dBemNnVE9ncVlybFQ2SThuRVF0M254cEN2VXhZU2VoZUF5eWFNNDdfYkZsNHVyNVYzR0luS2RkWFgzbEJESUN0RERNS1p5MGNiN1FUWlB0ZEctamdCVGtuYTln0gGrAUFVX3lxTE1aZW9ZLXdzMmxjWURiNXllejJSLXZpcHFUbklpYWRrTDY1MlJveFRpWTVVTEVmLTJEem1OU3I3ZjhNVGlpVUlzdnZTVnVycGpoWmVhekhPcWgxc3BCcEJGRWRzbTdqTTVhUXUyYS14bWZXa3Z3TUlXZFFDZnIwOVJac3dvMlZqYUxOeVV6dWkwZ3ZocTNsODhxNE5MT2ZMMDFEcXN0YUpud0J0NA",
     "https://twz.com/air/chinas-fh-97a-loyal-wingman-drone-reappears-as-a-real-aircraft",
     "https://twz.com/air/pilots-risk-drowning-in-data-when-controlling-future-cca-drones-usaf-general",
-    "https://twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast"
+    "https://twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast",
+    "https://twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east"
   ],
   "recent_posts": [
     {
@@ -196,6 +200,16 @@
       "published": "2026-12-03T04:25:00+00:00"
     },
     {
+      "title": "Ініціатива армії з тестових ділянок стартує успішно, оцінюється попит на нові ділянки",
+      "original_title": "Army’s Permissive Test Range Initiative off to ‘terrific start’ as service evaluates demand for  more ranges",
+      "summary": "Відповідно до офіційного заявника ATEC, 150 компаній зацікавлені у участі, армія вже провела близько двадцяти двох тестових дій і планує ще 93. Це розширює можливості для швидкого впровадження нових технологій та підвищує оперативну готовність. Підтримка приватного сектору сприяє більш швидкому тестуванню і валідації нових систем у реальних умовах.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges",
+      "published": "2026-12-03T19:21:43+00:00"
+    },
+    {
       "title": "Перший Eurofighter Typhoon для Іспанії здійснив дебютний політ",
       "original_title": "Перший Eurofighter Typhoon для заміни іспанських F/A-18 Hornet виконав дебютний політ",
       "summary": "Eurofighter Typhoon у двомісній модифікації Halcón I піднявся над Тольєдо, пройшовши 55‑хвилинний випробувальний політ, під час якого перевіряли системи управління, паливну апаратуру та авіоніку. Літак оснащений оновленим апаратним та програмним забезпеченням, що підвищує його бойові можливості та готує до заміни застарілих F/A‑18 Hornet у складі 14‑го крила ВВС Іспанії.",
@@ -246,6 +260,16 @@
       "published": "2026-12-03T22:30:44+00:00"
     },
     {
+      "title": "USS George Washington повертається з Близького Сходу до Японії після розгортання",
+      "original_title": "USS George Washington Heading Home After Combat Deployment To The Middle East",
+      "summary": "Корабель-авіаносець USS George Washington пройшов Сінгапурську протоку та ввійшов до Південно-Китайського моря, залишивши Близький Схід і повертаючись до Японії, де його екіпаж отримує житло в Йокосука за програмою Operation Ready Rack. Переміщення завершило перший за довгий час перебіг американських авіаносців у західному Тихому океані, що посилює присутність США в регіоні після відходу USS Theodore Roosevelt. Повернення відбувається одночасно з появою китайського авіаносця CNS Liaoning у Південно-Китайському морі, що підвищує напруженість у морсько-стратегічному протистоянні.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east",
+      "published": "2026-12-04T00:56:23+00:00"
+    },
+    {
       "title": "Гутерріс вимагає від Ізраїлю припинити перешкоджання гуманітарній допомозі в Газі",
       "original_title": "Guterres calls on Israel to remove 'all obstacles' to Gaza humanitarian relief",
       "summary": "Генеральний секретар ООН Антоніу Гутерріс закликав Ізраїль «прибрати всі перешкоди» для надання гуманітарної допомоги в Газі, посилаючись на зобов'язання за міжнародним правом. У публікації від 4 грудня 2026 року він висловив занепокоєння руйнівним впливом зимової погоди, зливів та повеней, які погіршують становище палестинців. Гутерріс наголосив, що обмеження на ввезення необхідних товарів та обладнання серйозно заважають зусиллям ООН і партнерів. Він також закликав донорів терміново надати ресурси для масштабування відповіді, назвавши неприйнятним четвертий зимовий сезон без належного притул",
@@ -254,6 +278,26 @@
       "channel": "diplomacy",
       "link": "https://middleeasteye.net/live-blog/live-blog-update/guterres-calls-israel-remove-all-obstacles-gaza-humanitarian-relief",
       "published": "2026-12-04T04:05:51+00:00"
+    },
+    {
+      "title": "Fincantieri підписала контракт з Міністерством оборони Албанії на новий військовий корабель",
+      "original_title": "Fincantieri signs contract with Albanian Ministry of Defence for one new naval vessel",
+      "summary": "Італійська компанія Fincantieri уклала угоду з урядом Албанії про розробку та будівництво одного новітнього морського судна для албанського флоту. Ймовірно, це буде патрульний або корветний корабель середнього розміру, оснащений сучасними системами озброєння та сенсорами. Придбання підвищить морську обороноздатність Албанії та розширить її можливості у Середземному морі.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel",
+      "published": "2026-12-04T10:29:16+00:00"
+    },
+    {
+      "title": "Польща просить НАТО посилити протиповітряну та протиракетну оборону на східному фланзі",
+      "original_title": "Польща звернулася до НАТО з проханням посилити східний фланг альянсу",
+      "summary": "Польський міністр оборони Владислав Косіняк‑Камиш звернувся до генерального секретаря НАТО з проханням підвищити оперативні спроможності на східному фланзі, зокрема розгорнути додаткові наземні ППО, системи протиракетної оборони та розвідувальні засоби. У відповідь НАТО вже надало польським ВПС літаки дальнього радіолокаційного виявлення AWACS, проте міністр вимагає розширення можливостей, включаючи інтеграцію F‑16 та підсилення спільної протиракетної мережі. Це може підвищити здатність альянсу протидіяти російським повітряним та ракетним загрозам у регіоні, зменшуючи ризик порушень польського",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/polshha-do-nato-posylyty-shidnyj-flang",
+      "published": "2026-12-04T11:04:36+00:00"
     }
   ]
 }

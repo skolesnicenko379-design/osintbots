@@ -1,13 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONkdsM01JSmdkWVViY2tFZ2k5WE51QmZIbEdvTUdndDMtdFd6RDBOTS1BZFE0LXdkWEJGXzBYbXN0MlJESDktUVJKVkFST2tsZU55dU9HVVR5b00wNlM5SngwQnlMVjJ4eXMxYThOeXlPYkl0Tk1LN3ZvZmM3V0ZzcmtyTlRqX3lpbTNjcl9JdU9YZGhVdXFvbVAwV0pobjVFRVEzUmo2Tk5JQXp2bzRRWER1cjQ0SlR2RlRRb3VjQXRlakJneWtJTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaldkSHZCX3dmNVZ4VHh4NHkwbmg4aXA0VmQ0UEY2WnVwRG12ZTNuVFdiZlRzTTF4Y0tWQWVyN1FOaFRhN2ZtMDh2NnpNd3EzZXlBX3NtX09rcTFpbDZFSlhZWXJCZTd1ZG1UdlhpR2k2ZGItQVl4ODRrdHVGZXIyTWsxYl9vRGttNkF0NG9QcjJXb01fQ1BiRUhveHVtN1ZJSVZUYXVGNzJ1Z3luQ3lhbFU1MS0wOXZiSnFWWGdVMU9QUjZIYVFKeldHdU9EeC0yZEc0U043NA?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeUExYnFSam5zRTJyWUJWZW9PVVl1a003VS1SZEMzRVpWaVdIRHJqaGZwWTRpd2ZkMzh4ajFvbWxCU2RtMlp2M2VWSWhONDdfcGRKR1o1a1NMV2dXYWhZY3NGbmh1N19mVHhBQzV3X0Z6bEdZU1djMmdvXzhycGQyWEVLdVYtd3pqVzd1cTluSUpyaE43dnc?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQXzFsTFNPWXREaFRoejU1MG9fUEpiRFhJY0RERVhBYlRha2gwUkNhc1g2clhic3Q5Y3FrUFNhdS1kRktWdi01MXd2TC16S2dTOGNRb3lmcDNtZ3NvcC1oVlotay13dWhBYWg1T1hsczlSalg1UEJaenF3SHgtOGxMM1QxZWhuNWNFdTZnUF9xYTZKTzQ4WDE0N2Fkb9IBoAFBVV95cUxPRkpMRWJpM2swQldpbnFSVkFmdUdSMlZYR09vVWJOUXkwYW81M0NEUUVWb1NuMHBOR3EyZkRJM0xMbk04VFdLMDI5bjM3UGxkT0JYeU1nb0gyWmJhcmZ3TEhvQ29JR0lRN2xiVjdEdENvSDhGQWI5Y0VyWmh6MFBaSFpUTkFSblVNTWs1UU1GclBQa3BoNUZtdTBTaktXYjNV?oc=5",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaFBiblNlX1RTUzEtbTUyYTBwZWUwaVRMRlZvYUdZdlRCaDRLZGZkU0hORmtnVk9nb2tOdGxLaGpNT1B5N2h3N013WlFVTm5pdjRWRHFYYUtmRlRadndmYnR1aVhjRXgyUGFuVC1FalRvUVdMR2JiWVFMZE9aMlk4QkF2cXNfTVBlVG5jdUlFbV81WW5VOTFpVFNBZDhzSnJsdmFyNjREOXQ5bGRS?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBULW5LeTJFX2xLUTlRLU01OFAyVm84dE5qODBzN1E3SDE2WnAzU2tKSEVQc3hJYm9PX2ZvUFRBRGNVZmYwWmVpQ0dZY2lTSWxZWldLdGhib3RQZWc?oc=5",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTlhObEFnSkdHYlI0ZVl5ODJZdTRuUFQ4cGF3NzlPM0NJTWV4SjVtTFZPbHl4Um5hQlVMTm1VWVVocUpPUHN0d1I3d0E1TlIyQVhzMlYxR0pfck1IN0pnb2VKd0YteDR0WVVJR2F3OEk0VHNkNUJZaGVRcEY0VFJqNDliU3dzVGNMNTNFM0FuRElaeklvQVhIVXJ4aGhCTjFKaXdqelZBRlAtOEUtWVBVY3JlaGpzTVY5bkE?oc=5",
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcXF0UUR0VmFXLWdLZk1URVdSSjN5bVFldEJNNElSZDlSRmpScDE4ckpKOV9pS0RWaWdHTkRyYjh2dU5HOUxxbzk0OWRPTzVTLUhXZnNVRXYxWkJxMmpCTUc3bzdMd3ZSQmlxdDczN2t2QlVpQlRDclctd0NieDVRZjhkQlRTcXEyaEhqMzRRNFVYbE9Ec28xTTVLTGdHQW1pLTJXUlNYQ1hFSkVJM1FQejUzYVN5eVV6OTVvZmlMSGthS2NRdGpqNmdGbGdXR2FMdHB6ZG9STDd3ZXhuUkJ4M3FR?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUHg4RHZSODh0VUg3RTE4MUlBNU5SVUticTYwZzdNTzJmZkVCVHRhSmFkMGNlODZINHdZblVqdDEwR29EWTBwTUctMlAxZF9YemxqUnIycDVCN2c2WmJKanpoT0Zpd1hPQXRRWTNCS05XWnZTcVRzeWhfLXlIaWJ4SFVfNjQzdGNFblFadjM5c0M2ejNmX2VmMjVB0gGfAUFVX3lxTE0wYjREY1lIUHNVeWRzOHdiV1JkT1A2d0dQcmhNbDd3TWtGV0x4aGFJeU9FdzdmcmdPVTdCaEhUWnRBOFBFSXJzcllWRzMwM3BMWXNqMVpjYmxBcUU5UFNXT0FaYXgxTlhtUVhWcUhyUjl6RzB2MFNTZHRfTUhFakpUWE1WMGx2SGdDYUtYRWVCLVBOM0JYYzF3amVCSkRoQQ?oc=5",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ3hCSkdZWW1FOFl4WmlFRFJWNGVscGNSX3lBLU9mVTE2UWV5eUdkaFpxU19CNkU5SVhXcG11dmFoSXh2WjVVUjUxZVBRcmlkSTdSdDJWd0tDbllRSkxEZzBXM2p2Umd0QXQyTTRhWF9JLXNwVUkxYjZhbzZfY0M4OXpjOHJ0Z1VSd2hHU0EtXy15Wmo5Qkc1OG8xaGlOdERKLWJSNGp3?oc=5",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnJ1N2lybVpnSUJVXzFXU1ExS2JYNk44Qk9IWEhRYXhRYk9JRlhOYjJINC0xR19USmNMcVBUZ2dQeHJZS1FDQTMtbEhRM29wMmw4UHFxZkNPeTZMaXROU1VxWURmVnI4a0FVOFRrcmZrZkZXVDYwdlBJUXAtak5vNFJ3SzVScnZjek8tdE54YWJxZ0VNQUlGeWVGbW5jdw?oc=5",
@@ -1199,51 +1191,17 @@
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX2d3TXZodW4wN1lUWVVaSUtCR2VzUm5wYmdrZWNRcDJsd3FSNDBlSU85aWRRbGVPUWkzNVVoOEtoRFZTWTlOc0NuY2x5QzJ0X1ItWDc0SjE0aVFCRmYyZGxZOGF6SFpvdzJ6eUJFU05SeF96YktVNmtYQVRFWVZIdG5pb1h0S3l4azRJOFZKRXhlUzVpQ19vQWlkNF9OZDRwWTZMUVlza01hZzREV3A1aEtlN0lieTlMRzBxMkFEZlhlU09nQ0RKNDljRVBLc3U5M2Jv?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSX3A3bTBja3RrMTJqSXhlSW5mWFltMlhEQUUydGhEdHpwX29hcEhKWnhoOWRsOEttOC1zc1BibjZ3TDFIcHJ2c2d3SndMUVNVbnBsV25IaXdseV9GazV0c3lhclJKLWVRbVgyekZ6Y29pZ19iMEd6OUtPNEVlVXc?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTFktUXVBMHFMN00yUThZZFp0b01nbXVGeWFuRWR4dDc1SVg4a19tOHZNS2gzVHBLYTNWX3NqcVpkUHlCdmZPY3VJVWtUbWhMZ0YzMm5NSml4VEVLZVlUOGJSUlJxNmFxU090RExVVFpLeTlJTHNhOWJmNlExZUFnQ3RVR0JkYUxVcER4b25wYmhOcnZURWpNcWg1WQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LWmZuSlp5U185WDhhNmNvVFdwN20xYTJMXzZJVlhETFNwR2N6MWFVbXJDOHJuRlRiUmU1UXE4WWo1SHgtNHRZcjRwd2pEc2xUcEdwMGhBNF9VTl9VUEI4YQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LWmZuSlp5U185WDhhNmNvVFdwN20xYTJMXzZJVlhETFNwR2N6MWFVbXJDOHJuRlRiUmU1UXE4WWo1SHgtNHRZcjRwd2pEc2xUcEdwMGhBNF9VTl9VUEI4YQ?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUW5lcS1kWnp2dFRFUHZMdGtZOS01V1YwbldrbnhDRXZLb1lsdFJ0NVE5WU9YamJDdEZBamROOGRRQ2Vqc3kwTmlmcndZb3hIUy1GWVRWU0VVZHJIZ1UyajNZVXBsNHV2YldZZklQbHFQN2tEVkRvRndWUFlYWmJ0RzVZZVVFOEVsUEludGhRaU4?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM09DZTVsMncyaXBGNmltaWlSd29GcTVaNURLWFJUR0plTWZ6Sm51X0tGUXB5SzJDNExlLWVBLUVVN1BMTFlHRnFINU1uVnNoTHBicXhXcVpkZFpsSWNrWF9GY0RGdkVwTi1QNGFTVmd2SE1Pb1d5akktRm5lSVJRNzlGNi13dWs0NXJCaC1sWDRLWUtXX040WHVxTFhGeTY1MExUdG9n?oc=5",
+    "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/space-council-agrees-to-strengthen-the-eu-s-space-programme-agency/",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMEVrMlhqU1dwdWVFY2lsVW01SUNPRHdacXFoVlZxSHVnS0hWUXhKWnhzRzRsd0RYUnlKY2NhWUVyMjlHMm0yYk9HM1JGSTd2Y1FfMGJXYVRfYWFSeW5DTW04ejhka3JvcDZYa0p0eng0LVJCb3l6eUdwNzdkYURWZWdjdG5fUHR5OE1GVkhrYUtJc0Z0NmhDdXo2WQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWE5YcU16WUJHNzIySW9UMjNVZ3ZlN0lTMVllQlpGY056Z3VsMVZFbU9CS0d4QmEyemt6ZG5oRFR4RkJXb1BZUWdSRGFsSXV1NXhzTkduOU1jRWZUYVZVdTB1d0RnR0JuTk1jWVJ2OGFncjZIclQ4OERtdmdQZ1YtNWtmTGVWaGFGZWMycVNLY3pDVExpRW10ZVFUWDU1aTdrTzZnSHJielRYTjB0UWlxdUprMVR5RzRmTFE?oc=5",
+    "https://news.google.com/rss/articles/CBMikgJBVV95cUxNeGFpSmgyNF9ib1FqTXZSRzhsRDRad2NwZnN6SEo5VjlIM0Z6V0YwVE5fUUttaWFreFdkTk1zN0R3RGJ3WVNqSTZvVzJyTXEzZ1hlV3NnZGt3YnRWR3dfMVVXZ3RNZEtpU1Q0OFhIS1V3QV9vZjRTRmFFbTdGNjF4T2gySlpQM05tdFJpS28tOGVSTktsZmdkdlEtUzJZdjFyMG5PR3NlVm9mWTZFYXo3ZWpwSjQyMk50d1BUN1JfOGJsTktHWXRPbjY2WmhJa2VXVGRvenNkNlB1d0lVREdXMVZCSWczcGhMZmp4UHF2Z29pYWJDUEdWTThTcTVZQ1pxRW04N1N6Vld5eU04ZjBHeFVn0gGXAkFVX3lxTE10c1hjVDlsN05oOXpWVXNfSzc3NmtkckxTVzNCMUYwNnF0aDJNSVlIcnNZMVUzZ3NOR2pYWDBmVXByRVRtUXZXRjlXT2lfUlAzOXFzN1VmWE9KRGtCSFUzX1k0V3FkZ2Z0TXVJQ2xFd0FMVUlrVy1MYTJOWVZaeFlGZTBPaDhhUlB2UGlnMjVkaFdPUXpEVV84dkRYWmE1Sk8tbllsRmFOdk9KV09INmZjNFZLcVJmVHRNRUJyX3VVVGJoT0d1N1Rjbmc2LUJfRF81S3lIcl9XeVB6b20wVG5Mdk8zNlhRT2J6aFFlcnlobUIxTjZYdVhyRmFSQ1hPQWVkbDVNdFBScHR0Zk1mUEhleG05cXpoUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fR3NCUVo0bzdCWVdGZDhodE1hSnFSOXRaZlJtV2hKWWE1YTNrdkRoYjgzYzNReHhCRTROQXA0ZlFuczdSLWtKbVVEY3pTcVJiV21z?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSE9wSEp2SmQyTkc4dlQ4UUw4QXBlRzlHcHM1dXF3WWxwdjk2MC1JTXpKMnJkbG51dTEtbDNCOGdqR21DOXFGbml2NWw1T2tPUkhTUGI5UFpqTW5sRVdBMV9Ham5VWlJXWFphdEpYLXEwXzR5WlNDMnV5SWhhZVFoS3Ztc3pGTDBQb2VFQjF2UVZyd2RkZV9J?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "Прогноз USD/JPY: інфляція в Токіо та підвищення ставок",
-      "original_title": "USD/JPY Forecast: Tokyo Inflation and BoJ Rate Hikes - Equiti Global",
-      "summary": "Equiti Global прогнозує, що інфляція в Токіо та подальші підвищення процентних ставок Банку Японії вплинуть на курс долара США до ієни (USD/JPY). Це вказує на можливе зміцнення ієни у відповідь на монетарні кроки Японії.",
-      "source": "Японія · монетарна політика",
-      "publisher": "Equiti Global"
-    },
-    {
-      "title": "Mitsubishi Corp укладає угоду з Узбекистаном про вольфрам, уникаючи ризиків у Китаї",
-      "original_title": "Mitsubishi Corp. sidesteps China risk with Uzbekistan tungsten deal - Nikkei Asia",
-      "summary": "Mitsubishi Corp підписала угоду з Узбекистаном на постачання вольфраму, що дозволяє компанії знизити залежність від Китаю. Угода спрямована на мінімізацію ризиків, пов’язаних із китайським постачанням критичних матеріалів, і може зміцнити постачальську безпеку японської промисловості.",
-      "source": "Китай · торгівля, угоди й обмеження",
-      "publisher": "Nikkei Asia"
-    },
-    {
-      "title": "Путін затвердив нову стратегію розвитку Арктики",
-      "original_title": "Putin Approves New Russian Strategy For Arctic Development: Content & Analysis - russia's pivot to asia",
-      "summary": "Президент РФ затвердив нову стратегію розвитку Арктики. Це офіційне рішення передбачає подальший розвиток арктичних проектів, що може вплинути на економічну діяльність у регіоні.",
-      "source": "РФ · економіка, бюджет і зовнішня торгівля",
-      "publisher": "russia's pivot to asia"
-    },
-    {
-      "title": "US says cybersystems secure after Air Force hack reports",
-      "original_title": "Cybersystems secure, US says after reports of air force hack - Taipei Times",
-      "summary": "The United States confirmed that its cybersystems remain secure following reports of a hack targeting the Air Force. No further details were disclosed, and no impact on operations was reported.",
-      "source": "США · економіка, торгівля й державна політика",
-      "publisher": "Taipei Times"
-    },
-    {
-      "title": "Комісія: штраф проти Болгарії не пов’язаний з впровадженням євро",
-      "original_title": "European Commission: Proposed fine against Bulgaria is not linked to euro adoption - BGNES",
-      "summary": "Європейська комісія заявила, що запропонований штраф проти Болгарії не пов’язаний з процесом переходу країни до євро. Це роз’яснення виключає використання штрафу як інструмент тиску щодо валютної інтеграції.",
-      "source": "ЄС · макроекономіка та промисловість",
-      "publisher": "BGNES"
-    },
-    {
-      "title": "Китай планує контролювати західноазійські енергоресурси",
-      "original_title": "Guns for oil: China’s plan to control West Asian energy supplies in a crisis - The Sunday Guardian",
-      "summary": "У статті The Sunday Guardian зазначається, що Китай розробляє план щодо контролю постачань енергії з Західної Азії у випадку кризової ситуації. Це свідчить про стратегічну орієнтацію Пекіна на забезпечення енергетичної безпеки та впливу в регіоні.",
-      "source": "Китай · економіка, торгівля й промисловість",
-      "publisher": "The Sunday Guardian"
-    },
     {
       "title": "Україна заявила про удари по російській нафтопереробці та трубопроводах",
       "original_title": "Ukraine says it hit Russian refinery, Transneft pipeline units in fresh strikes - Investing.com",
@@ -1341,6 +1299,48 @@
       "summary": "Japan Post Bank reported Q2 FY2026 net profit of ¥381.5 billion, achieving 57.8 % of its annual target. On this basis the bank lifted its full‑year profit outlook to ¥700 billion and announced a higher dividend and a share‑buyback programme, citing the recent rise in yen rates.",
       "source": "Японія · монетарна політика",
       "publisher": "finance.biggo.com"
+    },
+    {
+      "title": "Рада ЄС ухвалила позицію щодо посилення EUSPA",
+      "original_title": "Space: Council agrees to strengthen the EU’s space programme agency",
+      "summary": "Рада ЄС прийняла свою переговорну позицію щодо запропонованого регулювання Європейського агентства космічних сервісів (EUSPA). Це рішення спрямоване на посилення функцій агентства в рамках програми космічних технологій ЄС. Прийнята позиція стане основою подальших переговорів з іншими інституціями ЄС",
+      "source": "Рада ЄС",
+      "publisher": "Рада ЄС"
+    },
+    {
+      "title": "Fed планує підвищення ставок незважаючи на слабкі дані про зайнятість",
+      "original_title": "Despite weak jobs report, Fed remains on track for rate hike - American Banker",
+      "summary": "Федеральна резервна система залишилася на курсі підвищення процентних ставок, хоча останній звіт про зайнятість виявився слабким. Це свідчить про те, що монетарна політика не зміниться у зв’язку з поточними даними про ринок праці.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "American Banker"
+    },
+    {
+      "title": "Прем’єр: Країни регіону виграють від коридорів Араз і Зангазур",
+      "original_title": "Prime Minister: All regional countries can benefit from Araz and Zangazur corridors - Report.az",
+      "summary": "Прем’єр заявив, що всі країни регіону можуть отримати вигоду від коридорів Араз і Зангазур, що розширює можливості транзиту товарів у рамках Північ‑Південь (INSTC).",
+      "source": "Коридори · Північ–Південь (INSTC)",
+      "publisher": "Report.az"
+    },
+    {
+      "title": "Трамп пропонує 17% тариф, не допоможе Індії",
+      "original_title": "Trump's 17% tariff offer may not help India catch up with 52+ rivals - The Economic Times",
+      "summary": "Трамп запропонував ввести 17% тариф на імпорт, проте, за даними The Economic Times, це навряд чи допоможе Індії наздогнати понад 52 конкурентів у світовій торгівлі. Тариф підвищить вартість товарів, що може обмежити індійський експорт і не сприятиме його конкурентоспроможності.",
+      "source": "Глобальна торгівля, СОТ і торговельні угоди",
+      "publisher": "The Economic Times"
+    },
+    {
+      "title": "Yen зміцнився після шоку NFP, проте монетарна політика стримує",
+      "original_title": "Japanese Yen firms after NFP shock, but monetary policy limits upside | FXStreet - شبكة تواصل الإخبارية",
+      "summary": "Yen піднявся після несподіваних даних про зайнятість у США (NFP), проте подальший ріст обмежений поточною монетарною політикою Японії.",
+      "source": "Японія · монетарна політика",
+      "publisher": "شبكة تواصل الإخبارية"
+    },
+    {
+      "title": "West adopts mineral‑security procurement rules",
+      "original_title": "West turns mineral security into buying rules - The Northern Miner",
+      "summary": "Західні країни вводять правила закупівель, які пов’язують безпеку постачання мінералів із умовами купівлі. Це означає, що при виборі постачальників ураховуватимуться критерії щодо надійності та стратегічної важливості мінеральних ресурсів.",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "The Northern Miner"
     }
   ]
 }

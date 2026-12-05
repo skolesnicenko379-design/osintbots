@@ -5,12 +5,15 @@
     "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report",
     "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program",
     "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow",
+    "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/04/space-council-agrees-to-strengthen-the-eu-s-space-programme-agency",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation",
+    "https://defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report",
     "https://defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza",
     "https://defensenews.com/video/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show",
     "https://defensescoop.com/2026/12/04/afwerx-counter-drone-analytics-prototype-base-operations",
     "https://defensescoop.com/2026/12/04/cyber-experts-call-for-accountability-following-cloud-one-breach",
+    "https://defensescoop.com/2026/12/04/diu-space-force-tap-3-companies-tactical-c2-prototyping",
     "https://en.mercopress.com/2026/12/04/mercosur-summit-opens-in-montevideo-with-lula-and-milei-at-the-same-table",
     "https://middleeasteye.net/live-blog/live-blog-update/guterres-calls-israel-remove-all-obstacles-gaza-humanitarian-relief",
     "https://middleeasteye.net/live-blog/live-blog-update/qatars-emir-and-trump-discuss-regional-diplomacy-maritime-security-and",
@@ -30,6 +33,7 @@
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2FxdENVYlMzVlhNSmdScjI3djVWUmE1Q1c1NkpCcTRFdjI4RmZfbVJjcXRXMnFaRlVtX2I2bVkwNlJsVjk3d1R2S3A1WV8wQ2ZQTDJBWmtaWlROMVNiTkZxeDFPRWFCYndBME9JZnFzM1Z0andZQTVodkJYQ2dEaFk2SHFTOFhURHJsa0pQY1Atem1GQURKT3ZEOUQzMVJBVlFtOQ",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWE5YcU16WUJHNzIySW9UMjNVZ3ZlN0lTMVllQlpGY056Z3VsMVZFbU9CS0d4QmEyemt6ZG5oRFR4RkJXb1BZUWdSRGFsSXV1NXhzTkduOU1jRWZUYVZVdTB1d0RnR0JuTk1jWVJ2OGFncjZIclQ4OERtdmdQZ1YtNWtmTGVWaGFGZWMycVNLY3pDVExpRW10ZVFUWDU1aTdrTzZnSHJielRYTjB0UWlxdUprMVR5RzRmTFE",
     "https://twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast",
+    "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218",
     "https://twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
     "https://twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east",
     "https://twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report"
@@ -364,6 +368,46 @@
       "channel": "miltech",
       "link": "https://twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report",
       "published": "2026-12-04T22:07:30+00:00"
+    },
+    {
+      "title": "Bunker Talk: відкритий обговорення тижневих подій та перевірка системи запуску ракет",
+      "original_title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
+      "summary": "У цьому пості оголошується відкритий уїк‑енд обговорення всіх подій тижня, які не були висвітлені, а також тем, що цікавлять спільноту. Додано фото, де екіпаж 320‑го ракетного ескадрильйо перевіряє стратегічну автоматизовану систему командування та контролю у центрі запуску на базі Ф.Е. Уоррена, частина 90‑го ракетного полку з 150 Minuteman III ICBM, що охоплює 9 600 млн акр. Регулярні перевірки такої системи підтверджують готовність та надійність стратегічних ядерних сил США.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218",
+      "published": "2026-12-04T22:40:00+00:00"
+    },
+    {
+      "title": "DIU та Space Force обрали три компанії для прототипування тактичного C2 у рамках Project Hydra",
+      "original_title": "DIU, Space Force tap 3 companies for tactical C2 prototyping effort",
+      "summary": "DIU і Space Systems Command надали прототипні контракти компаніям Anduril, DRS Raft і Snowflake для створення програмного забезпечення, що об’єднає наземні та космічні системи без заміни дорогого обладнання. Рішення включатимуть «федеративну тканину даних», Lattice від Anduril та Raft Data Platform, які забезпечать швидку передачу даних і AI‑аналітику для формування спільної тактичної картини. Це підвищить оперативність командування та контролю, дозволяючи різним підрозділам Space Force миттєво обмінюватись даними навіть у розподілених або відключених середовищах.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/04/diu-space-force-tap-3-companies-tactical-c2-prototyping",
+      "published": "2026-12-04T22:45:02+00:00"
+    },
+    {
+      "title": "Американський F-16 збитий біля протоки Ормуз, пілот врятував дрон‑лодкою",
+      "original_title": "US F-16 goes down near Iran, pilot rescued by drone boat",
+      "summary": "У п'ятницю над протокою Ормуз США втратили винищувач F-16, який, за даними військових, збив ракетний комплекс ППО. Пілота підняв безпілотна рятувальна лодка Saronic Corsair, яку раніше використовували для порятунку американських військових. Інцидент підкреслює зростаючу небезпеку авіації у регіоні та демонструє роль безпілотних систем у швидкому порятунку екіпажу.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report",
+      "published": "2026-12-04T23:58:22+00:00"
+    },
+    {
+      "title": "Трамп використовує промову на форумі Рейгана, щоб захистити зовнішньополітичний рекорд",
+      "original_title": "Trump uses Reagan forum speech to defend foreign policy record",
+      "summary": "Трамп під час виступу на форумі, присвяченому Рейгану, захищав свою зовнішньополітичну діяльність, стверджуючи, що США можуть нейтралізувати будь-які загрози, зокрема Іран, коли захочуть. Така риторика підкреслює його позицію щодо демонстрації військової готовності та впливу на міжнародну безпеку. Коментар може вплинути на сприйняття американської зовнішньої політики серед союзників і противників.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record",
+      "published": "2026-12-05T01:27:28+00:00"
     }
   ]
 }

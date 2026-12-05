@@ -1,14 +1,15 @@
 {
   "links": [
     "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products",
-    "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges",
     "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report",
+    "https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing",
     "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program",
     "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow",
     "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record",
     "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/04/space-council-agrees-to-strengthen-the-eu-s-space-programme-agency",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation",
+    "https://defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount",
     "https://defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report",
     "https://defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons",
     "https://defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza",
@@ -25,8 +26,10 @@
     "https://militarnyi.com/uk/news/nato-perekryye-baltijske-more-v-razi-napadu",
     "https://militarnyi.com/uk/news/pershyj-eurofighter-typhoon-debyutnyj-polit",
     "https://militarnyi.com/uk/news/polshha-do-nato-posylyty-shidnyj-flang",
+    "https://militarnyi.com/uk/news/rosiyany-atakuvaly-pidzemnu-shkolu",
     "https://navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel",
     "https://navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul",
+    "https://navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fR3NCUVo0bzdCWVdGZDhodE1hSnFSOXRaZlJtV2hKWWE1YTNrdkRoYjgzYzNReHhCRTROQXA0ZlFuczdSLWtKbVVEY3pTcVJiV21z",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCZzJTcWxaRUVlR1lYenlVdlFkTS1BMHBZQ2g3N0FIVjh4OG41aXg1OFFxT015RS05aTNWV0lfcUxFa09rOE9ETU4wZlloUjFQVlcza1BheUwwR1JzcTE4WmpEcUZNOXpZV2hRaERFUHlnZ2dXb21N",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kRFlXb3VNS1Y1U0tTTVF6UGJsMElWNWtKNFNjUmVjNDZibHdfbzFLVExaZ05uTEFRVk5Pd0RLUTk5MXdKeGV6Z1d5MFJsUFctc19YT1dhcGF1Rzd0SEJaU0NMMnRYdGs1YS1IbVJ0RVdtalM1WmpBVjd1cw",
@@ -50,16 +53,6 @@
     "https://twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report"
   ],
   "recent_posts": [
-    {
-      "title": "Ініціатива армії з тестових ділянок стартує успішно, оцінюється попит на нові ділянки",
-      "original_title": "Army’s Permissive Test Range Initiative off to ‘terrific start’ as service evaluates demand for  more ranges",
-      "summary": "Відповідно до офіційного заявника ATEC, 150 компаній зацікавлені у участі, армія вже провела близько двадцяти двох тестових дій і планує ще 93. Це розширює можливості для швидкого впровадження нових технологій та підвищує оперативну готовність. Підтримка приватного сектору сприяє більш швидкому тестуванню і валідації нових систем у реальних умовах.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/armys-permissive-test-range-initiative-off-to-terrific-start-as-service-evaluates-demand-for-more-ranges",
-      "published": "2026-12-03T19:21:43+00:00"
-    },
     {
       "title": "Перший Eurofighter Typhoon для Іспанії здійснив дебютний політ",
       "original_title": "Перший Eurofighter Typhoon для заміни іспанських F/A-18 Hornet виконав дебютний політ",
@@ -269,6 +262,26 @@
       "channel": "miltech",
       "link": "https://twz.com/sea/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10000th-delivery",
       "published": "2026-12-04T17:38:09+00:00"
+    },
+    {
+      "title": "Австралія розвиває суверенну оборонну промисловість: від підтримки до виробництва",
+      "original_title": "Evolving Australia’s industrial ambitions from sustainment to sovereign manufacturing",
+      "summary": "Австралія прагне зменшити залежність від імпортованих систем, розширюючи внутрішнє виробництво та підтримку технологій. Партнерство AUKUS сприяє обміну технологіями та участі австралійських виробників у міжнародних оборонних програмах. Це підвищує самостійність країни, скорочує час доставки та підвищує готовність до нових загроз у Індо-Тихоокеанському регіоні.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing",
+      "published": "2026-12-04T18:35:00+00:00"
+    },
+    {
+      "title": "Росія розширює військові об’єкти біля Фінляндії у відповідь на членство у НАТО",
+      "original_title": "Russia expands military sites near Finland as tensions with Europe mount",
+      "summary": "Супутникові знімки показали будівництво нових житлових корпусів, сховищ техніки та розширення навчальних полігонів у п'яти локаціях від Ленінградської області до Арктики. Це частина реорганізації, що розпочалася після приєднання Фінляндії та Швеції до НАТО, і передбачає відновлення Ленінградського військового округу. Таке розширення підвищить бойову готовність і постійне присутність російських сил на північному сході Європи.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount",
+      "published": "2026-12-04T19:04:15+00:00"
     },
     {
       "title": "Армія США орієнтується на модульні, plug-and-play озброєння у нових закупівлях",
@@ -529,6 +542,26 @@
       "channel": "economy",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDBiNFlxbWpIa2p3clZmYU5BZndGRV9TdkZLWElyYlBJM1lTclIzRThGMnFKM0VLMDJKcFAtZVJBVnQwWjZFN3VoY3lUWXZNWHhwSE5xWlJNOGdkLXZGbWpNVGxQSlVYenRfUThFZ0FmSEpKT0tiTHJJd1E1dHhzc25oOVNYeUZGTklhcHpqNVVXd296VWs1UUZVVW1wOHNkeVYtU0JkSUpiVTJC",
       "published": "2026-12-05T04:00:06+00:00"
+    },
+    {
+      "title": "Kership представила новий безпілотний носій SV70 DC",
+      "original_title": "Video: Kership Unveils SV70 DC Drone Carrier",
+      "summary": "На виставці Euronaval 2026 у Парижі французька компанія Kership представила концепт SV70 DC — безпілотний корабель‑носій, створений на базі корпусу суден класу Loire. Платформа призначена для управління мінними та морсько‑дно‑військовими безпілотниками, а також для морської розвідки, що розширює можливості флоту у веденні підводних та поверхневих операцій. Такий спеціалізований «мати‑шип» підвищить ефективність використання безпілотних систем і знизить ризики для особового складу під час виконання складних місій.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier",
+      "published": "2026-12-05T09:37:16+00:00"
+    },
+    {
+      "title": "Російські керовані авіабомби вразили підземну школу в Балабині, загинули двоє",
+      "original_title": "Росіяни вдарили керованими бомбами по підземній школі на Запоріжжі, є загиблі",
+      "summary": "5 грудня російські літаки застосували керовані авіабомби проти підземного шкільного сховища в селищі Балабине, внаслідок чого обвалилося перекриття і загинули двоє людей. За попередніми даними, використані бомби типу ФАБ‑3000, які вже застосовувалися у подібних атаках на підземні школи. Така тактика ускладнює використання цивільних підземних укриттів і підвищує вимоги до протиповітряної оборони.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/rosiyany-atakuvaly-pidzemnu-shkolu",
+      "published": "2026-12-05T13:18:34+00:00"
     }
   ]
 }

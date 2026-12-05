@@ -1,5 +1,6 @@
 {
   "links": [
+    "https://army-technology.com/news/hanwha-nammo-norway-artillery",
     "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products",
     "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report",
     "https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing",
@@ -9,6 +10,7 @@
     "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/04/space-council-agrees-to-strengthen-the-eu-s-space-programme-agency",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation",
+    "https://defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months",
     "https://defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount",
     "https://defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report",
     "https://defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons",
@@ -19,6 +21,7 @@
     "https://defensescoop.com/2026/12/04/diu-space-force-tap-3-companies-tactical-c2-prototyping",
     "https://en.mercopress.com/2026/12/04/mercosur-summit-opens-in-montevideo-with-lula-and-milei-at-the-same-table",
     "https://middleeasteye.net/live-blog/live-blog-update/guterres-calls-israel-remove-all-obstacles-gaza-humanitarian-relief",
+    "https://middleeasteye.net/live-blog/live-blog-update/iranian-foreign-minister-araghchi-meets-egypts-abdelatty-doha",
     "https://middleeasteye.net/live-blog/live-blog-update/qatars-emir-and-trump-discuss-regional-diplomacy-maritime-security-and",
     "https://militarnyi.com/uk/news/98-zagyblyh-za-43-dni-255-go-polku-rf",
     "https://militarnyi.com/uk/news/danska-model-ukrayinske-raketne-ozbroyennya",
@@ -27,9 +30,12 @@
     "https://militarnyi.com/uk/news/pershyj-eurofighter-typhoon-debyutnyj-polit",
     "https://militarnyi.com/uk/news/polshha-do-nato-posylyty-shidnyj-flang",
     "https://militarnyi.com/uk/news/rosiyany-atakuvaly-pidzemnu-shkolu",
+    "https://militarnyi.com/uk/news/z-kabinoyu-vid-ukrayinska-bronetehnika-na-mercedes-ta-korotshym-stvolom-novi-podrobytsi-pro-sau-marta",
     "https://navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel",
     "https://navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul",
     "https://navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdkRjQXJ4M21iZF9oczJ3Y01SdS1jUUNyanp3QlIwblRCSUZKa3VwcE5NeGs1T1B5RWh6SHNVaTJ0bkNIZExRYlVsaTZjLWw3NFppWlU4aHN4QnI4QXNBREFOTEV5OXdwMk9FRWJpcUNFa28xRTQ3MzhGYmdsMXdhbGg2Q0VWbjdsdFV2YzB0eFh4NDVZRnZBRkhRbzFlV3dpUVc5UWRiYzNTc3pYaFlFVzdORWJHOVA2NDI3UnZxT3dBMVl6QTdDX0ZlcmcxVUpqVF9pY3VSc9IB3AFBVV95cUxPQkRPelRSbS04YjBvMll1MWNmNnA5TEpmRmtBdGpMdFd0bm52QzRaRjlha0hnLVA2X1UycE1oNFUtanNEaXQxdGpBUDg4SkRULVFXR255aXNydDU0Y0kxWVFfVEVwUy1SYW9WQXdRLS00ZWFyMGdHaEg5aUtsQWVfclNncWt0QlQ2VnpkcF91OTctZkw3VGxvTTEtalhMaGl0STJ5ZXN5c0luQ0RQWWg0UHhtQzNhV1d2MlE3cGQ4RDJ5NHgtZ0RQNGh4clJWS05idTk5WXpfZXh1QjZf",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LeDd5TGNPRjl6Yml1dUdNMW04UFZvMGZ1bWE2RExPWUhONDRkdVJ5dUlVeERURGV1STN0TzFmNmxHek9fQk5LWnhTVUxJQmNyeTIw",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fR3NCUVo0bzdCWVdGZDhodE1hSnFSOXRaZlJtV2hKWWE1YTNrdkRoYjgzYzNReHhCRTROQXA0ZlFuczdSLWtKbVVEY3pTcVJiV21z",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCZzJTcWxaRUVlR1lYenlVdlFkTS1BMHBZQ2g3N0FIVjh4OG41aXg1OFFxT015RS05aTNWV0lfcUxFa09rOE9ETU4wZlloUjFQVlcza1BheUwwR1JzcTE4WmpEcUZNOXpZV2hRaERFUHlnZ2dXb21N",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kRFlXb3VNS1Y1U0tTTVF6UGJsMElWNWtKNFNjUmVjNDZibHdfbzFLVExaZ05uTEFRVk5Pd0RLUTk5MXdKeGV6Z1d5MFJsUFctc19YT1dhcGF1Rzd0SEJaU0NMMnRYdGs1YS1IbVJ0RVdtalM1WmpBVjd1cw",
@@ -37,14 +43,20 @@
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbG5MQzdOeUVJU1hYdk5hck9mTG9fU05PMng2Z29SZXNUU1VlTjB0Ty1DNGRha2hTYU9SMTRyWW1IalItdzVfbVM3Umh5U05xN3IxbU0ta00wWUdlY3ZxR3NPcjdIYVpQb2dJcW5ianBCa1dLT3pPU05MbXJ1b09Zb9IBgAFBVV95cUxQdGZZLWhCQ2I5a2JqN0hRSGJTc3pkT2xiVmFwU1VXRHU4LU5UZ1puTDd2M3RPaFRscVNIWTVuZkpGR1NkTUtUdFU2OHVkVUhpN3FDTk1QZEt3S1RmMVJqNElZYUxhX2I2WmZiQWFQM3VCZU82dzNjbDByTUI4VGdTdQ",
     "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZ0g1UVktTnFoQVN0Q3VheGR0SF9BeTlkTUJVSmFLVENOaGRuTXhXUGZiejlLYnJINzVCQUtuMDlVTjNkTmdKVXY2TDRRdm5kV2Z0Y1htMGJCR09ZOC1MTjNYZU91Q2Z2LVh2eVlvMVFqcVZET3pBYU1HcnpJTGhNMlRFNUtnZWl5Y3NmbXUtTndQYzdsQzA4NFFtd1NjczhQbHZpQXJBVGFjb2FaQXZWOExUQktUNGdOOWREOXZWbU1UMnhtckxMTmxVTzRHbW5qOXlSMFBPbTNKX0FpYkpMSzBoamVSWGdKUU83VUp1RWx0TEF3S3RaUVA3SHp4d3FYRUVVRw",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUEJLMHNrNWZLbkx6MF8wTTROZ0tvSmxOX0NHVDEtTVl1MVJoVVpzMGNJOWMyb1JtbWJGZ09fX2dHNFhseUZNb3hOVENNa3lZdnhoU2k1YTloU0t1MmFObGV3SEo2SmhvRld6eXF4bHptdE1WcGRtNUVuNU1ueXZaYXkzMDNhZw",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeXJUN0wwazRDTFdZQ0dlVUZmUXFOREFIQ2xrdHEtdTh0cEdVRjFOUkY1ejZ6ZVFzOUN0UzNpMWJ4TU5oZzBYSU4zazViNm1kUXdjMzU2UWhIVHFpZzNWcHVMcV9CR1ZNZTdjZ204WWlJUU9SZWs5WWgxbFFJelp5LWNjMDFXY1px",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHVqOURqR3ctN25zT29yU0UzRC1vUXhDWTJNVkFqVHBwcVBDc21pRTZ6QTFNY2hfVmZ1ZXdSVmw1N3U5T18wbHBDTEtrdmdORzhpMjN5S2pIWUw3R0lXd3pvTlllaXlqT19lLVh5OGE0Q2tXVDZfMEJaTEpqTC1icWNGX0lvOEtoVTZv",
     "https://news.google.com/rss/articles/CBMikgJBVV95cUxNeGFpSmgyNF9ib1FqTXZSRzhsRDRad2NwZnN6SEo5VjlIM0Z6V0YwVE5fUUttaWFreFdkTk1zN0R3RGJ3WVNqSTZvVzJyTXEzZ1hlV3NnZGt3YnRWR3dfMVVXZ3RNZEtpU1Q0OFhIS1V3QV9vZjRTRmFFbTdGNjF4T2gySlpQM05tdFJpS28tOGVSTktsZmdkdlEtUzJZdjFyMG5PR3NlVm9mWTZFYXo3ZWpwSjQyMk50d1BUN1JfOGJsTktHWXRPbjY2WmhJa2VXVGRvenNkNlB1d0lVREdXMVZCSWczcGhMZmp4UHF2Z29pYWJDUEdWTThTcTVZQ1pxRW04N1N6Vld5eU04ZjBHeFVn0gGXAkFVX3lxTE10c1hjVDlsN05oOXpWVXNfSzc3NmtkckxTVzNCMUYwNnF0aDJNSVlIcnNZMVUzZ3NOR2pYWDBmVXByRVRtUXZXRjlXT2lfUlAzOXFzN1VmWE9KRGtCSFUzX1k0V3FkZ2Z0TXVJQ2xFd0FMVUlrVy1MYTJOWVZaeFlGZTBPaDhhUlB2UGlnMjVkaFdPUXpEVV84dkRYWmE1Sk8tbllsRmFOdk9KV09INmZjNFZLcVJmVHRNRUJyX3VVVGJoT0d1N1Rjbmc2LUJfRF81S3lIcl9XeVB6b20wVG5Mdk8zNlhRT2J6aFFlcnlobUIxTjZYdVhyRmFSQ1hPQWVkbDVNdFBScHR0Zk1mUEhleG05cXpoUQ",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSE9wSEp2SmQyTkc4dlQ4UUw4QXBlRzlHcHM1dXF3WWxwdjk2MC1JTXpKMnJkbG51dTEtbDNCOGdqR21DOXFGbml2NWw1T2tPUkhTUGI5UFpqTW5sRVdBMV9Ham5VWlJXWFphdEpYLXEwXzR5WlNDMnV5SWhhZVFoS3Ztc3pGTDBQb2VFQjF2UVZyd2RkZV9J",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlF6aGctN3hRUWxETDhxaUhkZ3RnY01obWJUckRUTW5kM0pITTIwbUpJX3RDeUZGa29UYTUtWk5Pek94VDJoMGZaYjNxaXA0T2ctVVBqTzl5eExZRkp6a2N4NF9uVVRINDRqNmRTZVcwcTFYNks3Y0RweU1tY1Y4N2JpdUxQOEMtMTFTNTNTS2xyUmxDdlZF",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOEFBTXExYk1WVzVtYnlxdnR4eHNmMkswT2RsYUdhRE5vVFRmVFpHMEN2b3VLbU4xRVJLbHJQYlFwMk9YU1Z0QVVWdGpILUJwb1RPMWtDeTBtVUU5WWVXdEpWemZsSndsbTFlNWZLbFlrNzYtNFFNS2ZIaDBIZkVVTDB3XzExaWVraDVnNDFoU21xZElZOEstSw",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMEVrMlhqU1dwdWVFY2lsVW01SUNPRHdacXFoVlZxSHVnS0hWUXhKWnhzRzRsd0RYUnlKY2NhWUVyMjlHMm0yYk9HM1JGSTd2Y1FfMGJXYVRfYWFSeW5DTW04ejhka3JvcDZYa0p0eng0LVJCb3l6eUdwNzdkYURWZWdjdG5fUHR5OE1GVkhrYUtJc0Z0NmhDdXo2WQ",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOd1dUZ1JkbzlqdUtreE54TTN3OHR2WlNETlJiYXZNOG5ScG5aQ2I1NHZudjBuWEk0OVNPVGs5Qk85Z001ZGpQS2kwTEt1WTRURnpQUlYyd0wtYTlmSlZxMl9GNmItYlZhR0lpQURzMXdqZ1pMUUYxSmo4blM1b0hSaUczM0hUMmdMR29SQThCV0ZfbGpzUWlGRk9yRmNOQQ",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNzBMWmZvSl9GMWVpdG9zNjJJc2FEQ0UtYVVXeTMyU2ZrVEFUcHVVc0x2b3o4Y0wxOHFqekNHZklGX2dzMkJnZUpvZW1BVGZEWWx1Qkc0T21fRkxCTGpWRV9iR0ZuUDFkMmZ1TGxNMDBNNzVXdWUzTWFaZnZ5T2xnVFRWazYtMmxxc0hoTGpacUlNZXR2eWFxZTJqajJ2MFU",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2FxdENVYlMzVlhNSmdScjI3djVWUmE1Q1c1NkpCcTRFdjI4RmZfbVJjcXRXMnFaRlVtX2I2bVkwNlJsVjk3d1R2S3A1WV8wQ2ZQTDJBWmtaWlROMVNiTkZxeDFPRWFCYndBME9JZnFzM1Z0andZQTVodkJYQ2dEaFk2SHFTOFhURHJsa0pQY1Atem1GQURKT3ZEOUQzMVJBVlFtOQ",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDBiNFlxbWpIa2p3clZmYU5BZndGRV9TdkZLWElyYlBJM1lTclIzRThGMnFKM0VLMDJKcFAtZVJBVnQwWjZFN3VoY3lUWXZNWHhwSE5xWlJNOGdkLXZGbWpNVGxQSlVYenRfUThFZ0FmSEpKT0tiTHJJd1E1dHhzc25oOVNYeUZGTklhcHpqNVVXd296VWs1UUZVVW1wOHNkeVYtU0JkSUpiVTJC",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWE5YcU16WUJHNzIySW9UMjNVZ3ZlN0lTMVllQlpGY056Z3VsMVZFbU9CS0d4QmEyemt6ZG5oRFR4RkJXb1BZUWdSRGFsSXV1NXhzTkduOU1jRWZUYVZVdTB1d0RnR0JuTk1jWVJ2OGFncjZIclQ4OERtdmdQZ1YtNWtmTGVWaGFGZWMycVNLY3pDVExpRW10ZVFUWDU1aTdrTzZnSHJielRYTjB0UWlxdUprMVR5RzRmTFE",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRmpwNW5YNTZOcFh5dmtHalJtMXFNRVNPQ19BUDJoNWxmaS1FNjYyZUZ5SWR3SExvX3IzSnlCMU84M0w1T1p3R2VRckZrS0N3Vy1QQTJLeHJobWZfZFBmTFNLZnpjNDByLUNhc1EtZUt5LUpSTHNja2ZDVUM0czFPQW9QOW16NHlTb2xpMDdjMnNlWW9teG1FUzdCVVE3SnpnRWZ2X0NRWUp0aDRHeG1NUzBBQy12UWE2b2RyOHQyRHZvYk16T2fSAcwBQVVfeXFMUHRLeEhsa1JqS0Q0dGdXczVOMjE1UWZVUU4yS05MWklLd2lXWkkyWnh5VUpiMW80a2FpUG0wMTB6aVdNcGc3QWVmeXVyM1NNR0NVNEZtMTVhQW1QeFBzMXBSZTdES1JrWWdJeDNSTnJpMDFaVDU0akdnZWRuRDR5TUpGdy1BblprUHFHazk3MXpvN3MtMEw1dVFXOVJ5emJyZWNZTWI1NHVhdWVhUDJ4Z0JMMWRwZExJQ3pmMWdaTHBUdi0wZ3oxT0llZF82",
+    "https://twz.com/air/chinas-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debut",
     "https://twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast",
     "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218",
     "https://twz.com/sea/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10000th-delivery",
@@ -252,6 +264,36 @@
       "channel": "diplomacy",
       "link": "https://en.mercopress.com/2026/12/04/mercosur-summit-opens-in-montevideo-with-lula-and-milei-at-the-same-table",
       "published": "2026-12-04T14:37:00+00:00"
+    },
+    {
+      "title": "Hanwha Aerospace та Nammo уклали партнерство для покращення випробувань артилерії в Норвегії",
+      "original_title": "Hanwha Aerospace and Nammo partner to boost Norwegian artillery testing",
+      "summary": "Hanwha Aerospace і норвезька компанія Nammo Raufoss оголосили про співпрацю, що дозволить розширити можливості випробувань артилерійських систем на тестовому центрі в Рауфоссі. Партнерство передбачає використання сучасних технологій калібрування та аналізу даних, що підвищить точність та швидкість розробки нових артилерійських систем. Це може значно прискорити впровадження нових озброєнь у норвезьку армію та підвищити її оборонну готовність.",
+      "source": "Army Technology",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://army-technology.com/news/hanwha-nammo-norway-artillery",
+      "published": "2026-12-04T16:28:58+00:00"
+    },
+    {
+      "title": "Австрія подовжить строк обов’язкової військової служби до 9 місяців",
+      "original_title": "Austria to extend compulsory military service to 9 months",
+      "summary": "Уряд Австрії ухвалив закон, яким строк обов’язкової військової служби збільшується з шести до девяти місяців, а строк цивільної служби — до одинадцяти місяців з 2029 року за умови падіння набору рекрутів. Реформа обґрунтовується російським вторгненням в Україну та має на меті підвищити готовність та резервний потенціал армії, зберігаючи нейтралітет країни. Нові правила, включаючи обов’язкові навчальні вправи, набудуть чинності на початку 2027 року, що дозволить підготувати більшу кількість військовослужбовців без вступу до військових альянсів.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/global/europe/2026/12/04/austria-to-extend-compulsory-military-service-to-9-months",
+      "published": "2026-12-04T17:02:14+00:00"
+    },
+    {
+      "title": "Покращений істрілий J‑20A дебютує на Zhuhai Airshow",
+      "original_title": "China’s Upgraded J-20A Stealth Fighter Makes Its Zhuhai Debut",
+      "summary": "Китайський істрілий J‑20A, оснащений новим двигуном WS‑15 і покращеною аеродинамікою, зробив перший літальний показ на Zhuhai Airshow. Переваги включають збільшену тягу, зменшений слід тепла та покращену внутрішню обчислювальну систему, що підвищує його ефективність у бойових операціях.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/air/chinas-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debut",
+      "published": "2026-12-04T17:09:31+00:00"
     },
     {
       "title": "Чорний крилатий ракетний Tomahawk повернувся: ВМС доставили 10 000‑й ракетний комплект",
@@ -544,6 +586,16 @@
       "published": "2026-12-05T04:00:06+00:00"
     },
     {
+      "title": "Dollar Weakens Ahead of Potential Reversal",
+      "original_title": "FX Weekly: More Burn Before the Dollar Turns - The Dark Side Of The Boom",
+      "summary": "FX Weekly reports that the dollar is continuing to decline before a possible reversal, indicating ongoing pressure on the currency. The update highlights a sustained burn in the dollar’s value as markets anticipate a change in direction.",
+      "source": "Японія · монетарна політика",
+      "publisher": "The Dark Side Of The Boom",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeXJUN0wwazRDTFdZQ0dlVUZmUXFOREFIQ2xrdHEtdTh0cEdVRjFOUkY1ejZ6ZVFzOUN0UzNpMWJ4TU5oZzBYSU4zazViNm1kUXdjMzU2UWhIVHFpZzNWcHVMcV9CR1ZNZTdjZ204WWlJUU9SZWs5WWgxbFFJelp5LWNjMDFXY1px",
+      "published": "2026-12-05T09:00:28+00:00"
+    },
+    {
       "title": "Kership представила новий безпілотний носій SV70 DC",
       "original_title": "Video: Kership Unveils SV70 DC Drone Carrier",
       "summary": "На виставці Euronaval 2026 у Парижі французька компанія Kership представила концепт SV70 DC — безпілотний корабель‑носій, створений на базі корпусу суден класу Loire. Платформа призначена для управління мінними та морсько‑дно‑військовими безпілотниками, а також для морської розвідки, що розширює можливості флоту у веденні підводних та поверхневих операцій. Такий спеціалізований «мати‑шип» підвищить ефективність використання безпілотних систем і знизить ризики для особового складу під час виконання складних місій.",
@@ -554,6 +606,66 @@
       "published": "2026-12-05T09:37:16+00:00"
     },
     {
+      "title": "Індія та США відновили торговельні переговори щодо майбутньої угоди",
+      "original_title": "India-US trade negotiations have resumed, hopeful of agreement: FM Sitharaman - Moneycontrol.com",
+      "summary": "Міністерство фінансів Індії повідомило про відновлення двосторонніх торговельних переговорів між Індією та Сполученими Штатами. Сторони висловили сподівання на досягнення взаємовигідної угоди за результатами консультацій, що тривають.",
+      "source": "Treaties & Agreements",
+      "publisher": "Moneycontrol.com",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdkRjQXJ4M21iZF9oczJ3Y01SdS1jUUNyanp3QlIwblRCSUZKa3VwcE5NeGs1T1B5RWh6SHNVaTJ0bkNIZExRYlVsaTZjLWw3NFppWlU4aHN4QnI4QXNBREFOTEV5OXdwMk9FRWJpcUNFa28xRTQ3MzhGYmdsMXdhbGg2Q0VWbjdsdFV2YzB0eFh4NDVZRnZBRkhRbzFlV3dpUVc5UWRiYzNTc3pYaFlFVzdORWJHOVA2NDI3UnZxT3dBMVl6QTdDX0ZlcmcxVUpqVF9pY3VSc9IB3AFBVV95cUxPQkRPelRSbS04YjBvMll1MWNmNnA5TEpmRmtBdGpMdFd0bm52QzRaRjlha0hnLVA2X1UycE1oNFUtanNEaXQxdGpBUDg4SkRULVFXR255aXNydDU0Y0kxWVFfVEVwUy1SYW9WQXdRLS00ZWFyMGdHaEg5aUtsQWVfclNncWt0QlQ2VnpkcF91OTctZkw3VGxvTTEtalhMaGl0STJ5ZXN5c0luQ0RQWWg0UHhtQzNhV1d2MlE3cGQ4RDJ5NHgtZ0RQNGh4clJWS05idTk5WXpfZXh1QjZf",
+      "published": "2026-12-05T10:34:00+00:00"
+    },
+    {
+      "title": "Індія сперечається з ЄС у СОТ перед підписанням угоди",
+      "original_title": "Why is India fighting European Union at WTO, right before signing ‘historic’ trade deal? - The Indian Express",
+      "summary": "Індія веде суперечку з Європейським Союзом у Світовій організації торгівлі, причому це відбувається безпосередньо перед підписанням історичної торговельної угоди між двома сторонами. Конфлікт у СОТ може вплинути на остаточні умови та процес підписання угоди.",
+      "source": "ЄС · торгівля, угоди й економічна безпека",
+      "publisher": "The Indian Express",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRmpwNW5YNTZOcFh5dmtHalJtMXFNRVNPQ19BUDJoNWxmaS1FNjYyZUZ5SWR3SExvX3IzSnlCMU84M0w1T1p3R2VRckZrS0N3Vy1QQTJLeHJobWZfZFBmTFNLZnpjNDByLUNhc1EtZUt5LUpSTHNja2ZDVUM0czFPQW9QOW16NHlTb2xpMDdjMnNlWW9teG1FUzdCVVE3SnpnRWZ2X0NRWUp0aDRHeG1NUzBBQy12UWE2b2RyOHQyRHZvYk16T2fSAcwBQVVfeXFMUHRLeEhsa1JqS0Q0dGdXczVOMjE1UWZVUU4yS05MWklLd2lXWkkyWnh5VUpiMW80a2FpUG0wMTB6aVdNcGc3QWVmeXVyM1NNR0NVNEZtMTVhQW1QeFBzMXBSZTdES1JrWWdJeDNSTnJpMDFaVDU0akdnZWRuRDR5TUpGdy1BblprUHFHazk3MXpvN3MtMEw1dVFXOVJ5emJyZWNZTWI1NHVhdWVhUDJ4Z0JMMWRwZExJQ3pmMWdaTHBUdi0wZ3oxT0llZF82",
+      "published": "2026-12-05T11:23:41+00:00"
+    },
+    {
+      "title": "Ціни на електроенергію на спот‑ринку у неділю, 6 грудня",
+      "original_title": "Spot market electricity prices for Sunday, Dec. 6 - Anadolu Ajansı",
+      "summary": "Anadolu Ajansı опублікувала дані про рівень цін на електроенергію на спот‑ринку за неділю, 6 грудня. Це відображає поточну вартість електроенергії в день звіту, що важливо для учасників ринку та споживачів.",
+      "source": "Енергетика та LNG",
+      "publisher": "Anadolu Ajansı",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd1dUZ1JkbzlqdUtreE54TTN3OHR2WlNETlJiYXZNOG5ScG5aQ2I1NHZudjBuWEk0OVNPVGs5Qk85Z001ZGpQS2kwTEt1WTRURnpQUlYyd0wtYTlmSlZxMl9GNmItYlZhR0lpQURzMXdqZ1pMUUYxSmo4blM1b0hSaUczM0hUMmdMR29SQThCV0ZfbGpzUWlGRk9yRmNOQQ",
+      "published": "2026-12-05T11:29:55+00:00"
+    },
+    {
+      "title": "Fitch підтвердив рейтинг Вірменії BB‑ з позитивним прогнозом",
+      "original_title": "Fitch affirmed Armenia’s rating at ‘BB-‘, with a positive outlook maintained - ArmBanks.am",
+      "summary": "Fitch reaffirmed Armenia’s sovereign credit rating at BB‑, зберігши позитивний outlook. Це означає, що агентство не змінило оцінку кредитоспроможності країни та продовжує очікувати стабільних умов у найближчому періоді.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "ArmBanks.am",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LeDd5TGNPRjl6Yml1dUdNMW04UFZvMGZ1bWE2RExPWUhONDRkdVJ5dUlVeERURGV1STN0TzFmNmxHek9fQk5LWnhTVUxJQmNyeTIw",
+      "published": "2026-12-05T11:53:44+00:00"
+    },
+    {
+      "title": "САУ «Марта» на шасі Mercedes-Benz Zetros: нова броньована кабіна та короткий ствол",
+      "original_title": "З кабіною від «Українська бронетехніка» на Mercedes та коротшим стволом: нові подробиці про САУ «Марта»",
+      "summary": "САУ «Марта» – 155‑мм самохідна артилерія на шасі Mercedes‑Benz Zetros з 6×6 колісною формулою. Вона оснащена новою броньованою кабіною «Української бронетехніки» і коротким стволом довжиною 39 калібрів, що підвищує мобільність і зменшує вартість обслуговування. Поставки плануються до 2027 року, а система може замінити західну 155‑мм артилерію з короткими стволами, що має значний стратегічний вплив на українські сили.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/z-kabinoyu-vid-ukrayinska-bronetehnika-na-mercedes-ta-korotshym-stvolom-novi-podrobytsi-pro-sau-marta",
+      "published": "2026-12-05T12:36:50+00:00"
+    },
+    {
+      "title": "Скандал Nvidia підсилює про‑китайських політиків і випробовує тримання Трампа",
+      "original_title": "The Nvidia Scandal Is Emboldening China Hawks—and Testing Trump’s Truce - tovima.com",
+      "summary": "Скандал навколо Nvidia посилює позиції про‑китайських політиків у США та ставить під випробування домовленість, укладену під час адміністрації Трампа, щодо обмежень у відносинах з Китаєм.",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "tovima.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNzBMWmZvSl9GMWVpdG9zNjJJc2FEQ0UtYVVXeTMyU2ZrVEFUcHVVc0x2b3o4Y0wxOHFqekNHZklGX2dzMkJnZUpvZW1BVGZEWWx1Qkc0T21fRkxCTGpWRV9iR0ZuUDFkMmZ1TGxNMDBNNzVXdWUzTWFaZnZ5T2xnVFRWazYtMmxxc0hoTGpacUlNZXR2eWFxZTJqajJ2MFU",
+      "published": "2026-12-05T13:03:57+00:00"
+    },
+    {
       "title": "Російські керовані авіабомби вразили підземну школу в Балабині, загинули двоє",
       "original_title": "Росіяни вдарили керованими бомбами по підземній школі на Запоріжжі, є загиблі",
       "summary": "5 грудня російські літаки застосували керовані авіабомби проти підземного шкільного сховища в селищі Балабине, внаслідок чого обвалилося перекриття і загинули двоє людей. За попередніми даними, використані бомби типу ФАБ‑3000, які вже застосовувалися у подібних атаках на підземні школи. Така тактика ускладнює використання цивільних підземних укриттів і підвищує вимоги до протиповітряної оборони.",
@@ -562,6 +674,26 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/rosiyany-atakuvaly-pidzemnu-shkolu",
       "published": "2026-12-05T13:18:34+00:00"
+    },
+    {
+      "title": "Міністри Ірану та Єгипту обговорили безпеку Перської затоки в Доха",
+      "original_title": "Iran's Araghchi meets Egypt's Foreign Minister Abdelatty in Doha",
+      "summary": "Міністр закордонних справ Ірану Аббас Арагчі провів зустріч зі своїм єгипетським колегою Бадром Абделатті на форумі в Доха, Катар. Згідно зі заявою офісу Абделатті, сторони обговорили питання деескалації, свободи навігації, безпеки та суверенітету держав Перської затоки, а також поточні події в Йемені та Лівані. Ця дипломатична взаємодія відбулася в контексті регіональних напружень, причому обидві країни підтвердили готовність до координації зусиль для стабілізації ситуації на Близькому Сході.",
+      "source": "Middle East Eye",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://middleeasteye.net/live-blog/live-blog-update/iranian-foreign-minister-araghchi-meets-egypts-abdelatty-doha",
+      "published": "2026-12-05T13:33:31+00:00"
+    },
+    {
+      "title": "Глобальні ризики 2027 року можуть змінити сільське господарство США та світу",
+      "original_title": "Global Risks in 2027 That Could Reshape U.S. and World Agriculture - AgroLatam",
+      "summary": "У статті AgroLatam зазначено, що до 2027 року існують глобальні ризики, які можуть вплинути на агросектор США та світовий ринок. Автори вказують на можливі зміни у виробництві та торгівлі, проте конкретних даних не наведено.",
+      "source": "США · економіка, торгівля й державна політика",
+      "publisher": "AgroLatam",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHVqOURqR3ctN25zT29yU0UzRC1vUXhDWTJNVkFqVHBwcVBDc21pRTZ6QTFNY2hfVmZ1ZXdSVmw1N3U5T18wbHBDTEtrdmdORzhpMjN5S2pIWUw3R0lXd3pvTlllaXlqT19lLVh5OGE0Q2tXVDZfMEJaTEpqTC1icWNGX0lvOEtoVTZv",
+      "published": "2026-12-05T13:53:58+00:00"
     }
   ]
 }

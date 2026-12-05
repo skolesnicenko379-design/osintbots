@@ -1,20 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUDNNUmJKVTlKb0FWWE5STUZOMUZpTE05UzVKLUdPaC1WS1dwdzRDekpGU1BPZ09oUElwcGs2ODV2Vm11X2pQQUFQSW9wbExzb1lVdXlVdGFObklFUVhPbVN0SWdhVDNZM3FlanNCWU1rZWMzeFZJUkVzeU9uRjVwYWdTQ3RJMTdyNDZBQ3JDaFhWYmV6N0Z3VzAxU1Z6WVdQdWJKcm1OZUpnZzJDNTZQRUxjcFVMdkw4SVFMcjZXWFhuSDjSAcgBQVVfeXFMT3FyQTN5TXNnMEdFQjlydC0yd2JTeXNGZzBWV3N2UDNJbUlwN3hla0JkU09qSVdwVU1DYXhPZmQyZUJrNVFEcnV1b1dreG9STUZ4Ny1KT1hkUE5aMVNvUENSM1hzbFpPUDlnUlM3Q1ZnYkVLZzdOYlh4MlJmMXpfeVpzb2N4cTQwOEhhU2V4WnJiVXlzanY2c2FXdUxlSFRscng4RUh1NG1UQ0xBSG40aUdzOEx2bW5vWVZLbXRfd05Md3QzX3BlUV8?oc=5",
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxQalVHTm82N0YxdkNUVUZtbUlEVEFTU1JCQ3h2ZUJjQ3VtMDlFN01yanNZcU8tSlBMWE1aQTZ6SkdMQVFadDg2TkhPdVBNX0l6SlF0UDRTaGtqb25jUGFCMnQ0ZnRLaUtPWl95SkRzZGowLVAwU1hCRm1oUF9GU01TOUhieGZVdUpFYlBMcXNPSWlLX2lHYTNOYjV2WWw1YTkyZ3A1MEJPeHlhWjJuX2tSYktGeEpLREQ4cmJCLUJMV0M0eHF3bFQ5bzRaSGsxMW8?oc=5",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/irans-foreign-minister-discusses-regional-developments-call-uae",
-    "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBNGsyUVptMHNlS05VUHFDSjQ2SHdGaHZGbkdUVVBFdHNwRHZOWnRPSUh2c0lPNGk0RlBSdFlpZzVVMlN4TlU2OFRpYnhsMU5K?oc=5",
-    "https://news.google.com/rss/articles/CBMiggJBVV95cUxPdnRPcEJGZW93MmFjcVlyWDJkTHR6R1B3OUJ2TFlsQWo2OWhxZVBQbWJQRGtpOHI3OGRFblJXbVNBN1VlWElXbzB6OFZ2ZUZoMHd5RTBzWm0wcHUtMFF6Wi10YnNPM0xxMktSMkstY0NPMVlraTFNakVpSzdTYUpQZHJHbmo3UGNJTUxqNXBhYWtJUm0wWTkxcmF1WG93Vy1pYjl2TzEtdm95Q3Z5WnNISzNZY0k0OW1TLUhuZHhDMURUUnkyMjdaNFMta3RwcU9YU05QMTBmZkdQY1NmQllPaDBzQktIV2JaVzQ5RWJSSVJ6QkFxUm96Y1loY2Fmb0ctb3c?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCdUR4NlFSdlA4RDVKSEkwQmx1ejdDVFBEMkh1UlZBT3djVVU5UmRVTThuMjA1WWJaM2NXbnNQcllmYlNDSXJ5M0ZZQWh6aFdFMkpqSWZIUzdaNHlEa0w1NFRWTlFZRFZlXzhMMVFXY0Fuc2ViQVVfaXZn?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUZXFHT0VQZkxUc0s2dko0WHZfMGlscE5tb0tlcTBvTktYbm5saEp6dXRpZWdtcjRuT1lQYzl2VkF0VEU3YVdOWmg2YmlnMXRnUHgzMFhNcUF1WFdEMTNic0pJTjhKU1FCNW9YNEN4S0FjWEppempZdFFNX1k?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1maDhYSWdLNm5KUzlIWGNpZDQweXhzLWxjb05KTlJqcnZJWlN6QUJGdXlDcFJFZk52al94MUZxYjE3T3BQaEtMMWlXa3dYYkVqUzFfVFRKUVBiX2JlcDFERURCamFHZTBOdk5ZWkRBa2xpb25ZMHhkdXln?oc=5",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWWdURWJJN29zZTZSUzFCMS1OcDA5ZFNieHE5QjB1WHp6dGFOcjM0S3l5b3ZfZ2NBRXJKZkVCajlwbHBtOWRUa003VUd2MEwtZHhSQXdnaXdGVDNoSE42TjJ5aUt4Nm5vbkJlNWJyZ095M1dRZDgwVzc2d2lPUjVaWW1zX1hCTXpoWVNDSFNJb3N2dTJRb2p4VThyUWtKTnRCQ2tyQ0tnOUc0NHJPbEx6UmRTSGN6aW9CWk91ZkRiRHNEZ2Z0VFE?oc=5",
-    "https://en.mercopress.com/2026/11/06/watchdog-publishes-a-list-of-77-clergy-accused-of-abuse-in-peru-ahead-of-the-pope-s-visit?utm_source=feed&utm_medium=rss&utm_content=latin-america&utm_campaign=rss",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObXJRelNhcEdtM0ZiVm1zaU5xYkFtSEJrS2RHQm5MaUZRWkpEY2VBRV9TZ0VrM3R5a2ViNHdGb0dudEYwLXpoemFWNkhHcjlXNU5uakp1bi02V29OMl9UczQwRTNpLWNsQlVWekRVQ0J1ZlUzbEtnOW1rQ0o3aVkyVVZ3TVI5SEZjakl3VXlCaV9aLTFIQTVpdWZQR19WcXQtRjlfaEtKQS0tZEoxSDNwM1BNMjREY3kxanlvVjZZaEt0R05xMjhOcHdFQ3RyMXpK?oc=5",
-    "https://www.middleeasteye.net/news/deadly-raid-tests-revolutionary-towns-faith-syrian-government",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/us-and-iran-edge-closer-potential-breakthrough-talks-end-war-bloomberg",
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS3h4bFFRYUxJR2M1d2Q1S19tbGZ5ZnZsY0JlVVR5UVNma3FFbUo5RWI5d0F5MEJqRXdzOUZGQzBEWTduYnBkUkRBVUg1enVxVHVPR1F6aDJvdi1GeTZUb2tMUVBaLW93QlpROFFPcVp1MGJpajNkX0hHTl9mZ01HSmtfN3Ffa2VaY1hyMzNOb255UHdk?oc=5",
-    "https://www.theafricareport.com/435714/ethiopia-a-201bn-economy-on-paper-a-heavier-tax-bill-in-practice/",
     "http://www.africanews.com/2026/11/06/kenyan-doomsday-cult-leader-sentenced-to-200-years-in-prison-for-murder-of-191/",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONEp2blpqbWpGd000bXlhQUM2U2JaTEU2c2pNNmR0Vm1xYmVFQTJ4SWVXbVRTNkNpX3N4VU1hQzVVX1V3S1hXQjhTQ1ZNdVlFa0diRXoxVXdmeEwxVjhBRlQ2dmxaZTRWNXNYS2U3WWljeXNMVGFyRGY1MVFSSVFjTUhjdzZNMjlQbnlXQmFiSTRrTVVya0RiTi04eENvby1RXzRTVWFIc2dJb01mYkFuTEpZbHpGbEZzR3U4Ykd5NXRac0NVODY4MTc1aHp6cDd1?oc=5",
     "http://www.africanews.com/2026/11/06/netherlands-protesters-storm-amsterdam-data-centre-construction-site/",
@@ -1199,16 +1184,24 @@
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNUhlYkU1YzlSQWVmZDVtWXRRVkdUcHp5UlZydjd2WGswb0JicEtYY1MwMFctYTZUZDZ4djlXYUFVNEtaTFYxdFc1NmxFRWNhdm1UZ1BxemYyOGFmejhtUngySkpfcWFjMUpiRVZ0QVQ1TExacmsxa2NMNS1MbHREYnBoeGNLNjIyaFZxek8zbHR1OTNHam9CR3M4QmVmWG1rMEFjZGYyMmV2TllTR2pNb0hrY3NtZ1VWdHVSTQ?oc=5",
     "https://www.theafricareport.com/438551/banji-fehintola-and-the-100bn-dream/",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZlFfME00eTNabzBzci1PSXJVb1piZHU2Ry1YN1Z2UVY4UWtVYS0zSHA1ckRtX0pKWm1pQU1iQ3pIWE44ZmlEZnkxd0lIbE5nVUlFd0hwbnpYV3I3N0haM0ZNX2ZfWEpEOVFpZEpBeDQzbTRwTmtydTVsX09QMlp3YUkyMTJtZ1Z4VnFJWGI5eHRMRTNsTTR5eVhwTzNBVWxzTjQ0VFVRZ0lCd2Q0LXczcC1FZXd4YmU3UW0zT21aYkY3LU5UN1JoYW0zS2lNb1poRHFhTklVZmVwdw?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLLWxpWkI0ZFlVcUprM2J0RkxKdVdfTjJLaUUxLTFhTUhNNm5fVmxOb2YtZjZyMW42VnB4M181VnVJaHdzYW9KRExXYjNNcHg0ZmhnM09WZTZHNkx6UVVYVjdHOWF0d1FJeEtzaW42dGdIdjg?oc=5"
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTFBLLWxpWkI0ZFlVcUprM2J0RkxKdVdfTjJLaUUxLTFhTUhNNm5fVmxOb2YtZjZyMW42VnB4M181VnVJaHdzYW9KRExXYjNNcHg0ZmhnM09WZTZHNkx6UVVYVjdHOWF0d1FJeEtzaW42dGdIdjg?oc=5",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-gunfire-injures-five-palestinians-including-children",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-kill-teenager-beit-fajar-west-bank",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDJ1MkNaYkZ6MnFUd3JXSXJseHg0TUVya0FJUEswa0FSV01SMEZlWVR2Z0w3eHFKcEYwVGpiOTBvU2NqcGNVZ2xNRDN5WkNjUjUzNkc0X1NidnQ2X0FESnk2U0lzM0NOV1NWaFduMjFsSTNwQW5UUmxuY1lpTDJkZmVmMTlJeWRRc3gxaHFwd1UtVEJmdzZkSUQ4TGp3cVA5dFpKY1k1bjVUYkRVblN2UzdlcXplZ0po?oc=5",
+    "https://www.middleeasteye.net/news/us-army-executes-former-us-army-major-nidal-hasan-firing-squad",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BQ3plMUxtMzcwdEF2TS01endnYmtaRE1MY1NDLXNlNWFUWkFGZm5QWkllODQwUk9URHR5OXBrNVA1ZHBacFozVGV6YkJqTUktZUhVN1dLeHNtdS1XSXhrM2p5a01Pdw?oc=5",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR3pvc0phNXJwOVVuZTVKVUNvaFJOOFJKbUVPYk5zZDNFcGZpTFRKQmlYYmhKMVNvSUdkNGl2RTBzNHZpbV9lMDdXUGc3N0xLX1l5SEgxLUVQT19JQU0zVEJfYzI4WnRWTHhJTGZSWlNualdiVk05Vk1PVGx2UzhITVJWaFFjc29yOU1pRXkzWG9lWFlNSFZyaDAzNkxuYWRZLWM4LXlCSkpmME9BQVNKV2JORHFsdllobGRGSVIxSWMwVm5OSUluaDhIRmUtNHEyY1dEZzd2Rlk?oc=5",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdkQxdDNGc3JHYkF5YW1JeDJ4TGI4NHFRelR0OXQ4YVlIcVNiTGtEVFlPRUNOWHRCRlFDeVVhRHJlTWkzMXhtWXYtVzVnODMyNGZFSVdWMXZPOWpOVDlYRUViMXdhQzhlMXRoTkFjNktTa3IxSWYzYklWYmljb0syRkZUdzR6RTgybFdRUUVOME5wRy15RFQxM0F6RTZGNXh3bVg0?oc=5",
+    "https://news.google.com/rss/articles/CBMihgJBVV95cUxQSHJic2t5LV9pSThwbDBMdGhrZmFPdmVjYTYzTllmSUlrV2Nsb0F5VmtBZVptZUU3WkxFbTdBZF90MDYyV0ljcnNiOEo3Um53aC1OU2MtSV9kVGhWX2lGS3ZJazZsMmRya3NkdHRuM3lYd1BWYTB6Y3VvTEltdTdXektCUFA3UjBZZXFtRWtVVDQxekE1TmUzc3J2RHVNd2xJZlpRb3VoM3lSbk9qNXRZWG5ESFE5X3hkTVoxQ1ZZRVh1MEVpckRVWnNYaGljUWlmdHgzUFVZTXMzczB4Qld6UVViWFV3SmVRSFh5bzlyVmhudG9WNFM2OEZ1ZVh0QllPbjByODZB?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX095dTBQT1pSWWw3QWs2SHJadEVtV1BYTU5OVkU3V01KeUNGSnVLTlEyZTg5cDd0RUpkOG5Jck5ETEd5YnJCa3VvZ0NndGhDUlh5Q25OVEFGNHZHOGNjdmtPRnByaHphQlZubzZ4WVo1TTZpMlpJR2ZEYjRxWDdQY2RSZGtnd2N4VnZGODF2bV9XNlBRZDJB?oc=5",
+    "http://www.africanews.com/2026/12/05/us-f-16-fighter-jet-goes-down-over-the-strait-of-hormuz-iran-says/",
+    "http://www.africanews.com/2026/12/05/president-adama-barrow-casts-ballot-in-gambian-election/",
+    "http://www.africanews.com/2026/12/05/voting-underway-in-gambias-tightly-contested-presidential-election/",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IN0ZKbzlUM01nVG5FSDdFWUtXMUdlSDliZ05tRW5qbUJqcEMtWnpBWlM1a1RScURzZ3NXb3ViZWVHNzVfS3NEMFZ2eGl2OE9ydF9LcU5EWUxFemNWMGR3c0FRYVJiRHdQTC11c2dFWk5IS29ZdnVkQ3NR?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1iYWJpaE0tYi12cmZNZnRfbGd4eVpBeWJQRWxPQmx5bG1EeThhNjZaaVloTkN5UzZua1ZsSnp0NTBDOTlWU05SVE5xRE9mQkNCeGhDRWlMalpDTUtQVmNhOGZVZGdyOGVJY3ZnWEhiWU5ZbDBQbzlMX3h3?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsUnRfeHJZaWI4VERhbVdJNGtJMjFBMHhlaFBnWUpVS1BFLUkyX1ExNGhtQUpsLWpTSHVWYTJFTUc3THpxX2t4NXN5TmVnem43Rmx2R2tGREpvZEZBaVN6YXNBTXhhUHVlblljOE9xWEl0aURjd2ltOGN3?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "Соломонові Острови підписали безпекову угоду з Австралією",
-      "summary": "Соломонові Острови офіційно підписали нову безпекову угоду з Австралією, що супроводжується припиненням дії попереднього пакту з Китаєм. Цей дипломатичний крок змінює стратегічні альянси в регіоні Тихого океану, формалізуючи перехід від китайського впливу до австралійського партнерства. Текст джерела не містить додаткових деталей щодо конкретних умов договору, дат підписання чи імен посадовців, тому подія фіксується виключно як факт укладення та розірвання міжнародних угод.",
-      "source": "Treaties & Agreements",
-      "publisher": "India News Network",
-      "published": "2026-11-25T09:33:45+00:00"
-    },
     {
       "title": "Сергій Лавров зустрівся з міністром закордонних справ Білорусі Максимом Риженковим у Гомелі",
       "summary": "Міністр закордонних справ Російської Федерації Сергій Лавров провів зустріч із міністром закордонних справ Республіки Білорусь Максимом Риженковим. Переговори відбулися у місті Гомель 25 листопада 2026 року. Під час зустрічі глави зовнішньополітичних відомств обох держав виступили зі вступними промовами. Подія стосується двосторонніх дипломатичних відносин між Росією та Білоруссю та офіційних контактів на рівні міністерств закордонних справ.",
@@ -1411,6 +1404,13 @@
       "source": "Treaties & Agreements",
       "publisher": "Moneycontrol.com",
       "published": "2026-12-05T10:34:00+00:00"
+    },
+    {
+      "title": "Міністр закордонних справ Росії провів переговори з лідерами Катару",
+      "summary": "Міністр закордонних справ Росії відвідав Доху, де провів офіційні зустрічі з еміром Катару та прем'єр-міністром країни. Під час візиту відбулися двосторонні переговори між російським дипломатом та керівництвом Катару. Матеріал фіксує факт проведення дипломатичних контактів на рівні міністра закордонних справ Росії з найвищими посадовими особами Катару, що є конкретною міжнародною подією.",
+      "source": "Bilateral Meetings",
+      "publisher": "A News",
+      "published": "2026-12-05T20:33:25+00:00"
     }
   ]
 }

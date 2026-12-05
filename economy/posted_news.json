@@ -1,11 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdXduSm94eDJhdnRDa29aOHczT0dEMzlFZUNGeXAyWGVUdkFIXzZmVmstdFVxX2FXaHNVb3R6dzVSSndKZkhFLVRPRGxNUl96SjV4R3lvY2xfQ2tJMURPSGtPUTBYZDZ3MUItdkxiVllLZWtzQzVnbXQ0MnhDdjBPZmNna0ZTb2o2YXZIYkJhUUhJUm5D?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPelpPeUc1RUpRWlBGUnczZ1g4N1ZmMlBpY1cxUEREZzd6RnEtYm1aYmJzMnpoTnlJOEUzXzQ3M3NZNS1lbW93M3FDRWRFUC1jRktlU21VVmRlWm92Y2pJQU5pSExEYnNVemV4bGNXZmdpV1hpY243Rk5BY2VkVXQ5UTZROEw?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeXBSeEh4NmUwYU8tY1pYWjdKc3dXSWpqVTZmVTRQUzBaaVFXV1ZjNU4wZG8xWk9uaW9YUXZ5V1pwSmNHOWFCWjliMVdBWDJXbUtTcUxZVThiVkxxZVZ3U2FNcHphOXdrWjJGb2VTNklReS1LUkVSbzhBWU5nOFphQmJDV3J2blRMSUVwcVJnUjF6LWhhcUktNzFDazdjM2N3b2c?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSm83Vk56cEQzTXI2SzFEUWxUSENaRVZxTTQwX1UwbWJCQ3l1ZUpwWEZubGlmX0VRQVdnSTN0cl90ZGU5RWlQanBHWUNFTDBkUHdCcXNBQUdkTjhFamxxbGNrVlE4WTZIMVNWR283ZWZwMTF1bGVaSngzX1hUT1NDQTFSa2RUa284cmwxU1o4YVdXZThWdXJhc1FhYk4xeDRCTDVESjBybTZxanNwanNBVTI4TDRWUmh6ejV2TWhB?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OQmtselAxckpkSnVscEVwVEZyRHRYaUs4aUJucmhrcUZ4NGVyTW42YlViMjI5aHFuX2dJQUFKTVVpc040V0l2SEhQT2N5aFBYTTVPajJyeVV4U3A0Ni1hZHQxTnJRYjhiZEE?oc=5",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOV21UcU94VFlsaHZWZDM2TmVVTW9TdTJjTVE0QVRpSEFBV1pIdXlaemg3MGV3LVdmYmRJWHkwb00xaFlrWHAyQWpBNGdoMU5qaFhreFpaNE5uMTVOdFdBQjlrcU4yOTIxZ1N1VGtsM09TbUN5V0FKMkZEYmtseDB6OG5qNjlqY0lDRnBYS2lqRHpGclRCRHBPYzhiXzlCWUxvNFVvSmZpellIcWw3S2xXZkRFdE9hZUZvX0tXT01TTG9scGFjUVJWTDZxRnRsZlZ0?oc=5",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxONF9Id1NuRmpkMzdMMTZSWkhwOVNKUVhfWDhmdkhoSFFta1JGQ3dfTE10YWNZUXU3ZWI5SURWeXJ4QXVWQUJqUlI0VWdQVEJiaDBHVXpxN2M0Z05FTXA1SHV2R1Rya2k2NEJDWWhGeGZvVzJfU3BjeHpCcUtITW5pa1RWczQ2R1QwUUFFcEFnQTJIX1ZwckJXeVNsUl9GbjZaVWNFNUVpX1dGdkZBNDdiSw?oc=5",
     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNLUgzT09vUEx2MkhqeE8tTjE0WFZhcnd3U2VLMTQyajdOaWJvcTlkV0R0V1NvMERndWNMLWZxVUgzTzN6Zy1ieFV1SjRVY3FXelBrbkhrQUp3Ui1sd0FjR3pVM0hsam02MzdoQmNWS1E4RkQwRzA2RG5LcGVJYWJTcWFWVEdoVlhaZHI0VTdxOF9iUjFWX0J4T0F2VHlMTEctMFREeThlZE1acHNKVGszbE9wOGZtdFNXMUp0cnoycDBtSWFPZ0gxYVRUTXpZS1lLRTBiZEVSaXJtdEE?oc=5",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeUc3TU1kNFVIS2lrRTFHamx3aGhxblBOSG9yTW9JVldLYm9sTWgwdGdCTUZEenlYZjhjaGt2N2cxTXZtZ19od3R5NGVmSWpmcU8wendqOW5vVW1JWWswN09ZOWJkY1lWX3hfMllmdkpBbHY3RXoyQmdiWi1XV0xTbzhVRUt6eUlsbmFya1dXSzM2eXV6aTZjU1RmSjZDazFSMDhwaG10bW00OUd2Z2dz?oc=5",
@@ -1199,51 +1193,15 @@
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWTc0QUFFVzdKUU96ZFhuM3VYMndsdnNHeE5FdHlQVEZTSW8tOFFGd2hGVE10S3BRaUVKY3hqamxiWEl6Qmk1bldzWVBQTWV0SGM0QUYyUUJhZWs1RDFBOFRMeUkyQUVQQVl0ZVFTdjdIMy1YSElzbkFTYmJHcEQxSUgwblFiRnZaUWdJNDF4Mzh6MTg?oc=5",
     "https://www.consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation/",
     "https://news.google.com/rss/articles/CBMigAJBVV95cUxQN0I0MVcyczFFSS1qNE13ZWVHa0lKZ3R0ZElyOHhtWXFvQ3RVemtqSTZDV1ZMVnBHNVJrdG1UbkJJUk9VTDZTRkREOXNYYk1SZXV2b0pTNURTVS1CZ1lRZTdKbG9PenJXYWhwNUo4MlA2TTQyeExCeEZFY2FBd2JOTlcwd2xPOUc1engzYndBVUt2OWpZUU9DZG5aaXlWV18yRXpERU1YTm1kZGlqVERERDBfU2lqajhxb0s1RGlnVEJvVUUwRTBPMkFWc1k1Z0l3bW9BcWtCRmp0Tjd5aEZMc1otazNzLTZ5U1dGeGtYNVk2ZGdTbVZuZXJ6QmhucjlH?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlF6aGctN3hRUWxETDhxaUhkZ3RnY01obWJUckRUTW5kM0pITTIwbUpJX3RDeUZGa29UYTUtWk5Pek94VDJoMGZaYjNxaXA0T2ctVVBqTzl5eExZRkp6a2N4NF9uVVRINDRqNmRTZVcwcTFYNks3Y0RweU1tY1Y4N2JpdUxQOEMtMTFTNTNTS2xyUmxDdlZF?oc=5"
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlF6aGctN3hRUWxETDhxaUhkZ3RnY01obWJUckRUTW5kM0pITTIwbUpJX3RDeUZGa29UYTUtWk5Pek94VDJoMGZaYjNxaXA0T2ctVVBqTzl5eExZRkp6a2N4NF9uVVRINDRqNmRTZVcwcTFYNks3Y0RweU1tY1Y4N2JpdUxQOEMtMTFTNTNTS2xyUmxDdlZF?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDBiNFlxbWpIa2p3clZmYU5BZndGRV9TdkZLWElyYlBJM1lTclIzRThGMnFKM0VLMDJKcFAtZVJBVnQwWjZFN3VoY3lUWXZNWHhwSE5xWlJNOGdkLXZGbWpNVGxQSlVYenRfUThFZ0FmSEpKT0tiTHJJd1E1dHhzc25oOVNYeUZGTklhcHpqNVVXd296VWs1UUZVVW1wOHNkeVYtU0JkSUpiVTJC?oc=5",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbG5MQzdOeUVJU1hYdk5hck9mTG9fU05PMng2Z29SZXNUU1VlTjB0Ty1DNGRha2hTYU9SMTRyWW1IalItdzVfbVM3Umh5U05xN3IxbU0ta00wWUdlY3ZxR3NPcjdIYVpQb2dJcW5ianBCa1dLT3pPU05MbXJ1b09Zb9IBgAFBVV95cUxQdGZZLWhCQ2I5a2JqN0hRSGJTc3pkT2xiVmFwU1VXRHU4LU5UZ1puTDd2M3RPaFRscVNIWTVuZkpGR1NkTUtUdFU2OHVkVUhpN3FDTk1QZEt3S1RmMVJqNElZYUxhX2I2WmZiQWFQM3VCZU82dzNjbDByTUI4VGdTdQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZ0g1UVktTnFoQVN0Q3VheGR0SF9BeTlkTUJVSmFLVENOaGRuTXhXUGZiejlLYnJINzVCQUtuMDlVTjNkTmdKVXY2TDRRdm5kV2Z0Y1htMGJCR09ZOC1MTjNYZU91Q2Z2LVh2eVlvMVFqcVZET3pBYU1HcnpJTGhNMlRFNUtnZWl5Y3NmbXUtTndQYzdsQzA4NFFtd1NjczhQbHZpQXJBVGFjb2FaQXZWOExUQktUNGdOOWREOXZWbU1UMnhtckxMTmxVTzRHbW5qOXlSMFBPbTNKX0FpYkpMSzBoamVSWGdKUU83VUp1RWx0TEF3S3RaUVA3SHp4d3FYRUVVRw?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCZzJTcWxaRUVlR1lYenlVdlFkTS1BMHBZQ2g3N0FIVjh4OG41aXg1OFFxT015RS05aTNWV0lfcUxFa09rOE9ETU4wZlloUjFQVlcza1BheUwwR1JzcTE4WmpEcUZNOXpZV2hRaERFUHlnZ2dXb21N?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOEFBTXExYk1WVzVtYnlxdnR4eHNmMkswT2RsYUdhRE5vVFRmVFpHMEN2b3VLbU4xRVJLbHJQYlFwMk9YU1Z0QVVWdGpILUJwb1RPMWtDeTBtVUU5WWVXdEpWemZsSndsbTFlNWZLbFlrNzYtNFFNS2ZIaDBIZkVVTDB3XzExaWVraDVnNDFoU21xZElZOEstSw?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUEJLMHNrNWZLbkx6MF8wTTROZ0tvSmxOX0NHVDEtTVl1MVJoVVpzMGNJOWMyb1JtbWJGZ09fX2dHNFhseUZNb3hOVENNa3lZdnhoU2k1YTloU0t1MmFObGV3SEo2SmhvRld6eXF4bHptdE1WcGRtNUVuNU1ueXZaYXkzMDNhZw?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "Рада та Парламент ЄС досягли угоди щодо посилення CBAM",
-      "original_title": "Carbon border adjustment mechanism: Council and Parliament strike deal on stronger rules",
-      "summary": "Рада ЄС і Європейський парламент уклали тимчасову політичну угоду про посилення механізму кордонного коригування викидів вуглецю (CBAM). Це інструмент ЄС для запобігання викидам вуглецю за межами Союзу та підтримки глобальної декарбонізації.",
-      "source": "Рада ЄС",
-      "publisher": "Рада ЄС"
-    },
-    {
-      "title": "US tariffs push Indonesia to reassess Chinese capital",
-      "original_title": "How new US tariffs are forcing Indonesia to rethink reliance on Chinese capital - South China Morning Post",
-      "summary": "Нові тарифні обмеження США змушують індонезійський уряд переглянути залежність від китайського капіталу. Це може вплинути на структуру іноземних інвестицій у країні, оскільки індонезійські інвестори шукають альтернативні джерела фінансування.",
-      "source": "Китай · макроекономіка та монетарна політика",
-      "publisher": "South China Morning Post"
-    },
-    {
-      "title": "Russia‑Pakistan economic cooperation faces real‑world challenges",
-      "original_title": "Why Russia Pakistan Economic Cooperation Still Hits Real-wor - ИФЗ РАН",
-      "summary": "Стаття зазначає, що, незважаючи на спроби, економічна співпраця між Росією та Пакистаном продовжує зустрічатися з практичними труднощами.",
-      "source": "РФ · економіка, бюджет і зовнішня торгівля",
-      "publisher": "ИФЗ РАН"
-    },
-    {
-      "title": "Аргентина інвестує $51 млрд у LNG для Азії",
-      "original_title": "Argentina's $51 Billion LNG Gamble Is a Bet on Asian Demand - Crude Oil Prices Today | OilPrice.com",
-      "summary": "Аргентина планує інвестувати 51 мільярд доларів у проєкт зрідженого природного газу, орієнтований на попит азійських країн. Це свідчить про спробу країни розширити експорт енергоносіїв у напрямку Азії.",
-      "source": "Енергетика та LNG",
-      "publisher": "Crude Oil Prices Today | OilPrice.com"
-    },
-    {
-      "title": "Росія стикається з гострим дефіцитом робочої сили",
-      "original_title": "Russia Faces an Acute Labor Shortage Due to Deportation and Emigration - Modern Diplomacy",
-      "summary": "У Росії спостерігається різкий дефіцит робочої сили, який, за даними Modern Diplomacy, зумовлений масовими депортаціями та еміграцією. Це створює негайні проблеми для ринку праці країни.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "Modern Diplomacy"
-    },
-    {
-      "title": "US Warns Firms: Six Chinese Decrees Pose Legal Risks",
-      "original_title": "Ahead of Trump-Xi Summit, U.S. Warns Firms Six Chinese Decrees Turn Routine Business Into Legal Liabilities - Latin Times",
-      "summary": "Ahead of the Trump‑Xi summit, the U.S. issued a warning that six newly issued Chinese decrees could turn routine business activities into legal liabilities for companies. The notice signals heightened compliance risks and potential legal exposure for firms operating in China.",
-      "source": "Китай · торгівля, угоди й обмеження",
-      "publisher": "Latin Times"
-    },
     {
       "title": "Центральний банк РФ відновить щомісячні репо‑аукціони",
       "original_title": "The Central Bank will hold monthly repo auctions for the first time since March 2025 · EIA - eia.media",
@@ -1341,6 +1299,48 @@
       "summary": "France and Britain have called on the EU and partner countries to intensify pressure on Moscow over its shadow fleet, a network of vessels used to evade sanctions. The appeal aims to coordinate stricter measures against the fleet, signalling heightened diplomatic and economic pressure on Russia.",
       "source": "РФ · економіка, бюджет і експорт",
       "publisher": "Yahoo"
+    },
+    {
+      "title": "US warning підвищує занепокоєння іноземних керівників щодо Китаю",
+      "original_title": "Foreign executives' concerns grow over China as US warns of risks - Barchart.com",
+      "summary": "Foreign executives increasingly express concerns about operating in China after the United States issued a warning about associated risks. The heightened apprehension reflects growing uncertainty for multinational firms engaged with the Chinese market.",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "Barchart.com"
+    },
+    {
+      "title": "DW: П'ять фактів про зерно та війну в Україні",
+      "original_title": "Five facts on grain and the war in Ukraine - DW.com",
+      "summary": "DW.com опублікував статтю, у якій подано п'ять ключових фактів щодо українського зерна в умовах війни. У матеріалі розглядаються питання виробництва, експорту та впливу конфлікту на аграрний сектор.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "DW.com"
+    },
+    {
+      "title": "UBS опублікував огляд американського ринку нерухомості на грудень 2026",
+      "original_title": "US real estate outlook – Edition December 2026 - UBS",
+      "summary": "UBS випустив звіт US real estate outlook за грудень 2026, у якому представлено прогнози та оцінки стану ринку нерухомості США.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "UBS"
+    },
+    {
+      "title": "Eisenkot near coalition deal; 500 troops may go to Gaza",
+      "original_title": "Eisenkot nears coalition agreement; ISF could deploy 500 troops to Gaza TV7 Israel News 4 Dec. - TV7 Israel News",
+      "summary": "Defense Minister Eisenkot is close to finalizing a coalition agreement that would allow the Israel Security Forces to deploy up to 500 troops to Gaza. The move could increase military presence in the region, potentially affecting security dynamics.",
+      "source": "Коридори · IMEC",
+      "publisher": "TV7 Israel News"
+    },
+    {
+      "title": "Латинська Америка стикається з дорожчим капіталом у 2027",
+      "original_title": "Latin America faces costlier capital in 2027 - LatinFinance",
+      "summary": "LatinFinance повідомляє, що у 2027 році країни Латинської Америки очікують підвищення вартості капіталу. Це ускладнить фінансування інвестицій і збільшить витрати позичальників.",
+      "source": "Глобальні сировинні ринки",
+      "publisher": "LatinFinance"
+    },
+    {
+      "title": "Можливе підвищення ставок у Японії ще цього місяця",
+      "original_title": "Another Interest Rate Hike May Come This Month - Powderlife Niseko",
+      "summary": "Powderlife Niseko повідомляє, що в Японії може відбутися ще одне підвищення облікової ставки протягом поточного місяця. Це вказує на продовження жорсткої монетарної політики Банку Японії. Подальше підвищення вплине на вартість кредитування та валютний курс.",
+      "source": "Японія · монетарна політика",
+      "publisher": "Powderlife Niseko"
     }
   ]
 }

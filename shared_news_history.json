@@ -6,9 +6,11 @@
     "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program",
     "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow",
     "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record",
+    "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/04/space-council-agrees-to-strengthen-the-eu-s-space-programme-agency",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation",
     "https://defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report",
+    "https://defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons",
     "https://defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza",
     "https://defensenews.com/video/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show",
     "https://defensescoop.com/2026/12/04/afwerx-counter-drone-analytics-prototype-base-operations",
@@ -18,6 +20,7 @@
     "https://middleeasteye.net/live-blog/live-blog-update/guterres-calls-israel-remove-all-obstacles-gaza-humanitarian-relief",
     "https://middleeasteye.net/live-blog/live-blog-update/qatars-emir-and-trump-discuss-regional-diplomacy-maritime-security-and",
     "https://militarnyi.com/uk/news/98-zagyblyh-za-43-dni-255-go-polku-rf",
+    "https://militarnyi.com/uk/news/danska-model-ukrayinske-raketne-ozbroyennya",
     "https://militarnyi.com/uk/news/izrayilskyj-apache-poshkodyly-striletskym",
     "https://militarnyi.com/uk/news/nato-perekryye-baltijske-more-v-razi-napadu",
     "https://militarnyi.com/uk/news/pershyj-eurofighter-typhoon-debyutnyj-polit",
@@ -25,15 +28,23 @@
     "https://navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel",
     "https://navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fR3NCUVo0bzdCWVdGZDhodE1hSnFSOXRaZlJtV2hKWWE1YTNrdkRoYjgzYzNReHhCRTROQXA0ZlFuczdSLWtKbVVEY3pTcVJiV21z",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCZzJTcWxaRUVlR1lYenlVdlFkTS1BMHBZQ2g3N0FIVjh4OG41aXg1OFFxT015RS05aTNWV0lfcUxFa09rOE9ETU4wZlloUjFQVlcza1BheUwwR1JzcTE4WmpEcUZNOXpZV2hRaERFUHlnZ2dXb21N",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kRFlXb3VNS1Y1U0tTTVF6UGJsMElWNWtKNFNjUmVjNDZibHdfbzFLVExaZ05uTEFRVk5Pd0RLUTk5MXdKeGV6Z1d5MFJsUFctc19YT1dhcGF1Rzd0SEJaU0NMMnRYdGs1YS1IbVJ0RVdtalM1WmpBVjd1cw",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hU0lDVVVLS2k2dXBwaHZCV2o4TXZVcjJxaDhNN0FBM3pfT1VwRVpodmVvdzg1YWQ1dHkxQU1CMmVRRExGeFhpUGVUUXc5eEM5Z3BneEQxQUpOc0ZYaUpaLWFEVk9UUDd3X0JSMUdzcFkzbG52QnNrbGQxdTY",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbG5MQzdOeUVJU1hYdk5hck9mTG9fU05PMng2Z29SZXNUU1VlTjB0Ty1DNGRha2hTYU9SMTRyWW1IalItdzVfbVM3Umh5U05xN3IxbU0ta00wWUdlY3ZxR3NPcjdIYVpQb2dJcW5ianBCa1dLT3pPU05MbXJ1b09Zb9IBgAFBVV95cUxQdGZZLWhCQ2I5a2JqN0hRSGJTc3pkT2xiVmFwU1VXRHU4LU5UZ1puTDd2M3RPaFRscVNIWTVuZkpGR1NkTUtUdFU2OHVkVUhpN3FDTk1QZEt3S1RmMVJqNElZYUxhX2I2WmZiQWFQM3VCZU82dzNjbDByTUI4VGdTdQ",
+    "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZ0g1UVktTnFoQVN0Q3VheGR0SF9BeTlkTUJVSmFLVENOaGRuTXhXUGZiejlLYnJINzVCQUtuMDlVTjNkTmdKVXY2TDRRdm5kV2Z0Y1htMGJCR09ZOC1MTjNYZU91Q2Z2LVh2eVlvMVFqcVZET3pBYU1HcnpJTGhNMlRFNUtnZWl5Y3NmbXUtTndQYzdsQzA4NFFtd1NjczhQbHZpQXJBVGFjb2FaQXZWOExUQktUNGdOOWREOXZWbU1UMnhtckxMTmxVTzRHbW5qOXlSMFBPbTNKX0FpYkpMSzBoamVSWGdKUU83VUp1RWx0TEF3S3RaUVA3SHp4d3FYRUVVRw",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUEJLMHNrNWZLbkx6MF8wTTROZ0tvSmxOX0NHVDEtTVl1MVJoVVpzMGNJOWMyb1JtbWJGZ09fX2dHNFhseUZNb3hOVENNa3lZdnhoU2k1YTloU0t1MmFObGV3SEo2SmhvRld6eXF4bHptdE1WcGRtNUVuNU1ueXZaYXkzMDNhZw",
     "https://news.google.com/rss/articles/CBMikgJBVV95cUxNeGFpSmgyNF9ib1FqTXZSRzhsRDRad2NwZnN6SEo5VjlIM0Z6V0YwVE5fUUttaWFreFdkTk1zN0R3RGJ3WVNqSTZvVzJyTXEzZ1hlV3NnZGt3YnRWR3dfMVVXZ3RNZEtpU1Q0OFhIS1V3QV9vZjRTRmFFbTdGNjF4T2gySlpQM05tdFJpS28tOGVSTktsZmdkdlEtUzJZdjFyMG5PR3NlVm9mWTZFYXo3ZWpwSjQyMk50d1BUN1JfOGJsTktHWXRPbjY2WmhJa2VXVGRvenNkNlB1d0lVREdXMVZCSWczcGhMZmp4UHF2Z29pYWJDUEdWTThTcTVZQ1pxRW04N1N6Vld5eU04ZjBHeFVn0gGXAkFVX3lxTE10c1hjVDlsN05oOXpWVXNfSzc3NmtkckxTVzNCMUYwNnF0aDJNSVlIcnNZMVUzZ3NOR2pYWDBmVXByRVRtUXZXRjlXT2lfUlAzOXFzN1VmWE9KRGtCSFUzX1k0V3FkZ2Z0TXVJQ2xFd0FMVUlrVy1MYTJOWVZaeFlGZTBPaDhhUlB2UGlnMjVkaFdPUXpEVV84dkRYWmE1Sk8tbllsRmFOdk9KV09INmZjNFZLcVJmVHRNRUJyX3VVVGJoT0d1N1Rjbmc2LUJfRF81S3lIcl9XeVB6b20wVG5Mdk8zNlhRT2J6aFFlcnlobUIxTjZYdVhyRmFSQ1hPQWVkbDVNdFBScHR0Zk1mUEhleG05cXpoUQ",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSE9wSEp2SmQyTkc4dlQ4UUw4QXBlRzlHcHM1dXF3WWxwdjk2MC1JTXpKMnJkbG51dTEtbDNCOGdqR21DOXFGbml2NWw1T2tPUkhTUGI5UFpqTW5sRVdBMV9Ham5VWlJXWFphdEpYLXEwXzR5WlNDMnV5SWhhZVFoS3Ztc3pGTDBQb2VFQjF2UVZyd2RkZV9J",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlF6aGctN3hRUWxETDhxaUhkZ3RnY01obWJUckRUTW5kM0pITTIwbUpJX3RDeUZGa29UYTUtWk5Pek94VDJoMGZaYjNxaXA0T2ctVVBqTzl5eExZRkp6a2N4NF9uVVRINDRqNmRTZVcwcTFYNks3Y0RweU1tY1Y4N2JpdUxQOEMtMTFTNTNTS2xyUmxDdlZF",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOEFBTXExYk1WVzVtYnlxdnR4eHNmMkswT2RsYUdhRE5vVFRmVFpHMEN2b3VLbU4xRVJLbHJQYlFwMk9YU1Z0QVVWdGpILUJwb1RPMWtDeTBtVUU5WWVXdEpWemZsSndsbTFlNWZLbFlrNzYtNFFNS2ZIaDBIZkVVTDB3XzExaWVraDVnNDFoU21xZElZOEstSw",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMEVrMlhqU1dwdWVFY2lsVW01SUNPRHdacXFoVlZxSHVnS0hWUXhKWnhzRzRsd0RYUnlKY2NhWUVyMjlHMm0yYk9HM1JGSTd2Y1FfMGJXYVRfYWFSeW5DTW04ejhka3JvcDZYa0p0eng0LVJCb3l6eUdwNzdkYURWZWdjdG5fUHR5OE1GVkhrYUtJc0Z0NmhDdXo2WQ",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2FxdENVYlMzVlhNSmdScjI3djVWUmE1Q1c1NkpCcTRFdjI4RmZfbVJjcXRXMnFaRlVtX2I2bVkwNlJsVjk3d1R2S3A1WV8wQ2ZQTDJBWmtaWlROMVNiTkZxeDFPRWFCYndBME9JZnFzM1Z0andZQTVodkJYQ2dEaFk2SHFTOFhURHJsa0pQY1Atem1GQURKT3ZEOUQzMVJBVlFtOQ",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDBiNFlxbWpIa2p3clZmYU5BZndGRV9TdkZLWElyYlBJM1lTclIzRThGMnFKM0VLMDJKcFAtZVJBVnQwWjZFN3VoY3lUWXZNWHhwSE5xWlJNOGdkLXZGbWpNVGxQSlVYenRfUThFZ0FmSEpKT0tiTHJJd1E1dHhzc25oOVNYeUZGTklhcHpqNVVXd296VWs1UUZVVW1wOHNkeVYtU0JkSUpiVTJC",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWE5YcU16WUJHNzIySW9UMjNVZ3ZlN0lTMVllQlpGY056Z3VsMVZFbU9CS0d4QmEyemt6ZG5oRFR4RkJXb1BZUWdSRGFsSXV1NXhzTkduOU1jRWZUYVZVdTB1d0RnR0JuTk1jWVJ2OGFncjZIclQ4OERtdmdQZ1YtNWtmTGVWaGFGZWMycVNLY3pDVExpRW10ZVFUWDU1aTdrTzZnSHJielRYTjB0UWlxdUprMVR5RzRmTFE",
     "https://twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast",
     "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218",
+    "https://twz.com/sea/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10000th-delivery",
     "https://twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
     "https://twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east",
     "https://twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report"
@@ -250,6 +261,46 @@
       "published": "2026-12-04T14:37:00+00:00"
     },
     {
+      "title": "Чорний крилатий ракетний Tomahawk повернувся: ВМС доставили 10 000‑й ракетний комплект",
+      "original_title": "Black Tomahawk Cruise Missile Reemerges As Navy Marks 10,000th Delivery",
+      "summary": "Військово‑морські сили США представили Tomahawk у новій глянцево‑чорній покритті, що вперше з’явилося під час стартових ударів у операції проти Ірану. Чорний колір, ймовірно, є радаропоглинаючим, що підвищує виживаність під час протиморських атак, а також може свідчити про нову варіант Block Va (Maritime Strike Tomahawk). Доставка 10 000‑ї ракети підкреслює масштабність арсеналу та готовність до інтенсивних морських операцій.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/sea/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10000th-delivery",
+      "published": "2026-12-04T17:38:09+00:00"
+    },
+    {
+      "title": "Армія США орієнтується на модульні, plug-and-play озброєння у нових закупівлях",
+      "original_title": "US Army to prioritize plug-and-play features in spending on new weapons",
+      "summary": "Під керівництвом підсекретаря Майка Обадала армія розробляє модульні, відкриті системи, що дозволяють швидко інтегрувати нові сенсори, дрони та AI‑технології. Це зменшує залежність від одного постачальника і підвищує стійкість сил у бойових умовах. Очікується, що нові закупівлі підвищать точність, мобільність і швидкість прийняття рішень у довгострокових мережевих операціях.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons",
+      "published": "2026-12-04T19:10:10+00:00"
+    },
+    {
+      "title": "Виконавчий підполковник Кілбі відходить у відставку, поки Сенат розглядає кандидатуру Скілмана",
+      "original_title": "VCNO Kilby retires amid pending Skillman nomination in the Senate",
+      "summary": "Кілбі, який очолював операції ВМС США з січня 2024 року, оголосив про відставку, що відбулася під час розгляду Сенатом кандидатури Скілмана на посаду VCNO. Це створює перехідний період у командуванні ВМС, де новий лідер повинен швидко адаптуватися до стратегічних завдань, включаючи розгортання підводних сил і підтримку морських операцій.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate",
+      "published": "2026-12-04T19:34:09+00:00"
+    },
+    {
+      "title": "Eisenkot near coalition deal; 500 troops may go to Gaza",
+      "original_title": "Eisenkot nears coalition agreement; ISF could deploy 500 troops to Gaza TV7 Israel News 4 Dec. - TV7 Israel News",
+      "summary": "Defense Minister Eisenkot is close to finalizing a coalition agreement that would allow the Israel Security Forces to deploy up to 500 troops to Gaza. The move could increase military presence in the region, potentially affecting security dynamics.",
+      "source": "Коридори · IMEC",
+      "publisher": "TV7 Israel News",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCZzJTcWxaRUVlR1lYenlVdlFkTS1BMHBZQ2g3N0FIVjh4OG41aXg1OFFxT015RS05aTNWV0lfcUxFa09rOE9ETU4wZlloUjFQVlcza1BheUwwR1JzcTE4WmpEcUZNOXpZV2hRaERFUHlnZ2dXb21N",
+      "published": "2026-12-04T19:37:05+00:00"
+    },
+    {
       "title": "Кіберексперти вимагають відповідальності після порушення безпеки Cloud One",
       "original_title": "Cyber experts call for accountability following Cloud One breach",
       "summary": "У ППО виявили, що під час оновлення платформи Cloud One зловмисники проникли в систему, а затримка у виявленні склала дні. Платформа об’єднує дані командування, логістики та персоналу, працюючи на чотирьох хмарних провайдерах (AWS, Azure, Google Cloud, Oracle), що підвищує ризики безпеки. Експерти попереджають, що з використанням штучного інтелекту хакери зможуть швидко експлуатувати вразливості, тому потрібен миттєвий моніторинг і суворі стандарти кіберзахисту для всіх постачальників.",
@@ -318,6 +369,16 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/98-zagyblyh-za-43-dni-255-go-polku-rf",
       "published": "2026-12-04T20:44:07+00:00"
+    },
+    {
+      "title": "Данська модель: €472 млн на українське ракетне озброєння",
+      "original_title": "«Данська модель»: на українське ракетне озброєння вже спрямували €472 млн",
+      "summary": "Міністерство оборони повідомило, що в рамках «данської моделі» вже виділено 472 млн євро на закупівлю ракетних систем українського виробництва. Фінансування здійснюється за рахунок внесків партнерських країн та доходів від заморожених російських активів, які ЄС передає через Європейський фонд миру. Ці кошти дозволять прискорити постачання нових ракетних комплексів, підвищуючи вогневу потужність та автономність ЗСУ у протиракетній обороні.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/danska-model-ukrayinske-raketne-ozbroyennya",
+      "published": "2026-12-04T21:31:04+00:00"
     },
     {
       "title": "AFWERX впроваджує прототип аналітики проти дронів через збільшення несанкціонованих проникнень",
@@ -400,6 +461,16 @@
       "published": "2026-12-04T23:58:22+00:00"
     },
     {
+      "title": "DW: П'ять фактів про зерно та війну в Україні",
+      "original_title": "Five facts on grain and the war in Ukraine - DW.com",
+      "summary": "DW.com опублікував статтю, у якій подано п'ять ключових фактів щодо українського зерна в умовах війни. У матеріалі розглядаються питання виробництва, експорту та впливу конфлікту на аграрний сектор.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "DW.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbG5MQzdOeUVJU1hYdk5hck9mTG9fU05PMng2Z29SZXNUU1VlTjB0Ty1DNGRha2hTYU9SMTRyWW1IalItdzVfbVM3Umh5U05xN3IxbU0ta00wWUdlY3ZxR3NPcjdIYVpQb2dJcW5ianBCa1dLT3pPU05MbXJ1b09Zb9IBgAFBVV95cUxQdGZZLWhCQ2I5a2JqN0hRSGJTc3pkT2xiVmFwU1VXRHU4LU5UZ1puTDd2M3RPaFRscVNIWTVuZkpGR1NkTUtUdFU2OHVkVUhpN3FDTk1QZEt3S1RmMVJqNElZYUxhX2I2WmZiQWFQM3VCZU82dzNjbDByTUI4VGdTdQ",
+      "published": "2026-12-05T01:06:26+00:00"
+    },
+    {
       "title": "Трамп використовує промову на форумі Рейгана, щоб захистити зовнішньополітичний рекорд",
       "original_title": "Trump uses Reagan forum speech to defend foreign policy record",
       "summary": "Трамп під час виступу на форумі, присвяченому Рейгану, захищав свою зовнішньополітичну діяльність, стверджуючи, що США можуть нейтралізувати будь-які загрози, зокрема Іран, коли захочуть. Така риторика підкреслює його позицію щодо демонстрації військової готовності та впливу на міжнародну безпеку. Коментар може вплинути на сприйняття американської зовнішньої політики серед союзників і противників.",
@@ -408,6 +479,56 @@
       "channel": "miltech",
       "link": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record",
       "published": "2026-12-05T01:27:28+00:00"
+    },
+    {
+      "title": "Латинська Америка стикається з дорожчим капіталом у 2027",
+      "original_title": "Latin America faces costlier capital in 2027 - LatinFinance",
+      "summary": "LatinFinance повідомляє, що у 2027 році країни Латинської Америки очікують підвищення вартості капіталу. Це ускладнить фінансування інвестицій і збільшить витрати позичальників.",
+      "source": "Глобальні сировинні ринки",
+      "publisher": "LatinFinance",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOEFBTXExYk1WVzVtYnlxdnR4eHNmMkswT2RsYUdhRE5vVFRmVFpHMEN2b3VLbU4xRVJLbHJQYlFwMk9YU1Z0QVVWdGpILUJwb1RPMWtDeTBtVUU5WWVXdEpWemZsSndsbTFlNWZLbFlrNzYtNFFNS2ZIaDBIZkVVTDB3XzExaWVraDVnNDFoU21xZElZOEstSw",
+      "published": "2026-12-05T02:23:37+00:00"
+    },
+    {
+      "title": "Рада ЄС ухвалила рішення 26 червня 2026 року",
+      "original_title": "16667/26 1 COMPET.2 Council of the European Union (1) At its meeting on 26 June 2026, the Council adopted Decision the authoris - data.consilium.europa.eu",
+      "summary": "26 червня 2026 року під час засідання Ради Європейського Союзу було прийняте рішення, опубліковане на офіційному порталі data.consilium.europa.eu. Це формальне рішення, прийняте колегіальним органом ЄС, що підтверджує виконання процедурних вимог Союзу. У матеріалі не вказано зміст рішення, проте його ухвалення фіксується як офіційний акт Європейської ради.",
+      "source": "EU Diplomacy",
+      "publisher": "data.consilium.europa.eu",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kRFlXb3VNS1Y1U0tTTVF6UGJsMElWNWtKNFNjUmVjNDZibHdfbzFLVExaZ05uTEFRVk5Pd0RLUTk5MXdKeGV6Z1d5MFJsUFctc19YT1dhcGF1Rzd0SEJaU0NMMnRYdGs1YS1IbVJ0RVdtalM1WmpBVjd1cw",
+      "published": "2026-12-05T03:34:05+00:00"
+    },
+    {
+      "title": "Можливе підвищення ставок у Японії ще цього місяця",
+      "original_title": "Another Interest Rate Hike May Come This Month - Powderlife Niseko",
+      "summary": "Powderlife Niseko повідомляє, що в Японії може відбутися ще одне підвищення облікової ставки протягом поточного місяця. Це вказує на продовження жорсткої монетарної політики Банку Японії. Подальше підвищення вплине на вартість кредитування та валютний курс.",
+      "source": "Японія · монетарна політика",
+      "publisher": "Powderlife Niseko",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUEJLMHNrNWZLbkx6MF8wTTROZ0tvSmxOX0NHVDEtTVl1MVJoVVpzMGNJOWMyb1JtbWJGZ09fX2dHNFhseUZNb3hOVENNa3lZdnhoU2k1YTloU0t1MmFObGV3SEo2SmhvRld6eXF4bHptdE1WcGRtNUVuNU1ueXZaYXkzMDNhZw",
+      "published": "2026-12-05T03:37:43+00:00"
+    },
+    {
+      "title": "UBS опублікував огляд американського ринку нерухомості на грудень 2026",
+      "original_title": "US real estate outlook – Edition December 2026 - UBS",
+      "summary": "UBS випустив звіт US real estate outlook за грудень 2026, у якому представлено прогнози та оцінки стану ринку нерухомості США.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "UBS",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZ0g1UVktTnFoQVN0Q3VheGR0SF9BeTlkTUJVSmFLVENOaGRuTXhXUGZiejlLYnJINzVCQUtuMDlVTjNkTmdKVXY2TDRRdm5kV2Z0Y1htMGJCR09ZOC1MTjNYZU91Q2Z2LVh2eVlvMVFqcVZET3pBYU1HcnpJTGhNMlRFNUtnZWl5Y3NmbXUtTndQYzdsQzA4NFFtd1NjczhQbHZpQXJBVGFjb2FaQXZWOExUQktUNGdOOWREOXZWbU1UMnhtckxMTmxVTzRHbW5qOXlSMFBPbTNKX0FpYkpMSzBoamVSWGdKUU83VUp1RWx0TEF3S3RaUVA3SHp4d3FYRUVVRw",
+      "published": "2026-12-05T03:59:55+00:00"
+    },
+    {
+      "title": "US warning підвищує занепокоєння іноземних керівників щодо Китаю",
+      "original_title": "Foreign executives' concerns grow over China as US warns of risks - Barchart.com",
+      "summary": "Foreign executives increasingly express concerns about operating in China after the United States issued a warning about associated risks. The heightened apprehension reflects growing uncertainty for multinational firms engaged with the Chinese market.",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "Barchart.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDBiNFlxbWpIa2p3clZmYU5BZndGRV9TdkZLWElyYlBJM1lTclIzRThGMnFKM0VLMDJKcFAtZVJBVnQwWjZFN3VoY3lUWXZNWHhwSE5xWlJNOGdkLXZGbWpNVGxQSlVYenRfUThFZ0FmSEpKT0tiTHJJd1E1dHhzc25oOVNYeUZGTklhcHpqNVVXd296VWs1UUZVVW1wOHNkeVYtU0JkSUpiVTJC",
+      "published": "2026-12-05T04:00:06+00:00"
     }
   ]
 }

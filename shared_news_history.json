@@ -1,10 +1,10 @@
 {
   "links": [
     "https://army-technology.com/news/hanwha-nammo-norway-artillery",
-    "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products",
     "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report",
     "https://breakingdefense.com/2026/12/evolving-australias-industrial-ambitions-from-sustainment-to-sovereign-manufacturing",
     "https://breakingdefense.com/2026/12/going-camping-air-force-shares-timeline-for-low-cost-containerized-missile-program",
+    "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy",
     "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow",
     "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record",
     "https://breakingdefense.com/2026/12/vcno-kilby-retires-amid-pending-skillman-nomination-in-the-senate",
@@ -14,7 +14,6 @@
     "https://defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount",
     "https://defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report",
     "https://defensenews.com/land/2026/12/04/us-army-to-prioritize-plug-and-play-features-in-spending-on-new-weapons",
-    "https://defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza",
     "https://defensenews.com/video/2026/12/04/china-to-display-wide-array-of-weapons-at-air-show",
     "https://defensescoop.com/2026/12/04/afwerx-counter-drone-analytics-prototype-base-operations",
     "https://defensescoop.com/2026/12/04/cyber-experts-call-for-accountability-following-cloud-one-breach",
@@ -24,14 +23,15 @@
     "https://middleeasteye.net/live-blog/live-blog-update/iranian-foreign-minister-araghchi-meets-egypts-abdelatty-doha",
     "https://middleeasteye.net/live-blog/live-blog-update/qatars-emir-and-trump-discuss-regional-diplomacy-maritime-security-and",
     "https://militarnyi.com/uk/news/98-zagyblyh-za-43-dni-255-go-polku-rf",
+    "https://militarnyi.com/uk/news/afrykanskyj-korpus-vykorystovuye-starlink",
     "https://militarnyi.com/uk/news/danska-model-ukrayinske-raketne-ozbroyennya",
     "https://militarnyi.com/uk/news/izrayilskyj-apache-poshkodyly-striletskym",
     "https://militarnyi.com/uk/news/nato-perekryye-baltijske-more-v-razi-napadu",
-    "https://militarnyi.com/uk/news/pershyj-eurofighter-typhoon-debyutnyj-polit",
     "https://militarnyi.com/uk/news/polshha-do-nato-posylyty-shidnyj-flang",
     "https://militarnyi.com/uk/news/rosiyany-atakuvaly-pidzemnu-shkolu",
     "https://militarnyi.com/uk/news/z-kabinoyu-vid-ukrayinska-bronetehnika-na-mercedes-ta-korotshym-stvolom-novi-podrobytsi-pro-sau-marta",
     "https://navalnews.com/naval-news/2026/12/fincantieri-signs-contract-with-albanian-ministry-of-defence-for-one-new-naval-vessel",
+    "https://navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81",
     "https://navalnews.com/naval-news/2026/12/turkish-navy-conducts-siper-1d-qualification-firing-from-tcg-istanbul",
     "https://navalnews.com/naval-news/2026/12/video-kership-unveils-sv70-dc-drone-carrier",
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdkRjQXJ4M21iZF9oczJ3Y01SdS1jUUNyanp3QlIwblRCSUZKa3VwcE5NeGs1T1B5RWh6SHNVaTJ0bkNIZExRYlVsaTZjLWw3NFppWlU4aHN4QnI4QXNBREFOTEV5OXdwMk9FRWJpcUNFa28xRTQ3MzhGYmdsMXdhbGg2Q0VWbjdsdFV2YzB0eFh4NDVZRnZBRkhRbzFlV3dpUVc5UWRiYzNTc3pYaFlFVzdORWJHOVA2NDI3UnZxT3dBMVl6QTdDX0ZlcmcxVUpqVF9pY3VSc9IB3AFBVV95cUxPQkRPelRSbS04YjBvMll1MWNmNnA5TEpmRmtBdGpMdFd0bm52QzRaRjlha0hnLVA2X1UycE1oNFUtanNEaXQxdGpBUDg4SkRULVFXR255aXNydDU0Y0kxWVFfVEVwUy1SYW9WQXdRLS00ZWFyMGdHaEg5aUtsQWVfclNncWt0QlQ2VnpkcF91OTctZkw3VGxvTTEtalhMaGl0STJ5ZXN5c0luQ0RQWWg0UHhtQzNhV1d2MlE3cGQ4RDJ5NHgtZ0RQNGh4clJWS05idTk5WXpfZXh1QjZf",
@@ -39,7 +39,6 @@
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fR3NCUVo0bzdCWVdGZDhodE1hSnFSOXRaZlJtV2hKWWE1YTNrdkRoYjgzYzNReHhCRTROQXA0ZlFuczdSLWtKbVVEY3pTcVJiV21z",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCZzJTcWxaRUVlR1lYenlVdlFkTS1BMHBZQ2g3N0FIVjh4OG41aXg1OFFxT015RS05aTNWV0lfcUxFa09rOE9ETU4wZlloUjFQVlcza1BheUwwR1JzcTE4WmpEcUZNOXpZV2hRaERFUHlnZ2dXb21N",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kRFlXb3VNS1Y1U0tTTVF6UGJsMElWNWtKNFNjUmVjNDZibHdfbzFLVExaZ05uTEFRVk5Pd0RLUTk5MXdKeGV6Z1d5MFJsUFctc19YT1dhcGF1Rzd0SEJaU0NMMnRYdGs1YS1IbVJ0RVdtalM1WmpBVjd1cw",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hU0lDVVVLS2k2dXBwaHZCV2o4TXZVcjJxaDhNN0FBM3pfT1VwRVpodmVvdzg1YWQ1dHkxQU1CMmVRRExGeFhpUGVUUXc5eEM5Z3BneEQxQUpOc0ZYaUpaLWFEVk9UUDd3X0JSMUdzcFkzbG52QnNrbGQxdTY",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbG5MQzdOeUVJU1hYdk5hck9mTG9fU05PMng2Z29SZXNUU1VlTjB0Ty1DNGRha2hTYU9SMTRyWW1IalItdzVfbVM3Umh5U05xN3IxbU0ta00wWUdlY3ZxR3NPcjdIYVpQb2dJcW5ianBCa1dLT3pPU05MbXJ1b09Zb9IBgAFBVV95cUxQdGZZLWhCQ2I5a2JqN0hRSGJTc3pkT2xiVmFwU1VXRHU4LU5UZ1puTDd2M3RPaFRscVNIWTVuZkpGR1NkTUtUdFU2OHVkVUhpN3FDTk1QZEt3S1RmMVJqNElZYUxhX2I2WmZiQWFQM3VCZU82dzNjbDByTUI4VGdTdQ",
     "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZ0g1UVktTnFoQVN0Q3VheGR0SF9BeTlkTUJVSmFLVENOaGRuTXhXUGZiejlLYnJINzVCQUtuMDlVTjNkTmdKVXY2TDRRdm5kV2Z0Y1htMGJCR09ZOC1MTjNYZU91Q2Z2LVh2eVlvMVFqcVZET3pBYU1HcnpJTGhNMlRFNUtnZWl5Y3NmbXUtTndQYzdsQzA4NFFtd1NjczhQbHZpQXJBVGFjb2FaQXZWOExUQktUNGdOOWREOXZWbU1UMnhtckxMTmxVTzRHbW5qOXlSMFBPbTNKX0FpYkpMSzBoamVSWGdKUU83VUp1RWx0TEF3S3RaUVA3SHp4d3FYRUVVRw",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUEJLMHNrNWZLbkx6MF8wTTROZ0tvSmxOX0NHVDEtTVl1MVJoVVpzMGNJOWMyb1JtbWJGZ09fX2dHNFhseUZNb3hOVENNa3lZdnhoU2k1YTloU0t1MmFObGV3SEo2SmhvRld6eXF4bHptdE1WcGRtNUVuNU1ueXZaYXkzMDNhZw",
@@ -57,74 +56,13 @@
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWE5YcU16WUJHNzIySW9UMjNVZ3ZlN0lTMVllQlpGY056Z3VsMVZFbU9CS0d4QmEyemt6ZG5oRFR4RkJXb1BZUWdSRGFsSXV1NXhzTkduOU1jRWZUYVZVdTB1d0RnR0JuTk1jWVJ2OGFncjZIclQ4OERtdmdQZ1YtNWtmTGVWaGFGZWMycVNLY3pDVExpRW10ZVFUWDU1aTdrTzZnSHJielRYTjB0UWlxdUprMVR5RzRmTFE",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRmpwNW5YNTZOcFh5dmtHalJtMXFNRVNPQ19BUDJoNWxmaS1FNjYyZUZ5SWR3SExvX3IzSnlCMU84M0w1T1p3R2VRckZrS0N3Vy1QQTJLeHJobWZfZFBmTFNLZnpjNDByLUNhc1EtZUt5LUpSTHNja2ZDVUM0czFPQW9QOW16NHlTb2xpMDdjMnNlWW9teG1FUzdCVVE3SnpnRWZ2X0NRWUp0aDRHeG1NUzBBQy12UWE2b2RyOHQyRHZvYk16T2fSAcwBQVVfeXFMUHRLeEhsa1JqS0Q0dGdXczVOMjE1UWZVUU4yS05MWklLd2lXWkkyWnh5VUpiMW80a2FpUG0wMTB6aVdNcGc3QWVmeXVyM1NNR0NVNEZtMTVhQW1QeFBzMXBSZTdES1JrWWdJeDNSTnJpMDFaVDU0akdnZWRuRDR5TUpGdy1BblprUHFHazk3MXpvN3MtMEw1dVFXOVJ5emJyZWNZTWI1NHVhdWVhUDJ4Z0JMMWRwZExJQ3pmMWdaTHBUdi0wZ3oxT0llZF82",
     "https://twz.com/air/chinas-upgraded-j-20a-stealth-fighter-makes-its-zhuhai-debut",
-    "https://twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast",
     "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218",
     "https://twz.com/sea/black-tomahawk-cruise-missile-reemerges-as-navy-marks-10000th-delivery",
+    "https://twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
     "https://twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
-    "https://twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east",
     "https://twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report"
   ],
   "recent_posts": [
-    {
-      "title": "Перший Eurofighter Typhoon для Іспанії здійснив дебютний політ",
-      "original_title": "Перший Eurofighter Typhoon для заміни іспанських F/A-18 Hornet виконав дебютний політ",
-      "summary": "Eurofighter Typhoon у двомісній модифікації Halcón I піднявся над Тольєдо, пройшовши 55‑хвилинний випробувальний політ, під час якого перевіряли системи управління, паливну апаратуру та авіоніку. Літак оснащений оновленим апаратним та програмним забезпеченням, що підвищує його бойові можливості та готує до заміни застарілих F/A‑18 Hornet у складі 14‑го крила ВВС Іспанії.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/pershyj-eurofighter-typhoon-debyutnyj-polit",
-      "published": "2026-12-03T21:00:40+00:00"
-    },
-    {
-      "title": "Сотні лазерних ракет APKWS для систем VAMPIRE відправлені до Близького Сходу",
-      "original_title": "Dozens of VAMPIRE Counter-Drone Laser Rocket Systems Heading To Mideast",
-      "summary": "Армія США переказала майже 30 млн $ з фонду заміни озброєння для України на закупівлю 840 лазерних 70 мм ракет APKWS, які будуть використовуватись у 35 системах VAMPIRE. Ці системи забезпечать захист від безпілотників (C‑UAS) у зоні відповідальності CENTCOM, підвищуючи можливості протидії дроновим загрозам на Близькому Сході.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/land/dozens-of-vampire-counter-drone-laser-rocket-systems-heading-to-mideast",
-      "published": "2026-12-03T21:01:06+00:00"
-    },
-    {
-      "title": "Генерал США повідомив про готовність миротворчого контингенту у Південній Газі",
-      "original_title": "US general discusses peacekeeping force in southern Gaza",
-      "summary": "Генерал США заявив, що багатонаціональна миротворча сила готова розгорнути до 500 військових упродовж 60 днів у районі, контрольованому ізраїльськими силами. Така швидка мобілізація передбачає використання вже підготовлених підрозділів та логістичних ресурсів, що може забезпечити моніторинг та стабілізацію ситуації в Південній Газі, зменшуючи ризик подальшого ескалації конфлікту.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/video/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza",
-      "published": "2026-12-03T21:05:45+00:00"
-    },
-    {
-      "title": "Генеральний технічний директор армії закликає індустрію до спільної роботи над сумісністю моделей та симуляцій",
-      "original_title": "Army CTO urges industry teamwork to increase interoperability for modeling and simulation products",
-      "summary": "Генеральний технічний директор армії Алекс Міллер закликав оборонних підрядників об'єднати зусилля для створення спільних рішень у галузі моделювання та симуляції, щоб швидко розробляти, будувати, експлуатувати та впроваджувати їх у навчальні процеси. Він підкреслив необхідність уніфікованих стандартів та сумісних продуктів, що дозволять різним підрозділам та платформам працювати разом без технічних бар'єрів. Така інтеграція підвищить ефективність підготовки військ, скоротить час впровадження нових сценаріїв та забезпечить більш реалістичне тренування у складних бойових умовах.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/army-cto-urges-industry-teamwork-to-increase-interoperability-for-modeling-and-simulation-products",
-      "published": "2026-12-03T21:21:25+00:00"
-    },
-    {
-      "title": "Сі Цзіньпін взяв участь у 33-му неформальному засіданні лідерів АТЕС",
-      "original_title": "Home Resources In Focus Xi Jinping Attends the 33rd APEC Economic Leaders’ Meeting and Related Events - 中华人民共和国外交部",
-      "summary": "Голова КНР Сі Цзіньпін взяв участь у 33-му економічному засіданні лідерів АТЕС (APEC Economic Leaders' Meeting) та пов'язаних із ним заходах. Подія висвітлена Міністерством закордонних справ Китайської Народної Республіки та стосується офіційної участі китайського лідера у багатосторонньому міжнародному саміті.",
-      "source": "China Diplomacy",
-      "publisher": "中华人民共和国外交部",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hU0lDVVVLS2k2dXBwaHZCV2o4TXZVcjJxaDhNN0FBM3pfT1VwRVpodmVvdzg1YWQ1dHkxQU1CMmVRRExGeFhpUGVUUXc5eEM5Z3BneEQxQUpOc0ZYaUpaLWFEVk9UUDd3X0JSMUdzcFkzbG52QnNrbGQxdTY",
-      "published": "2026-12-03T22:30:44+00:00"
-    },
-    {
-      "title": "USS George Washington повертається з Близького Сходу до Японії після розгортання",
-      "original_title": "USS George Washington Heading Home After Combat Deployment To The Middle East",
-      "summary": "Корабель-авіаносець USS George Washington пройшов Сінгапурську протоку та ввійшов до Південно-Китайського моря, залишивши Близький Схід і повертаючись до Японії, де його екіпаж отримує житло в Йокосука за програмою Operation Ready Rack. Переміщення завершило перший за довгий час перебіг американських авіаносців у західному Тихому океані, що посилює присутність США в регіоні після відходу USS Theodore Roosevelt. Повернення відбувається одночасно з появою китайського авіаносця CNS Liaoning у Південно-Китайському морі, що підвищує напруженість у морсько-стратегічному протистоянні.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east",
-      "published": "2026-12-04T00:56:23+00:00"
-    },
     {
       "title": "Гутерріс вимагає від Ізраїлю припинити перешкоджання гуманітарній допомозі в Газі",
       "original_title": "Guterres calls on Israel to remove 'all obstacles' to Gaza humanitarian relief",
@@ -694,6 +632,46 @@
       "channel": "economy",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHVqOURqR3ctN25zT29yU0UzRC1vUXhDWTJNVkFqVHBwcVBDc21pRTZ6QTFNY2hfVmZ1ZXdSVmw1N3U5T18wbHBDTEtrdmdORzhpMjN5S2pIWUw3R0lXd3pvTlllaXlqT19lLVh5OGE0Q2tXVDZfMEJaTEpqTC1icWNGX0lvOEtoVTZv",
       "published": "2026-12-05T13:53:58+00:00"
+    },
+    {
+      "title": "Російський «Африканський корпус» користується Starlink у Малі без офіційного запуску",
+      "original_title": "Російський «Африканський корпус» використовує Starlink у Малі попри відсутність офіційного запуску",
+      "summary": "Звіт Conflict Insights Group виявив 16 мобільних пристроїв, підключених до мережі Starlink, з яких 14 працювали в Малі у 2025‑2026 роках. Термінали використовувалися російськими військовими через «сірий» ринок, обходячи заборону імпорту, що забезпечило їм високошвидкісний супутниковий зв'язок і підвищило можливості командування та управління в регіоні.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/afrykanskyj-korpus-vykorystovuye-starlink",
+      "published": "2026-12-05T19:56:11+00:00"
+    },
+    {
+      "title": "Каудл закликає Пентаон до загальнонаціональної стратегії спрямованої енергії",
+      "original_title": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
+      "summary": "Колишній заступник міністра оборони США Джеймс Каудл підкреслив необхідність розробки єдиної стратегії використання спрямованих енергетичних систем у всьому Пентаоні. Він наголошує, що лазерне озброєння має бути швидше інтегровано на кораблі ВМС, що підвищить їхню обороноздатність проти ракет і безпілотників. Така стратегія може суттєво змінити баланс сил, забезпечивши більш ефективний захист і можливість атак у морському просторі.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy",
+      "published": "2026-12-05T21:18:11+00:00"
+    },
+    {
+      "title": "Китайський тримаран‑дроновий корабель‑арсенал у вигляді контейнерних модулів",
+      "original_title": "Mystery Chinese Trimaran Is A Stealthy Drone Arsenal Ship Built Around Containerized Weapons",
+      "summary": "У Шанхаї виявлено безпілотний тримаран довжиною близько 55 м, спроектований як стелс‑платформа для модульних контейнерних боєприпасів. На борту розташовані короткоствольні гармати, системи VLS і відсіки для безпілотних літальних апаратів, які можна закривати ролетними дверима для зменшення радіолокаційної помітності. Така конфігурація дозволяє швидко змінювати озброєння та підвищує можливості Китаю у застосуванні морських дрон‑ройів і ракетних ударів.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
+      "published": "2026-12-05T21:35:33+00:00"
+    },
+    {
+      "title": "HII заклала киль авіаносця «Доріс Міллер» (CVN‑81)",
+      "original_title": "HII Lays Keel of Aircraft Carrier Doris Miller (CVN 81)",
+      "summary": "5 грудня 2026 року компанія HII у Newport News Shipbuilding заклала киль новому авіаносцю США «Доріс Міллер» (CVN‑81), що є важливим етапом будівництва. Це 10‑й корабель класу Форд, ядерний, з водотоннажністю близько 100 000 тонн і здатний нести до 90 літаків, включаючи F/A‑18E/F Super Hornet та E‑2D Advanced Hawkeye. Запуск цього авіаносця посилить морську потужність США та забезпечить довгострокову стратегічну присутність у світі.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81",
+      "published": "2026-12-05T21:36:02+00:00"
     }
   ]
 }

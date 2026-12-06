@@ -1,27 +1,17 @@
 {
   "links": [
-    "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report",
     "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert",
+    "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement",
     "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy",
-    "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow",
     "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic",
-    "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record",
     "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding",
-    "https://consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation",
-    "https://defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report",
     "https://defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2",
-    "https://defensescoop.com/2026/12/04/afwerx-counter-drone-analytics-prototype-base-operations",
-    "https://defensescoop.com/2026/12/04/cyber-experts-call-for-accountability-following-cloud-one-breach",
-    "https://defensescoop.com/2026/12/04/diu-space-force-tap-3-companies-tactical-c2-prototyping",
     "https://middleeasteye.net/live-blog/live-blog-update/araghchi-prince-faisal-call-preventing-escalation-insecurity",
     "https://middleeasteye.net/live-blog/live-blog-update/iranian-foreign-minister-araghchi-meets-egypts-abdelatty-doha",
     "https://middleeasteye.net/live-blog/live-blog-update/morning-recap-177",
-    "https://middleeasteye.net/live-blog/live-blog-update/qatars-emir-and-trump-discuss-regional-diplomacy-maritime-security-and",
-    "https://militarnyi.com/uk/news/98-zagyblyh-za-43-dni-255-go-polku-rf",
     "https://militarnyi.com/uk/news/afrykanskyj-korpus-vykorystovuye-starlink",
     "https://militarnyi.com/uk/news/alfa-sbu-urazyla-1200-okupantiv-za-dobu",
-    "https://militarnyi.com/uk/news/danska-model-ukrayinske-raketne-ozbroyennya",
-    "https://militarnyi.com/uk/news/izrayilskyj-apache-poshkodyly-striletskym",
+    "https://militarnyi.com/uk/news/golovni-zavdannya-suharevskogo",
     "https://militarnyi.com/uk/news/nimechchyna-otrymala-p-yatyj-p-8a-poseidon",
     "https://militarnyi.com/uk/news/rosiyany-atakuvaly-pidzemnu-shkolu",
     "https://militarnyi.com/uk/news/ukrayina-operatsiyi-proty-rosiyi-v-afryts",
@@ -32,221 +22,29 @@
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdkRjQXJ4M21iZF9oczJ3Y01SdS1jUUNyanp3QlIwblRCSUZKa3VwcE5NeGs1T1B5RWh6SHNVaTJ0bkNIZExRYlVsaTZjLWw3NFppWlU4aHN4QnI4QXNBREFOTEV5OXdwMk9FRWJpcUNFa28xRTQ3MzhGYmdsMXdhbGg2Q0VWbjdsdFV2YzB0eFh4NDVZRnZBRkhRbzFlV3dpUVc5UWRiYzNTc3pYaFlFVzdORWJHOVA2NDI3UnZxT3dBMVl6QTdDX0ZlcmcxVUpqVF9pY3VSc9IB3AFBVV95cUxPQkRPelRSbS04YjBvMll1MWNmNnA5TEpmRmtBdGpMdFd0bm52QzRaRjlha0hnLVA2X1UycE1oNFUtanNEaXQxdGpBUDg4SkRULVFXR255aXNydDU0Y0kxWVFfVEVwUy1SYW9WQXdRLS00ZWFyMGdHaEg5aUtsQWVfclNncWt0QlQ2VnpkcF91OTctZkw3VGxvTTEtalhMaGl0STJ5ZXN5c0luQ0RQWWg0UHhtQzNhV1d2MlE3cGQ4RDJ5NHgtZ0RQNGh4clJWS05idTk5WXpfZXh1QjZf",
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTkhYTUlac1VybkxMSVdqQjBPbXU1RldnVXE1dzdZWWQ5V3VDZ2VuTmhrdFhONV9Tcm9TTWRMUEU2d3ZzTTl3akZsYzEzMzQ4azZrN1B3ekVEeDgzMGlhZ2lsYy1CeEZPWHJFbW51cTBBVTFSeEEyX3A5c1J2WUNkaFpPUUV3RkxobnVWMXRjLWVGWmpjcVRjWktpTkxBTkJHY0FwVUIySUJzTWpxTjFjbHJTNG9haFR6Uk1sR0JCa2tFV2ZhcTgyM2I3Z3lrNUV3aXlBc2ZxUGxIX05NVVNnV3k4Rm9iZw",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LeDd5TGNPRjl6Yml1dUdNMW04UFZvMGZ1bWE2RExPWUhONDRkdVJ5dUlVeERURGV1STN0TzFmNmxHek9fQk5LWnhTVUxJQmNyeTIw",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZ2Jkd2NnZ2ZqaERHcUUxcTFyWmEzVXdwSXEwZ0ZLck9TQ1Q1VkxRZlUteHBuWHh2eUpjam5nQzVsQjNhV3cyd25oa1Ezejdoc2ptWEhDVjZBZw",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kRFlXb3VNS1Y1U0tTTVF6UGJsMElWNWtKNFNjUmVjNDZibHdfbzFLVExaZ05uTEFRVk5Pd0RLUTk5MXdKeGV6Z1d5MFJsUFctc19YT1dhcGF1Rzd0SEJaU0NMMnRYdGs1YS1IbVJ0RVdtalM1WmpBVjd1cw",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tUTNTNFBtVGRCUGtRdkEwN3dZeENIT3pySWppZ1hqNXI3RWkyLWJOSXhtX1RHNllXY29zTlNoZUMxelN2dmN0RXVZUWNrQ2p1eWNZLVdHdEVBNVNaWGpyR2lzM2RxLW5adWhUb2ZwYjJMT0RqXy1mNS0wQk11RlE",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbG5MQzdOeUVJU1hYdk5hck9mTG9fU05PMng2Z29SZXNUU1VlTjB0Ty1DNGRha2hTYU9SMTRyWW1IalItdzVfbVM3Umh5U05xN3IxbU0ta00wWUdlY3ZxR3NPcjdIYVpQb2dJcW5ianBCa1dLT3pPU05MbXJ1b09Zb9IBgAFBVV95cUxQdGZZLWhCQ2I5a2JqN0hRSGJTc3pkT2xiVmFwU1VXRHU4LU5UZ1puTDd2M3RPaFRscVNIWTVuZkpGR1NkTUtUdFU2OHVkVUhpN3FDTk1QZEt3S1RmMVJqNElZYUxhX2I2WmZiQWFQM3VCZU82dzNjbDByTUI4VGdTdQ",
     "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZ0g1UVktTnFoQVN0Q3VheGR0SF9BeTlkTUJVSmFLVENOaGRuTXhXUGZiejlLYnJINzVCQUtuMDlVTjNkTmdKVXY2TDRRdm5kV2Z0Y1htMGJCR09ZOC1MTjNYZU91Q2Z2LVh2eVlvMVFqcVZET3pBYU1HcnpJTGhNMlRFNUtnZWl5Y3NmbXUtTndQYzdsQzA4NFFtd1NjczhQbHZpQXJBVGFjb2FaQXZWOExUQktUNGdOOWREOXZWbU1UMnhtckxMTmxVTzRHbW5qOXlSMFBPbTNKX0FpYkpMSzBoamVSWGdKUU83VUp1RWx0TEF3S3RaUVA3SHp4d3FYRUVVRw",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUEJLMHNrNWZLbkx6MF8wTTROZ0tvSmxOX0NHVDEtTVl1MVJoVVpzMGNJOWMyb1JtbWJGZ09fX2dHNFhseUZNb3hOVENNa3lZdnhoU2k1YTloU0t1MmFObGV3SEo2SmhvRld6eXF4bHptdE1WcGRtNUVuNU1ueXZaYXkzMDNhZw",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeXJUN0wwazRDTFdZQ0dlVUZmUXFOREFIQ2xrdHEtdTh0cEdVRjFOUkY1ejZ6ZVFzOUN0UzNpMWJ4TU5oZzBYSU4zazViNm1kUXdjMzU2UWhIVHFpZzNWcHVMcV9CR1ZNZTdjZ204WWlJUU9SZWs5WWgxbFFJelp5LWNjMDFXY1px",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHVqOURqR3ctN25zT29yU0UzRC1vUXhDWTJNVkFqVHBwcVBDc21pRTZ6QTFNY2hfVmZ1ZXdSVmw1N3U5T18wbHBDTEtrdmdORzhpMjN5S2pIWUw3R0lXd3pvTlllaXlqT19lLVh5OGE0Q2tXVDZfMEJaTEpqTC1icWNGX0lvOEtoVTZv",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlF6aGctN3hRUWxETDhxaUhkZ3RnY01obWJUckRUTW5kM0pITTIwbUpJX3RDeUZGa29UYTUtWk5Pek94VDJoMGZaYjNxaXA0T2ctVVBqTzl5eExZRkp6a2N4NF9uVVRINDRqNmRTZVcwcTFYNks3Y0RweU1tY1Y4N2JpdUxQOEMtMTFTNTNTS2xyUmxDdlZF",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOEFBTXExYk1WVzVtYnlxdnR4eHNmMkswT2RsYUdhRE5vVFRmVFpHMEN2b3VLbU4xRVJLbHJQYlFwMk9YU1Z0QVVWdGpILUJwb1RPMWtDeTBtVUU5WWVXdEpWemZsSndsbTFlNWZLbFlrNzYtNFFNS2ZIaDBIZkVVTDB3XzExaWVraDVnNDFoU21xZElZOEstSw",
+    "https://news.google.com/rss/articles/CBMijgJBVV95cUxNU1ZjWWpoZjZ5YzBXNE90MlBrdFRVaXY2dWt4WVFDZUhKUG5YbG1JczYtdlc1cU81Zmx2LUt1Tnl6UjMycU1XaGFvMEVmU1lScVhid3liUGJfZ0NJaEdjZWp2MFEyUTgzUTdqLXJVczZ5RVNFN1A1VDd5Szh6UW1lRWtnZHNRYk1CcGpIN09PbTc5Sm1IVUpDeEZZcndrRFpEUTU4bkk2Tm1BRF9PV0xVU095MFhsTlZFSTRuRVJTY0wxTm5SelUwUnZDMTlnRTlKaVVZZVBORWVZMmExR0EzZlY4MmNJT0pWaTQ5VzFxMHExSUVXbzI4b3hKbUhlMTRIMDlmZUY0RVRDdkpjdWc",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnpneW5zYVkxZEVDQTBhS2RpX25EYVNMajAyNlZ2UlVkdXVNXy0wOVZNdUdSaVhzSlhvYnRVRU9rRTV4MTBHTXc2alJaZkpTeWM1QlVuZmk3NTVqRnZBc25OVE5iU2k5SkkyYTZEZWZRSmJySFFvZWM2bnpIZTVqV3h3dVJ6UWdhYkpJVnRaMDI2T2hUVG9j",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxNdm56VFZqcVkzZTdRV2Jvbjc4LVhLZUNDUVNNNjJKOFh2STV1RHgtZXJPLXZzT1d3Zy1tNXhBY2pPLUJqRVloRzNGbFpNaFpQZVhraVI5alhLd0lNMzZrd2ZxYUdKQWlCSjZSY2Z1MHJPQk9FZ1hRZmZCZFFfc2kwSnByVWlrMzJKWnBxVnJ4NGxWdi1VS1dsa1lmRDlYUQ",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxOd1dUZ1JkbzlqdUtreE54TTN3OHR2WlNETlJiYXZNOG5ScG5aQ2I1NHZudjBuWEk0OVNPVGs5Qk85Z001ZGpQS2kwTEt1WTRURnpQUlYyd0wtYTlmSlZxMl9GNmItYlZhR0lpQURzMXdqZ1pMUUYxSmo4blM1b0hSaUczM0hUMmdMR29SQThCV0ZfbGpzUWlGRk9yRmNOQQ",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNzBMWmZvSl9GMWVpdG9zNjJJc2FEQ0UtYVVXeTMyU2ZrVEFUcHVVc0x2b3o4Y0wxOHFqekNHZklGX2dzMkJnZUpvZW1BVGZEWWx1Qkc0T21fRkxCTGpWRV9iR0ZuUDFkMmZ1TGxNMDBNNzVXdWUzTWFaZnZ5T2xnVFRWazYtMmxxc0hoTGpacUlNZXR2eWFxZTJqajJ2MFU",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2FxdENVYlMzVlhNSmdScjI3djVWUmE1Q1c1NkpCcTRFdjI4RmZfbVJjcXRXMnFaRlVtX2I2bVkwNlJsVjk3d1R2S3A1WV8wQ2ZQTDJBWmtaWlROMVNiTkZxeDFPRWFCYndBME9JZnFzM1Z0andZQTVodkJYQ2dEaFk2SHFTOFhURHJsa0pQY1Atem1GQURKT3ZEOUQzMVJBVlFtOQ",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDBiNFlxbWpIa2p3clZmYU5BZndGRV9TdkZLWElyYlBJM1lTclIzRThGMnFKM0VLMDJKcFAtZVJBVnQwWjZFN3VoY3lUWXZNWHhwSE5xWlJNOGdkLXZGbWpNVGxQSlVYenRfUThFZ0FmSEpKT0tiTHJJd1E1dHhzc25oOVNYeUZGTklhcHpqNVVXd296VWs1UUZVVW1wOHNkeVYtU0JkSUpiVTJC",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbU5odGRjVm5xekNZX0ZtZTZLVmhfc0I4THFNWnkxdVRmSVF1RlBEWGZwdjBrRkN1elZPV2VJU2pwbzlFMDRxdWR3WERIMWpBTVlNeW5HN0RQb2JIdnRLV25DVktjSW1PVEZYd2lVeDhKNC1oVlg3NnFwWFk4eFA0UDhWUDhwOW8yaTc1QkxEM204QzdyR0lvLWNPclZESFpKeVZ0Z2daVXBia3dZRkRBTg",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDJ1MkNaYkZ6MnFUd3JXSXJseHg0TUVya0FJUEswa0FSV01SMEZlWVR2Z0w3eHFKcEYwVGpiOTBvU2NqcGNVZ2xNRDN5WkNjUjUzNkc0X1NidnQ2X0FESnk2U0lzM0NOV1NWaFduMjFsSTNwQW5UUmxuY1lpTDJkZmVmMTlJeWRRc3gxaHFwd1UtVEJmdzZkSUQ4TGp3cVA5dFpKY1k1bjVUYkRVblN2UzdlcXplZ0po",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHhKWXAzNG9yWVhlNzRtZ0J1LVZrOWZFQ1BUY2FTQUpTdkZ4TTlVMjNseXRqRTlWWTA3ZEhXakpsa09qajg3VURISjhLdndQdGh2Ui14ckVKdjVPMUpIRDZNdXFXWW9vNGtoS1pxTXhLR1lVVHVIUDJDM2pSVE9XdVVyeFRCUHpPVlFkeVE3QUdLWm15YUFyTGxVaEc4N1ZxcVF1akZkTTJqYk9NWFJVaUR4U0VkZVplZXhN",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNENvVlZmUnBRZWV0TS01SllaT1pvVloyUmsyZGlQWnc1TXctUG1ST21KcGRob1FPMzlGblhmMllpQ1M1ZFpUMGY2dVZPRGI5V2R0SjM0T3ozZGdPV1Z0R2FSSWVTdngyN0JuQUNKR2tXSTJDU0Y1YXA0ZGtPVHFUSGNtQ3pCXzJSX2hieDZzZnowSjlIZDNDZHFXbWduaHNpNXNzdmEwRnlNbjBJT0huYVlEcG9mT1llY05PWTdGLUpyWTg",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeTExVTRRM2t2MmNscnZ5Yk1McWFPdVBwem80LWJrMVNGUjRwZGZHeHpYdl9JRDlnX1NPWHBsNF9qQWI0V28wcnFiMWtCTkxORHNyVm1jY1FNUG1VUjZyblFzYjNZR0djOUFoRXE4cDZwUG9kU3M0X3RXU2xvZ0JoUWFzR0trR0FqVFRuQ3p2cDdwRTRWTGNUV3J1WVRjTTVMb2RVSzRkY0Jxbm1QWTV0cFhkZV8wVHZPVS1mRnFRU3JZQkE",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRmpwNW5YNTZOcFh5dmtHalJtMXFNRVNPQ19BUDJoNWxmaS1FNjYyZUZ5SWR3SExvX3IzSnlCMU84M0w1T1p3R2VRckZrS0N3Vy1QQTJLeHJobWZfZFBmTFNLZnpjNDByLUNhc1EtZUt5LUpSTHNja2ZDVUM0czFPQW9QOW16NHlTb2xpMDdjMnNlWW9teG1FUzdCVVE3SnpnRWZ2X0NRWUp0aDRHeG1NUzBBQy12UWE2b2RyOHQyRHZvYk16T2fSAcwBQVVfeXFMUHRLeEhsa1JqS0Q0dGdXczVOMjE1UWZVUU4yS05MWklLd2lXWkkyWnh5VUpiMW80a2FpUG0wMTB6aVdNcGc3QWVmeXVyM1NNR0NVNEZtMTVhQW1QeFBzMXBSZTdES1JrWWdJeDNSTnJpMDFaVDU0akdnZWRuRDR5TUpGdy1BblprUHFHazk3MXpvN3MtMEw1dVFXOVJ5emJyZWNZTWI1NHVhdWVhUDJ4Z0JMMWRwZExJQ3pmMWdaTHBUdi0wZ3oxT0llZF82",
-    "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218",
     "https://twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
-    "https://twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
-    "https://twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
-    "https://twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report"
+    "https://twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general"
   ],
   "recent_posts": [
-    {
-      "title": "Кіберексперти вимагають відповідальності після порушення безпеки Cloud One",
-      "original_title": "Cyber experts call for accountability following Cloud One breach",
-      "summary": "У ППО виявили, що під час оновлення платформи Cloud One зловмисники проникли в систему, а затримка у виявленні склала дні. Платформа об’єднує дані командування, логістики та персоналу, працюючи на чотирьох хмарних провайдерах (AWS, Azure, Google Cloud, Oracle), що підвищує ризики безпеки. Експерти попереджають, що з використанням штучного інтелекту хакери зможуть швидко експлуатувати вразливості, тому потрібен миттєвий моніторинг і суворі стандарти кіберзахисту для всіх постачальників.",
-      "source": "DefenseScoop",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensescoop.com/2026/12/04/cyber-experts-call-for-accountability-following-cloud-one-breach",
-      "published": "2026-12-04T20:05:56+00:00"
-    },
-    {
-      "title": "Китай протестував космічний протиракетний інтерцептор: повідомлення",
-      "original_title": "China tested a space-based interceptor: Report",
-      "summary": "Китай протестував інтерцептор у низькій орбіті, запущений зі супутника Shiyan‑33, проти ракетного об’єкта, що стартував з Землі. Тест, проведений у кінці жовтня, залишився неясним щодо успішності, але викликав занепокоєння американських офіцерів, а Пентагон підтвердив наявність космічної зброї. Цей крок підкреслює активну розробку Китаєм космічних систем протиракетної оборони та підвищує ризики для безпеки США, оскільки космос все частіше розглядається як воєнний простір.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report",
-      "published": "2026-12-04T20:06:30+00:00"
-    },
-    {
-      "title": "France, Britain urge EU to pressure Russia's shadow fleet",
-      "original_title": "Russia's shadow fleet: France and Britain rally the EU and allies to step up pressure on Moscow - Yahoo",
-      "summary": "France and Britain have called on the EU and partner countries to intensify pressure on Moscow over its shadow fleet, a network of vessels used to evade sanctions. The appeal aims to coordinate stricter measures against the fleet, signalling heightened diplomatic and economic pressure on Russia.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "Yahoo",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRlF6aGctN3hRUWxETDhxaUhkZ3RnY01obWJUckRUTW5kM0pITTIwbUpJX3RDeUZGa29UYTUtWk5Pek94VDJoMGZaYjNxaXA0T2ctVVBqTzl5eExZRkp6a2N4NF9uVVRINDRqNmRTZVcwcTFYNks3Y0RweU1tY1Y4N2JpdUxQOEMtMTFTNTNTS2xyUmxDdlZF",
-      "published": "2026-12-04T20:16:56+00:00"
-    },
-    {
-      "title": "США планують $3 млрд інвестицій у екуадорську гірничу галузь",
-      "original_title": "US eyes US$3bn for Ecuador mining, where China is already present - BNamericas",
-      "summary": "США розглядають інвестиції у розмірі 3 млрд доларів у гірничодобувний сектор Еквадору, де вже діє китайська компанія. Це свідчить про інтерес США до ресурсних проектів у країні та потенційну конкуренцію з Китаєм у сфері видобутку мінералів.",
-      "source": "Китай · економіка, торгівля й промисловість",
-      "publisher": "BNamericas",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc2FxdENVYlMzVlhNSmdScjI3djVWUmE1Q1c1NkpCcTRFdjI4RmZfbVJjcXRXMnFaRlVtX2I2bVkwNlJsVjk3d1R2S3A1WV8wQ2ZQTDJBWmtaWlROMVNiTkZxeDFPRWFCYndBME9JZnFzM1Z0andZQTVodkJYQ2dEaFk2SHFTOFhURHJsa0pQY1Atem1GQURKT3ZEOUQzMVJBVlFtOQ",
-      "published": "2026-12-04T20:17:06+00:00"
-    },
-    {
-      "title": "Південнокорейська розвідка: Перший ядерний підводний човен Північної Кореї у фінальній стадії будівництва",
-      "original_title": "North Korea’s First Nuclear Submarine In Final Stage Of Construction: South Korean Intel",
-      "summary": "Розвідка Південної Кореї повідомляє, що зовнішня конструкція ядерного підводного човна Північної Кореї майже завершена, що свідчить про підготовку до завершення збірки. За даними, його водотоннація становить близько 8 700 тонн, що робить його за розмірами схожим на американський підклас Virginia. Хоча стан реактора та дата введення в експлуатацію залишаються невідомими, успішне завершення корпусу може суттєво підвищити стратегічний потенціал Пхеньяну у регіоні.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/sea/north-koreas-first-nuclear-submarine-in-final-stage-of-construction-south-korean-intel",
-      "published": "2026-12-04T20:29:12+00:00"
-    },
-    {
-      "title": "Machina планує нову фабрику AI‑робототехніки в Хантсвіллі, ще дві – у 2025",
-      "original_title": "Machina plans new AI-powered robotics factory in Huntsville, with two more to follow",
-      "summary": "Компанія Machina оголосила про будівництво 200 000 футів (≈18 500 м²) заводу в Хантсвіллі, Алабама, який має збільшити її виробничу потужність у три рази і стати найбільшим розгортанням AI‑робототехнічних систем. Спочатку завод виготовлятиме компоненти для ракети JASSM, використовуючи AI‑керовані виробничі клітини RoboCraftsman, що швидко переналаштовуються під нові проєкти, а також планується розширення на комерційні продукти. Це дозволить скоротити час виготовлення та підвищити точність виробництва стратегічних озброєнь, посилюючи обороноздатність США та потенційно прискорюючи постачання нов",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow",
-      "published": "2026-12-04T20:37:00+00:00"
-    },
-    {
-      "title": "255‑й полк РФ втратив 98 бійців за 6 тижнів у районі Костянтинівки",
-      "original_title": "По бійцю кожні 10 годин: 255-й полк Росії у жовтні в боях за Костянтинівку втратив 98 бійці",
-      "summary": "За 43 дні (1 жовтня – 12 листопада 2026 р.) 255‑й мотострілецький полк РФ зафіксував 98 загиблих, що становить 2,3 втрати на день – приблизно одна смерть кожні 10 годин 32 хв. Висока інтенсивність бойових дій у південно‑західному районі Костянтинівки свідчить про значне ослаблення підрозділу та можливе зниження його боєздатності. Такі втрати підкреслюють тяжкість боїв у Донецькій області та можуть вплинути на подальші оперативні можливості російської армії.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/98-zagyblyh-za-43-dni-255-go-polku-rf",
-      "published": "2026-12-04T20:44:07+00:00"
-    },
-    {
-      "title": "Данська модель: €472 млн на українське ракетне озброєння",
-      "original_title": "«Данська модель»: на українське ракетне озброєння вже спрямували €472 млн",
-      "summary": "Міністерство оборони повідомило, що в рамках «данської моделі» вже виділено 472 млн євро на закупівлю ракетних систем українського виробництва. Фінансування здійснюється за рахунок внесків партнерських країн та доходів від заморожених російських активів, які ЄС передає через Європейський фонд миру. Ці кошти дозволять прискорити постачання нових ракетних комплексів, підвищуючи вогневу потужність та автономність ЗСУ у протиракетній обороні.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/danska-model-ukrayinske-raketne-ozbroyennya",
-      "published": "2026-12-04T21:31:04+00:00"
-    },
-    {
-      "title": "AFWERX впроваджує прототип аналітики проти дронів через збільшення несанкціонованих проникнень",
-      "original_title": "AFWERX moves to operationalize counter-drone analytics prototype as unauthorized incursions surge",
-      "summary": "Air Force розширив контракт на $2 млн, щоб перетворити прототип аналітики проти дронів у повноцінний інструмент. Платформа обробляє дані про малий безпілотний літальний апарат, автоматизуючи виявлення та оцінку загроз, що підвищує оборонну готовність баз. Це дозволить швидше реагувати на несанкціоновані проникнення і зменшить ручну роботу операторів.",
-      "source": "DefenseScoop",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensescoop.com/2026/12/04/afwerx-counter-drone-analytics-prototype-base-operations",
-      "published": "2026-12-04T21:39:08+00:00"
-    },
-    {
-      "title": "Емір Катару та Трамп обговорили дипломатію та безпеку в Газі",
-      "original_title": "Qatar's emir and Trump discuss regional diplomacy, maritime security and Gaza",
-      "summary": "Емір Катару Шейх Тамім бін Хамад Аль Тхані та президент США Дональд Трамп провели телефонну розмову в п'ятницю. Сторони обговорили дипломатичні зусилля для зменшення регіональних напруженостей, забезпечення свободи морської навігації та зміцнення безпеки. Катар відіграє ключову посередницьку роль у вирішенні конфлікту між США та Іраном, який почався в лютому, використовуючи зв'язки з обома сторонами. Також обговорювали ситуацію в Газі, захист цивільних та доставку гуманітарної допомоги, підкресливши підтримку діалогу.",
-      "source": "Middle East Eye",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "https://middleeasteye.net/live-blog/live-blog-update/qatars-emir-and-trump-discuss-regional-diplomacy-maritime-security-and",
-      "published": "2026-12-04T21:55:52+00:00"
-    },
-    {
-      "title": "Ізраїльський ударний гелікоптер Apache пошкоджено вогнем у Південній Сирії",
-      "original_title": "Ізраїльський гелікоптер Apache пошкодили стрілецьким вогнем у Сирії",
-      "summary": "У південній Сирії ізраїльський гелікоптер Apache отримав незначні пошкодження внаслідок вогню зі стрілецької зброї, після чого екіпаж завершив місію та здійснив безпечну посадку на Голанських висотах. Apache — це важкий ударний вертоліт, оснащений високоточними ракетами та пушками, проте вразливий до вогню з наземних автоматів при низькій висоті. Інцидент підкреслює підвищений ризик для ізраїльської авіації в буферній зоні та може обмежити частоту повітряних рейдів у цьому регіоні.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/izrayilskyj-apache-poshkodyly-striletskym",
-      "published": "2026-12-04T21:56:39+00:00"
-    },
-    {
-      "title": "EU, E5, NATO та Україна опублікували спільну заяву",
-      "original_title": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
-      "summary": "Після сьогоднішньої консультації з питань миру та безпеки в Україні Європейський Союз, п'ять країн‑учасниць (E5), НАТО та Україна випустили спільну заяву. У документі підкреслюється продовження політичної підтримки та готовність до спільних дій у сфері безпеки, що може вплинути на подальше фінансування оборонних та гуманітарних ініціатив.",
-      "source": "Рада ЄС",
-      "publisher": "Рада ЄС",
-      "channel": "economy",
-      "link": "https://consilium.europa.eu/en/press/press-releases/2026/12/04/statement-by-the-eu-e5-nato-and-ukraine-on-today-s-ukraine-peace-and-security-consultation",
-      "published": "2026-12-04T22:05:00+00:00"
-    },
-    {
-      "title": "Цей китайський супутник щойно випустив космічний протиракетний інтерцептор: повідомлення",
-      "original_title": "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report",
-      "summary": "Китайський супутник Shiyan‑33, запущений 27 березня 2024 р., виявився платформою для випуску протиракетного інтерцептора, який, за даними Reuters, спробував знищити суборбітальну ракету, випущену з Тайюань 31 жовтня. Система, що базується на Long March 2C, демонструє можливість супутників вести боєприпаси проти повітряних об’єктів, що підвищує загрозу для американських та союзних космічних платформ.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/space/this-chinese-satellite-just-fired-a-space-based-anti-missile-interceptor-report",
-      "published": "2026-12-04T22:07:30+00:00"
-    },
-    {
-      "title": "Bunker Talk: відкритий обговорення тижневих подій та перевірка системи запуску ракет",
-      "original_title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
-      "summary": "У цьому пості оголошується відкритий уїк‑енд обговорення всіх подій тижня, які не були висвітлені, а також тем, що цікавлять спільноту. Додано фото, де екіпаж 320‑го ракетного ескадрильйо перевіряє стратегічну автоматизовану систему командування та контролю у центрі запуску на базі Ф.Е. Уоррена, частина 90‑го ракетного полку з 150 Minuteman III ICBM, що охоплює 9 600 млн акр. Регулярні перевірки такої системи підтверджують готовність та надійність стратегічних ядерних сил США.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-218",
-      "published": "2026-12-04T22:40:00+00:00"
-    },
-    {
-      "title": "DIU та Space Force обрали три компанії для прототипування тактичного C2 у рамках Project Hydra",
-      "original_title": "DIU, Space Force tap 3 companies for tactical C2 prototyping effort",
-      "summary": "DIU і Space Systems Command надали прототипні контракти компаніям Anduril, DRS Raft і Snowflake для створення програмного забезпечення, що об’єднає наземні та космічні системи без заміни дорогого обладнання. Рішення включатимуть «федеративну тканину даних», Lattice від Anduril та Raft Data Platform, які забезпечать швидку передачу даних і AI‑аналітику для формування спільної тактичної картини. Це підвищить оперативність командування та контролю, дозволяючи різним підрозділам Space Force миттєво обмінюватись даними навіть у розподілених або відключених середовищах.",
-      "source": "DefenseScoop",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensescoop.com/2026/12/04/diu-space-force-tap-3-companies-tactical-c2-prototyping",
-      "published": "2026-12-04T22:45:02+00:00"
-    },
-    {
-      "title": "Американський F-16 збитий біля протоки Ормуз, пілот врятував дрон‑лодкою",
-      "original_title": "US F-16 goes down near Iran, pilot rescued by drone boat",
-      "summary": "У п'ятницю над протокою Ормуз США втратили винищувач F-16, який, за даними військових, збив ракетний комплекс ППО. Пілота підняв безпілотна рятувальна лодка Saronic Corsair, яку раніше використовували для порятунку американських військових. Інцидент підкреслює зростаючу небезпеку авіації у регіоні та демонструє роль безпілотних систем у швидкому порятунку екіпажу.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report",
-      "published": "2026-12-04T23:58:22+00:00"
-    },
-    {
-      "title": "DW: П'ять фактів про зерно та війну в Україні",
-      "original_title": "Five facts on grain and the war in Ukraine - DW.com",
-      "summary": "DW.com опублікував статтю, у якій подано п'ять ключових фактів щодо українського зерна в умовах війни. У матеріалі розглядаються питання виробництва, експорту та впливу конфлікту на аграрний сектор.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "DW.com",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbG5MQzdOeUVJU1hYdk5hck9mTG9fU05PMng2Z29SZXNUU1VlTjB0Ty1DNGRha2hTYU9SMTRyWW1IalItdzVfbVM3Umh5U05xN3IxbU0ta00wWUdlY3ZxR3NPcjdIYVpQb2dJcW5ianBCa1dLT3pPU05MbXJ1b09Zb9IBgAFBVV95cUxQdGZZLWhCQ2I5a2JqN0hRSGJTc3pkT2xiVmFwU1VXRHU4LU5UZ1puTDd2M3RPaFRscVNIWTVuZkpGR1NkTUtUdFU2OHVkVUhpN3FDTk1QZEt3S1RmMVJqNElZYUxhX2I2WmZiQWFQM3VCZU82dzNjbDByTUI4VGdTdQ",
-      "published": "2026-12-05T01:06:26+00:00"
-    },
-    {
-      "title": "Трамп використовує промову на форумі Рейгана, щоб захистити зовнішньополітичний рекорд",
-      "original_title": "Trump uses Reagan forum speech to defend foreign policy record",
-      "summary": "Трамп під час виступу на форумі, присвяченому Рейгану, захищав свою зовнішньополітичну діяльність, стверджуючи, що США можуть нейтралізувати будь-які загрози, зокрема Іран, коли захочуть. Така риторика підкреслює його позицію щодо демонстрації військової готовності та впливу на міжнародну безпеку. Коментар може вплинути на сприйняття американської зовнішньої політики серед союзників і противників.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record",
-      "published": "2026-12-05T01:27:28+00:00"
-    },
-    {
-      "title": "Латинська Америка стикається з дорожчим капіталом у 2027",
-      "original_title": "Latin America faces costlier capital in 2027 - LatinFinance",
-      "summary": "LatinFinance повідомляє, що у 2027 році країни Латинської Америки очікують підвищення вартості капіталу. Це ускладнить фінансування інвестицій і збільшить витрати позичальників.",
-      "source": "Глобальні сировинні ринки",
-      "publisher": "LatinFinance",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOEFBTXExYk1WVzVtYnlxdnR4eHNmMkswT2RsYUdhRE5vVFRmVFpHMEN2b3VLbU4xRVJLbHJQYlFwMk9YU1Z0QVVWdGpILUJwb1RPMWtDeTBtVUU5WWVXdEpWemZsSndsbTFlNWZLbFlrNzYtNFFNS2ZIaDBIZkVVTDB3XzExaWVraDVnNDFoU21xZElZOEstSw",
-      "published": "2026-12-05T02:23:37+00:00"
-    },
     {
       "title": "Рада ЄС ухвалила рішення 26 червня 2026 року",
       "original_title": "16667/26 1 COMPET.2 Council of the European Union (1) At its meeting on 26 June 2026, the Council adopted Decision the authoris - data.consilium.europa.eu",
@@ -538,6 +336,16 @@
       "published": "2026-12-05T21:36:02+00:00"
     },
     {
+      "title": "Гегсет заявив, що запит у 1,5 трлн доларів – «абсолютна потреба»",
+      "original_title": "Hegseth calls $1.5T ask an ‘absolute requirement’",
+      "summary": "Міністр оборони Піт Хегсет під час форуму Reagan National Defense Forum наголосив, що 1,5 трлн доларів необхідно для підтримки оборонної індустрії, технологій штучного інтелекту, безпілотників та забезпечення України. Цей бюджет включає значні інвестиції у ракетні системи, протиповітряні оборони та космічні технології, що підвищить стратегічну перевагу США. Якщо запит не буде затверджений, ризикує зменшення виробництва підрозділів та зниження можливостей підтримки України.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement",
+      "published": "2026-12-05T22:25:34+00:00"
+    },
+    {
       "title": "Арагчі та бін Фархан обговорили запобігання ескалації в Доха",
       "original_title": "Araghchi, Prince Faisal call for 'preventing escalation of insecurity'",
       "summary": "Міністр закордонних справ Ірану Аббас Арагчі та його саудівський колега принц Файсал бін Фархан зустрілися в суботу в Доха під час форуму Doha Forum 2026. Сторони обговорили останні події в регіоні, зокрема інтенсифікацію бойових дій між хуситами та саудівською армією. За заявою іранського МЗС, дипломати наголосили на необхідності використання всіх доступних ресурсів для запобігання ескалації нестабільності та підтримки миротворчих консультацій між країнами регіону.",
@@ -598,6 +406,26 @@
       "published": "2026-12-06T10:48:00+00:00"
     },
     {
+      "title": "BOJ планує третє підвищення ставки до 1,5%",
+      "original_title": "BOJ set for 3rd rate hike this year, to 1.5%: sources - Japan Wire by Kyodo News",
+      "summary": "За даними джерел, Банку Японії (BOJ) готується до третього підвищення облікової ставки у 2024 році, піднявши її до 1,5 %. Це свідчить про продовження монетарного посилення в країні.",
+      "source": "Японія · монетарна політика",
+      "publisher": "Japan Wire by Kyodo News",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZ2Jkd2NnZ2ZqaERHcUUxcTFyWmEzVXdwSXEwZ0ZLck9TQ1Q1VkxRZlUteHBuWHh2eUpjam5nQzVsQjNhV3cyd25oa1Ezejdoc2ptWEhDVjZBZw",
+      "published": "2026-12-06T12:11:44+00:00"
+    },
+    {
+      "title": "Лаос планує судноплавний коридор Меконг до Камбоджі",
+      "original_title": "Laos plans Mekong shipping route linking Vientiane to Cambodia - The Star",
+      "summary": "Лаос оголосив про план створення судноплавного маршруту по річці Меконг, який з’єднає столицю В'єнтьян та Камбоджу. Проєкт передбачає розвиток транспортної інфраструктури та потенційне збільшення товарообігу між країнами.",
+      "source": "Коридори · Північ–Південь (INSTC)",
+      "publisher": "The Star",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeTExVTRRM2t2MmNscnZ5Yk1McWFPdVBwem80LWJrMVNGUjRwZGZHeHpYdl9JRDlnX1NPWHBsNF9qQWI0V28wcnFiMWtCTkxORHNyVm1jY1FNUG1VUjZyblFzYjNZR0djOUFoRXE4cDZwUG9kU3M0X3RXU2xvZ0JoUWFzR0trR0FqVFRuQ3p2cDdwRTRWTGNUV3J1WVRjTTVMb2RVSzRkY0Jxbm1QWTV0cFhkZV8wVHZPVS1mRnFRU3JZQkE",
+      "published": "2026-12-06T12:43:00+00:00"
+    },
+    {
       "title": "Німеччина отримала п’ятий P-8A Poseidon і планує озброїти його ракетами JSM",
       "original_title": "Німеччина отримала п’ятий P-8A Poseidon, саме їх вона планує озброїти крилатими ракетами JSM",
       "summary": "Німеччина завершила отримання першої партії з п’яти P‑8A Poseidon, отримавши п’ятий літак на авіабазу Нордгольц. Уряд планує укомплектувати ці літаки крилатими ракетами Joint Strike Missile, що дозволить атакувати наземні та надводні цілі на дальності до 300 км. Це суттєво підвищить морсько‑повітряні можливості Німеччини у Північному та Балтійському морях.",
@@ -606,6 +434,46 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/nimechchyna-otrymala-p-yatyj-p-8a-poseidon",
       "published": "2026-12-06T13:14:59+00:00"
+    },
+    {
+      "title": "Séjourné застеріг ЄС про відсутність єдиного правилника та платформи",
+      "original_title": "No single rulebook, no platform. Séjourné warns EU capitals - EU Perspectives",
+      "summary": "Се́журне́ попередив європейські столиці, що в Європейському Союзі немає єдиного нормативного документу і спільної платформи. За його словами, це ускладнює узгоджені дії країн‑учасниць у сфері економічної політики.",
+      "source": "ЄС · макроекономіка та промисловість",
+      "publisher": "EU Perspectives",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnpneW5zYVkxZEVDQTBhS2RpX25EYVNMajAyNlZ2UlVkdXVNXy0wOVZNdUdSaVhzSlhvYnRVRU9rRTV4MTBHTXc2alJaZkpTeWM1QlVuZmk3NTVqRnZBc25OVE5iU2k5SkkyYTZEZWZRSmJySFFvZWM2bnpIZTVqV3h3dVJ6UWdhYkpJVnRaMDI2T2hUVG9j",
+      "published": "2026-12-06T14:38:17+00:00"
+    },
+    {
+      "title": "Туреччина розширює можливості дрона-камікадзе Baykar K2: нові авіабомби AZAK E6",
+      "original_title": "Не тільки deep strike удари: навіщо Туреччина розширює функціонал свого дрона-камікадзе Baykar K2, що тепер скидатиме авіабомби AZAK E6 - Defense Express",
+      "summary": "Туреччина інтегрувала у свій безпілотний літальний апарат Baykar K2 нові авіабомби AZAK E6, що дозволяє використовувати його не лише для глибоких ударів, а й для точкових бомбардувань. AZAK E6 – це крихітна, високоточна бомба з можливістю автономного наведення, що підвищує ефективність ураження наземних цілей. Розширений функціонал K2 може збільшити гнучкість турецьких сил у веденні асиметричної війни та підвищити їхню роль у регіональних конфліктах.",
+      "source": "Defense Express",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNU1ZjWWpoZjZ5YzBXNE90MlBrdFRVaXY2dWt4WVFDZUhKUG5YbG1JczYtdlc1cU81Zmx2LUt1Tnl6UjMycU1XaGFvMEVmU1lScVhid3liUGJfZ0NJaEdjZWp2MFEyUTgzUTdqLXJVczZ5RVNFN1A1VDd5Szh6UW1lRWtnZHNRYk1CcGpIN09PbTc5Sm1IVUpDeEZZcndrRFpEUTU4bkk2Tm1BRF9PV0xVU095MFhsTlZFSTRuRVJTY0wxTm5SelUwUnZDMTlnRTlKaVVZZVBORWVZMmExR0EzZlY4MmNJT0pWaTQ5VzFxMHExSUVXbzI4b3hKbUhlMTRIMDlmZUY0RVRDdkpjdWc",
+      "published": "2026-12-06T15:13:00+00:00"
+    },
+    {
+      "title": "Президент Курдистану прибув до Парижа для зустрічі з Макроном",
+      "original_title": "Kurdistan Region President Arrives in Paris for Talks with Macron on Monday - Kurdistan24",
+      "summary": "Президент Регіону Курдистан прибув до Парижа, де у понеділок має провести переговори з президентом Франції Еммануелем Макроном. Ця подія є офіційним дипломатичним візитом, спрямованим на двосторонню взаємодію між лідерами. Текст джерела Kurdistan24 підтверджує факт прибуття та запланований час зустрічі, не надаючи додаткових деталей щодо порядку денного чи попередніх домовленостей.",
+      "source": "Bilateral Meetings",
+      "publisher": "Kurdistan24",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHhKWXAzNG9yWVhlNzRtZ0J1LVZrOWZFQ1BUY2FTQUpTdkZ4TTlVMjNseXRqRTlWWTA3ZEhXakpsa09qajg3VURISjhLdndQdGh2Ui14ckVKdjVPMUpIRDZNdXFXWW9vNGtoS1pxTXhLR1lVVHVIUDJDM2pSVE9XdVVyeFRCUHpPVlFkeVE3QUdLWm15YUFyTGxVaEc4N1ZxcVF1akZkTTJqYk9NWFJVaUR4U0VkZVplZXhN",
+      "published": "2026-12-06T18:22:00+00:00"
+    },
+    {
+      "title": "Сухаревський: Повернути елітарність, впровадити технології, підготуватися до активних дій",
+      "original_title": "Повернути елітарність, впровадити технології та підготуватися до активних дій –  головні завдання Сухаревського на чолі морської піхоти",
+      "summary": "Командувач морської піхоти Вадим Сухаревський оголосив три ключові напрямки: відновлення елітарності, впровадження сучасних технологій (наприклад, безпілотників, системи радіолокації) та підготовка підрозділів до активних дій. Ці кроки мають підвищити боєздатність і швидкість реагування морської піхоти, що критично для оборони узбережжя.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/golovni-zavdannya-suharevskogo",
+      "published": "2026-12-06T20:13:08+00:00"
     }
   ]
 }

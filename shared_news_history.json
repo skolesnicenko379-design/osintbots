@@ -6,10 +6,12 @@
     "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy",
     "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic",
     "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding",
+    "https://defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports",
     "https://defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2",
     "https://middleeasteye.net/live-blog/live-blog-update/araghchi-prince-faisal-call-preventing-escalation-insecurity",
     "https://middleeasteye.net/live-blog/live-blog-update/iranian-foreign-minister-araghchi-meets-egypts-abdelatty-doha",
     "https://middleeasteye.net/live-blog/live-blog-update/morning-recap-177",
+    "https://militarnyi.com/uk/news/82-odshbr-zbyly-novitnij-dron-ayaks-v300",
     "https://militarnyi.com/uk/news/afrykanskyj-korpus-vykorystovuye-starlink",
     "https://militarnyi.com/uk/news/alfa-sbu-urazyla-1200-okupantiv-za-dobu",
     "https://militarnyi.com/uk/news/golovni-zavdannya-suharevskogo",
@@ -25,47 +27,32 @@
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTkhYTUlac1VybkxMSVdqQjBPbXU1RldnVXE1dzdZWWQ5V3VDZ2VuTmhrdFhONV9Tcm9TTWRMUEU2d3ZzTTl3akZsYzEzMzQ4azZrN1B3ekVEeDgzMGlhZ2lsYy1CeEZPWHJFbW51cTBBVTFSeEEyX3A5c1J2WUNkaFpPUUV3RkxobnVWMXRjLWVGWmpjcVRjWktpTkxBTkJHY0FwVUIySUJzTWpxTjFjbHJTNG9haFR6Uk1sR0JCa2tFV2ZhcTgyM2I3Z3lrNUV3aXlBc2ZxUGxIX05NVVNnV3k4Rm9iZw",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LeDd5TGNPRjl6Yml1dUdNMW04UFZvMGZ1bWE2RExPWUhONDRkdVJ5dUlVeERURGV1STN0TzFmNmxHek9fQk5LWnhTVUxJQmNyeTIw",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZ2Jkd2NnZ2ZqaERHcUUxcTFyWmEzVXdwSXEwZ0ZLck9TQ1Q1VkxRZlUteHBuWHh2eUpjam5nQzVsQjNhV3cyd25oa1Ezejdoc2ptWEhDVjZBZw",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vT1FiVFFMY1JrQzg0UWpGc2tqdzNwRWt2cFpGN0JVQ0RrVXpqZTJhM3l4WUtYVklBM1dERFZ2OXo1RGtkOTBPNVJ6akM2U0FBNGY2MmF3ckZkQjVVZDZMd2NfWFZxeXV2VU9vaFA4WndwV2pLNl9wWkNEaw",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tUTNTNFBtVGRCUGtRdkEwN3dZeENIT3pySWppZ1hqNXI3RWkyLWJOSXhtX1RHNllXY29zTlNoZUMxelN2dmN0RXVZUWNrQ2p1eWNZLVdHdEVBNVNaWGpyR2lzM2RxLW5adWhUb2ZwYjJMT0RqXy1mNS0wQk11RlE",
-    "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZ0g1UVktTnFoQVN0Q3VheGR0SF9BeTlkTUJVSmFLVENOaGRuTXhXUGZiejlLYnJINzVCQUtuMDlVTjNkTmdKVXY2TDRRdm5kV2Z0Y1htMGJCR09ZOC1MTjNYZU91Q2Z2LVh2eVlvMVFqcVZET3pBYU1HcnpJTGhNMlRFNUtnZWl5Y3NmbXUtTndQYzdsQzA4NFFtd1NjczhQbHZpQXJBVGFjb2FaQXZWOExUQktUNGdOOWREOXZWbU1UMnhtckxMTmxVTzRHbW5qOXlSMFBPbTNKX0FpYkpMSzBoamVSWGdKUU83VUp1RWx0TEF3S3RaUVA3SHp4d3FYRUVVRw",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcUxjdzhfc0hfVG1EY3E5MERBUnVNdjd1VURDS3V0b3RjZE4yMmhmamRzVkFyUVo4bF9Ha3JCU0JOX29DeW80bzhUaFhwNTBDYl9LUTN1Vkx1OWdyOEdJakhMSFN3R2x0cV9kTzVRUktoSTNmOUR1ZDNGRXRJZUNQejNnTng",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeXJUN0wwazRDTFdZQ0dlVUZmUXFOREFIQ2xrdHEtdTh0cEdVRjFOUkY1ejZ6ZVFzOUN0UzNpMWJ4TU5oZzBYSU4zazViNm1kUXdjMzU2UWhIVHFpZzNWcHVMcV9CR1ZNZTdjZ204WWlJUU9SZWs5WWgxbFFJelp5LWNjMDFXY1px",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHVqOURqR3ctN25zT29yU0UzRC1vUXhDWTJNVkFqVHBwcVBDc21pRTZ6QTFNY2hfVmZ1ZXdSVmw1N3U5T18wbHBDTEtrdmdORzhpMjN5S2pIWUw3R0lXd3pvTlllaXlqT19lLVh5OGE0Q2tXVDZfMEJaTEpqTC1icWNGX0lvOEtoVTZv",
     "https://news.google.com/rss/articles/CBMijgJBVV95cUxNU1ZjWWpoZjZ5YzBXNE90MlBrdFRVaXY2dWt4WVFDZUhKUG5YbG1JczYtdlc1cU81Zmx2LUt1Tnl6UjMycU1XaGFvMEVmU1lScVhid3liUGJfZ0NJaEdjZWp2MFEyUTgzUTdqLXJVczZ5RVNFN1A1VDd5Szh6UW1lRWtnZHNRYk1CcGpIN09PbTc5Sm1IVUpDeEZZcndrRFpEUTU4bkk2Tm1BRF9PV0xVU095MFhsTlZFSTRuRVJTY0wxTm5SelUwUnZDMTlnRTlKaVVZZVBORWVZMmExR0EzZlY4MmNJT0pWaTQ5VzFxMHExSUVXbzI4b3hKbUhlMTRIMDlmZUY0RVRDdkpjdWc",
     "https://news.google.com/rss/articles/CBMikwJBVV95cUxOY2dKZF8tNkx2aS1ZekxiU1ZmWHNfNEVpZ0t2dDNsTGtNVGRoZHAzZWo0N2VFMW9WQVE4YUF6dTM3WmJCTnRtRi1Wc2JqeGZYY3NOcGRROXF0OVhHaHEzRF84c2hMM19fdDF2MDFfbE1IVHhjdjhCOE9CWlctQlB0NVJGcTlLMnd3M0Fzei01RjU1WDZIMFFIaWQtaWdTbkYzc1VzWnVCOUJPOEo4R3lUMGNOOUdxTExqb0wtVlN0clp1T0w0aHBvbkxtUkZET0w3WUg2YW9RQW91U211U3gtRVNZNTJabkRSZGQ3OXA1bXl2LXVJdk5qV3hsT1Q2bnJVaEp0UlNmTlVCNGRnY2twR3I0WQ",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnpneW5zYVkxZEVDQTBhS2RpX25EYVNMajAyNlZ2UlVkdXVNXy0wOVZNdUdSaVhzSlhvYnRVRU9rRTV4MTBHTXc2alJaZkpTeWM1QlVuZmk3NTVqRnZBc25OVE5iU2k5SkkyYTZEZWZRSmJySFFvZWM2bnpIZTVqV3h3dVJ6UWdhYkpJVnRaMDI2T2hUVG9j",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNalZQazdSMjBNMTRmZS1kTktWNTcxYkt6d3BDREJQdXo5Q0FhSnppZkdJUHFrSUFyMWx6dFRfb1Vpd0RESTF0OWFuMnRXRFlzaDZ5bGg0bzNiNFVDRlVfcVBpOHo2WmxERUZndk5mZTNHYVhxMi1jZV9aYTY4ZVJ0MkVYZWdmODdDWC1oZ2tBamFKRVZ6cmlLcFFNdUxjUQ",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxNdm56VFZqcVkzZTdRV2Jvbjc4LVhLZUNDUVNNNjJKOFh2STV1RHgtZXJPLXZzT1d3Zy1tNXhBY2pPLUJqRVloRzNGbFpNaFpQZVhraVI5alhLd0lNMzZrd2ZxYUdKQWlCSjZSY2Z1MHJPQk9FZ1hRZmZCZFFfc2kwSnByVWlrMzJKWnBxVnJ4NGxWdi1VS1dsa1lmRDlYUQ",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxOd1dUZ1JkbzlqdUtreE54TTN3OHR2WlNETlJiYXZNOG5ScG5aQ2I1NHZudjBuWEk0OVNPVGs5Qk85Z001ZGpQS2kwTEt1WTRURnpQUlYyd0wtYTlmSlZxMl9GNmItYlZhR0lpQURzMXdqZ1pMUUYxSmo4blM1b0hSaUczM0hUMmdMR29SQThCV0ZfbGpzUWlGRk9yRmNOQQ",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNzBMWmZvSl9GMWVpdG9zNjJJc2FEQ0UtYVVXeTMyU2ZrVEFUcHVVc0x2b3o4Y0wxOHFqekNHZklGX2dzMkJnZUpvZW1BVGZEWWx1Qkc0T21fRkxCTGpWRV9iR0ZuUDFkMmZ1TGxNMDBNNzVXdWUzTWFaZnZ5T2xnVFRWazYtMmxxc0hoTGpacUlNZXR2eWFxZTJqajJ2MFU",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDBiNFlxbWpIa2p3clZmYU5BZndGRV9TdkZLWElyYlBJM1lTclIzRThGMnFKM0VLMDJKcFAtZVJBVnQwWjZFN3VoY3lUWXZNWHhwSE5xWlJNOGdkLXZGbWpNVGxQSlVYenRfUThFZ0FmSEpKT0tiTHJJd1E1dHhzc25oOVNYeUZGTklhcHpqNVVXd296VWs1UUZVVW1wOHNkeVYtU0JkSUpiVTJC",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVZWc2ZWQmhKZlhqS2VaSVlNUm5LOVZLSjUtNklyM0dEUGlYa1pRUW04ZlZ2RDlJcHVHY2JEQ1VyTVlBQXktSG5jVXVYd0haZHV3aDlhZnlBTmlIZnlOeGZ1NU05SkZNZnNQSlhkSENxSmIwbU9xWURDOGc4Tm0tN2J3TDZJWUVkZk12WVdIT1hoVFBFZEFabUlEMFFhLU1SMi1yTFdKa0doUQ",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0kyRHJvdktvUDVWMjJ5dVBUY0RmZXB3R20xQTRKMW14N19UYmd0d29LVUtxX3dHRl9HUWZlLUZPZDFGOERfTWVfZ1NaUlBHeFJublkwZV9nMFhaOVRvcWpVZTc4cU5jaVNQQmMzc3QwOXNBNlJNZ1ZIX3RCMmF0Vzl6ZnlxSlo1dDhnSVM3ckRSdEI0dEJ3UGloRHh0cVdXVXN2bkxNMTV3QkpH0gGsAUFVX3lxTE1rSTJEcm92S29QNVYyMnl1UFRjRGZlcHdHbTFBNEoxbXg3X1RiZ3R3b0tVS3Ffd0dGX0dRZmUtRk9kMUY4RF9NZV9nU1pSUEd4Um5uWTBlX2cwWFo5VG9xalVlNzhxTmNpU1BCYzNzdDA5c0E2Uk1nVkhfdEIyYXRXOXpmeXFKWjV0OGdJUzdyRFJ0QjR0QndQaWhEeHRxV1dVc3ZuTE0xNXdCSkc",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbU5odGRjVm5xekNZX0ZtZTZLVmhfc0I4THFNWnkxdVRmSVF1RlBEWGZwdjBrRkN1elZPV2VJU2pwbzlFMDRxdWR3WERIMWpBTVlNeW5HN0RQb2JIdnRLV25DVktjSW1PVEZYd2lVeDhKNC1oVlg3NnFwWFk4eFA0UDhWUDhwOW8yaTc1QkxEM204QzdyR0lvLWNPclZESFpKeVZ0Z2daVXBia3dZRkRBTg",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHktdWhqMk9rVkd0YXQ0Z1JsdExyOTd3bWtRUFZZWjRIVHBEVFhUbzBacXV6ektSSGZEbEtBTDUwODRJdUpCRGlBTXhwU2Ffb25ORXkxcFVoajJxbmhCRUxEdmZxRHV2SjJRVFdxc2ZUemNQaC1IeS1hdzZJWFh6VmtfVkJRdHlqSF9XU1hOZllKX0hPMmtFeTF6YmcxZFNyTXNCNXVsOFQxN3o2Q0lCT1J6QXY",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDJ1MkNaYkZ6MnFUd3JXSXJseHg0TUVya0FJUEswa0FSV01SMEZlWVR2Z0w3eHFKcEYwVGpiOTBvU2NqcGNVZ2xNRDN5WkNjUjUzNkc0X1NidnQ2X0FESnk2U0lzM0NOV1NWaFduMjFsSTNwQW5UUmxuY1lpTDJkZmVmMTlJeWRRc3gxaHFwd1UtVEJmdzZkSUQ4TGp3cVA5dFpKY1k1bjVUYkRVblN2UzdlcXplZ0po",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHhKWXAzNG9yWVhlNzRtZ0J1LVZrOWZFQ1BUY2FTQUpTdkZ4TTlVMjNseXRqRTlWWTA3ZEhXakpsa09qajg3VURISjhLdndQdGh2Ui14ckVKdjVPMUpIRDZNdXFXWW9vNGtoS1pxTXhLR1lVVHVIUDJDM2pSVE9XdVVyeFRCUHpPVlFkeVE3QUdLWm15YUFyTGxVaEc4N1ZxcVF1akZkTTJqYk9NWFJVaUR4U0VkZVplZXhN",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNENvVlZmUnBRZWV0TS01SllaT1pvVloyUmsyZGlQWnc1TXctUG1ST21KcGRob1FPMzlGblhmMllpQ1M1ZFpUMGY2dVZPRGI5V2R0SjM0T3ozZGdPV1Z0R2FSSWVTdngyN0JuQUNKR2tXSTJDU0Y1YXA0ZGtPVHFUSGNtQ3pCXzJSX2hieDZzZnowSjlIZDNDZHFXbWduaHNpNXNzdmEwRnlNbjBJT0huYVlEcG9mT1llY05PWTdGLUpyWTg",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeTExVTRRM2t2MmNscnZ5Yk1McWFPdVBwem80LWJrMVNGUjRwZGZHeHpYdl9JRDlnX1NPWHBsNF9qQWI0V28wcnFiMWtCTkxORHNyVm1jY1FNUG1VUjZyblFzYjNZR0djOUFoRXE4cDZwUG9kU3M0X3RXU2xvZ0JoUWFzR0trR0FqVFRuQ3p2cDdwRTRWTGNUV3J1WVRjTTVMb2RVSzRkY0Jxbm1QWTV0cFhkZV8wVHZPVS1mRnFRU3JZQkE",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRmpwNW5YNTZOcFh5dmtHalJtMXFNRVNPQ19BUDJoNWxmaS1FNjYyZUZ5SWR3SExvX3IzSnlCMU84M0w1T1p3R2VRckZrS0N3Vy1QQTJLeHJobWZfZFBmTFNLZnpjNDByLUNhc1EtZUt5LUpSTHNja2ZDVUM0czFPQW9QOW16NHlTb2xpMDdjMnNlWW9teG1FUzdCVVE3SnpnRWZ2X0NRWUp0aDRHeG1NUzBBQy12UWE2b2RyOHQyRHZvYk16T2fSAcwBQVVfeXFMUHRLeEhsa1JqS0Q0dGdXczVOMjE1UWZVUU4yS05MWklLd2lXWkkyWnh5VUpiMW80a2FpUG0wMTB6aVdNcGc3QWVmeXVyM1NNR0NVNEZtMTVhQW1QeFBzMXBSZTdES1JrWWdJeDNSTnJpMDFaVDU0akdnZWRuRDR5TUpGdy1BblprUHFHazk3MXpvN3MtMEw1dVFXOVJ5emJyZWNZTWI1NHVhdWVhUDJ4Z0JMMWRwZExJQ3pmMWdaTHBUdi0wZ3oxT0llZF82",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ2lmRGxZV0hXaVEtS0JlOWxLQk1pUVBZR3c3ZzlkeVZrR2Y2TFBYdGw3bTJVWmxXc3ZBQ1pRbmFyYXozLTlkRzE5U3JYM3NING44bEVsVzdUYkUwV2VUWTBJcldXOVQ1dXg2ODBwdTUwLUdPakdyVHdOT1ZTeWg2VGJKS0xuOTZFRGRXOTl2YUZwMGU3MEd2UDdVenVMU0V6eWNrd001blBGd0NsY1dlMkdnR3J0OGhWNS0xU0RlUk1TeU9JVHpXSkRVcw",
     "https://twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
     "https://twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general"
   ],
   "recent_posts": [
-    {
-      "title": "UBS опублікував огляд американського ринку нерухомості на грудень 2026",
-      "original_title": "US real estate outlook – Edition December 2026 - UBS",
-      "summary": "UBS випустив звіт US real estate outlook за грудень 2026, у якому представлено прогнози та оцінки стану ринку нерухомості США.",
-      "source": "США · макроекономіка та ФРС",
-      "publisher": "UBS",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZ0g1UVktTnFoQVN0Q3VheGR0SF9BeTlkTUJVSmFLVENOaGRuTXhXUGZiejlLYnJINzVCQUtuMDlVTjNkTmdKVXY2TDRRdm5kV2Z0Y1htMGJCR09ZOC1MTjNYZU91Q2Z2LVh2eVlvMVFqcVZET3pBYU1HcnpJTGhNMlRFNUtnZWl5Y3NmbXUtTndQYzdsQzA4NFFtd1NjczhQbHZpQXJBVGFjb2FaQXZWOExUQktUNGdOOWREOXZWbU1UMnhtckxMTmxVTzRHbW5qOXlSMFBPbTNKX0FpYkpMSzBoamVSWGdKUU83VUp1RWx0TEF3S3RaUVA3SHp4d3FYRUVVRw",
-      "published": "2026-12-05T03:59:55+00:00"
-    },
-    {
-      "title": "US warning підвищує занепокоєння іноземних керівників щодо Китаю",
-      "original_title": "Foreign executives' concerns grow over China as US warns of risks - Barchart.com",
-      "summary": "Foreign executives increasingly express concerns about operating in China after the United States issued a warning about associated risks. The heightened apprehension reflects growing uncertainty for multinational firms engaged with the Chinese market.",
-      "source": "Китай · торгівля, угоди й обмеження",
-      "publisher": "Barchart.com",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaDBiNFlxbWpIa2p3clZmYU5BZndGRV9TdkZLWElyYlBJM1lTclIzRThGMnFKM0VLMDJKcFAtZVJBVnQwWjZFN3VoY3lUWXZNWHhwSE5xWlJNOGdkLXZGbWpNVGxQSlVYenRfUThFZ0FmSEpKT0tiTHJJd1E1dHhzc25oOVNYeUZGTklhcHpqNVVXd296VWs1UUZVVW1wOHNkeVYtU0JkSUpiVTJC",
-      "published": "2026-12-05T04:00:06+00:00"
-    },
     {
       "title": "Dollar Weakens Ahead of Potential Reversal",
       "original_title": "FX Weekly: More Burn Before the Dollar Turns - The Dark Side Of The Boom",
@@ -165,6 +152,16 @@
       "channel": "diplomacy",
       "link": "https://middleeasteye.net/live-blog/live-blog-update/iranian-foreign-minister-araghchi-meets-egypts-abdelatty-doha",
       "published": "2026-12-05T13:33:31+00:00"
+    },
+    {
+      "title": "Перспективи України на світовому ринку озброєнь: потенціал і виклики",
+      "original_title": "Перспективи України на світовому ринку озброєнь. Потенціал та домашні завдання - Defense Express",
+      "summary": "Україна має значний потенціал у виробництві артилерії, БПЛА та ракетних систем, що вже підтверджено успішними експортними контрактами. Однак для виходу на глобальний ринок потрібна модернізація виробничих процесів, сертифікація продукції за міжнародними стандартами та розширення фінансових ресурсів. Вирішення цих завдань дозволить країні стати конкурентоспроможною постачальником озброєнь для партнерів у Європі та Північній Америці.",
+      "source": "Defense Express",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ2lmRGxZV0hXaVEtS0JlOWxLQk1pUVBZR3c3ZzlkeVZrR2Y2TFBYdGw3bTJVWmxXc3ZBQ1pRbmFyYXozLTlkRzE5U3JYM3NING44bEVsVzdUYkUwV2VUWTBJcldXOVQ1dXg2ODBwdTUwLUdPakdyVHdOT1ZTeWg2VGJKS0xuOTZFRGRXOTl2YUZwMGU3MEd2UDdVenVMU0V6eWNrd001blBGd0NsY1dlMkdnR3J0OGhWNS0xU0RlUk1TeU9JVHpXSkRVcw",
+      "published": "2026-12-05T13:43:00+00:00"
     },
     {
       "title": "Глобальні ризики 2027 року можуть змінити сільське господарство США та світу",
@@ -467,6 +464,16 @@
       "published": "2026-12-06T18:22:00+00:00"
     },
     {
+      "title": "Українські десантники збили два російські розвідувальні дрони «Аякс V300» з використанням зенітних дронів",
+      "original_title": "Стійкість до РЕБ не врятувала: зенітні дрони 82-ї десантно-штурмової бригади збили два російські розвідники «Аякс V300»",
+      "summary": "Підрозділ 82-ї окремої десантно-штурмової бригади застосував зенітні дрони SUNSTRIKE, щоб знищити два російські розвідувальні безпілотники «Аякс V300» під час операції «Кит» на Олександрівському напрямку. Апарат, що має вертикальний зльот і посадку, тривалість польоту 7,5 години і вартість до 100 тис. доларів, був нейтралізований, що підкреслює ефективність української протиповітряної оборони і знижує розвідувальні можливості Росії.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/82-odshbr-zbyly-novitnij-dron-ayaks-v300",
+      "published": "2026-12-06T19:54:02+00:00"
+    },
+    {
       "title": "Сухаревський: Повернути елітарність, впровадити технології, підготуватися до активних дій",
       "original_title": "Повернути елітарність, впровадити технології та підготуватися до активних дій –  головні завдання Сухаревського на чолі морської піхоти",
       "summary": "Командувач морської піхоти Вадим Сухаревський оголосив три ключові напрямки: відновлення елітарності, впровадження сучасних технологій (наприклад, безпілотників, системи радіолокації) та підготовка підрозділів до активних дій. Ці кроки мають підвищити боєздатність і швидкість реагування морської піхоти, що критично для оборони узбережжя.",
@@ -485,6 +492,76 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/spetsialni-grupy-protydiyi-infiltratsiyi",
       "published": "2026-12-06T20:31:18+00:00"
+    },
+    {
+      "title": "Rare Earth Exchanges пояснює запаси та виробництво РФ",
+      "original_title": "Russia Rare Earth Reserves vs Production Explained - Rare Earth Exchanges",
+      "summary": "Rare Earth Exchanges опублікувала матеріал, у якому пояснює різницю між запасами та обсягами виробництва рідкоземельних металів у Росії.",
+      "source": "РФ · економіка, бюджет і зовнішня торгівля",
+      "publisher": "Rare Earth Exchanges",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vT1FiVFFMY1JrQzg0UWpGc2tqdzNwRWt2cFpGN0JVQ0RrVXpqZTJhM3l4WUtYVklBM1dERFZ2OXo1RGtkOTBPNVJ6akM2U0FBNGY2MmF3ckZkQjVVZDZMd2NfWFZxeXV2VU9vaFA4WndwV2pLNl9wWkNEaw",
+      "published": "2026-12-06T22:40:28+00:00"
+    },
+    {
+      "title": "Глобальний оборонний сектор досяг рекорду доходів у 2025 році",
+      "original_title": "Global arms-industry revenue climbs to record in 2025, SIPRI reports",
+      "summary": "У 2025 році світовий оборонний сектор заробив рекордні 766 млрд доларів, зростання на 7,7 % порівняно з 2024 р. Найшвидший приріст спостерігали компанії, що працюють з штучним інтелектом, такі як Anduril і Palantir. Європейські виробники збільшили продажі понад тричі швидше, ніж американські, що підкреслює зростаючий вплив війни в Україні на глобальний оборонний ринок.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports",
+      "published": "2026-12-06T23:01:00+00:00"
+    },
+    {
+      "title": "Gulf Railway отримав імпульс, атаки в Гормуз підсилюють аргументи за IMEC",
+      "original_title": "Gulf Railway Gains Momentum as Hormuz Attacks Strengthen Case for IMEC - The Media Line",
+      "summary": "Gulf Railway набирає обертів, а нещодавні атаки в протоколі Гормуз підкреслюють необхідність створення Міжнародного морського економічного коридору (IMEC). Це посилює економічний аргумент на користь коридору як засобу забезпечення безпеки та стабільності регіональних транспортних потоків.",
+      "source": "Коридори · IMEC",
+      "publisher": "The Media Line",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVZWc2ZWQmhKZlhqS2VaSVlNUm5LOVZLSjUtNklyM0dEUGlYa1pRUW04ZlZ2RDlJcHVHY2JEQ1VyTVlBQXktSG5jVXVYd0haZHV3aDlhZnlBTmlIZnlOeGZ1NU05SkZNZnNQSlhkSENxSmIwbU9xWURDOGc4Tm0tN2J3TDZJWUVkZk12WVdIT1hoVFBFZEFabUlEMFFhLU1SMi1yTFdKa0doUQ",
+      "published": "2026-12-07T00:23:47+00:00"
+    },
+    {
+      "title": "India і Канада створили нове партнерство з безпеки ресурсів",
+      "original_title": "India and Canada: A New Partnership for Resources Security - India Narrative",
+      "summary": "India і Canada оголосили про нове партнерство, спрямоване на підвищення безпеки ресурсів. Угода передбачає спільні дії щодо забезпечення стабільних постачань критичних сировинних матеріалів, що може вплинути на глобальні ринки сировини.",
+      "source": "Глобальні сировинні ринки",
+      "publisher": "India Narrative",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNalZQazdSMjBNMTRmZS1kTktWNTcxYkt6d3BDREJQdXo5Q0FhSnppZkdJUHFrSUFyMWx6dFRfb1Vpd0RESTF0OWFuMnRXRFlzaDZ5bGg0bzNiNFVDRlVfcVBpOHo2WmxERUZndk5mZTNHYVhxMi1jZV9aYTY4ZVJ0MkVYZWdmODdDWC1oZ2tBamFKRVZ6cmlLcFFNdUxjUQ",
+      "published": "2026-12-07T00:32:00+00:00"
+    },
+    {
+      "title": "Fed may need to shake the tree, says FOREX.com",
+      "original_title": "US Dollar Outlook: The Fed may need to shake the tree - FOREX.com",
+      "summary": "FOREX.com notes that the US dollar outlook indicates the Federal Reserve may need to take additional measures to support the currency. The commentary suggests possible policy adjustments, although no specific actions or timelines are detailed.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "FOREX.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0kyRHJvdktvUDVWMjJ5dVBUY0RmZXB3R20xQTRKMW14N19UYmd0d29LVUtxX3dHRl9HUWZlLUZPZDFGOERfTWVfZ1NaUlBHeFJublkwZV9nMFhaOVRvcWpVZTc4cU5jaVNQQmMzc3QwOXNBNlJNZ1ZIX3RCMmF0Vzl6ZnlxSlo1dDhnSVM3ckRSdEI0dEJ3UGloRHh0cVdXVXN2bkxNMTV3QkpH0gGsAUFVX3lxTE1rSTJEcm92S29QNVYyMnl1UFRjRGZlcHdHbTFBNEoxbXg3X1RiZ3R3b0tVS3Ffd0dGX0dRZmUtRk9kMUY4RF9NZV9nU1pSUEd4Um5uWTBlX2cwWFo5VG9xalVlNzhxTmNpU1BCYzNzdDA5c0E2Uk1nVkhfdEIyYXRXOXpmeXFKWjV0OGdJUzdyRFJ0QjR0QndQaWhEeHRxV1dVc3ZuTE0xNXdCSkc",
+      "published": "2026-12-07T00:36:59+00:00"
+    },
+    {
+      "title": "Turkey pivotal for Europe‑Middle Corridor digital trade",
+      "original_title": "Türkiye key to linking Europe, Middle Corridor through digital trade: UN - Türkiye Today",
+      "summary": "The United Nations highlighted Turkey as a key link between Europe and the Middle Corridor, emphasizing the role of digital trade in strengthening this connection. This underscores Turkey’s strategic position in facilitating cross‑regional commerce and enhancing trade infrastructure between the two regions.",
+      "source": "Коридори · Середній і Транскаспійський",
+      "publisher": "Türkiye Today",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHktdWhqMk9rVkd0YXQ0Z1JsdExyOTd3bWtRUFZZWjRIVHBEVFhUbzBacXV6ektSSGZEbEtBTDUwODRJdUpCRGlBTXhwU2Ffb25ORXkxcFVoajJxbmhCRUxEdmZxRHV2SjJRVFdxc2ZUemNQaC1IeS1hdzZJWFh6VmtfVkJRdHlqSF9XU1hOZllKX0hPMmtFeTF6YmcxZFNyTXNCNXVsOFQxN3o2Q0lCT1J6QXY",
+      "published": "2026-12-07T01:07:27+00:00"
+    },
+    {
+      "title": "China Eyes RMB for Global South Energy Financing",
+      "original_title": "Could the Renminbi Finance Global South Energy Transitions More Cheaply Than the U.S. Dollar? - The China-Global South Project",
+      "summary": "China is considering using the Renminbi to fund energy transition projects in the Global South, which could reduce costs compared to U.S. dollar financing. This move may strengthen China’s financial influence and support renewable development in emerging economies.",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "The China-Global South Project",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcUxjdzhfc0hfVG1EY3E5MERBUnVNdjd1VURDS3V0b3RjZE4yMmhmamRzVkFyUVo4bF9Ha3JCU0JOX29DeW80bzhUaFhwNTBDYl9LUTN1Vkx1OWdyOEdJakhMSFN3R2x0cV9kTzVRUktoSTNmOUR1ZDNGRXRJZUNQejNnTng",
+      "published": "2026-12-07T01:18:19+00:00"
     }
   ]
 }

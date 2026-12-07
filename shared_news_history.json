@@ -1,23 +1,22 @@
 {
   "links": [
-    "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program",
+    "https://army-technology.com/news/ig-defence-kal-loitering-munition",
     "https://breakingdefense.com/2026/12/gop-will-have-to-take-piecemeal-approach-on-scaling-1-5t-budget-mountain-calvert",
     "https://breakingdefense.com/2026/12/hegseth-calls-1-5t-ask-an-absolute-requirement",
-    "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy",
-    "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic",
     "https://breakingdefense.com/2026/12/what-trump-hegseth-and-vought-said-at-reagan-plus-a-check-in-on-vc-funding",
     "https://defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports",
+    "https://defensenews.com/news/2026/12/07/arctic-forces-prep-for-high-north-border-defense-headlines",
     "https://defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2",
     "https://middleeasteye.net/live-blog/live-blog-update/araghchi-prince-faisal-call-preventing-escalation-insecurity",
     "https://middleeasteye.net/live-blog/live-blog-update/morning-recap-177",
     "https://middleeasteye.net/news/israel-allies-central-america-deepen-ties-in-face-of-genocide",
     "https://militarnyi.com/uk/news/82-odshbr-zbyly-novitnij-dron-ayaks-v300",
-    "https://militarnyi.com/uk/news/afrykanskyj-korpus-vykorystovuye-starlink",
     "https://militarnyi.com/uk/news/golovni-zavdannya-suharevskogo",
     "https://militarnyi.com/uk/news/nimechchyna-otrymala-p-yatyj-p-8a-poseidon",
+    "https://militarnyi.com/uk/news/reb-kvazar-d-taf-industries-predstavyla",
     "https://militarnyi.com/uk/news/rosiya-zabrala-iskander-z-krymu-drapatyj",
     "https://militarnyi.com/uk/news/spetsialni-grupy-protydiyi-infiltratsiyi",
-    "https://navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81",
+    "https://navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027",
     "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZ2Jkd2NnZ2ZqaERHcUUxcTFyWmEzVXdwSXEwZ0ZLck9TQ1Q1VkxRZlUteHBuWHh2eUpjam5nQzVsQjNhV3cyd25oa1Ezejdoc2ptWEhDVjZBZw",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vT1FiVFFMY1JrQzg0UWpGc2tqdzNwRWt2cFpGN0JVQ0RrVXpqZTJhM3l4WUtYVklBM1dERFZ2OXo1RGtkOTBPNVJ6akM2U0FBNGY2MmF3ckZkQjVVZDZMd2NfWFZxeXV2VU9vaFA4WndwV2pLNl9wWkNEaw",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcUxjdzhfc0hfVG1EY3E5MERBUnVNdjd1VURDS3V0b3RjZE4yMmhmamRzVkFyUVo4bF9Ha3JCU0JOX29DeW80bzhUaFhwNTBDYl9LUTN1Vkx1OWdyOEdJakhMSFN3R2x0cV9kTzVRUktoSTNmOUR1ZDNGRXRJZUNQejNnTng",
@@ -25,120 +24,15 @@
     "https://news.google.com/rss/articles/CBMikwJBVV95cUxOY2dKZF8tNkx2aS1ZekxiU1ZmWHNfNEVpZ0t2dDNsTGtNVGRoZHAzZWo0N2VFMW9WQVE4YUF6dTM3WmJCTnRtRi1Wc2JqeGZYY3NOcGRROXF0OVhHaHEzRF84c2hMM19fdDF2MDFfbE1IVHhjdjhCOE9CWlctQlB0NVJGcTlLMnd3M0Fzei01RjU1WDZIMFFIaWQtaWdTbkYzc1VzWnVCOUJPOEo4R3lUMGNOOUdxTExqb0wtVlN0clp1T0w0aHBvbkxtUkZET0w3WUg2YW9RQW91U211U3gtRVNZNTJabkRSZGQ3OXA1bXl2LXVJdk5qV3hsT1Q2bnJVaEp0UlNmTlVCNGRnY2twR3I0WQ",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnpneW5zYVkxZEVDQTBhS2RpX25EYVNMajAyNlZ2UlVkdXVNXy0wOVZNdUdSaVhzSlhvYnRVRU9rRTV4MTBHTXc2alJaZkpTeWM1QlVuZmk3NTVqRnZBc25OVE5iU2k5SkkyYTZEZWZRSmJySFFvZWM2bnpIZTVqV3h3dVJ6UWdhYkpJVnRaMDI2T2hUVG9j",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxNalZQazdSMjBNMTRmZS1kTktWNTcxYkt6d3BDREJQdXo5Q0FhSnppZkdJUHFrSUFyMWx6dFRfb1Vpd0RESTF0OWFuMnRXRFlzaDZ5bGg0bzNiNFVDRlVfcVBpOHo2WmxERUZndk5mZTNHYVhxMi1jZV9aYTY4ZVJ0MkVYZWdmODdDWC1oZ2tBamFKRVZ6cmlLcFFNdUxjUQ",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNdm56VFZqcVkzZTdRV2Jvbjc4LVhLZUNDUVNNNjJKOFh2STV1RHgtZXJPLXZzT1d3Zy1tNXhBY2pPLUJqRVloRzNGbFpNaFpQZVhraVI5alhLd0lNMzZrd2ZxYUdKQWlCSjZSY2Z1MHJPQk9FZ1hRZmZCZFFfc2kwSnByVWlrMzJKWnBxVnJ4NGxWdi1VS1dsa1lmRDlYUQ",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVZWc2ZWQmhKZlhqS2VaSVlNUm5LOVZLSjUtNklyM0dEUGlYa1pRUW04ZlZ2RDlJcHVHY2JEQ1VyTVlBQXktSG5jVXVYd0haZHV3aDlhZnlBTmlIZnlOeGZ1NU05SkZNZnNQSlhkSENxSmIwbU9xWURDOGc4Tm0tN2J3TDZJWUVkZk12WVdIT1hoVFBFZEFabUlEMFFhLU1SMi1yTFdKa0doUQ",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0kyRHJvdktvUDVWMjJ5dVBUY0RmZXB3R20xQTRKMW14N19UYmd0d29LVUtxX3dHRl9HUWZlLUZPZDFGOERfTWVfZ1NaUlBHeFJublkwZV9nMFhaOVRvcWpVZTc4cU5jaVNQQmMzc3QwOXNBNlJNZ1ZIX3RCMmF0Vzl6ZnlxSlo1dDhnSVM3ckRSdEI0dEJ3UGloRHh0cVdXVXN2bkxNMTV3QkpH0gGsAUFVX3lxTE1rSTJEcm92S29QNVYyMnl1UFRjRGZlcHdHbTFBNEoxbXg3X1RiZ3R3b0tVS3Ffd0dGX0dRZmUtRk9kMUY4RF9NZV9nU1pSUEd4Um5uWTBlX2cwWFo5VG9xalVlNzhxTmNpU1BCYzNzdDA5c0E2Uk1nVkhfdEIyYXRXOXpmeXFKWjV0OGdJUzdyRFJ0QjR0QndQaWhEeHRxV1dVc3ZuTE0xNXdCSkc",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbU5odGRjVm5xekNZX0ZtZTZLVmhfc0I4THFNWnkxdVRmSVF1RlBEWGZwdjBrRkN1elZPV2VJU2pwbzlFMDRxdWR3WERIMWpBTVlNeW5HN0RQb2JIdnRLV25DVktjSW1PVEZYd2lVeDhKNC1oVlg3NnFwWFk4eFA0UDhWUDhwOW8yaTc1QkxEM204QzdyR0lvLWNPclZESFpKeVZ0Z2daVXBia3dZRkRBTg",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRURfYkg2c3l2WWM3aC00Y1QzMjBCeEpVODNVVHB4VnR4MHFjeWZMYk05UTdGVWpiT3FDY2RNRTB4VHdxMEZ5YWlXUEotV3Nsc3RSUXl1LXUwdlpMVmwySVQ4RGc3dVgtak5vRkliRWZyZWtGbVJTNE1vZnV5Z1RDWU15OTZqOGQzV0pTWV9PUlp6VmVrVTJCZC13Z2lfT2h6alR2RkJZbHVXVWIwWW1qdG5B",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHktdWhqMk9rVkd0YXQ0Z1JsdExyOTd3bWtRUFZZWjRIVHBEVFhUbzBacXV6ektSSGZEbEtBTDUwODRJdUpCRGlBTXhwU2Ffb25ORXkxcFVoajJxbmhCRUxEdmZxRHV2SjJRVFdxc2ZUemNQaC1IeS1hdzZJWFh6VmtfVkJRdHlqSF9XU1hOZllKX0hPMmtFeTF6YmcxZFNyTXNCNXVsOFQxN3o2Q0lCT1J6QXY",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDJ1MkNaYkZ6MnFUd3JXSXJseHg0TUVya0FJUEswa0FSV01SMEZlWVR2Z0w3eHFKcEYwVGpiOTBvU2NqcGNVZ2xNRDN5WkNjUjUzNkc0X1NidnQ2X0FESnk2U0lzM0NOV1NWaFduMjFsSTNwQW5UUmxuY1lpTDJkZmVmMTlJeWRRc3gxaHFwd1UtVEJmdzZkSUQ4TGp3cVA5dFpKY1k1bjVUYkRVblN2UzdlcXplZ0po",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHhKWXAzNG9yWVhlNzRtZ0J1LVZrOWZFQ1BUY2FTQUpTdkZ4TTlVMjNseXRqRTlWWTA3ZEhXakpsa09qajg3VURISjhLdndQdGh2Ui14ckVKdjVPMUpIRDZNdXFXWW9vNGtoS1pxTXhLR1lVVHVIUDJDM2pSVE9XdVVyeFRCUHpPVlFkeVE3QUdLWm15YUFyTGxVaEc4N1ZxcVF1akZkTTJqYk9NWFJVaUR4U0VkZVplZXhN",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNENvVlZmUnBRZWV0TS01SllaT1pvVloyUmsyZGlQWnc1TXctUG1ST21KcGRob1FPMzlGblhmMllpQ1M1ZFpUMGY2dVZPRGI5V2R0SjM0T3ozZGdPV1Z0R2FSSWVTdngyN0JuQUNKR2tXSTJDU0Y1YXA0ZGtPVHFUSGNtQ3pCXzJSX2hieDZzZnowSjlIZDNDZHFXbWduaHNpNXNzdmEwRnlNbjBJT0huYVlEcG9mT1llY05PWTdGLUpyWTg",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeTExVTRRM2t2MmNscnZ5Yk1McWFPdVBwem80LWJrMVNGUjRwZGZHeHpYdl9JRDlnX1NPWHBsNF9qQWI0V28wcnFiMWtCTkxORHNyVm1jY1FNUG1VUjZyblFzYjNZR0djOUFoRXE4cDZwUG9kU3M0X3RXU2xvZ0JoUWFzR0trR0FqVFRuQ3p2cDdwRTRWTGNUV3J1WVRjTTVMb2RVSzRkY0Jxbm1QWTV0cFhkZV8wVHZPVS1mRnFRU3JZQkE",
-    "https://twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
-    "https://twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general"
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeTExVTRRM2t2MmNscnZ5Yk1McWFPdVBwem80LWJrMVNGUjRwZGZHeHpYdl9JRDlnX1NPWHBsNF9qQWI0V28wcnFiMWtCTkxORHNyVm1jY1FNUG1VUjZyblFzYjNZR0djOUFoRXE4cDZwUG9kU3M0X3RXU2xvZ0JoUWFzR0trR0FqVFRuQ3p2cDdwRTRWTGNUV3J1WVRjTTVMb2RVSzRkY0Jxbm1QWTV0cFhkZV8wVHZPVS1mRnFRU3JZQkE"
   ],
   "recent_posts": [
-    {
-      "title": "Російський «Африканський корпус» користується Starlink у Малі без офіційного запуску",
-      "original_title": "Російський «Африканський корпус» використовує Starlink у Малі попри відсутність офіційного запуску",
-      "summary": "Звіт Conflict Insights Group виявив 16 мобільних пристроїв, підключених до мережі Starlink, з яких 14 працювали в Малі у 2025‑2026 роках. Термінали використовувалися російськими військовими через «сірий» ринок, обходячи заборону імпорту, що забезпечило їм високошвидкісний супутниковий зв'язок і підвищило можливості командування та управління в регіоні.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/afrykanskyj-korpus-vykorystovuye-starlink",
-      "published": "2026-12-05T19:56:11+00:00"
-    },
-    {
-      "title": "Тугбоатний страйк у французьких портах продовжується четвертий день",
-      "original_title": "French port tugboat strike enters fourth day over EU flag rules - Daily Beirut",
-      "summary": "У четвертий день триває страйк буксирних екіпажів у французьких портах через правила щодо прапора ЄС. Робота портових терміналів і перевезення вантажів може бути порушена, що створює ризик затримок у ланцюгах постачання та впливає на торгівлю.",
-      "source": "ЄС · макроекономіка та промисловість",
-      "publisher": "Daily Beirut",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdm56VFZqcVkzZTdRV2Jvbjc4LVhLZUNDUVNNNjJKOFh2STV1RHgtZXJPLXZzT1d3Zy1tNXhBY2pPLUJqRVloRzNGbFpNaFpQZVhraVI5alhLd0lNMzZrd2ZxYUdKQWlCSjZSY2Z1MHJPQk9FZ1hRZmZCZFFfc2kwSnByVWlrMzJKWnBxVnJ4NGxWdi1VS1dsa1lmRDlYUQ",
-      "published": "2026-12-05T20:09:15+00:00"
-    },
-    {
-      "title": "Повітряні сили США та DIU обрали сім компаній для заміни MQ‑9 Reaper у програмі MMA",
-      "original_title": "Air Force, DIU pick seven contenders to replace Reaper in MMA program",
-      "summary": "У рамках програми Massed Modular Aircraft (MMA) Повітряні сили США спільно з Defense Innovation Unit обрали сім фірм для розробки заміни MQ‑9A Reaper, орієнтованої на нижчу вартість і підвищену модульність. Нові безпілотники мають нести корисну нагрузку до 2 800 фунтів і мати дальність у тисячі кілометрів, а прототип планується отримати протягом року. Це має прискорити відновлення втрат у кількості Reaper‑ів та забезпечити оперативну здатність до ударних і розвідувальних місій.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/air-force-diu-pick-seven-contenders-to-replace-reaper-in-mma-program",
-      "published": "2026-12-05T20:20:15+00:00"
-    },
-    {
-      "title": "Міністр закордонних справ Росії провів переговори з лідерами Катару",
-      "original_title": "Russian foreign minister meets Qatari emir, holds talks with premier in Doha - A News",
-      "summary": "Міністр закордонних справ Росії відвідав Доху, де провів офіційні зустрічі з еміром Катару та прем'єр-міністром країни. Під час візиту відбулися двосторонні переговори між російським дипломатом та керівництвом Катару. Матеріал фіксує факт проведення дипломатичних контактів на рівні міністра закордонних справ Росії з найвищими посадовими особами Катару, що є конкретною міжнародною подією.",
-      "source": "Bilateral Meetings",
-      "publisher": "A News",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTDJ1MkNaYkZ6MnFUd3JXSXJseHg0TUVya0FJUEswa0FSV01SMEZlWVR2Z0w3eHFKcEYwVGpiOTBvU2NqcGNVZ2xNRDN5WkNjUjUzNkc0X1NidnQ2X0FESnk2U0lzM0NOV1NWaFduMjFsSTNwQW5UUmxuY1lpTDJkZmVmMTlJeWRRc3gxaHFwd1UtVEJmdzZkSUQ4TGp3cVA5dFpKY1k1bjVUYkRVblN2UzdlcXplZ0po",
-      "published": "2026-12-05T20:33:25+00:00"
-    },
-    {
-      "title": "Головний ОМБ прагне 1,5 трлн доларів на оборону, але демократів кажуть, що це не реалістично",
-      "original_title": "OMB chief still wants $1.5T for defense, but Dems signal that’s ‘not realistic’",
-      "summary": "Головний ОМБ, Р. Вуот, заявив, що 1,5 трлн доларів на оборону можливе, але демократів підкреслили, що це не реалістично. У 2027 році планується двоетапний бюджет: спочатку досягти консенсусу у «lame‑duck» періоді, а потім перейти до наступного року. Якщо буде погоджено, можливе збільшення фінансування ключових програм, але з обмеженнями на офіційні операції в Ірані.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/omb-chief-still-wants-1-5t-for-defense-but-dems-signal-thats-not-realistic",
-      "published": "2026-12-05T20:41:44+00:00"
-    },
-    {
-      "title": "Командувач США: Китай випробував космічний протиракетний інтерцептор з супутника Shiyan‑33",
-      "original_title": "New Details On China’s Orbital Missile Interceptor Test From America’s Top  Commander In The Pacific",
-      "summary": "У суботу адмірал Сем Папаро підтвердив, що китайський супутник Shiyan‑33 у жовтні здійснив запуск протиракетного інтерцептора, спрямованого на підземний або суборбітальний ракетний політ. За словами США, це перший випадок використання зброї з орбіти, що підкреслює нову технологічну загрозу та вимагає розробки протидії в системах ППО та ПЗРК. Така можливість створює стратегічний виклик для регіональної безпеки та ускладнює виявлення та нейтралізацію подібних атак.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/space/new-details-on-chinas-orbital-missile-interceptor-test-from-americas-top-pacific-general",
-      "published": "2026-12-05T20:53:01+00:00"
-    },
-    {
-      "title": "IndexBox: Ринок безщіткових акумуляторних дрилерізців у РФ до 2035",
-      "original_title": "Brushless Cordless Screwdriver Market in Russia: Size, Trends and Forecast to 2035 - IndexBox",
-      "summary": "IndexBox опублікував дослідження «Brushless Cordless Screwdriver Market in Russia: Size, Trends and Forecast to 2035», у якому оцінює поточний обсяг та ключові тенденції ринку безщіткових акумуляторних дрилерізців у Росії та прогнозує його розвиток до 2035 року.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "IndexBox",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNENvVlZmUnBRZWV0TS01SllaT1pvVloyUmsyZGlQWnc1TXctUG1ST21KcGRob1FPMzlGblhmMllpQ1M1ZFpUMGY2dVZPRGI5V2R0SjM0T3ozZGdPV1Z0R2FSSWVTdngyN0JuQUNKR2tXSTJDU0Y1YXA0ZGtPVHFUSGNtQ3pCXzJSX2hieDZzZnowSjlIZDNDZHFXbWduaHNpNXNzdmEwRnlNbjBJT0huYVlEcG9mT1llY05PWTdGLUpyWTg",
-      "published": "2026-12-05T21:03:29+00:00"
-    },
-    {
-      "title": "Каудл закликає Пентаон до загальнонаціональної стратегії спрямованої енергії",
-      "original_title": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
-      "summary": "Колишній заступник міністра оборони США Джеймс Каудл підкреслив необхідність розробки єдиної стратегії використання спрямованих енергетичних систем у всьому Пентаоні. Він наголошує, що лазерне озброєння має бути швидше інтегровано на кораблі ВМС, що підвищить їхню обороноздатність проти ракет і безпілотників. Така стратегія може суттєво змінити баланс сил, забезпечивши більш ефективний захист і можливість атак у морському просторі.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy",
-      "published": "2026-12-05T21:18:11+00:00"
-    },
-    {
-      "title": "Китайський тримаран‑дроновий корабель‑арсенал у вигляді контейнерних модулів",
-      "original_title": "Mystery Chinese Trimaran Is A Stealthy Drone Arsenal Ship Built Around Containerized Weapons",
-      "summary": "У Шанхаї виявлено безпілотний тримаран довжиною близько 55 м, спроектований як стелс‑платформа для модульних контейнерних боєприпасів. На борту розташовані короткоствольні гармати, системи VLS і відсіки для безпілотних літальних апаратів, які можна закривати ролетними дверима для зменшення радіолокаційної помітності. Така конфігурація дозволяє швидко змінювати озброєння та підвищує можливості Китаю у застосуванні морських дрон‑ройів і ракетних ударів.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/sea/mystery-chinese-trimaran-is-a-stealthy-drone-arsenal-ship-built-around-containerized-weapons",
-      "published": "2026-12-05T21:35:33+00:00"
-    },
-    {
-      "title": "HII заклала киль авіаносця «Доріс Міллер» (CVN‑81)",
-      "original_title": "HII Lays Keel of Aircraft Carrier Doris Miller (CVN 81)",
-      "summary": "5 грудня 2026 року компанія HII у Newport News Shipbuilding заклала киль новому авіаносцю США «Доріс Міллер» (CVN‑81), що є важливим етапом будівництва. Це 10‑й корабель класу Форд, ядерний, з водотоннажністю близько 100 000 тонн і здатний нести до 90 літаків, включаючи F/A‑18E/F Super Hornet та E‑2D Advanced Hawkeye. Запуск цього авіаносця посилить морську потужність США та забезпечить довгострокову стратегічну присутність у світі.",
-      "source": "Naval News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://navalnews.com/naval-news/2026/12/hii-lays-keel-of-aircraft-carrier-doris-miller-cvn-81",
-      "published": "2026-12-05T21:36:02+00:00"
-    },
     {
       "title": "Гегсет заявив, що запит у 1,5 трлн доларів – «абсолютна потреба»",
       "original_title": "Hegseth calls $1.5T ask an ‘absolute requirement’",
@@ -408,6 +302,46 @@
       "channel": "diplomacy",
       "link": "https://middleeasteye.net/news/israel-allies-central-america-deepen-ties-in-face-of-genocide",
       "published": "2026-12-07T13:02:31+00:00"
+    },
+    {
+      "title": "Королівський флот Великобританії випробує безпілотний літальний апарат Talon CCA від Northrop Grumman у 2027 році",
+      "original_title": "Royal Navy to Trial Northrop Grumman’s Talon CCA from Carrier in 2027",
+      "summary": "У рамках Project Vanquish британський Військово‑морський флот і Northrop Grumman підписали заяву про намір запустити безпілотний бойовий апарат Talon CCA з авіаносця наприкінці 2027 року. Talon CCA — це безпілотний літальний апарат з низькою помітністю, високою швидкістю та можливістю нести різноманітні боєприпаси, призначений для роботи з палуби авіаносця. Це розширить можливості британської морської авіації, зменшивши ризики для пілотів і підвищивши ефективність ударних операцій у морському середовищі.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027",
+      "published": "2026-12-07T13:20:20+00:00"
+    },
+    {
+      "title": "Індійська IG Defence випробувала безпілотний ударний дрон KAL з радіусом 1000 км",
+      "original_title": "India’s IG Defence tests KAL loitering munition, confirms Oman export",
+      "summary": "IG Defence провела випробування KAL — безпілотної ударної системи-лоїтерингу з дальністю польоту до 1 000 км. Дрон поєднує можливості тривалого перебування у повітрі та точних ударів, що дозволяє уражати цілі на великій відстані. Підтверджений експорт до Оману свідчить про зростання індійського експорту військових технологій та потенційний вплив на регіональну оборонну баланс.",
+      "source": "Army Technology",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://army-technology.com/news/ig-defence-kal-loitering-munition",
+      "published": "2026-12-07T14:07:56+00:00"
+    },
+    {
+      "title": "TAF Industries представила тактичний комплекс РЕБ «Квазар Д» з діапазоном до 30 км",
+      "original_title": "Захист позицій на 30 км: TAF Industries представила новий РЕБ «Квазар Д»",
+      "summary": "Українська компанія TAF Industries запустила новий тактичний комплекс радіоелектронної боротьби «Квазар Д», що працює на базі програмно‑керованого радіо (SDR) і забезпечує захист напрямку на відстані до 30 км. Система може гнучко підбирати частотні параметри та типи сигналів для протидії GNSS, LoRa, DJI, MESH‑мережам та іншим, а також інтегрується з екосистемою «Айсберг»/Sky Map для обміну даними про цілі. У поєднанні з «Квазар 3М», який захищає ближчі позиції, «Квазар Д» формує двошаровий захист, що підвищує ефективність електронної оборони підрозділів.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/reb-kvazar-d-taf-industries-predstavyla",
+      "published": "2026-12-07T15:20:46+00:00"
+    },
+    {
+      "title": "Сили Арктики готуються до оборони північного кордону",
+      "original_title": "Arctic forces prep for high north border defense | Headlines",
+      "summary": "У рамках підготовки до можливої російської агресії підрозділи НАТО провели навчання в арктичних умовах, використовуючи танки та інше озброєння на засніжених ділянках. Тренування демонструють здатність техніки працювати в екстремальних температурах і підвищують готовність до захисту високих північних рубежів. Окрім цього, Ізраїль представив новий перехоплювач, що підвищує його протиповітряні можливості.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/news/2026/12/07/arctic-forces-prep-for-high-north-border-defense-headlines",
+      "published": "2026-12-07T15:49:02+00:00"
     }
   ]
 }

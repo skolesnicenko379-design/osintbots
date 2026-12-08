@@ -3,14 +3,17 @@
     "https://apostrophe.ua/ru/amp/world/ssha-otkazali-japonii-v-uvelichenii-proizvodstva-raket-patriot-bloomberg.html",
     "https://army-technology.com/news/ig-defence-kal-loitering-munition",
     "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall",
+    "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/07/fight-against-illicit-drugs-council-and-parliament-agree-on-new-rules-for-chemicals-used-to-make-illegal-drugs",
     "https://defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports",
     "https://defensenews.com/news/2026/12/07/arctic-forces-prep-for-high-north-border-defense-headlines",
     "https://defensescoop.com/2026/12/07/adjustment-disorder-military-service-members-ai",
+    "https://defensescoop.com/2026/12/07/air-force-diu-mma-competition-7-new-awards",
     "https://gov.uk/government/speeches/joint-statement-on-the-human-rights-situation-in-china",
     "https://gov.uk/government/speeches/the-united-kingdom-remains-committed-to-a-lasting-diplomatic-solution-that-ensures-iran-never-develops-or-acquires-a-nuclear-weapon-uk-statement-at-th",
     "https://middleeasteye.net/news/israel-allies-central-america-deepen-ties-in-face-of-genocide",
     "https://militarnyi.com/uk/news/82-odshbr-zbyly-novitnij-dron-ayaks-v300",
+    "https://militarnyi.com/uk/news/armiya-ssha-zminyuye-pidhid-do-rekrutyngu",
     "https://militarnyi.com/uk/news/golovni-zavdannya-suharevskogo",
     "https://militarnyi.com/uk/news/nimechchyna-otrymala-p-yatyj-p-8a-poseidon",
     "https://militarnyi.com/uk/news/reb-kvazar-d-taf-industries-predstavyla",
@@ -31,23 +34,13 @@
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVZWc2ZWQmhKZlhqS2VaSVlNUm5LOVZLSjUtNklyM0dEUGlYa1pRUW04ZlZ2RDlJcHVHY2JEQ1VyTVlBQXktSG5jVXVYd0haZHV3aDlhZnlBTmlIZnlOeGZ1NU05SkZNZnNQSlhkSENxSmIwbU9xWURDOGc4Tm0tN2J3TDZJWUVkZk12WVdIT1hoVFBFZEFabUlEMFFhLU1SMi1yTFdKa0doUQ",
     "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOMEtKS0RNb0ZCV1laTFlmQlQzRzFHT0R2djltQm9hd0toaUJRczROTkVCanBjZlhpYzkxRmRTWWJIQnlRdE95Mm5icDluMWRILXRGVU13WEJKN1dURGhna3l0Wnc2ODRIVHd6VTdjemx0cUVNWDljNGY5ZzJ2YTZzRWJuQmZ4MHN3cGM3TWh5SFk0SWowMGZTbm1oLWVITnJzZGV4TjNoUXBsdWpBZE1SNXZsNktPQ1lYeWxQZ0ItVDhrRWVZZVdxNlR2UVZmMFVWMnFGY2FsaXgzNjhXTmMtbW5DV2Y3NG9aczBpT3hidWI0ZDVWRV9VS19QZW5KQUxudTlXNVBxR1Y3YnVPc2pxVmlUU1lZVFZ6X2puZWtKT1RKeklmSGhmcVlB0gGvAkFVX3lxTFBOTV9UZF9ueUNLZmh6a2I5b2UzUktuYThja2JIWllQU2xwVkFNUl91cUxyU3FzOTZ3N2lfdVdkOFJBeW1uQm5Zb1l1MkJtTWhsUzdkZS16NHZJN3BVT3g4cXVrZUxXejNEV2RWbXFsRmI1ejdQNnlnWV9oQVNDNThmZmNxVVBjZDd2M0lXeGtGbWFOS3Jzam96UGp6eUR4eF9yZlh5anNmWC10eHFtRUNXX2xweVdhZGRqU3hvbGdJZTZ2ZUpDNkJmMUZZMlJQMTkzajdMZU4zZUk2S1VUa2F6bnhQcW4wa2VwRWVTcGp2bFk5YmR4MHJQR2xxNDFZa0IxV2FzajByeEQ0RGN5YndjdXpIYXE0QTVXb3l5Ulhjam9GLU1BX1RzSHNJbE55WQ",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0kyRHJvdktvUDVWMjJ5dVBUY0RmZXB3R20xQTRKMW14N19UYmd0d29LVUtxX3dHRl9HUWZlLUZPZDFGOERfTWVfZ1NaUlBHeFJublkwZV9nMFhaOVRvcWpVZTc4cU5jaVNQQmMzc3QwOXNBNlJNZ1ZIX3RCMmF0Vzl6ZnlxSlo1dDhnSVM3ckRSdEI0dEJ3UGloRHh0cVdXVXN2bkxNMTV3QkpH0gGsAUFVX3lxTE1rSTJEcm92S29QNVYyMnl1UFRjRGZlcHdHbTFBNEoxbXg3X1RiZ3R3b0tVS3Ffd0dGX0dRZmUtRk9kMUY4RF9NZV9nU1pSUEd4Um5uWTBlX2cwWFo5VG9xalVlNzhxTmNpU1BCYzNzdDA5c0E2Uk1nVkhfdEIyYXRXOXpmeXFKWjV0OGdJUzdyRFJ0QjR0QndQaWhEeHRxV1dVc3ZuTE0xNXdCSkc",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbU5odGRjVm5xekNZX0ZtZTZLVmhfc0I4THFNWnkxdVRmSVF1RlBEWGZwdjBrRkN1elZPV2VJU2pwbzlFMDRxdWR3WERIMWpBTVlNeW5HN0RQb2JIdnRLV25DVktjSW1PVEZYd2lVeDhKNC1oVlg3NnFwWFk4eFA0UDhWUDhwOW8yaTc1QkxEM204QzdyR0lvLWNPclZESFpKeVZ0Z2daVXBia3dZRkRBTg",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRURfYkg2c3l2WWM3aC00Y1QzMjBCeEpVODNVVHB4VnR4MHFjeWZMYk05UTdGVWpiT3FDY2RNRTB4VHdxMEZ5YWlXUEotV3Nsc3RSUXl1LXUwdlpMVmwySVQ4RGc3dVgtak5vRkliRWZyZWtGbVJTNE1vZnV5Z1RDWU15OTZqOGQzV0pTWV9PUlp6VmVrVTJCZC13Z2lfT2h6alR2RkJZbHVXVWIwWW1qdG5B",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHktdWhqMk9rVkd0YXQ0Z1JsdExyOTd3bWtRUFZZWjRIVHBEVFhUbzBacXV6ektSSGZEbEtBTDUwODRJdUpCRGlBTXhwU2Ffb25ORXkxcFVoajJxbmhCRUxEdmZxRHV2SjJRVFdxc2ZUemNQaC1IeS1hdzZJWFh6VmtfVkJRdHlqSF9XU1hOZllKX0hPMmtFeTF6YmcxZFNyTXNCNXVsOFQxN3o2Q0lCT1J6QXY",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHhKWXAzNG9yWVhlNzRtZ0J1LVZrOWZFQ1BUY2FTQUpTdkZ4TTlVMjNseXRqRTlWWTA3ZEhXakpsa09qajg3VURISjhLdndQdGh2Ui14ckVKdjVPMUpIRDZNdXFXWW9vNGtoS1pxTXhLR1lVVHVIUDJDM2pSVE9XdVVyeFRCUHpPVlFkeVE3QUdLWm15YUFyTGxVaEc4N1ZxcVF1akZkTTJqYk9NWFJVaUR4U0VkZVplZXhN",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeTExVTRRM2t2MmNscnZ5Yk1McWFPdVBwem80LWJrMVNGUjRwZGZHeHpYdl9JRDlnX1NPWHBsNF9qQWI0V28wcnFiMWtCTkxORHNyVm1jY1FNUG1VUjZyblFzYjNZR0djOUFoRXE4cDZwUG9kU3M0X3RXU2xvZ0JoUWFzR0trR0FqVFRuQ3p2cDdwRTRWTGNUV3J1WVRjTTVMb2RVSzRkY0Jxbm1QWTV0cFhkZV8wVHZPVS1mRnFRU3JZQkE"
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeTExVTRRM2t2MmNscnZ5Yk1McWFPdVBwem80LWJrMVNGUjRwZGZHeHpYdl9JRDlnX1NPWHBsNF9qQWI0V28wcnFiMWtCTkxORHNyVm1jY1FNUG1VUjZyblFzYjNZR0djOUFoRXE4cDZwUG9kU3M0X3RXU2xvZ0JoUWFzR0trR0FqVFRuQ3p2cDdwRTRWTGNUV3J1WVRjTTVMb2RVSzRkY0Jxbm1QWTV0cFhkZV8wVHZPVS1mRnFRU3JZQkE",
+    "https://twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight"
   ],
   "recent_posts": [
-    {
-      "title": "Президент Факрул Іслам несподівано зустрів Гутерреша",
-      "original_title": "President Fakhrul Islam had a sudden meeting with Guterres - New Age BD",
-      "summary": "У статті New Age BD повідомляється, що президент Факрул Іслам провів несподівану двосторонню зустріч з Генеральним секретарем ООН Антоніо Гутеррешем. Джерело не вказує точну дату, місце проведення чи тематику обговорення, проте факт особистого контакту між главою держави та головою міжнародної організації підтверджено. Подія відноситься до дипломатичних зустрічей і не дублює жоден із зазначених раніше заголовків.",
-      "source": "Bilateral Meetings",
-      "publisher": "New Age BD",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbU5odGRjVm5xekNZX0ZtZTZLVmhfc0I4THFNWnkxdVRmSVF1RlBEWGZwdjBrRkN1elZPV2VJU2pwbzlFMDRxdWR3WERIMWpBTVlNeW5HN0RQb2JIdnRLV25DVktjSW1PVEZYd2lVeDhKNC1oVlg3NnFwWFk4eFA0UDhWUDhwOW8yaTc1QkxEM204QzdyR0lvLWNPclZESFpKeVZ0Z2daVXBia3dZRkRBTg",
-      "published": "2026-12-06T10:48:00+00:00"
-    },
     {
       "title": "BOJ планує третє підвищення ставки до 1,5%",
       "original_title": "BOJ set for 3rd rate hike this year, to 1.5%: sources - Japan Wire by Kyodo News",
@@ -299,6 +292,16 @@
       "published": "2026-12-07T15:49:02+00:00"
     },
     {
+      "title": "Нова шведська урядова команда продовжує підтримку України та розширення власної армії",
+      "original_title": "New Swedish cabinet sticking to Ukraine support, own military expansion: Official",
+      "summary": "Швеція підтверджує, що новий уряд не змінює своєї позиції щодо допомоги Україні, а також продовжує плани щодо розширення власної оборони. Уряд передбачає поставку 16 літаків JAS 39 Gripen C/D до Києва до початку 2027 року, а також навчання екіпажу та технічного персоналу. Підтримка включає передові ракети IRIS‑T, AMRAAM і Meteor, що значно підвищить можливості української авіаційної оборони.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official",
+      "published": "2026-12-07T18:14:41+00:00"
+    },
+    {
       "title": "Рада та Парламент ЄС досягли угоди щодо контролю прекурсорів",
       "original_title": "Fight against illicit drugs: Council and Parliament agree on new rules for chemicals used to make illegal drugs",
       "summary": "Рада ЄС і Європейський парламент досягли тимчасової угоди про нові правила моніторингу та контролю хімічних прекурсорів, що можуть використовуватись для виготовлення нелегальних наркотиків. Запровадження цих правил спрямоване на посилення боротьби з незаконним обігом наркотиків у Європейському Союзі.",
@@ -319,6 +322,16 @@
       "published": "2026-12-07T19:59:50+00:00"
     },
     {
+      "title": "ВП та DIU оголосили 7 переможців конкурсу MMA та нові нагороди",
+      "original_title": "Air Force, DIU usher MMA competition along with 7 new awards",
+      "summary": "Повітряні сили США спільно з Defense Innovation Unit підписали контракти з сімома компаніями для програми Massed Modular Aircraft – нових недорогих безпілотників‑замінників MQ‑9A Reaper. Вартість одного дрона планується близько 10 млн доларів, а корисне навантаження – 2 800 фунтів, що дозволить виконувати розвідувальні та ударні місії на великі відстані. За планом, до 2029 року має бути введено 100 одиниць, а до 2032 року – 500, що суттєво підвищить масштабованість та доступність безпілотних систем у ВП.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/07/air-force-diu-mma-competition-7-new-awards",
+      "published": "2026-12-07T20:01:16+00:00"
+    },
+    {
       "title": "Kallas: Європа має важелі проти Росії, та боїться їх використати",
       "original_title": "Kallas says Europe has the leverage to face Russia — and is afraid to use it - BigGo Finance",
       "summary": "Естонський міністр закордонних справ Келлас заявив, що Європа володіє важелями впливу на Росію, проте вагається їх застосовувати. За його словами, це свідчить про нерішучість у використанні економічних інструментів, зокрема санкцій, проти російської економіки.",
@@ -337,6 +350,26 @@
       "channel": "miltech",
       "link": "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall",
       "published": "2026-12-07T20:51:43+00:00"
+    },
+    {
+      "title": "Армія США переходить до набору спеціалістів у технологічних галузях",
+      "original_title": "Замість масовості — фахівці: Армія США змінює підхід до рекрутингу під вимоги сучасної війни",
+      "summary": "Змінено підхід рекрутингу: пріоритетом стали спеціальності з управління дронами, кібербезпекою, протиповітряною обороною та польовою артилерією. Тривалість підготовки таких фахівців сягає 2–3 років, що значно довше базової піхотної підготовки, але забезпечує високий рівень технічної експертизи. Це дозволить армії швидше заповнювати критичні технологічні позиції та підвищити ефективність у сучасному конфлікті.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/armiya-ssha-zminyuye-pidhid-do-rekrutyngu",
+      "published": "2026-12-07T21:07:00+00:00"
+    },
+    {
+      "title": "Shield AI готує перший політ VTOL‑дрону X‑BAT «боєвий»",
+      "original_title": "X-BAT VTOL “Fighter” Drone Nears First Flight",
+      "summary": "Компанія Shield AI повідомила, що у лютому‑березні 2027 р. планує перейти від прив’язних випробувань до повітряних польотів VTOL‑дрону X‑BAT, який оснащений реактивним двигуном і має стелс‑характеристики. Дрон розрахований на бойові завдання без потреби у традиційних злітно‑посадкових смугах і без пілота, а перші польоти будуть дуже низько над землею для валідації аеродинаміки та систем управління.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
+      "published": "2026-12-07T21:29:12+00:00"
     },
     {
       "title": "Велика Британія виступила в Раді Безпеки ООН щодо ядерної програми Ірану",

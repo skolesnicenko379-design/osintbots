@@ -1,10 +1,13 @@
 {
   "links": [
+    "http://africanews.com/2026/12/08/eu-drops-namibia-three-other-african-countries-from-high-risk-financial-crime-list",
     "https://apostrophe.ua/ru/amp/world/ssha-otkazali-japonii-v-uvelichenii-proizvodstva-raket-patriot-bloomberg.html",
     "https://army-technology.com/news/ig-defence-kal-loitering-munition",
     "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall",
     "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official",
+    "https://breakingdefense.com/2026/12/to-expand-defense-capabilities-by-2035-gulf-nations-should-look-inward-report",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/07/fight-against-illicit-drugs-council-and-parliament-agree-on-new-rules-for-chemicals-used-to-make-illegal-drugs",
+    "https://defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch",
     "https://defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports",
     "https://defensenews.com/news/2026/12/07/arctic-forces-prep-for-high-north-border-defense-headlines",
     "https://defensescoop.com/2026/12/07/adjustment-disorder-military-service-members-ai",
@@ -12,23 +15,21 @@
     "https://gov.uk/government/speeches/joint-statement-on-the-human-rights-situation-in-china",
     "https://gov.uk/government/speeches/the-united-kingdom-remains-committed-to-a-lasting-diplomatic-solution-that-ensures-iran-never-develops-or-acquires-a-nuclear-weapon-uk-statement-at-th",
     "https://middleeasteye.net/news/israel-allies-central-america-deepen-ties-in-face-of-genocide",
-    "https://militarnyi.com/uk/news/82-odshbr-zbyly-novitnij-dron-ayaks-v300",
     "https://militarnyi.com/uk/news/armiya-ssha-zminyuye-pidhid-do-rekrutyngu",
-    "https://militarnyi.com/uk/news/golovni-zavdannya-suharevskogo",
-    "https://militarnyi.com/uk/news/nimechchyna-otrymala-p-yatyj-p-8a-poseidon",
+    "https://militarnyi.com/uk/news/bundesver-vidnovyv-protypovitryanu-oboronu-u-suhoputnyh-vijskah",
     "https://militarnyi.com/uk/news/reb-kvazar-d-taf-industries-predstavyla",
-    "https://militarnyi.com/uk/news/rosiya-zabrala-iskander-z-krymu-drapatyj",
     "https://militarnyi.com/uk/news/spetsialni-grupy-protydiyi-infiltratsiyi",
     "https://navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027",
+    "https://navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVFdmNDF2WmtaRjBPeHpaR0tER05OMjNlMWpnVS1nREU3TlFTclpxbFNENFVPTmItc0sxam5BaDFyTVZ5anVqV1pfZEU0d3FMM0NJYk1ZSUZkWEFYT3d4cS1aeHF4U3doYzUyd1FGQ3g4cVFzbHJhRTZ0UVNUWVZ0X0JsV0lXamlwWllSMllrZTNlX1RaRFFVNnkyRjRYZktkelhGZVFCT0p2V0tCeHRMOEpMbkxXc3VkV3F5SUt6eV9KOUotdm0zVWt0dzRERU5KZEY3NDZPTVB1QQ",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MVVRwVjVzaFBiX1R4WnBZLWJBeEtDWkcxTWF1V0g2Nnh4d01RaVVYQ0l6NUZZYUMtdlhFVThQc2Rmby0wX3Rpaks3aG10X0lmbGU5Qk5SSGwzRGc",
-    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZ2Jkd2NnZ2ZqaERHcUUxcTFyWmEzVXdwSXEwZ0ZLck9TQ1Q1VkxRZlUteHBuWHh2eUpjam5nQzVsQjNhV3cyd25oa1Ezejdoc2ptWEhDVjZBZw",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vT1FiVFFMY1JrQzg0UWpGc2tqdzNwRWt2cFpGN0JVQ0RrVXpqZTJhM3l4WUtYVklBM1dERFZ2OXo1RGtkOTBPNVJ6akM2U0FBNGY2MmF3ckZkQjVVZDZMd2NfWFZxeXV2VU9vaFA4WndwV2pLNl9wWkNEaw",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYzRwbzFWY3hCUHpNa0JHVERJVjhsMXI5czFRQmJ5LTdSaWV3U2lpTDdPQXIxQ2FsQjNTTzVkYnlUTmF1Q0VHUzF1T29saExvUUNmZDNsY2JsWDQ2eUdmVVROWGVySDhMTGVFc1JQRWZLVGlva21TMWFveHRzNU5vb1NnQQ",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcUxjdzhfc0hfVG1EY3E5MERBUnVNdjd1VURDS3V0b3RjZE4yMmhmamRzVkFyUVo4bF9Ha3JCU0JOX29DeW80bzhUaFhwNTBDYl9LUTN1Vkx1OWdyOEdJakhMSFN3R2x0cV9kTzVRUktoSTNmOUR1ZDNGRXRJZUNQejNnTng",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1M4dl9OWkV5S1llblAzeGUtTENRaU5EOTRxUGVmTTJSNTdUc3J1WXQzZ3YtaFFBQThpLVUwbHkzNXJJZFM0RURHWXZnM0Fudkp1SHlwYk50WkVmd3dIZjJRNUhWUFFqUDhsT1VMaUYyTFhiTUIyTjVrYVB4SXYxTU5RV3U",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxObldNV2lEZ1hia2dRZXdvekdrNkZSTXVGSnlpTkxsdE1DaDdxQ1g4QXUxYVd3QTU0Q0treXpwS0RTSklvMUdaLTd1WDQtbHZReWdjdFE5TTVud3g3VVJBNnNJR0lCRlZ6VjBOZmNnYmpDSWFPQUhtWVByRHdTQzJMRnhJcHhENXZOcWdHNQ",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRzRvNnhJZTVSNnNxUGpSUTkzWldvU3JGOWh5ckJCZ2M5TktGdWc3S0tvWnVBOFMzeFNDaDRSRHZqejJFdHM1bkJUbFNNaTg5NGZVbWxFMmZTU05xYjNZaTc2MmtjU1VoMXE2YmdnUm9Fa1RFdkYwN0lUWmsyRGFSejZvbEFwWS1zNWdCQw",
-    "https://news.google.com/rss/articles/CBMijgJBVV95cUxNU1ZjWWpoZjZ5YzBXNE90MlBrdFRVaXY2dWt4WVFDZUhKUG5YbG1JczYtdlc1cU81Zmx2LUt1Tnl6UjMycU1XaGFvMEVmU1lScVhid3liUGJfZ0NJaEdjZWp2MFEyUTgzUTdqLXJVczZ5RVNFN1A1VDd5Szh6UW1lRWtnZHNRYk1CcGpIN09PbTc5Sm1IVUpDeEZZcndrRFpEUTU4bkk2Tm1BRF9PV0xVU095MFhsTlZFSTRuRVJTY0wxTm5SelUwUnZDMTlnRTlKaVVZZVBORWVZMmExR0EzZlY4MmNJT0pWaTQ5VzFxMHExSUVXbzI4b3hKbUhlMTRIMDlmZUY0RVRDdkpjdWc",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxQamZSc1VDcnUxRTJnaWEzcHptVnVpWGFybnpVZGhmNTBNbXRPZ1JldlpNalV0Y0RrYjF5WlIwOFFIZWlCSlVLZHUwOVkxbjZEMGNQbFI2b2xlT0RZWlBLaEtRaVBWOUhZSlFYb3NyekRHYk16eWxsQ1FPdmZWODFBTktITDN6OWtPR1dzS1IwLV8",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnpneW5zYVkxZEVDQTBhS2RpX25EYVNMajAyNlZ2UlVkdXVNXy0wOVZNdUdSaVhzSlhvYnRVRU9rRTV4MTBHTXc2alJaZkpTeWM1QlVuZmk3NTVqRnZBc25OVE5iU2k5SkkyYTZEZWZRSmJySFFvZWM2bnpIZTVqV3h3dVJ6UWdhYkpJVnRaMDI2T2hUVG9j",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxNalZQazdSMjBNMTRmZS1kTktWNTcxYkt6d3BDREJQdXo5Q0FhSnppZkdJUHFrSUFyMWx6dFRfb1Vpd0RESTF0OWFuMnRXRFlzaDZ5bGg0bzNiNFVDRlVfcVBpOHo2WmxERUZndk5mZTNHYVhxMi1jZV9aYTY4ZVJ0MkVYZWdmODdDWC1oZ2tBamFKRVZ6cmlLcFFNdUxjUQ",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3RRamszOGc1R3VCY0xNQnE3TWdUZW14NW52SE9jWFVtYXlBWW5fTzgxUG51cmpXZ0I1MURad2ZDeTVWcDhtUlJzNkpKSzJrZkUyMWxmN1NzOEVQS0d1VXpXTGdzaFFoN3U3d2RYSmxoUjNESmszUHBYUnRIalh4cm96VURmanlmODR4cnppUjJ5eHhudXpqanNQR2dxcEZH",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVZWc2ZWQmhKZlhqS2VaSVlNUm5LOVZLSjUtNklyM0dEUGlYa1pRUW04ZlZ2RDlJcHVHY2JEQ1VyTVlBQXktSG5jVXVYd0haZHV3aDlhZnlBTmlIZnlOeGZ1NU05SkZNZnNQSlhkSENxSmIwbU9xWURDOGc4Tm0tN2J3TDZJWUVkZk12WVdIT1hoVFBFZEFabUlEMFFhLU1SMi1yTFdKa0doUQ",
@@ -36,101 +37,12 @@
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0kyRHJvdktvUDVWMjJ5dVBUY0RmZXB3R20xQTRKMW14N19UYmd0d29LVUtxX3dHRl9HUWZlLUZPZDFGOERfTWVfZ1NaUlBHeFJublkwZV9nMFhaOVRvcWpVZTc4cU5jaVNQQmMzc3QwOXNBNlJNZ1ZIX3RCMmF0Vzl6ZnlxSlo1dDhnSVM3ckRSdEI0dEJ3UGloRHh0cVdXVXN2bkxNMTV3QkpH0gGsAUFVX3lxTE1rSTJEcm92S29QNVYyMnl1UFRjRGZlcHdHbTFBNEoxbXg3X1RiZ3R3b0tVS3Ffd0dGX0dRZmUtRk9kMUY4RF9NZV9nU1pSUEd4Um5uWTBlX2cwWFo5VG9xalVlNzhxTmNpU1BCYzNzdDA5c0E2Uk1nVkhfdEIyYXRXOXpmeXFKWjV0OGdJUzdyRFJ0QjR0QndQaWhEeHRxV1dVc3ZuTE0xNXdCSkc",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRURfYkg2c3l2WWM3aC00Y1QzMjBCeEpVODNVVHB4VnR4MHFjeWZMYk05UTdGVWpiT3FDY2RNRTB4VHdxMEZ5YWlXUEotV3Nsc3RSUXl1LXUwdlpMVmwySVQ4RGc3dVgtak5vRkliRWZyZWtGbVJTNE1vZnV5Z1RDWU15OTZqOGQzV0pTWV9PUlp6VmVrVTJCZC13Z2lfT2h6alR2RkJZbHVXVWIwWW1qdG5B",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHktdWhqMk9rVkd0YXQ0Z1JsdExyOTd3bWtRUFZZWjRIVHBEVFhUbzBacXV6ektSSGZEbEtBTDUwODRJdUpCRGlBTXhwU2Ffb25ORXkxcFVoajJxbmhCRUxEdmZxRHV2SjJRVFdxc2ZUemNQaC1IeS1hdzZJWFh6VmtfVkJRdHlqSF9XU1hOZllKX0hPMmtFeTF6YmcxZFNyTXNCNXVsOFQxN3o2Q0lCT1J6QXY",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHhKWXAzNG9yWVhlNzRtZ0J1LVZrOWZFQ1BUY2FTQUpTdkZ4TTlVMjNseXRqRTlWWTA3ZEhXakpsa09qajg3VURISjhLdndQdGh2Ui14ckVKdjVPMUpIRDZNdXFXWW9vNGtoS1pxTXhLR1lVVHVIUDJDM2pSVE9XdVVyeFRCUHpPVlFkeVE3QUdLWm15YUFyTGxVaEc4N1ZxcVF1akZkTTJqYk9NWFJVaUR4U0VkZVplZXhN",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeTExVTRRM2t2MmNscnZ5Yk1McWFPdVBwem80LWJrMVNGUjRwZGZHeHpYdl9JRDlnX1NPWHBsNF9qQWI0V28wcnFiMWtCTkxORHNyVm1jY1FNUG1VUjZyblFzYjNZR0djOUFoRXE4cDZwUG9kU3M0X3RXU2xvZ0JoUWFzR0trR0FqVFRuQ3p2cDdwRTRWTGNUV3J1WVRjTTVMb2RVSzRkY0Jxbm1QWTV0cFhkZV8wVHZPVS1mRnFRU3JZQkE",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS3F2SUJKNS1VQnNWZm5FdlJ6d3hiZmNyZ3hENERjVWlKTDMydEE0ZjN5N1hPcDJpbWFnM0NMSy1hcHdHckxlMkEzdHhYc3dfOHZIekNFdk1USTRwSDRlNnQ2cjhiX2psaXJwVnRzOXlUYVBITmUyZlMxSnI2TDRwS1lwdThBemxwMU1GcGZFazdxQVR3bm9hbGxRQnFRY0JOWjBaWC1vNjl5bFp5QUg5Tzc3Tmg",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMjlXYnlLUXVYaEYwYjQ0em5YTEdpVnpVX2daVHFOTFR3TlQ3YUd6QXFsM1dNZ1oyNUFBeVU4dVUwVExzUFhFNEtTeG5SLV9JS0xnSkZKOVFZNUhlVHRmLXJmWm9MUHppX1hsb1d3a3pmM09WRlJQcnE0ektUZHB3WVFNTURQeTZvbEI3NDdWSUk1N19wdzNUYVNpZzVFRXczcWJYcHJMS2NDMWI3WXlLU1dVLVRobTdlUk9MZFBMM3BheEk",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeTY2ektMWFpndXRld19kZmlmNl92Wm84VUlQbnRtYmdoaEtyOG1DWTJXOHBCSTh0cjhodVJZZklIVkFMZWNWT01ZOUpBOW11OGNnbWJCWnpCZXRtOVdDMVNXTWY1MmtwVXlkelNMdzhGTERlOGdxS1ZoZjB6NHV6NVdzZTc0VE5HUTdCdjBieVdvV3hPcjRKcERRWUZia0dhNTBMSHZNbVU5bEgySklTTm4yZFRKQ1FPT2hTRlBoTnY4TURn",
     "https://twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight"
   ],
   "recent_posts": [
-    {
-      "title": "BOJ планує третє підвищення ставки до 1,5%",
-      "original_title": "BOJ set for 3rd rate hike this year, to 1.5%: sources - Japan Wire by Kyodo News",
-      "summary": "За даними джерел, Банку Японії (BOJ) готується до третього підвищення облікової ставки у 2024 році, піднявши її до 1,5 %. Це свідчить про продовження монетарного посилення в країні.",
-      "source": "Японія · монетарна політика",
-      "publisher": "Japan Wire by Kyodo News",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZ2Jkd2NnZ2ZqaERHcUUxcTFyWmEzVXdwSXEwZ0ZLck9TQ1Q1VkxRZlUteHBuWHh2eUpjam5nQzVsQjNhV3cyd25oa1Ezejdoc2ptWEhDVjZBZw",
-      "published": "2026-12-06T12:11:44+00:00"
-    },
-    {
-      "title": "Лаос планує судноплавний коридор Меконг до Камбоджі",
-      "original_title": "Laos plans Mekong shipping route linking Vientiane to Cambodia - The Star",
-      "summary": "Лаос оголосив про план створення судноплавного маршруту по річці Меконг, який з’єднає столицю В'єнтьян та Камбоджу. Проєкт передбачає розвиток транспортної інфраструктури та потенційне збільшення товарообігу між країнами.",
-      "source": "Коридори · Північ–Південь (INSTC)",
-      "publisher": "The Star",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeTExVTRRM2t2MmNscnZ5Yk1McWFPdVBwem80LWJrMVNGUjRwZGZHeHpYdl9JRDlnX1NPWHBsNF9qQWI0V28wcnFiMWtCTkxORHNyVm1jY1FNUG1VUjZyblFzYjNZR0djOUFoRXE4cDZwUG9kU3M0X3RXU2xvZ0JoUWFzR0trR0FqVFRuQ3p2cDdwRTRWTGNUV3J1WVRjTTVMb2RVSzRkY0Jxbm1QWTV0cFhkZV8wVHZPVS1mRnFRU3JZQkE",
-      "published": "2026-12-06T12:43:00+00:00"
-    },
-    {
-      "title": "Німеччина отримала п’ятий P-8A Poseidon і планує озброїти його ракетами JSM",
-      "original_title": "Німеччина отримала п’ятий P-8A Poseidon, саме їх вона планує озброїти крилатими ракетами JSM",
-      "summary": "Німеччина завершила отримання першої партії з п’яти P‑8A Poseidon, отримавши п’ятий літак на авіабазу Нордгольц. Уряд планує укомплектувати ці літаки крилатими ракетами Joint Strike Missile, що дозволить атакувати наземні та надводні цілі на дальності до 300 км. Це суттєво підвищить морсько‑повітряні можливості Німеччини у Північному та Балтійському морях.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/nimechchyna-otrymala-p-yatyj-p-8a-poseidon",
-      "published": "2026-12-06T13:14:59+00:00"
-    },
-    {
-      "title": "Séjourné застеріг ЄС про відсутність єдиного правилника та платформи",
-      "original_title": "No single rulebook, no platform. Séjourné warns EU capitals - EU Perspectives",
-      "summary": "Се́журне́ попередив європейські столиці, що в Європейському Союзі немає єдиного нормативного документу і спільної платформи. За його словами, це ускладнює узгоджені дії країн‑учасниць у сфері економічної політики.",
-      "source": "ЄС · макроекономіка та промисловість",
-      "publisher": "EU Perspectives",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnpneW5zYVkxZEVDQTBhS2RpX25EYVNMajAyNlZ2UlVkdXVNXy0wOVZNdUdSaVhzSlhvYnRVRU9rRTV4MTBHTXc2alJaZkpTeWM1QlVuZmk3NTVqRnZBc25OVE5iU2k5SkkyYTZEZWZRSmJySFFvZWM2bnpIZTVqV3h3dVJ6UWdhYkpJVnRaMDI2T2hUVG9j",
-      "published": "2026-12-06T14:38:17+00:00"
-    },
-    {
-      "title": "Туреччина розширює можливості дрона-камікадзе Baykar K2: нові авіабомби AZAK E6",
-      "original_title": "Не тільки deep strike удари: навіщо Туреччина розширює функціонал свого дрона-камікадзе Baykar K2, що тепер скидатиме авіабомби AZAK E6 - Defense Express",
-      "summary": "Туреччина інтегрувала у свій безпілотний літальний апарат Baykar K2 нові авіабомби AZAK E6, що дозволяє використовувати його не лише для глибоких ударів, а й для точкових бомбардувань. AZAK E6 – це крихітна, високоточна бомба з можливістю автономного наведення, що підвищує ефективність ураження наземних цілей. Розширений функціонал K2 може збільшити гнучкість турецьких сил у веденні асиметричної війни та підвищити їхню роль у регіональних конфліктах.",
-      "source": "Defense Express",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNU1ZjWWpoZjZ5YzBXNE90MlBrdFRVaXY2dWt4WVFDZUhKUG5YbG1JczYtdlc1cU81Zmx2LUt1Tnl6UjMycU1XaGFvMEVmU1lScVhid3liUGJfZ0NJaEdjZWp2MFEyUTgzUTdqLXJVczZ5RVNFN1A1VDd5Szh6UW1lRWtnZHNRYk1CcGpIN09PbTc5Sm1IVUpDeEZZcndrRFpEUTU4bkk2Tm1BRF9PV0xVU095MFhsTlZFSTRuRVJTY0wxTm5SelUwUnZDMTlnRTlKaVVZZVBORWVZMmExR0EzZlY4MmNJT0pWaTQ5VzFxMHExSUVXbzI4b3hKbUhlMTRIMDlmZUY0RVRDdkpjdWc",
-      "published": "2026-12-06T15:13:00+00:00"
-    },
-    {
-      "title": "Президент Курдистану прибув до Парижа для зустрічі з Макроном",
-      "original_title": "Kurdistan Region President Arrives in Paris for Talks with Macron on Monday - Kurdistan24",
-      "summary": "Президент Регіону Курдистан прибув до Парижа, де у понеділок має провести переговори з президентом Франції Еммануелем Макроном. Ця подія є офіційним дипломатичним візитом, спрямованим на двосторонню взаємодію між лідерами. Текст джерела Kurdistan24 підтверджує факт прибуття та запланований час зустрічі, не надаючи додаткових деталей щодо порядку денного чи попередніх домовленостей.",
-      "source": "Bilateral Meetings",
-      "publisher": "Kurdistan24",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHhKWXAzNG9yWVhlNzRtZ0J1LVZrOWZFQ1BUY2FTQUpTdkZ4TTlVMjNseXRqRTlWWTA3ZEhXakpsa09qajg3VURISjhLdndQdGh2Ui14ckVKdjVPMUpIRDZNdXFXWW9vNGtoS1pxTXhLR1lVVHVIUDJDM2pSVE9XdVVyeFRCUHpPVlFkeVE3QUdLWm15YUFyTGxVaEc4N1ZxcVF1akZkTTJqYk9NWFJVaUR4U0VkZVplZXhN",
-      "published": "2026-12-06T18:22:00+00:00"
-    },
-    {
-      "title": "Росія вивезла пускові установки «Іскандер‑М» з окупованого Криму, повідомив Драпатий",
-      "original_title": "Росія забрала пускові «Искандер» з Криму — Драпатий",
-      "summary": "Пускові установки оперативно‑тактичних ракетних комплексів «Іскандер‑М», які мають дальність до 500 км і здатні нести ядерні та конвенційні боєголовки, вивезено з Криму. Це зменшує можливості російської армії здійснювати швидкі точкові удари по території України з півострова. Українські удари по сховищам і базам «Іскандер» у Криму, зокрема дронові атаки, вже ускладнили логістику та оперативну готовність російських ракетних підрозділів.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/rosiya-zabrala-iskander-z-krymu-drapatyj",
-      "published": "2026-12-06T19:42:27+00:00"
-    },
-    {
-      "title": "Українські десантники збили два російські розвідувальні дрони «Аякс V300» з використанням зенітних дронів",
-      "original_title": "Стійкість до РЕБ не врятувала: зенітні дрони 82-ї десантно-штурмової бригади збили два російські розвідники «Аякс V300»",
-      "summary": "Підрозділ 82-ї окремої десантно-штурмової бригади застосував зенітні дрони SUNSTRIKE, щоб знищити два російські розвідувальні безпілотники «Аякс V300» під час операції «Кит» на Олександрівському напрямку. Апарат, що має вертикальний зльот і посадку, тривалість польоту 7,5 години і вартість до 100 тис. доларів, був нейтралізований, що підкреслює ефективність української протиповітряної оборони і знижує розвідувальні можливості Росії.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/82-odshbr-zbyly-novitnij-dron-ayaks-v300",
-      "published": "2026-12-06T19:54:02+00:00"
-    },
-    {
-      "title": "Сухаревський: Повернути елітарність, впровадити технології, підготуватися до активних дій",
-      "original_title": "Повернути елітарність, впровадити технології та підготуватися до активних дій –  головні завдання Сухаревського на чолі морської піхоти",
-      "summary": "Командувач морської піхоти Вадим Сухаревський оголосив три ключові напрямки: відновлення елітарності, впровадження сучасних технологій (наприклад, безпілотників, системи радіолокації) та підготовка підрозділів до активних дій. Ці кроки мають підвищити боєздатність і швидкість реагування морської піхоти, що критично для оборони узбережжя.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/golovni-zavdannya-suharevskogo",
-      "published": "2026-12-06T20:13:08+00:00"
-    },
     {
       "title": "У Сил оборони створено групи протидії інфільтрації, втрати ворога зросли",
       "original_title": "У бойових порядках Сил оборони з’явилися спеціальні групи протидії інфільтрації, а втрати ворога вже перевищили його можливості поповнення – Драпатий",
@@ -430,6 +342,116 @@
       "channel": "economy",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQamZSc1VDcnUxRTJnaWEzcHptVnVpWGFybnpVZGhmNTBNbXRPZ1JldlpNalV0Y0RrYjF5WlIwOFFIZWlCSlVLZHUwOVkxbjZEMGNQbFI2b2xlT0RZWlBLaEtRaVBWOUhZSlFYb3NyekRHYk16eWxsQ1FPdmZWODFBTktITDN6OWtPR1dzS1IwLV8",
       "published": "2026-12-08T02:33:06+00:00"
+    },
+    {
+      "title": "ЄС виключив Намібію та ще три країни з переліку ризикових юрисдикцій",
+      "original_title": "EU drops Namibia, three other African countries from high-risk financial crime list",
+      "summary": "Європейський Союз виключив Намібію, Алжир, Кот-д'Івуар та Демократичну Республіку Конго зі свого списку країн високого ризику щодо відмивання грошей та фінансування тероризму. Це рішення може спростити проведення фінансових операцій між зазначеними державами та європейськими підприємствами.",
+      "source": "Africanews",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "http://africanews.com/2026/12/08/eu-drops-namibia-three-other-african-countries-from-high-risk-financial-crime-list",
+      "published": "2026-12-08T09:29:36+00:00"
+    },
+    {
+      "title": "Британський флот готує автономну систему знешкодження мін «Mako»",
+      "original_title": "UK Royal Navy Readies Project ‘Mako’ Autonomous Mine Neutralisation System for Deployment",
+      "summary": "У Військово‑морському флоті Великобританії продемонстровано Project Mako — автономну систему знешкодження мін, що поєднує безпілотні поверхневі судна Vahana з підводними роботами Rovtech Valor. Система дозволяє виявляти та нейтралізувати міни без участі особового складу, скорочуючи час розмінування та підвищуючи безпеку в умовах підвищеної загрози. Це підвищить оперативну спроможність флоту у відкритих морях і підтримає стратегічну мобільність сил НАТО.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm",
+      "published": "2026-12-08T10:51:51+00:00"
+    },
+    {
+      "title": "Долар слабеє після даних про зайнятість, Bitcoin зростає",
+      "original_title": "Dollar weakens after US jobs data as Bitcoin rebounds - CEO Magazyn",
+      "summary": "Долар впав після публікації даних про зайнятість у США, а криптовалюта Bitcoin одночасно підскочила. Зниження вартості долара може вплинути на валютні та товарні ринки, тоді як відновлення Bitcoin вказує на реакцію інвесторів у криптосекторі.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "CEO Magazyn",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYzRwbzFWY3hCUHpNa0JHVERJVjhsMXI5czFRQmJ5LTdSaWV3U2lpTDdPQXIxQ2FsQjNTTzVkYnlUTmF1Q0VHUzF1T29saExvUUNmZDNsY2JsWDQ2eUdmVVROWGVySDhMTGVFc1JQRWZLVGlva21TMWFveHRzNU5vb1NnQQ",
+      "published": "2026-12-08T12:31:23+00:00"
+    },
+    {
+      "title": "Німеччина відновила підрозділ повітряної оборони армії через 14 років після розпуску",
+      "original_title": "Germany restores Army air defense unit 14 years after disbanding the branch",
+      "summary": "Німеччина відновила власний підрозділ повітряної оборони армії, що було розпущено у 2012 р. Підрозділ отримує зброю Skyranger 30, а також IRIS‑T SLS/SLM, що дозволить ефективно протидіяти дронам і повітряним загрозам. Це підвищить обороноздатність сухопутних сил і забезпечить швидке реагування на аероризик у війні з Росією.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch",
+      "published": "2026-12-08T12:34:01+00:00"
+    },
+    {
+      "title": "Putin: Non-oil revenues to exceed plan by $30bn in 2026",
+      "original_title": "Putin: Russia's non-oil and gas revenues may exceed plan by $30 bln in 2026 - marketscreener.com",
+      "summary": "Президент Володимир Путін заявив, що у 2026 р. доходи від нефти та газу можуть перевищити план на 30 млрд доларів. Це означає, що бюджетний баланс може стати позитивним, що підвищить фінансову автономію держави.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "marketscreener.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeTY2ektMWFpndXRld19kZmlmNl92Wm84VUlQbnRtYmdoaEtyOG1DWTJXOHBCSTh0cjhodVJZZklIVkFMZWNWT01ZOUpBOW11OGNnbWJCWnpCZXRtOVdDMVNXTWY1MmtwVXlkelNMdzhGTERlOGdxS1ZoZjB6NHV6NVdzZTc0VE5HUTdCdjBieVdvV3hPcjRKcERRWUZia0dhNTBMSHZNbVU5bEgySklTTm4yZFRKQ1FPT2hTRlBoTnY4TURn",
+      "published": "2026-12-08T12:41:38+00:00"
+    },
+    {
+      "title": "Alat Free Economic Zone boosts Azerbaijan's global standing",
+      "original_title": "Alat Free Economic Zone could turn Azerbaijan into a global middle power – COMMENT - TodayPress.tv",
+      "summary": "Alat Free Economic Zone could elevate Azerbaijan to a global middle power, according to a comment on TodayPress.tv. The zone's development is seen as a strategic move to enhance the country's economic influence.",
+      "source": "Коридори · IMEC",
+      "publisher": "TodayPress.tv",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS3F2SUJKNS1VQnNWZm5FdlJ6d3hiZmNyZ3hENERjVWlKTDMydEE0ZjN5N1hPcDJpbWFnM0NMSy1hcHdHckxlMkEzdHhYc3dfOHZIekNFdk1USTRwSDRlNnQ2cjhiX2psaXJwVnRzOXlUYVBITmUyZlMxSnI2TDRwS1lwdThBemxwMU1GcGZFazdxQVR3bm9hbGxRQnFRY0JOWjBaWC1vNjl5bFp5QUg5Tzc3Tmg",
+      "published": "2026-12-08T12:45:22+00:00"
+    },
+    {
+      "title": "India спрощує фінансові умови імпорту bulk Scotch",
+      "original_title": "India eases financial terms on bulk Scotch imports - Just Drinks",
+      "summary": "Індійський уряд пом’якшив фінансові умови для імпорту великогабаритних партій шотландського віскі. Зміна передбачає полегшення платежів або кредитних умов, що може спростити постачання Scotch в індійський ринок.",
+      "source": "Глобальна торгівля, СОТ і торговельні угоди",
+      "publisher": "Just Drinks",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObldNV2lEZ1hia2dRZXdvekdrNkZSTXVGSnlpTkxsdE1DaDdxQ1g4QXUxYVd3QTU0Q0treXpwS0RTSklvMUdaLTd1WDQtbHZReWdjdFE5TTVud3g3VVJBNnNJR0lCRlZ6VjBOZmNnYmpDSWFPQUhtWVByRHdTQzJMRnhJcHhENXZOcWdHNQ",
+      "published": "2026-12-08T13:03:35+00:00"
+    },
+    {
+      "title": "Японська економіка скорочується, Bitcoin чекає двох підвищень ставок",
+      "original_title": "Japan’s Economy Contracts as Bitcoin Faces Two Potential Rate Hikes Nine Days Apart - Kriptofoni",
+      "summary": "Японська економіка скоротилася, про що повідомляє Kriptofoni. У той же час Bitcoin перебуває під очікуванням двох можливих підвищень процентної ставки Банку Японії, розташованих у дев'ять днів один від одного. Це поєднання сигналізує про потенційний тиск на фінансові ринки та вартість криптовалюти.",
+      "source": "Японія · монетарна політика",
+      "publisher": "Kriptofoni",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1M4dl9OWkV5S1llblAzeGUtTENRaU5EOTRxUGVmTTJSNTdUc3J1WXQzZ3YtaFFBQThpLVUwbHkzNXJJZFM0RURHWXZnM0Fudkp1SHlwYk50WkVmd3dIZjJRNUhWUFFqUDhsT1VMaUYyTFhiTUIyTjVrYVB4SXYxTU5RV3U",
+      "published": "2026-12-08T13:32:00+00:00"
+    },
+    {
+      "title": "Галфські держави мають розвивати власне озброєння до 2035 року",
+      "original_title": "To expand defense capabilities by 2035, Gulf nations should look inward: Report",
+      "summary": "У новому звіті німецької консалтингової компанії Horvath наголошується, що до 2035 року країни Перської затоки повинні орієнтуватися на внутрішнє виробництво безпілотних систем, середньорівневих ППО, високоспоживчих боєприпасів та програмного забезпечення бойових мереж. Це дозволить їм у перші 90 днів конфлікту покладатися на власні фабрики та національні дата‑центри, зменшуючи залежність від імпорту. Така локалізація підвищить оперативну готовність регіону та створить основу для швидшого реагування у випадку ескалації бойових дій.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/to-expand-defense-capabilities-by-2035-gulf-nations-should-look-inward-report",
+      "published": "2026-12-08T13:59:11+00:00"
+    },
+    {
+      "title": "EU переорієнтовує торгову політику на безпеку та конкурентоспроможність",
+      "original_title": "EU reshapes trade policy around economic security, competitiveness, WTO says - A News",
+      "summary": "Європейський Союз змінює свою торгову політику, ставлячи в центрі економічну безпеку та підвищення конкурентоспроможності, повідомляє Світова організація торгівлі (WTO). Це свідчить про новий підхід ЄС до зовнішньоекономічних відносин, орієнтований на захист стратегічних галузей.",
+      "source": "ЄС · макроекономіка та промисловість",
+      "publisher": "A News",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMjlXYnlLUXVYaEYwYjQ0em5YTEdpVnpVX2daVHFOTFR3TlQ3YUd6QXFsM1dNZ1oyNUFBeVU4dVUwVExzUFhFNEtTeG5SLV9JS0xnSkZKOVFZNUhlVHRmLXJmWm9MUHppX1hsb1d3a3pmM09WRlJQcnE0ektUZHB3WVFNTURQeTZvbEI3NDdWSUk1N19wdzNUYVNpZzVFRXczcWJYcHJMS2NDMWI3WXlLU1dVLVRobTdlUk9MZFBMM3BheEk",
+      "published": "2026-12-08T13:59:38+00:00"
+    },
+    {
+      "title": "Бундесвер відновив протиповітряну оборону у сухопутних військах",
+      "original_title": "Бундесвер відновив протиповітряну оборону у сухопутних військах",
+      "summary": "У Німеччині створено нові підрозділи ППО у сухопутних військах, спочатку озброєні легким зенітним ракетним комплексом Ozelot (дальність до 6 км, висота до 2 км). У перспективі планується закупівля систем Skyranger 30, IRIS‑T SLM та IRIS‑T SLS, а також формування ротного підрозділу протидії безпілотникам. Це підвищить захист наземних формувань від низьколітальних атак, включаючи дрони, і підготує армію до сучасних повітряних загроз.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/bundesver-vidnovyv-protypovitryanu-oboronu-u-suhoputnyh-vijskah",
+      "published": "2026-12-08T14:05:12+00:00"
     }
   ]
 }

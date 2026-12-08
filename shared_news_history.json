@@ -4,11 +4,12 @@
     "https://apostrophe.ua/ru/amp/world/ssha-otkazali-japonii-v-uvelichenii-proizvodstva-raket-patriot-bloomberg.html",
     "https://army-technology.com/news/ig-defence-kal-loitering-munition",
     "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall",
+    "https://breakingdefense.com/2026/12/hanwha-announces-mou-with-safran-and-mbda-to-cooperate-on-long-range-precision-strike",
     "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official",
     "https://breakingdefense.com/2026/12/to-expand-defense-capabilities-by-2035-gulf-nations-should-look-inward-report",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/07/fight-against-illicit-drugs-council-and-parliament-agree-on-new-rules-for-chemicals-used-to-make-illegal-drugs",
+    "https://defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers",
     "https://defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch",
-    "https://defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports",
     "https://defensenews.com/news/2026/12/07/arctic-forces-prep-for-high-north-border-defense-headlines",
     "https://defensescoop.com/2026/12/07/adjustment-disorder-military-service-members-ai",
     "https://defensescoop.com/2026/12/07/air-force-diu-mma-competition-7-new-awards",
@@ -17,92 +18,29 @@
     "https://middleeasteye.net/news/israel-allies-central-america-deepen-ties-in-face-of-genocide",
     "https://militarnyi.com/uk/news/armiya-ssha-zminyuye-pidhid-do-rekrutyngu",
     "https://militarnyi.com/uk/news/bundesver-vidnovyv-protypovitryanu-oboronu-u-suhoputnyh-vijskah",
+    "https://militarnyi.com/uk/news/ministr-oborony-moldovy-ogolosyv-pro-vidstavku-na-tli-zatryman-u-spravi-pro-koruptsiyu",
     "https://militarnyi.com/uk/news/reb-kvazar-d-taf-industries-predstavyla",
-    "https://militarnyi.com/uk/news/spetsialni-grupy-protydiyi-infiltratsiyi",
     "https://navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027",
     "https://navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVFdmNDF2WmtaRjBPeHpaR0tER05OMjNlMWpnVS1nREU3TlFTclpxbFNENFVPTmItc0sxam5BaDFyTVZ5anVqV1pfZEU0d3FMM0NJYk1ZSUZkWEFYT3d4cS1aeHF4U3doYzUyd1FGQ3g4cVFzbHJhRTZ0UVNUWVZ0X0JsV0lXamlwWllSMllrZTNlX1RaRFFVNnkyRjRYZktkelhGZVFCT0p2V0tCeHRMOEpMbkxXc3VkV3F5SUt6eV9KOUotdm0zVWt0dzRERU5KZEY3NDZPTVB1QQ",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MVVRwVjVzaFBiX1R4WnBZLWJBeEtDWkcxTWF1V0g2Nnh4d01RaVVYQ0l6NUZZYUMtdlhFVThQc2Rmby0wX3Rpaks3aG10X0lmbGU5Qk5SSGwzRGc",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vT1FiVFFMY1JrQzg0UWpGc2tqdzNwRWt2cFpGN0JVQ0RrVXpqZTJhM3l4WUtYVklBM1dERFZ2OXo1RGtkOTBPNVJ6akM2U0FBNGY2MmF3ckZkQjVVZDZMd2NfWFZxeXV2VU9vaFA4WndwV2pLNl9wWkNEaw",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYzRwbzFWY3hCUHpNa0JHVERJVjhsMXI5czFRQmJ5LTdSaWV3U2lpTDdPQXIxQ2FsQjNTTzVkYnlUTmF1Q0VHUzF1T29saExvUUNmZDNsY2JsWDQ2eUdmVVROWGVySDhMTGVFc1JQRWZLVGlva21TMWFveHRzNU5vb1NnQQ",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcUxjdzhfc0hfVG1EY3E5MERBUnVNdjd1VURDS3V0b3RjZE4yMmhmamRzVkFyUVo4bF9Ha3JCU0JOX29DeW80bzhUaFhwNTBDYl9LUTN1Vkx1OWdyOEdJakhMSFN3R2x0cV9kTzVRUktoSTNmOUR1ZDNGRXRJZUNQejNnTng",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1M4dl9OWkV5S1llblAzeGUtTENRaU5EOTRxUGVmTTJSNTdUc3J1WXQzZ3YtaFFBQThpLVUwbHkzNXJJZFM0RURHWXZnM0Fudkp1SHlwYk50WkVmd3dIZjJRNUhWUFFqUDhsT1VMaUYyTFhiTUIyTjVrYVB4SXYxTU5RV3U",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxObldNV2lEZ1hia2dRZXdvekdrNkZSTXVGSnlpTkxsdE1DaDdxQ1g4QXUxYVd3QTU0Q0treXpwS0RTSklvMUdaLTd1WDQtbHZReWdjdFE5TTVud3g3VVJBNnNJR0lCRlZ6VjBOZmNnYmpDSWFPQUhtWVByRHdTQzJMRnhJcHhENXZOcWdHNQ",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRzRvNnhJZTVSNnNxUGpSUTkzWldvU3JGOWh5ckJCZ2M5TktGdWc3S0tvWnVBOFMzeFNDaDRSRHZqejJFdHM1bkJUbFNNaTg5NGZVbWxFMmZTU05xYjNZaTc2MmtjU1VoMXE2YmdnUm9Fa1RFdkYwN0lUWmsyRGFSejZvbEFwWS1zNWdCQw",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxQamZSc1VDcnUxRTJnaWEzcHptVnVpWGFybnpVZGhmNTBNbXRPZ1JldlpNalV0Y0RrYjF5WlIwOFFIZWlCSlVLZHUwOVkxbjZEMGNQbFI2b2xlT0RZWlBLaEtRaVBWOUhZSlFYb3NyekRHYk16eWxsQ1FPdmZWODFBTktITDN6OWtPR1dzS1IwLV8",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxNalZQazdSMjBNMTRmZS1kTktWNTcxYkt6d3BDREJQdXo5Q0FhSnppZkdJUHFrSUFyMWx6dFRfb1Vpd0RESTF0OWFuMnRXRFlzaDZ5bGg0bzNiNFVDRlVfcVBpOHo2WmxERUZndk5mZTNHYVhxMi1jZV9aYTY4ZVJ0MkVYZWdmODdDWC1oZ2tBamFKRVZ6cmlLcFFNdUxjUQ",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3RRamszOGc1R3VCY0xNQnE3TWdUZW14NW52SE9jWFVtYXlBWW5fTzgxUG51cmpXZ0I1MURad2ZDeTVWcDhtUlJzNkpKSzJrZkUyMWxmN1NzOEVQS0d1VXpXTGdzaFFoN3U3d2RYSmxoUjNESmszUHBYUnRIalh4cm96VURmanlmODR4cnppUjJ5eHhudXpqanNQR2dxcEZH",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVZWc2ZWQmhKZlhqS2VaSVlNUm5LOVZLSjUtNklyM0dEUGlYa1pRUW04ZlZ2RDlJcHVHY2JEQ1VyTVlBQXktSG5jVXVYd0haZHV3aDlhZnlBTmlIZnlOeGZ1NU05SkZNZnNQSlhkSENxSmIwbU9xWURDOGc4Tm0tN2J3TDZJWUVkZk12WVdIT1hoVFBFZEFabUlEMFFhLU1SMi1yTFdKa0doUQ",
     "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOMEtKS0RNb0ZCV1laTFlmQlQzRzFHT0R2djltQm9hd0toaUJRczROTkVCanBjZlhpYzkxRmRTWWJIQnlRdE95Mm5icDluMWRILXRGVU13WEJKN1dURGhna3l0Wnc2ODRIVHd6VTdjemx0cUVNWDljNGY5ZzJ2YTZzRWJuQmZ4MHN3cGM3TWh5SFk0SWowMGZTbm1oLWVITnJzZGV4TjNoUXBsdWpBZE1SNXZsNktPQ1lYeWxQZ0ItVDhrRWVZZVdxNlR2UVZmMFVWMnFGY2FsaXgzNjhXTmMtbW5DV2Y3NG9aczBpT3hidWI0ZDVWRV9VS19QZW5KQUxudTlXNVBxR1Y3YnVPc2pxVmlUU1lZVFZ6X2puZWtKT1RKeklmSGhmcVlB0gGvAkFVX3lxTFBOTV9UZF9ueUNLZmh6a2I5b2UzUktuYThja2JIWllQU2xwVkFNUl91cUxyU3FzOTZ3N2lfdVdkOFJBeW1uQm5Zb1l1MkJtTWhsUzdkZS16NHZJN3BVT3g4cXVrZUxXejNEV2RWbXFsRmI1ejdQNnlnWV9oQVNDNThmZmNxVVBjZDd2M0lXeGtGbWFOS3Jzam96UGp6eUR4eF9yZlh5anNmWC10eHFtRUNXX2xweVdhZGRqU3hvbGdJZTZ2ZUpDNkJmMUZZMlJQMTkzajdMZU4zZUk2S1VUa2F6bnhQcW4wa2VwRWVTcGp2bFk5YmR4MHJQR2xxNDFZa0IxV2FzajByeEQ0RGN5YndjdXpIYXE0QTVXb3l5Ulhjam9GLU1BX1RzSHNJbE55WQ",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0kyRHJvdktvUDVWMjJ5dVBUY0RmZXB3R20xQTRKMW14N19UYmd0d29LVUtxX3dHRl9HUWZlLUZPZDFGOERfTWVfZ1NaUlBHeFJublkwZV9nMFhaOVRvcWpVZTc4cU5jaVNQQmMzc3QwOXNBNlJNZ1ZIX3RCMmF0Vzl6ZnlxSlo1dDhnSVM3ckRSdEI0dEJ3UGloRHh0cVdXVXN2bkxNMTV3QkpH0gGsAUFVX3lxTE1rSTJEcm92S29QNVYyMnl1UFRjRGZlcHdHbTFBNEoxbXg3X1RiZ3R3b0tVS3Ffd0dGX0dRZmUtRk9kMUY4RF9NZV9nU1pSUEd4Um5uWTBlX2cwWFo5VG9xalVlNzhxTmNpU1BCYzNzdDA5c0E2Uk1nVkhfdEIyYXRXOXpmeXFKWjV0OGdJUzdyRFJ0QjR0QndQaWhEeHRxV1dVc3ZuTE0xNXdCSkc",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRURfYkg2c3l2WWM3aC00Y1QzMjBCeEpVODNVVHB4VnR4MHFjeWZMYk05UTdGVWpiT3FDY2RNRTB4VHdxMEZ5YWlXUEotV3Nsc3RSUXl1LXUwdlpMVmwySVQ4RGc3dVgtak5vRkliRWZyZWtGbVJTNE1vZnV5Z1RDWU15OTZqOGQzV0pTWV9PUlp6VmVrVTJCZC13Z2lfT2h6alR2RkJZbHVXVWIwWW1qdG5B",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHktdWhqMk9rVkd0YXQ0Z1JsdExyOTd3bWtRUFZZWjRIVHBEVFhUbzBacXV6ektSSGZEbEtBTDUwODRJdUpCRGlBTXhwU2Ffb25ORXkxcFVoajJxbmhCRUxEdmZxRHV2SjJRVFdxc2ZUemNQaC1IeS1hdzZJWFh6VmtfVkJRdHlqSF9XU1hOZllKX0hPMmtFeTF6YmcxZFNyTXNCNXVsOFQxN3o2Q0lCT1J6QXY",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS3F2SUJKNS1VQnNWZm5FdlJ6d3hiZmNyZ3hENERjVWlKTDMydEE0ZjN5N1hPcDJpbWFnM0NMSy1hcHdHckxlMkEzdHhYc3dfOHZIekNFdk1USTRwSDRlNnQ2cjhiX2psaXJwVnRzOXlUYVBITmUyZlMxSnI2TDRwS1lwdThBemxwMU1GcGZFazdxQVR3bm9hbGxRQnFRY0JOWjBaWC1vNjl5bFp5QUg5Tzc3Tmg",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMjlXYnlLUXVYaEYwYjQ0em5YTEdpVnpVX2daVHFOTFR3TlQ3YUd6QXFsM1dNZ1oyNUFBeVU4dVUwVExzUFhFNEtTeG5SLV9JS0xnSkZKOVFZNUhlVHRmLXJmWm9MUHppX1hsb1d3a3pmM09WRlJQcnE0ektUZHB3WVFNTURQeTZvbEI3NDdWSUk1N19wdzNUYVNpZzVFRXczcWJYcHJMS2NDMWI3WXlLU1dVLVRobTdlUk9MZFBMM3BheEk",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeTY2ektMWFpndXRld19kZmlmNl92Wm84VUlQbnRtYmdoaEtyOG1DWTJXOHBCSTh0cjhodVJZZklIVkFMZWNWT01ZOUpBOW11OGNnbWJCWnpCZXRtOVdDMVNXTWY1MmtwVXlkelNMdzhGTERlOGdxS1ZoZjB6NHV6NVdzZTc0VE5HUTdCdjBieVdvV3hPcjRKcERRWUZia0dhNTBMSHZNbVU5bEgySklTTm4yZFRKQ1FPT2hTRlBoTnY4TURn",
-    "https://twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight"
+    "https://twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
+    "https://twz.com/sea/navy-munitions-inventories-never-dipped-below-warning-thresholds-during-epic-fury-cno-says"
   ],
   "recent_posts": [
-    {
-      "title": "У Сил оборони створено групи протидії інфільтрації, втрати ворога зросли",
-      "original_title": "У бойових порядках Сил оборони з’явилися спеціальні групи протидії інфільтрації, а втрати ворога вже перевищили його можливості поповнення – Драпатий",
-      "summary": "Згідно з брифінгом генерала Драпатого, у ЗСУ сформовано спеціальні підрозділи, які виявляють і знищують російських військових, що проникають у бойові порядки. Ці групи здійснюють пошуково-ударні дії, що вже призвело до суттєвого зростання втрат ворога у листопаді. За словами командувача, це частина комплексного підходу, що включає зміну командування, покращення вогневої системи та розширення підрозділів безпілотних систем.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/spetsialni-grupy-protydiyi-infiltratsiyi",
-      "published": "2026-12-06T20:31:18+00:00"
-    },
-    {
-      "title": "Rare Earth Exchanges пояснює запаси та виробництво РФ",
-      "original_title": "Russia Rare Earth Reserves vs Production Explained - Rare Earth Exchanges",
-      "summary": "Rare Earth Exchanges опублікувала матеріал, у якому пояснює різницю між запасами та обсягами виробництва рідкоземельних металів у Росії.",
-      "source": "РФ · економіка, бюджет і зовнішня торгівля",
-      "publisher": "Rare Earth Exchanges",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1vT1FiVFFMY1JrQzg0UWpGc2tqdzNwRWt2cFpGN0JVQ0RrVXpqZTJhM3l4WUtYVklBM1dERFZ2OXo1RGtkOTBPNVJ6akM2U0FBNGY2MmF3ckZkQjVVZDZMd2NfWFZxeXV2VU9vaFA4WndwV2pLNl9wWkNEaw",
-      "published": "2026-12-06T22:40:28+00:00"
-    },
-    {
-      "title": "Глобальний оборонний сектор досяг рекорду доходів у 2025 році",
-      "original_title": "Global arms-industry revenue climbs to record in 2025, SIPRI reports",
-      "summary": "У 2025 році світовий оборонний сектор заробив рекордні 766 млрд доларів, зростання на 7,7 % порівняно з 2024 р. Найшвидший приріст спостерігали компанії, що працюють з штучним інтелектом, такі як Anduril і Palantir. Європейські виробники збільшили продажі понад тричі швидше, ніж американські, що підкреслює зростаючий вплив війни в Україні на глобальний оборонний ринок.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports",
-      "published": "2026-12-06T23:01:00+00:00"
-    },
-    {
-      "title": "Gulf Railway отримав імпульс, атаки в Гормуз підсилюють аргументи за IMEC",
-      "original_title": "Gulf Railway Gains Momentum as Hormuz Attacks Strengthen Case for IMEC - The Media Line",
-      "summary": "Gulf Railway набирає обертів, а нещодавні атаки в протоколі Гормуз підкреслюють необхідність створення Міжнародного морського економічного коридору (IMEC). Це посилює економічний аргумент на користь коридору як засобу забезпечення безпеки та стабільності регіональних транспортних потоків.",
-      "source": "Коридори · IMEC",
-      "publisher": "The Media Line",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVZWc2ZWQmhKZlhqS2VaSVlNUm5LOVZLSjUtNklyM0dEUGlYa1pRUW04ZlZ2RDlJcHVHY2JEQ1VyTVlBQXktSG5jVXVYd0haZHV3aDlhZnlBTmlIZnlOeGZ1NU05SkZNZnNQSlhkSENxSmIwbU9xWURDOGc4Tm0tN2J3TDZJWUVkZk12WVdIT1hoVFBFZEFabUlEMFFhLU1SMi1yTFdKa0doUQ",
-      "published": "2026-12-07T00:23:47+00:00"
-    },
-    {
-      "title": "India і Канада створили нове партнерство з безпеки ресурсів",
-      "original_title": "India and Canada: A New Partnership for Resources Security - India Narrative",
-      "summary": "India і Canada оголосили про нове партнерство, спрямоване на підвищення безпеки ресурсів. Угода передбачає спільні дії щодо забезпечення стабільних постачань критичних сировинних матеріалів, що може вплинути на глобальні ринки сировини.",
-      "source": "Глобальні сировинні ринки",
-      "publisher": "India Narrative",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNalZQazdSMjBNMTRmZS1kTktWNTcxYkt6d3BDREJQdXo5Q0FhSnppZkdJUHFrSUFyMWx6dFRfb1Vpd0RESTF0OWFuMnRXRFlzaDZ5bGg0bzNiNFVDRlVfcVBpOHo2WmxERUZndk5mZTNHYVhxMi1jZV9aYTY4ZVJ0MkVYZWdmODdDWC1oZ2tBamFKRVZ6cmlLcFFNdUxjUQ",
-      "published": "2026-12-07T00:32:00+00:00"
-    },
-    {
-      "title": "Fed may need to shake the tree, says FOREX.com",
-      "original_title": "US Dollar Outlook: The Fed may need to shake the tree - FOREX.com",
-      "summary": "FOREX.com notes that the US dollar outlook indicates the Federal Reserve may need to take additional measures to support the currency. The commentary suggests possible policy adjustments, although no specific actions or timelines are detailed.",
-      "source": "США · макроекономіка та ФРС",
-      "publisher": "FOREX.com",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0kyRHJvdktvUDVWMjJ5dVBUY0RmZXB3R20xQTRKMW14N19UYmd0d29LVUtxX3dHRl9HUWZlLUZPZDFGOERfTWVfZ1NaUlBHeFJublkwZV9nMFhaOVRvcWpVZTc4cU5jaVNQQmMzc3QwOXNBNlJNZ1ZIX3RCMmF0Vzl6ZnlxSlo1dDhnSVM3ckRSdEI0dEJ3UGloRHh0cVdXVXN2bkxNMTV3QkpH0gGsAUFVX3lxTE1rSTJEcm92S29QNVYyMnl1UFRjRGZlcHdHbTFBNEoxbXg3X1RiZ3R3b0tVS3Ffd0dGX0dRZmUtRk9kMUY4RF9NZV9nU1pSUEd4Um5uWTBlX2cwWFo5VG9xalVlNzhxTmNpU1BCYzNzdDA5c0E2Uk1nVkhfdEIyYXRXOXpmeXFKWjV0OGdJUzdyRFJ0QjR0QndQaWhEeHRxV1dVc3ZuTE0xNXdCSkc",
-      "published": "2026-12-07T00:36:59+00:00"
-    },
     {
       "title": "Turkey pivotal for Europe‑Middle Corridor digital trade",
       "original_title": "Türkiye key to linking Europe, Middle Corridor through digital trade: UN - Türkiye Today",
@@ -452,6 +390,46 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/bundesver-vidnovyv-protypovitryanu-oboronu-u-suhoputnyh-vijskah",
       "published": "2026-12-08T14:05:12+00:00"
+    },
+    {
+      "title": "Китай представив новий корабельний гелікоптер протипідводних операцій Z‑20F",
+      "original_title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
+      "summary": "На міжнародній авіашоу у Чжухайі Китай продемонстрував корабельний гелікоптер Z‑20F, обладнаний сучасними системами виявлення підводних цілей, сонаром та протипідводними торпедами. Це заміна короткобійного Z‑9F і дозволить авіаносним групам ПЛА більш ефективно захищатися від ворожих підводних човнів, особливо під час операцій у відкритих океанах. Очікується, що Z‑20F стане ключовим елементом нової системи «відчути‑вирішити‑удар‑оцінка», підвищуючи бойову спроможність китайського флоту.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers",
+      "published": "2026-12-08T17:09:06+00:00"
+    },
+    {
+      "title": "Міністр оборони Молдови Анатолій Носатий подав у відставку через корупційний скандал",
+      "original_title": "Міністр оборони Молдови оголосив про відставку на тлі затримань у справі про корупцію",
+      "summary": "Міністр оборони Анатолій Носатий оголосив про відставку на тлі затримання 13 осіб, підозрюваних у махінаціях під час державних закупівель у оборонному секторі, що завдали збитків у розмірі близько 60 млн леїв. Це може призвести до тимчасового порушення процесу постачання озброєння та обладнання, а також підвищити ризики безпекових прогалин у Молдові. Відмова від корупції та посилення інституційних контролів можуть відновити довіру до оборонного відомства та стабілізувати військову готовність країни.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/ministr-oborony-moldovy-ogolosyv-pro-vidstavku-na-tli-zatryman-u-spravi-pro-koruptsiyu",
+      "published": "2026-12-08T18:06:23+00:00"
+    },
+    {
+      "title": "Hanwha підписала Меморандум про співпрацю з Safran та MBDA у сфері довготривалої точкової атаки",
+      "original_title": "Hanwha announces MoU with Safran and MBDA to cooperate on long-range precision strike",
+      "summary": "На виставці K‑DEX у Південній Кореї Hanwha Aerospace підписала Меморандум про взаємодію з Safran Electronics та MBDA, орієнтований на розширення ринку довготривалої точкової атаки. Угодою передбачено спільну розробку на базі системи реактивних ракет Chunmoo та артилерійської платформи THUNDART, здатної досягати дальності понад 150 км. Це може підсилити оборонний потенціал країн‑партнерів і створити нові експортні можливості для Південної Кореї та Європи.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/hanwha-announces-mou-with-safran-and-mbda-to-cooperate-on-long-range-precision-strike",
+      "published": "2026-12-08T18:15:00+00:00"
+    },
+    {
+      "title": "Запаси боєприпасів ВМС не падали нижче порогових рівнів під час операції «Епічний гнів», заявив головнокомандувач",
+      "original_title": "Navy Munitions Inventories Never Dipped Below Warning Thresholds During Epic Fury, CNO says",
+      "summary": "Адм. Деріл Каудл підкреслив, що навіть інтенсивне використання ракет Tomahawk, SM-6 та перехоплювачів SM-3 під час кампанії «Епічний гнів» не змусило ВМС активувати резервні плани, оскільки запаси залишились вище встановлених порогових рівнів. Пороги формуються спільно штабом та командувачами за допомогою «sand chart», що дозволяє контролювати кількість боєприпасів, доступних без додаткового дозволу. Це свідчить про достатню стратегічну резервність морської армії, хоча відновлення повного запасу Tomahawk може зайняти до 2031 року.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/sea/navy-munitions-inventories-never-dipped-below-warning-thresholds-during-epic-fury-cno-says",
+      "published": "2026-12-08T18:44:20+00:00"
     }
   ]
 }

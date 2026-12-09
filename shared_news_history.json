@@ -15,6 +15,7 @@
     "https://defensescoop.com/2026/12/07/air-force-diu-mma-competition-7-new-awards",
     "https://gov.uk/government/speeches/joint-statement-on-the-human-rights-situation-in-china",
     "https://gov.uk/government/speeches/the-united-kingdom-remains-committed-to-a-lasting-diplomatic-solution-that-ensures-iran-never-develops-or-acquires-a-nuclear-weapon-uk-statement-at-th",
+    "https://gov.uk/government/speeches/the-united-kingdom-supports-an-integrated-international-approach-to-tackling-drug-trafficking-in-africa-uk-statement-at-the-un-security-council",
     "https://middleeasteye.net/news/israel-allies-central-america-deepen-ties-in-face-of-genocide",
     "https://militarnyi.com/uk/news/armiya-ssha-zminyuye-pidhid-do-rekrutyngu",
     "https://militarnyi.com/uk/news/bundesver-vidnovyv-protypovitryanu-oboronu-u-suhoputnyh-vijskah",
@@ -22,10 +23,8 @@
     "https://militarnyi.com/uk/news/reb-kvazar-d-taf-industries-predstavyla",
     "https://navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027",
     "https://navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm",
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVFdmNDF2WmtaRjBPeHpaR0tER05OMjNlMWpnVS1nREU3TlFTclpxbFNENFVPTmItc0sxam5BaDFyTVZ5anVqV1pfZEU0d3FMM0NJYk1ZSUZkWEFYT3d4cS1aeHF4U3doYzUyd1FGQ3g4cVFzbHJhRTZ0UVNUWVZ0X0JsV0lXamlwWllSMllrZTNlX1RaRFFVNnkyRjRYZktkelhGZVFCT0p2V0tCeHRMOEpMbkxXc3VkV3F5SUt6eV9KOUotdm0zVWt0dzRERU5KZEY3NDZPTVB1QQ",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MVVRwVjVzaFBiX1R4WnBZLWJBeEtDWkcxTWF1V0g2Nnh4d01RaVVYQ0l6NUZZYUMtdlhFVThQc2Rmby0wX3Rpaks3aG10X0lmbGU5Qk5SSGwzRGc",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYzRwbzFWY3hCUHpNa0JHVERJVjhsMXI5czFRQmJ5LTdSaWV3U2lpTDdPQXIxQ2FsQjNTTzVkYnlUTmF1Q0VHUzF1T29saExvUUNmZDNsY2JsWDQ2eUdmVVROWGVySDhMTGVFc1JQRWZLVGlva21TMWFveHRzNU5vb1NnQQ",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcUxjdzhfc0hfVG1EY3E5MERBUnVNdjd1VURDS3V0b3RjZE4yMmhmamRzVkFyUVo4bF9Ha3JCU0JOX29DeW80bzhUaFhwNTBDYl9LUTN1Vkx1OWdyOEdJakhMSFN3R2x0cV9kTzVRUktoSTNmOUR1ZDNGRXRJZUNQejNnTng",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1M4dl9OWkV5S1llblAzeGUtTENRaU5EOTRxUGVmTTJSNTdUc3J1WXQzZ3YtaFFBQThpLVUwbHkzNXJJZFM0RURHWXZnM0Fudkp1SHlwYk50WkVmd3dIZjJRNUhWUFFqUDhsT1VMaUYyTFhiTUIyTjVrYVB4SXYxTU5RV3U",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxObldNV2lEZ1hia2dRZXdvekdrNkZSTXVGSnlpTkxsdE1DaDdxQ1g4QXUxYVd3QTU0Q0treXpwS0RTSklvMUdaLTd1WDQtbHZReWdjdFE5TTVud3g3VVJBNnNJR0lCRlZ6VjBOZmNnYmpDSWFPQUhtWVByRHdTQzJMRnhJcHhENXZOcWdHNQ",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRzRvNnhJZTVSNnNxUGpSUTkzWldvU3JGOWh5ckJCZ2M5TktGdWc3S0tvWnVBOFMzeFNDaDRSRHZqejJFdHM1bkJUbFNNaTg5NGZVbWxFMmZTU05xYjNZaTc2MmtjU1VoMXE2YmdnUm9Fa1RFdkYwN0lUWmsyRGFSejZvbEFwWS1zNWdCQw",
@@ -33,44 +32,14 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3RRamszOGc1R3VCY0xNQnE3TWdUZW14NW52SE9jWFVtYXlBWW5fTzgxUG51cmpXZ0I1MURad2ZDeTVWcDhtUlJzNkpKSzJrZkUyMWxmN1NzOEVQS0d1VXpXTGdzaFFoN3U3d2RYSmxoUjNESmszUHBYUnRIalh4cm96VURmanlmODR4cnppUjJ5eHhudXpqanNQR2dxcEZH",
     "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOMEtKS0RNb0ZCV1laTFlmQlQzRzFHT0R2djltQm9hd0toaUJRczROTkVCanBjZlhpYzkxRmRTWWJIQnlRdE95Mm5icDluMWRILXRGVU13WEJKN1dURGhna3l0Wnc2ODRIVHd6VTdjemx0cUVNWDljNGY5ZzJ2YTZzRWJuQmZ4MHN3cGM3TWh5SFk0SWowMGZTbm1oLWVITnJzZGV4TjNoUXBsdWpBZE1SNXZsNktPQ1lYeWxQZ0ItVDhrRWVZZVdxNlR2UVZmMFVWMnFGY2FsaXgzNjhXTmMtbW5DV2Y3NG9aczBpT3hidWI0ZDVWRV9VS19QZW5KQUxudTlXNVBxR1Y3YnVPc2pxVmlUU1lZVFZ6X2puZWtKT1RKeklmSGhmcVlB0gGvAkFVX3lxTFBOTV9UZF9ueUNLZmh6a2I5b2UzUktuYThja2JIWllQU2xwVkFNUl91cUxyU3FzOTZ3N2lfdVdkOFJBeW1uQm5Zb1l1MkJtTWhsUzdkZS16NHZJN3BVT3g4cXVrZUxXejNEV2RWbXFsRmI1ejdQNnlnWV9oQVNDNThmZmNxVVBjZDd2M0lXeGtGbWFOS3Jzam96UGp6eUR4eF9yZlh5anNmWC10eHFtRUNXX2xweVdhZGRqU3hvbGdJZTZ2ZUpDNkJmMUZZMlJQMTkzajdMZU4zZUk2S1VUa2F6bnhQcW4wa2VwRWVTcGp2bFk5YmR4MHJQR2xxNDFZa0IxV2FzajByeEQ0RGN5YndjdXpIYXE0QTVXb3l5Ulhjam9GLU1BX1RzSHNJbE55WQ",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRURfYkg2c3l2WWM3aC00Y1QzMjBCeEpVODNVVHB4VnR4MHFjeWZMYk05UTdGVWpiT3FDY2RNRTB4VHdxMEZ5YWlXUEotV3Nsc3RSUXl1LXUwdlpMVmwySVQ4RGc3dVgtak5vRkliRWZyZWtGbVJTNE1vZnV5Z1RDWU15OTZqOGQzV0pTWV9PUlp6VmVrVTJCZC13Z2lfT2h6alR2RkJZbHVXVWIwWW1qdG5B",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHktdWhqMk9rVkd0YXQ0Z1JsdExyOTd3bWtRUFZZWjRIVHBEVFhUbzBacXV6ektSSGZEbEtBTDUwODRJdUpCRGlBTXhwU2Ffb25ORXkxcFVoajJxbmhCRUxEdmZxRHV2SjJRVFdxc2ZUemNQaC1IeS1hdzZJWFh6VmtfVkJRdHlqSF9XU1hOZllKX0hPMmtFeTF6YmcxZFNyTXNCNXVsOFQxN3o2Q0lCT1J6QXY",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS3F2SUJKNS1VQnNWZm5FdlJ6d3hiZmNyZ3hENERjVWlKTDMydEE0ZjN5N1hPcDJpbWFnM0NMSy1hcHdHckxlMkEzdHhYc3dfOHZIekNFdk1USTRwSDRlNnQ2cjhiX2psaXJwVnRzOXlUYVBITmUyZlMxSnI2TDRwS1lwdThBemxwMU1GcGZFazdxQVR3bm9hbGxRQnFRY0JOWjBaWC1vNjl5bFp5QUg5Tzc3Tmg",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMjlXYnlLUXVYaEYwYjQ0em5YTEdpVnpVX2daVHFOTFR3TlQ3YUd6QXFsM1dNZ1oyNUFBeVU4dVUwVExzUFhFNEtTeG5SLV9JS0xnSkZKOVFZNUhlVHRmLXJmWm9MUHppX1hsb1d3a3pmM09WRlJQcnE0ektUZHB3WVFNTURQeTZvbEI3NDdWSUk1N19wdzNUYVNpZzVFRXczcWJYcHJMS2NDMWI3WXlLU1dVLVRobTdlUk9MZFBMM3BheEk",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeTY2ektMWFpndXRld19kZmlmNl92Wm84VUlQbnRtYmdoaEtyOG1DWTJXOHBCSTh0cjhodVJZZklIVkFMZWNWT01ZOUpBOW11OGNnbWJCWnpCZXRtOVdDMVNXTWY1MmtwVXlkelNMdzhGTERlOGdxS1ZoZjB6NHV6NVdzZTc0VE5HUTdCdjBieVdvV3hPcjRKcERRWUZia0dhNTBMSHZNbVU5bEgySklTTm4yZFRKQ1FPT2hTRlBoTnY4TURn",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNal9rWVcwenItZURtNkRWM0hQUXV1b3Utbm1qNzVPRTZXTENuOUE2M3h0b1FnVUs1MlV4Z19RSnFkVUgybmFmMnFkOUJZczVkUk9mdjFmY2VralVqMXdnLWIxMG1jaF81Q09XcXlsQ3Y5bGFobVZTc2REZ1c2d0k4MzFPR1E0aE9VMFpfSjFCY2pfT0N2VC1abXR0RjRGU3ZRX0xZemczTVpWWmhBWWVFd0FhODlWaGloU3JZRV9pT3NTUXNEUllJRHZaU0paQQ",
     "https://twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
     "https://twz.com/sea/navy-munitions-inventories-never-dipped-below-warning-thresholds-during-epic-fury-cno-says"
   ],
   "recent_posts": [
-    {
-      "title": "Turkey pivotal for Europe‑Middle Corridor digital trade",
-      "original_title": "Türkiye key to linking Europe, Middle Corridor through digital trade: UN - Türkiye Today",
-      "summary": "The United Nations highlighted Turkey as a key link between Europe and the Middle Corridor, emphasizing the role of digital trade in strengthening this connection. This underscores Turkey’s strategic position in facilitating cross‑regional commerce and enhancing trade infrastructure between the two regions.",
-      "source": "Коридори · Середній і Транскаспійський",
-      "publisher": "Türkiye Today",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHktdWhqMk9rVkd0YXQ0Z1JsdExyOTd3bWtRUFZZWjRIVHBEVFhUbzBacXV6ektSSGZEbEtBTDUwODRJdUpCRGlBTXhwU2Ffb25ORXkxcFVoajJxbmhCRUxEdmZxRHV2SjJRVFdxc2ZUemNQaC1IeS1hdzZJWFh6VmtfVkJRdHlqSF9XU1hOZllKX0hPMmtFeTF6YmcxZFNyTXNCNXVsOFQxN3o2Q0lCT1J6QXY",
-      "published": "2026-12-07T01:07:27+00:00"
-    },
-    {
-      "title": "China Eyes RMB for Global South Energy Financing",
-      "original_title": "Could the Renminbi Finance Global South Energy Transitions More Cheaply Than the U.S. Dollar? - The China-Global South Project",
-      "summary": "China is considering using the Renminbi to fund energy transition projects in the Global South, which could reduce costs compared to U.S. dollar financing. This move may strengthen China’s financial influence and support renewable development in emerging economies.",
-      "source": "Китай · торгівля, угоди й обмеження",
-      "publisher": "The China-Global South Project",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcUxjdzhfc0hfVG1EY3E5MERBUnVNdjd1VURDS3V0b3RjZE4yMmhmamRzVkFyUVo4bF9Ha3JCU0JOX29DeW80bzhUaFhwNTBDYl9LUTN1Vkx1OWdyOEdJakhMSFN3R2x0cV9kTzVRUktoSTNmOUR1ZDNGRXRJZUNQejNnTng",
-      "published": "2026-12-07T01:18:19+00:00"
-    },
-    {
-      "title": "Чи залишилась у РФ ФАБ-9000 М-54 – найпотужніша авіабомба СРСР",
-      "original_title": "Найпотужніша авіабомба СРСР була ФАБ-9000 М-54 під Ту-16, Ту-22 і Ту-95, чи є вона в РФ зараз - Defense Express",
-      "summary": "ФАБ-9000 М-54 – авіабомба масивної потужності, що використовувалася на Ту‑16, Ту‑22 і Ту‑95. Вона мала масу понад 9 кг і вибухову силу близько 1 кТН. За даними Defense Express, у РФ наразі немає активних складових цієї системи, хоча деякі експерти вважають, що залишилися резервні запаси.",
-      "source": "Defense Express",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVFdmNDF2WmtaRjBPeHpaR0tER05OMjNlMWpnVS1nREU3TlFTclpxbFNENFVPTmItc0sxam5BaDFyTVZ5anVqV1pfZEU0d3FMM0NJYk1ZSUZkWEFYT3d4cS1aeHF4U3doYzUyd1FGQ3g4cVFzbHJhRTZ0UVNUWVZ0X0JsV0lXamlwWllSMllrZTNlX1RaRFFVNnkyRjRYZktkelhGZVFCT0p2V0tCeHRMOEpMbkxXc3VkV3F5SUt6eV9KOUotdm0zVWt0dzRERU5KZEY3NDZPTVB1QQ",
-      "published": "2026-12-07T05:48:00+00:00"
-    },
     {
       "title": "США заборонили Японії збільшувати виробництво ракет Patriot",
       "original_title": "США заблокировали планы Японии увеличить производство ракет Patriot - Апостроф",
@@ -430,6 +399,26 @@
       "channel": "miltech",
       "link": "https://twz.com/sea/navy-munitions-inventories-never-dipped-below-warning-thresholds-during-epic-fury-cno-says",
       "published": "2026-12-08T18:44:20+00:00"
+    },
+    {
+      "title": "Велика Британія виступила в Раді Безпеки ООН щодо боротьби з наркотрафіком в Африці",
+      "original_title": "The United Kingdom supports an integrated international approach to tackling drug trafficking in Africa: UK statement at the UN Security Council",
+      "summary": "Заступниця постійного представника Великої Британії при ООН Кейт Фостер виступила на засіданні Ради Безпеки ООН щодо миру і безпеки в Африці, наголосивши на загрозі наркотрафіку для міжнародної безпеки та стабільності держав. Британська дипломатка наголосила на необхідності політичного лідерства, регіональної кооперації та скоординованої міжнародної відповіді. Вона зазначила, що Велика Британія підтримує Механізм стійкості прикордонних спільнот і Механізм стійкості прибережних держав у Західній Африці, програму боротьби з наркотиками в Гвінейській затоці, а також toolkit Управління ООН з нарко",
+      "source": "FCDO (Британія)",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://gov.uk/government/speeches/the-united-kingdom-supports-an-integrated-international-approach-to-tackling-drug-trafficking-in-africa-uk-statement-at-the-un-security-council",
+      "published": "2026-12-08T19:07:49+00:00"
+    },
+    {
+      "title": "Міністр закордонних справ Ірану прибув до Багдада для переговорів",
+      "original_title": "Iran’s foreign minister arrives in Baghdad for talks on bilateral ties, regional developments - Anadolu Ajansı",
+      "summary": "Міністр закордонних справ Ірану прибув до Багдада, Ірак, для проведення двосторонніх переговорів. Головною темою зустрічі є обговорення стану двосторонніх відносин між Тегераном і Багдадом, а також аналіз поточних регіональних подій. Матеріал підтверджує факт прибуття посадовця та мету візиту, що відповідає критеріям офіційної дипломатичної події.",
+      "source": "Bilateral Meetings",
+      "publisher": "Anadolu Ajansı",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNal9rWVcwenItZURtNkRWM0hQUXV1b3Utbm1qNzVPRTZXTENuOUE2M3h0b1FnVUs1MlV4Z19RSnFkVUgybmFmMnFkOUJZczVkUk9mdjFmY2VralVqMXdnLWIxMG1jaF81Q09XcXlsQ3Y5bGFobVZTc2REZ1c2d0k4MzFPR1E0aE9VMFpfSjFCY2pfT0N2VC1abXR0RjRGU3ZRX0xZemczTVpWWmhBWWVFd0FhODlWaGloU3JZRV9pT3NTUXNEUllJRHZaU0paQQ",
+      "published": "2026-12-08T22:15:30+00:00"
     }
   ]
 }

@@ -1,38 +1,29 @@
 {
   "links": [
     "http://africanews.com/2026/12/08/eu-drops-namibia-three-other-african-countries-from-high-risk-financial-crime-list",
-    "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall",
     "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet",
     "https://breakingdefense.com/2026/12/hanwha-announces-mou-with-safran-and-mbda-to-cooperate-on-long-range-precision-strike",
     "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions",
+    "https://breakingdefense.com/2026/12/space-force-developing-new-plan-to-expand-us-launch-capacity",
     "https://breakingdefense.com/2026/12/to-expand-defense-capabilities-by-2035-gulf-nations-should-look-inward-report",
-    "https://consilium.europa.eu/en/press/press-releases/2026/12/07/fight-against-illicit-drugs-council-and-parliament-agree-on-new-rules-for-chemicals-used-to-make-illegal-drugs",
     "https://defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers",
     "https://defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch",
     "https://defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations",
     "https://defensenews.com/industry/2026/12/08/washington-think-tank-introduces-lighthouse-projects-to-reinvigorate-us-shipbuilding",
-    "https://defensescoop.com/2026/12/07/adjustment-disorder-military-service-members-ai",
-    "https://defensescoop.com/2026/12/07/air-force-diu-mma-competition-7-new-awards",
     "https://defensescoop.com/2026/12/08/air-force-integration-challenges-electronic-warfare",
     "https://defensescoop.com/2026/12/09/air-force-dji-drones-nuclear-security-training-operations",
-    "https://gov.uk/government/speeches/joint-statement-on-the-human-rights-situation-in-china",
-    "https://gov.uk/government/speeches/the-united-kingdom-remains-committed-to-a-lasting-diplomatic-solution-that-ensures-iran-never-develops-or-acquires-a-nuclear-weapon-uk-statement-at-th",
+    "https://defensescoop.com/2026/12/09/electronic-warfare-modernization-emso-capabilities",
     "https://gov.uk/government/speeches/the-united-kingdom-supports-an-integrated-international-approach-to-tackling-drug-trafficking-in-africa-uk-statement-at-the-un-security-council",
-    "https://militarnyi.com/uk/news/armiya-ssha-zminyuye-pidhid-do-rekrutyngu",
     "https://militarnyi.com/uk/news/bundesver-vidnovyv-protypovitryanu-oboronu-u-suhoputnyh-vijskah",
     "https://militarnyi.com/uk/news/ministr-oborony-moldovy-ogolosyv-pro-vidstavku-na-tli-zatryman-u-spravi-pro-koruptsiyu",
     "https://militarnyi.com/uk/news/minoborony-gotuye-zminy-kontraktiv-vijskovyh-vyplaty-zalezhatymut-vid-nebezpeky-ta-skladnosti-sluzhby",
+    "https://militarnyi.com/uk/news/ukrayinska-bronetehnika-pratsyuye-kasetnymy",
     "https://navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm",
     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSU9vd3VwV0dBT1QzeHBpdTZKTUNucmNhS19NYjByZ2N0QXRScU9UZmlqV0dVT1NoM21wR19jejNSZVB6TGh1S1pOcHlSS1VFTXpjVVNob0dkamZ6THBOTmhTd21KTm5HTUJyWGd5OFVnM25UcmdqRzdZbUdkOGRfQmF5M1RHNmJ4UHNMZUdHaXhDYVVKbG0tN2dIVEJzSHR5b1lUd21MVmM4V0JDeDctZUZjV212cnhwQmlxMTJLYUgyd0IwNkhPRlRIOS1TSnVYU2EzYnFoU0dEeDdhU2JnV2w0eTBPRWJQT2c",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MVVRwVjVzaFBiX1R4WnBZLWJBeEtDWkcxTWF1V0g2Nnh4d01RaVVYQ0l6NUZZYUMtdlhFVThQc2Rmby0wX3Rpaks3aG10X0lmbGU5Qk5SSGwzRGc",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYzRwbzFWY3hCUHpNa0JHVERJVjhsMXI5czFRQmJ5LTdSaWV3U2lpTDdPQXIxQ2FsQjNTTzVkYnlUTmF1Q0VHUzF1T29saExvUUNmZDNsY2JsWDQ2eUdmVVROWGVySDhMTGVFc1JQRWZLVGlva21TMWFveHRzNU5vb1NnQQ",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1M4dl9OWkV5S1llblAzeGUtTENRaU5EOTRxUGVmTTJSNTdUc3J1WXQzZ3YtaFFBQThpLVUwbHkzNXJJZFM0RURHWXZnM0Fudkp1SHlwYk50WkVmd3dIZjJRNUhWUFFqUDhsT1VMaUYyTFhiTUIyTjVrYVB4SXYxTU5RV3U",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxObldNV2lEZ1hia2dRZXdvekdrNkZSTXVGSnlpTkxsdE1DaDdxQ1g4QXUxYVd3QTU0Q0treXpwS0RTSklvMUdaLTd1WDQtbHZReWdjdFE5TTVud3g3VVJBNnNJR0lCRlZ6VjBOZmNnYmpDSWFPQUhtWVByRHdTQzJMRnhJcHhENXZOcWdHNQ",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRzRvNnhJZTVSNnNxUGpSUTkzWldvU3JGOWh5ckJCZ2M5TktGdWc3S0tvWnVBOFMzeFNDaDRSRHZqejJFdHM1bkJUbFNNaTg5NGZVbWxFMmZTU05xYjNZaTc2MmtjU1VoMXE2YmdnUm9Fa1RFdkYwN0lUWmsyRGFSejZvbEFwWS1zNWdCQw",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxQamZSc1VDcnUxRTJnaWEzcHptVnVpWGFybnpVZGhmNTBNbXRPZ1JldlpNalV0Y0RrYjF5WlIwOFFIZWlCSlVLZHUwOVkxbjZEMGNQbFI2b2xlT0RZWlBLaEtRaVBWOUhZSlFYb3NyekRHYk16eWxsQ1FPdmZWODFBTktITDN6OWtPR1dzS1IwLV8",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPUGNLUHd3NWVzSlZJaUZYQmRkUF9EYWpyMEcxWU5INUVNZHhLRzRZNmh4Q294VG5UWDIzdDJ1M3RfV3dKOENDTGpBZ29FZ3hWX2E3QkpUV1JMdGFYcnNzc0hzMC1yWldCeDdmY01mTF9UN1pjNkoyYk5WbVN6ZWwzeFdob25pNG1lN2N5SEhsM1Nxc1FFeUhqNmZLMjg0UQ",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3RRamszOGc1R3VCY0xNQnE3TWdUZW14NW52SE9jWFVtYXlBWW5fTzgxUG51cmpXZ0I1MURad2ZDeTVWcDhtUlJzNkpKSzJrZkUyMWxmN1NzOEVQS0d1VXpXTGdzaFFoN3U3d2RYSmxoUjNESmszUHBYUnRIalh4cm96VURmanlmODR4cnppUjJ5eHhudXpqanNQR2dxcEZH",
-    "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOMEtKS0RNb0ZCV1laTFlmQlQzRzFHT0R2djltQm9hd0toaUJRczROTkVCanBjZlhpYzkxRmRTWWJIQnlRdE95Mm5icDluMWRILXRGVU13WEJKN1dURGhna3l0Wnc2ODRIVHd6VTdjemx0cUVNWDljNGY5ZzJ2YTZzRWJuQmZ4MHN3cGM3TWh5SFk0SWowMGZTbm1oLWVITnJzZGV4TjNoUXBsdWpBZE1SNXZsNktPQ1lYeWxQZ0ItVDhrRWVZZVdxNlR2UVZmMFVWMnFGY2FsaXgzNjhXTmMtbW5DV2Y3NG9aczBpT3hidWI0ZDVWRV9VS19QZW5KQUxudTlXNVBxR1Y3YnVPc2pxVmlUU1lZVFZ6X2puZWtKT1RKeklmSGhmcVlB0gGvAkFVX3lxTFBOTV9UZF9ueUNLZmh6a2I5b2UzUktuYThja2JIWllQU2xwVkFNUl91cUxyU3FzOTZ3N2lfdVdkOFJBeW1uQm5Zb1l1MkJtTWhsUzdkZS16NHZJN3BVT3g4cXVrZUxXejNEV2RWbXFsRmI1ejdQNnlnWV9oQVNDNThmZmNxVVBjZDd2M0lXeGtGbWFOS3Jzam96UGp6eUR4eF9yZlh5anNmWC10eHFtRUNXX2xweVdhZGRqU3hvbGdJZTZ2ZUpDNkJmMUZZMlJQMTkzajdMZU4zZUk2S1VUa2F6bnhQcW4wa2VwRWVTcGp2bFk5YmR4MHJQR2xxNDFZa0IxV2FzajByeEQ0RGN5YndjdXpIYXE0QTVXb3l5Ulhjam9GLU1BX1RzSHNJbE55WQ",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS3F2SUJKNS1VQnNWZm5FdlJ6d3hiZmNyZ3hENERjVWlKTDMydEE0ZjN5N1hPcDJpbWFnM0NMSy1hcHdHckxlMkEzdHhYc3dfOHZIekNFdk1USTRwSDRlNnQ2cjhiX2psaXJwVnRzOXlUYVBITmUyZlMxSnI2TDRwS1lwdThBemxwMU1GcGZFazdxQVR3bm9hbGxRQnFRY0JOWjBaWC1vNjl5bFp5QUg5Tzc3Tmg",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRW9fRHJXaHBMcm5vcC1tdjdmam1KRllIZklPaTc0MXZqQUt6VlR2Ty1KRGlYYmtwQ09PdzNBTlBPRzVWTENMN21ZM3lnX0Y4dDh0UUFDVEhGdEM4QUlEa2RkUkRkT0tqbHJsVGFYaGxlX0ZqdDh0LTZEb1MtVGhwSjZ0MzB5eUxUWVkyMmxyQVh5M19OeWs4V2NHMzdPUGVVYmtGdXFVcnZMQlZxU043SW1PUHZleC1jUmVv",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeXVWWmV4eW1TNjZCaDVudHV4THBidnRtaGxjTDl5T2pWVldHU0ZoRFZ1dlNNaTFmRGNoeWVlQk1jZXpqTlpLTkVaLUJPckpnRmRGUl9qWnZHanp2OHF2M0Q5SFhhZzZ2WGlucWs0V2VKTG5vNjJJRVhvWG9WXzE2dEFMOHA4WHFVYXhXOGFDeVB2QkZWSXRtakNQcnphSFlNUjA3Y081OTI5cXZhVGt6UjBxRzFhZ21BZF9BeUVn",
@@ -43,140 +34,10 @@
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZEZ6dHNJZ0JQc3BYRzVHOHhOLWZobGwyNnMxa1JGUUVzUy1aZjdaSEpmWHhfWTNVVzNsWlVYU2RrMGF1OXBaajBQRXN3VjZPYU5zSWczNG9takNjSUZ4SG9QZm45b2VmQTRVN0lOXzdzOWd4U19hdjNlWjBWQjhyVGphRzl0YUtYQzlmanB0UW9ILUNXZVB5X3cwS2FaZElMbDBjd2tha1NfRnRzcG5mLVJnR0lYQ0hra1ZqTGM2RmhtWUd6RFp5VUR6N0c",
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxNal9rWVcwenItZURtNkRWM0hQUXV1b3Utbm1qNzVPRTZXTENuOUE2M3h0b1FnVUs1MlV4Z19RSnFkVUgybmFmMnFkOUJZczVkUk9mdjFmY2VralVqMXdnLWIxMG1jaF81Q09XcXlsQ3Y5bGFobVZTc2REZ1c2d0k4MzFPR1E0aE9VMFpfSjFCY2pfT0N2VC1abXR0RjRGU3ZRX0xZemczTVpWWmhBWWVFd0FhODlWaGloU3JZRV9pT3NTUXNEUllJRHZaU0paQQ",
     "https://twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods",
-    "https://twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
-    "https://twz.com/sea/navy-munitions-inventories-never-dipped-below-warning-thresholds-during-epic-fury-cno-says"
+    "https://twz.com/sea/navy-munitions-inventories-never-dipped-below-warning-thresholds-during-epic-fury-cno-says",
+    "https://twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal"
   ],
   "recent_posts": [
-    {
-      "title": "Рада та Парламент ЄС досягли угоди щодо контролю прекурсорів",
-      "original_title": "Fight against illicit drugs: Council and Parliament agree on new rules for chemicals used to make illegal drugs",
-      "summary": "Рада ЄС і Європейський парламент досягли тимчасової угоди про нові правила моніторингу та контролю хімічних прекурсорів, що можуть використовуватись для виготовлення нелегальних наркотиків. Запровадження цих правил спрямоване на посилення боротьби з незаконним обігом наркотиків у Європейському Союзі.",
-      "source": "Рада ЄС",
-      "publisher": "Рада ЄС",
-      "channel": "economy",
-      "link": "https://consilium.europa.eu/en/press/press-releases/2026/12/07/fight-against-illicit-drugs-council-and-parliament-agree-on-new-rules-for-chemicals-used-to-make-illegal-drugs",
-      "published": "2026-12-07T18:55:00+00:00"
-    },
-    {
-      "title": "Велика Британія та ще 12 країн засудили порушення прав людини в Китаї",
-      "original_title": "Joint Statement on the Human Rights Situation in China",
-      "summary": "Велика Британія, США, Канада, Австралія, Японія та ще вісім держав оприлюднили спільну заяву із засудженням триваючих порушень прав людини та тактики транснаціональної репресії з боку Китаю. Підписанти висловили глибоке занепокоєння щодо закону про етнічну єдність та репресивних заходів у Сіньцзяні, Тибеті й Гонконзі, які обмежують фундаментальні свободи уйгурів, тибетців та інших меншин. Учасники заяви закликали Пекін поважати універсальні права людини та закликали інші країни вимагати реальної підзвітності.",
-      "source": "FCDO (Британія)",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "https://gov.uk/government/speeches/joint-statement-on-the-human-rights-situation-in-china",
-      "published": "2026-12-07T19:59:50+00:00"
-    },
-    {
-      "title": "ВП та DIU оголосили 7 переможців конкурсу MMA та нові нагороди",
-      "original_title": "Air Force, DIU usher MMA competition along with 7 new awards",
-      "summary": "Повітряні сили США спільно з Defense Innovation Unit підписали контракти з сімома компаніями для програми Massed Modular Aircraft – нових недорогих безпілотників‑замінників MQ‑9A Reaper. Вартість одного дрона планується близько 10 млн доларів, а корисне навантаження – 2 800 фунтів, що дозволить виконувати розвідувальні та ударні місії на великі відстані. За планом, до 2029 року має бути введено 100 одиниць, а до 2032 року – 500, що суттєво підвищить масштабованість та доступність безпілотних систем у ВП.",
-      "source": "DefenseScoop",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensescoop.com/2026/12/07/air-force-diu-mma-competition-7-new-awards",
-      "published": "2026-12-07T20:01:16+00:00"
-    },
-    {
-      "title": "Kallas: Європа має важелі проти Росії, та боїться їх використати",
-      "original_title": "Kallas says Europe has the leverage to face Russia — and is afraid to use it - BigGo Finance",
-      "summary": "Естонський міністр закордонних справ Келлас заявив, що Європа володіє важелями впливу на Росію, проте вагається їх застосовувати. За його словами, це свідчить про нерішучість у використанні економічних інструментів, зокрема санкцій, проти російської економіки.",
-      "source": "РФ · економіка, бюджет і зовнішня торгівля",
-      "publisher": "BigGo Finance",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MVVRwVjVzaFBiX1R4WnBZLWJBeEtDWkcxTWF1V0g2Nnh4d01RaVVYQ0l6NUZZYUMtdlhFVThQc2Rmby0wX3Rpaks3aG10X0lmbGU5Qk5SSGwzRGc",
-      "published": "2026-12-07T20:08:00+00:00"
-    },
-    {
-      "title": "Гонка озброєнь у космосі прискорюється, а переговори ООН про запобігання війні в небі застопорилися",
-      "original_title": "As the space arms race speeds up, UN talks on preventing war in the heavens stall",
-      "summary": "У листопаді представники країн завершили другий рік переговорів ООН щодо запобігання конфлікту у космічному просторі, проте досягнень майже не було. США підтвердили, що Китай у жовтні випробував космічну перехоплюючу систему, що підвищує ризик ескалації. Тривалі затримки у досягненні прозорості та правових норм ускладнюють контроль над зростаючою військовою активністю у орбіті.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall",
-      "published": "2026-12-07T20:51:43+00:00"
-    },
-    {
-      "title": "Армія США переходить до набору спеціалістів у технологічних галузях",
-      "original_title": "Замість масовості — фахівці: Армія США змінює підхід до рекрутингу під вимоги сучасної війни",
-      "summary": "Змінено підхід рекрутингу: пріоритетом стали спеціальності з управління дронами, кібербезпекою, протиповітряною обороною та польовою артилерією. Тривалість підготовки таких фахівців сягає 2–3 років, що значно довше базової піхотної підготовки, але забезпечує високий рівень технічної експертизи. Це дозволить армії швидше заповнювати критичні технологічні позиції та підвищити ефективність у сучасному конфлікті.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/armiya-ssha-zminyuye-pidhid-do-rekrutyngu",
-      "published": "2026-12-07T21:07:00+00:00"
-    },
-    {
-      "title": "Shield AI готує перший політ VTOL‑дрону X‑BAT «боєвий»",
-      "original_title": "X-BAT VTOL “Fighter” Drone Nears First Flight",
-      "summary": "Компанія Shield AI повідомила, що у лютому‑березні 2027 р. планує перейти від прив’язних випробувань до повітряних польотів VTOL‑дрону X‑BAT, який оснащений реактивним двигуном і має стелс‑характеристики. Дрон розрахований на бойові завдання без потреби у традиційних злітно‑посадкових смугах і без пілота, а перші польоти будуть дуже низько над землею для валідації аеродинаміки та систем управління.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
-      "published": "2026-12-07T21:29:12+00:00"
-    },
-    {
-      "title": "Велика Британія виступила в Раді Безпеки ООН щодо ядерної програми Ірану",
-      "original_title": "The United Kingdom remains committed to a lasting diplomatic solution that ensures Iran never develops or acquires a nuclear weapon: UK statement at the UN Security Council",
-      "summary": "Постійна представниця Великої Британії при ООН Сара Макінтош виступила на засіданні Ради Безпеки ООН щодо Ірану, заявивши про приверженість Лондона дипломатичному вирішенню проблеми, яке гарантує відсутність у Тегерана ядерної зброї. Вона наголосила на занепокоєнні через недотримання Іраном зобов'язань за ядерними гарантіями МАГАТЕ, відсутність прогресу після звернення агенції від 9 вересня та втрату контролю над запасами збагаченого урану. Британський дипломат також засудила вето Росії та Китаю на поновлення роботи Групи експертів з резолюції 1737.",
-      "source": "FCDO (Британія)",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "https://gov.uk/government/speeches/the-united-kingdom-remains-committed-to-a-lasting-diplomatic-solution-that-ensures-iran-never-develops-or-acquires-a-nuclear-weapon-uk-statement-at-th",
-      "published": "2026-12-07T21:52:42+00:00"
-    },
-    {
-      "title": "США та Азербайджан підписали угоду про центр критичних мінералів у Середньому коридорі",
-      "original_title": "US, Azerbaijan sign Middle Corridor critical minerals hub deal - Mining.com.au",
-      "summary": "США і Азербайджан підписали угоду про створення хабу з критичними мінералами в рамках Середнього коридору. Угода передбачає спільну роботу над розвитком інфраструктури та постачанням мінералів, що може підвищити роль коридору у глобальній ланцюжку постачань.",
-      "source": "Коридори · Середній і Транскаспійський",
-      "publisher": "Mining.com.au",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRzRvNnhJZTVSNnNxUGpSUTkzWldvU3JGOWh5ckJCZ2M5TktGdWc3S0tvWnVBOFMzeFNDaDRSRHZqejJFdHM1bkJUbFNNaTg5NGZVbWxFMmZTU05xYjNZaTc2MmtjU1VoMXE2YmdnUm9Fa1RFdkYwN0lUWmsyRGFSejZvbEFwWS1zNWdCQw",
-      "published": "2026-12-07T22:18:41+00:00"
-    },
-    {
-      "title": "Військовий інститут Уолтера Ріда розробляє ШІ‑інструмент для виявлення розладів адаптації у військових",
-      "original_title": "Walter Reed Army Institute of Research seeks to develop AI tool to screen for adjustment disorders among troops",
-      "summary": "У інституті Вальтера Ріда (WRAIR) оголосили про план створити цифровий інструмент на базі штучного інтелекту та машинного навчання для скринінгу розладів адаптації (AjD) серед активних військових. Спільно з Медичним центром Вандербілта буде використано великий ретроспективний набір даних військових медичних записів, щоб навчити алгоритм з оптимальним балансом чутливості та специфічності, що дозволить швидко виявляти AjD і відрізняти його від ПТСР. Така система може скоротити час діагностики, знизити навантаження на медичний персонал і підвищити готовність підрозділів, запобігаючи втрату особов",
-      "source": "DefenseScoop",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensescoop.com/2026/12/07/adjustment-disorder-military-service-members-ai",
-      "published": "2026-12-07T22:44:13+00:00"
-    },
-    {
-      "title": "Brent falls below $90, fourth consecutive decline",
-      "original_title": "Oil Price Today (December 8): Brent crude dips below $90, down for 4th day as supply outweighs attacks; an - The Economic Times",
-      "summary": "На 8 грудня ціна на нафту Brent впала нижче $90, відзначивши четвертий день зниження. За даними The Economic Times, падіння зумовлене переважаючим над атаками збільшенням постачань, що знижує тиск на ринок.",
-      "source": "Глобальні сировинні ринки",
-      "publisher": "The Economic Times",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOMEtKS0RNb0ZCV1laTFlmQlQzRzFHT0R2djltQm9hd0toaUJRczROTkVCanBjZlhpYzkxRmRTWWJIQnlRdE95Mm5icDluMWRILXRGVU13WEJKN1dURGhna3l0Wnc2ODRIVHd6VTdjemx0cUVNWDljNGY5ZzJ2YTZzRWJuQmZ4MHN3cGM3TWh5SFk0SWowMGZTbm1oLWVITnJzZGV4TjNoUXBsdWpBZE1SNXZsNktPQ1lYeWxQZ0ItVDhrRWVZZVdxNlR2UVZmMFVWMnFGY2FsaXgzNjhXTmMtbW5DV2Y3NG9aczBpT3hidWI0ZDVWRV9VS19QZW5KQUxudTlXNVBxR1Y3YnVPc2pxVmlUU1lZVFZ6X2puZWtKT1RKeklmSGhmcVlB0gGvAkFVX3lxTFBOTV9UZF9ueUNLZmh6a2I5b2UzUktuYThja2JIWllQU2xwVkFNUl91cUxyU3FzOTZ3N2lfdVdkOFJBeW1uQm5Zb1l1MkJtTWhsUzdkZS16NHZJN3BVT3g4cXVrZUxXejNEV2RWbXFsRmI1ejdQNnlnWV9oQVNDNThmZmNxVVBjZDd2M0lXeGtGbWFOS3Jzam96UGp6eUR4eF9yZlh5anNmWC10eHFtRUNXX2xweVdhZGRqU3hvbGdJZTZ2ZUpDNkJmMUZZMlJQMTkzajdMZU4zZUk2S1VUa2F6bnhQcW4wa2VwRWVTcGp2bFk5YmR4MHJQR2xxNDFZa0IxV2FzajByeEQ0RGN5YndjdXpIYXE0QTVXb3l5Ulhjam9GLU1BX1RzSHNJbE55WQ",
-      "published": "2026-12-08T02:14:41+00:00"
-    },
-    {
-      "title": "Russell U.S. Indexes Quarterly Report October 2026",
-      "original_title": "Russell U.S. Indexes Spotlight - Quarterly Report: October 2026 - Seeking Alpha",
-      "summary": "Seeking Alpha опублікував квартальний огляд індексів Russell U.S. за жовтень 2026 р. У звіті представлено дані про динаміку американських фондових індексів за відповідний період.",
-      "source": "США · макроекономіка та ФРС",
-      "publisher": "Seeking Alpha",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd3RRamszOGc1R3VCY0xNQnE3TWdUZW14NW52SE9jWFVtYXlBWW5fTzgxUG51cmpXZ0I1MURad2ZDeTVWcDhtUlJzNkpKSzJrZkUyMWxmN1NzOEVQS0d1VXpXTGdzaFFoN3U3d2RYSmxoUjNESmszUHBYUnRIalh4cm96VURmanlmODR4cnppUjJ5eHhudXpqanNQR2dxcEZH",
-      "published": "2026-12-08T02:15:00+00:00"
-    },
-    {
-      "title": "Час – прихована перевага Китаю у критичних мінералах",
-      "original_title": "Time is China’s hidden advantage in critical minerals - The Strategist | ASPI's analysis and commentary site",
-      "summary": "The Strategist зазначає, що час є прихованою перевагою Китаю у сфері критичних мінералів. Тривала стратегічна робота та накопичення ресурсів забезпечують Китаю провідну позицію на глобальному ринку мінералів, необхідних для технологічних галузей.",
-      "source": "Китай · торгівля, угоди й обмеження",
-      "publisher": "The Strategist | ASPI's analysis and commentary site",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQamZSc1VDcnUxRTJnaWEzcHptVnVpWGFybnpVZGhmNTBNbXRPZ1JldlpNalV0Y0RrYjF5WlIwOFFIZWlCSlVLZHUwOVkxbjZEMGNQbFI2b2xlT0RZWlBLaEtRaVBWOUhZSlFYb3NyekRHYk16eWxsQ1FPdmZWODFBTktITDN6OWtPR1dzS1IwLV8",
-      "published": "2026-12-08T02:33:06+00:00"
-    },
     {
       "title": "ЄС виключив Намібію та ще три країни з переліку ризикових юрисдикцій",
       "original_title": "EU drops Namibia, three other African countries from high-risk financial crime list",
@@ -496,6 +357,46 @@
       "channel": "economy",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRW9fRHJXaHBMcm5vcC1tdjdmam1KRllIZklPaTc0MXZqQUt6VlR2Ty1KRGlYYmtwQ09PdzNBTlBPRzVWTENMN21ZM3lnX0Y4dDh0UUFDVEhGdEM4QUlEa2RkUkRkT0tqbHJsVGFYaGxlX0ZqdDh0LTZEb1MtVGhwSjZ0MzB5eUxUWVkyMmxyQVh5M19OeWs4V2NHMzdPUGVVYmtGdXFVcnZMQlZxU043SW1PUHZleC1jUmVv",
       "published": "2026-12-09T12:48:22+00:00"
+    },
+    {
+      "title": "Pentagon створює ExCom для аналізу «kill chain» електронної війни та виявлення прогалин",
+      "original_title": "Pentagon ExCom to oversee ‘kill chain’ analysis to identify capability gaps for electronic warfare",
+      "summary": "Виконавчий комітет Пентагону (ExCom) під керівництвом міністра оборони Майкла Даффі та віце-голови Об’єднаних штабів розпочав аналіз ланцюга ураження в електронній війні, щоб виявити прогалини у можливостях різних родів військ. Операції в електромагнітному спектрі (EMSO) інтегровані в літаки, кораблі та інші платформи, а нова система управління портфоліо дозволить точніше планувати закупівлі та розвивати технології. Це має підвищити готовність США до сучасних електронних загроз і стимулювати інновації в оборонному секторі.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/09/electronic-warfare-modernization-emso-capabilities",
+      "published": "2026-12-09T20:47:21+00:00"
+    },
+    {
+      "title": "Дрони‑винищувачі ВПС США пролетіли 1 700 миль без супроводу",
+      "original_title": "USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal",
+      "summary": "U.S. Air Force YFQ-42 Vengeance і YFQ-44 Fury (Collaborative Combat Aircraft) пролетіли 1 700 морських миль (≈3 148 км) без супровідних літаків, здійснивши прямий переліт з бази Кріч у Неваді до Тіндалл у Флориді. Це демонструє автономну дальність і витратну ефективність безпілотних бойових літаків, що може суттєво розширити їх роль у стратегічних операціях. Така здатність підвищує оперативну гнучкість та ускладнює протидію противника, оскільки дрони можуть виконувати місії на великі відстані без підтримки наземних чи повітряних ресурсів.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal",
+      "published": "2026-12-09T20:58:55+00:00"
+    },
+    {
+      "title": "Українська бронетехніка розробляє 155‑мм касетні снаряди з дальністю понад 20 км",
+      "original_title": "Дальність понад 20 км: «Українська бронетехніка» працює над 155-мм касетними боєприпасами",
+      "summary": "Компанія «Українська бронетехніка» працює над власними 155‑мм касетними артилерійськими снарядами, які матимуть дальність польоту понад 20 км і вартуватимуть приблизно вдвічі дорожче звичайних уламково‑фугасних снарядів. Через підписання Конвенції про заборону касетних боєприпасів Європа не може стати партнером у розробці, тому українська компанія планує виготовляти їх лише для власного використання та експорту. За аналогією з американськими M483A1 та M864 такі боєприпаси можуть підвищити вогневу ефективність проти легкоброньованих цілей на великих відстанях.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/ukrayinska-bronetehnika-pratsyuye-kasetnymy",
+      "published": "2026-12-09T21:13:01+00:00"
+    },
+    {
+      "title": "Space Force розробляє новий план розширення запускової спроможності США",
+      "original_title": "Space Force developing new plan to expand US launch capacity",
+      "summary": "Сили космосу США ініціювали «launch acceleration initiative», щоб збільшити кількість запусків і зняти вузькі місця в інфраструктурі, підтримуючи комерційних провайдерів і нові партнерства. Проект спрямований на досягнення цілі Білого дому – понад 1000 запусків на рік до 2030 року, а також на заповнення потенційного розриву після відходу Falcon 9 від NSSL.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/space-force-developing-new-plan-to-expand-us-launch-capacity",
+      "published": "2026-12-09T21:16:31+00:00"
     }
   ]
 }

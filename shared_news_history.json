@@ -5,14 +5,17 @@
     "https://army-technology.com/news/ig-defence-kal-loitering-munition",
     "https://breakingdefense.com/2026/12/as-the-space-arms-race-speeds-up-un-talks-on-preventing-war-in-the-heavens-stall",
     "https://breakingdefense.com/2026/12/hanwha-announces-mou-with-safran-and-mbda-to-cooperate-on-long-range-precision-strike",
+    "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions",
     "https://breakingdefense.com/2026/12/new-swedish-cabinet-sticking-to-ukraine-support-own-military-expansion-official",
     "https://breakingdefense.com/2026/12/to-expand-defense-capabilities-by-2035-gulf-nations-should-look-inward-report",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/07/fight-against-illicit-drugs-council-and-parliament-agree-on-new-rules-for-chemicals-used-to-make-illegal-drugs",
     "https://defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers",
     "https://defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch",
+    "https://defensenews.com/industry/2026/12/08/washington-think-tank-introduces-lighthouse-projects-to-reinvigorate-us-shipbuilding",
     "https://defensenews.com/news/2026/12/07/arctic-forces-prep-for-high-north-border-defense-headlines",
     "https://defensescoop.com/2026/12/07/adjustment-disorder-military-service-members-ai",
     "https://defensescoop.com/2026/12/07/air-force-diu-mma-competition-7-new-awards",
+    "https://defensescoop.com/2026/12/08/air-force-integration-challenges-electronic-warfare",
     "https://gov.uk/government/speeches/joint-statement-on-the-human-rights-situation-in-china",
     "https://gov.uk/government/speeches/the-united-kingdom-remains-committed-to-a-lasting-diplomatic-solution-that-ensures-iran-never-develops-or-acquires-a-nuclear-weapon-uk-statement-at-th",
     "https://gov.uk/government/speeches/the-united-kingdom-supports-an-integrated-international-approach-to-tackling-drug-trafficking-in-africa-uk-statement-at-the-un-security-council",
@@ -36,6 +39,7 @@
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMjlXYnlLUXVYaEYwYjQ0em5YTEdpVnpVX2daVHFOTFR3TlQ3YUd6QXFsM1dNZ1oyNUFBeVU4dVUwVExzUFhFNEtTeG5SLV9JS0xnSkZKOVFZNUhlVHRmLXJmWm9MUHppX1hsb1d3a3pmM09WRlJQcnE0ektUZHB3WVFNTURQeTZvbEI3NDdWSUk1N19wdzNUYVNpZzVFRXczcWJYcHJMS2NDMWI3WXlLU1dVLVRobTdlUk9MZFBMM3BheEk",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeTY2ektMWFpndXRld19kZmlmNl92Wm84VUlQbnRtYmdoaEtyOG1DWTJXOHBCSTh0cjhodVJZZklIVkFMZWNWT01ZOUpBOW11OGNnbWJCWnpCZXRtOVdDMVNXTWY1MmtwVXlkelNMdzhGTERlOGdxS1ZoZjB6NHV6NVdzZTc0VE5HUTdCdjBieVdvV3hPcjRKcERRWUZia0dhNTBMSHZNbVU5bEgySklTTm4yZFRKQ1FPT2hTRlBoTnY4TURn",
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxNal9rWVcwenItZURtNkRWM0hQUXV1b3Utbm1qNzVPRTZXTENuOUE2M3h0b1FnVUs1MlV4Z19RSnFkVUgybmFmMnFkOUJZczVkUk9mdjFmY2VralVqMXdnLWIxMG1jaF81Q09XcXlsQ3Y5bGFobVZTc2REZ1c2d0k4MzFPR1E0aE9VMFpfSjFCY2pfT0N2VC1abXR0RjRGU3ZRX0xZemczTVpWWmhBWWVFd0FhODlWaGloU3JZRV9pT3NTUXNEUllJRHZaU0paQQ",
+    "https://twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods",
     "https://twz.com/air/x-bat-vtol-fighter-drone-nears-first-flight",
     "https://twz.com/sea/navy-munitions-inventories-never-dipped-below-warning-thresholds-during-epic-fury-cno-says"
   ],
@@ -411,6 +415,16 @@
       "published": "2026-12-08T19:07:49+00:00"
     },
     {
+      "title": "Повітряні сили США: інтеграція систем електронної війни складніша за їх створення",
+      "original_title": "‘Integration is harder than invention’: Air Force faces challenges amid push for EMS superiority and software-defined systems",
+      "summary": "У керівництві ВП США підкреслюють, що головна проблема модернізації EW – це інтеграція різнорічного обладнання та програмного забезпечення. Планується перехід до програмно‑визначених систем, використання архітектурних та інтерфейсних стандартів, а також безперервного DevSecOps‑циклу. Це має забезпечити швидку адаптацію до електромагнітних загроз і підвищити перевагу у спектрі.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/08/air-force-integration-challenges-electronic-warfare",
+      "published": "2026-12-08T21:05:53+00:00"
+    },
+    {
       "title": "Міністр закордонних справ Ірану прибув до Багдада для переговорів",
       "original_title": "Iran’s foreign minister arrives in Baghdad for talks on bilateral ties, regional developments - Anadolu Ajansı",
       "summary": "Міністр закордонних справ Ірану прибув до Багдада, Ірак, для проведення двосторонніх переговорів. Головною темою зустрічі є обговорення стану двосторонніх відносин між Тегераном і Багдадом, а також аналіз поточних регіональних подій. Матеріал підтверджує факт прибуття посадовця та мету візиту, що відповідає критеріям офіційної дипломатичної події.",
@@ -419,6 +433,36 @@
       "channel": "diplomacy",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNal9rWVcwenItZURtNkRWM0hQUXV1b3Utbm1qNzVPRTZXTENuOUE2M3h0b1FnVUs1MlV4Z19RSnFkVUgybmFmMnFkOUJZczVkUk9mdjFmY2VralVqMXdnLWIxMG1jaF81Q09XcXlsQ3Y5bGFobVZTc2REZ1c2d0k4MzFPR1E0aE9VMFpfSjFCY2pfT0N2VC1abXR0RjRGU3ZRX0xZemczTVpWWmhBWWVFd0FhODlWaGloU3JZRV9pT3NTUXNEUllJRHZaU0paQQ",
       "published": "2026-12-08T22:15:30+00:00"
+    },
+    {
+      "title": "Новий радіочастотний протиповітряний перехоплювач у 70‑мм ракетних підвісах",
+      "original_title": "New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods",
+      "summary": "L3Harris продемонструвала радіочастотний (RF) сейсер у новому протиповітряному перехоплювачі, який можна запускати з 70‑мм ракетних підвісів Hydra 70. Система дозволяє ракеті самостійно наводитися на ціль у будь‑яких погодних умовах, без постійного лазерного освітлення, що підвищує ефективність протидії безпілотникам та іншим повітряним загрозам. Тест проведено на випробувальному полігоні Yuma, і успішний політ підтвердив працездатність RF‑наведення, що може стати новим кроком у розвитку універсальних протиповітряних засобів для армії США.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods",
+      "published": "2026-12-09T00:10:23+00:00"
+    },
+    {
+      "title": "Вашингтонський аналітичний центр пропонує «світові проєкти» для відродження американської суднобудівної індустрії",
+      "original_title": "Washington think tank introduces ‘lighthouse projects’ to reinvigorate US shipbuilding",
+      "summary": "Атлантична рада представила три «світові проєкти»: новий приватний, державою підтримуваний верф, стандартизовані модульні проекти кораблів і регіональні виробничі хаби. Це має прискорити випуск суден, знизити витрати та зміцнити ланцюги постачання, що критично для досягнення планових цілей розширення флоту США.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/industry/2026/12/08/washington-think-tank-introduces-lighthouse-projects-to-reinvigorate-us-shipbuilding",
+      "published": "2026-12-09T00:43:05+00:00"
+    },
+    {
+      "title": "У законопроекті про оборону на $1,1 трлн не передбачено перейменування Пентагону та обмежень щодо Ірану",
+      "original_title": "In $1.1T defense policy bill, no Defense Department renaming or Iran restrictions",
+      "summary": "Конгрес представив компромісний варіант законопроекту про оборону FY27 з базовим бюджетом $1,14 трлн, залишивши назву \"Пентагон\" без змін і не ввівши обмежень операцій в Ірані. У документі закріплено створення нового об'єднаного командування AUTOWARCOM та надано багаторічні повноваження на закупівлю ключових озброєнь, включаючи автономні системи. Ці кроки зміцнюють індустріальну базу оборони, але залишають відкритим питання щодо фінансування та політичної підтримки щодо іранської війни.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions",
+      "published": "2026-12-09T02:20:26+00:00"
     }
   ]
 }

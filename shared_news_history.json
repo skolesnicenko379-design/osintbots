@@ -1,46 +1,40 @@
 {
   "links": [
+    "https://breakingdefense.com/2026/12/as-nato-group-takes-over-from-us-armys-ukraine-outfit-allies-stepping-up-official",
     "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet",
     "https://breakingdefense.com/2026/12/hanwha-announces-mou-with-safran-and-mbda-to-cooperate-on-long-range-precision-strike",
     "https://breakingdefense.com/2026/12/house-senate-lawmakers-propose-restricting-t-7-training-over-pressing-concerns",
     "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions",
     "https://breakingdefense.com/2026/12/space-force-developing-new-plan-to-expand-us-launch-capacity",
-    "https://breakingdefense.com/2026/12/to-expand-defense-capabilities-by-2035-gulf-nations-should-look-inward-report",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe",
     "https://defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers",
-    "https://defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch",
     "https://defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations",
     "https://defensenews.com/global/europe/2026/12/09/russia-escalates-global-tensions-by-deepening-ties-with-american-adversaries-zelenskyy-says",
     "https://defensenews.com/industry/2026/12/08/washington-think-tank-introduces-lighthouse-projects-to-reinvigorate-us-shipbuilding",
     "https://defensescoop.com/2026/12/08/air-force-integration-challenges-electronic-warfare",
     "https://defensescoop.com/2026/12/09/air-force-dji-drones-nuclear-security-training-operations",
+    "https://defensescoop.com/2026/12/09/air-force-pushes-megatron-rfp-to-early-2027",
     "https://defensescoop.com/2026/12/09/electronic-warfare-modernization-emso-capabilities",
     "https://europarl.europa.eu/news/en/press-room/20261116IPR48916",
     "https://europarl.europa.eu/news/en/press-room/20261204IPR49241",
     "https://gov.uk/government/speeches/the-united-kingdom-supports-an-integrated-international-approach-to-tackling-drug-trafficking-in-africa-uk-statement-at-the-un-security-council",
     "https://itc.ua/news/900-km-s-himars-lockheed-martin-predstavyla-novuyu-raketu-dlya-evropy",
-    "https://militarnyi.com/uk/news/bundesver-vidnovyv-protypovitryanu-oboronu-u-suhoputnyh-vijskah",
     "https://militarnyi.com/uk/news/f-16-osnastyat-novitnim-reb-viper-shield",
     "https://militarnyi.com/uk/news/ministr-oborony-moldovy-ogolosyv-pro-vidstavku-na-tli-zatryman-u-spravi-pro-koruptsiyu",
     "https://militarnyi.com/uk/news/minoborony-gotuye-zminy-kontraktiv-vijskovyh-vyplaty-zalezhatymut-vid-nebezpeky-ta-skladnosti-sluzhby",
     "https://militarnyi.com/uk/news/ukrayinska-bronetehnika-pratsyuye-kasetnymy",
-    "https://navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm",
+    "https://militarnyi.com/uk/news/yes-pogodyv-novi-pravyla-dlya-shvydshogo-perekydannya-vijsk-i-tehniky-mizh-krayinamy",
+    "https://navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines",
     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSU9vd3VwV0dBT1QzeHBpdTZKTUNucmNhS19NYjByZ2N0QXRScU9UZmlqV0dVT1NoM21wR19jejNSZVB6TGh1S1pOcHlSS1VFTXpjVVNob0dkamZ6THBOTmhTd21KTm5HTUJyWGd5OFVnM25UcmdqRzdZbUdkOGRfQmF5M1RHNmJ4UHNMZUdHaXhDYVVKbG0tN2dIVEJzSHR5b1lUd21MVmM4V0JDeDctZUZjV212cnhwQmlxMTJLYUgyd0IwNkhPRlRIOS1TSnVYU2EzYnFoU0dEeDdhU2JnV2w0eTBPRWJQT2c",
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUzZSSHYyVmlqVFFGVmtCcW9fNmhfTjFDTy03QnZxdzhQNENhWXIyUXBfbmw2bHM5VkEzS211RzNveXRPNEV4VF8xQ3JFR2RvZFVoTEJrZW95aGcydXN4TFZqcWJROVVkbFJHTno4ZFBzck1vNWgtSlZZbnBpSkZUR0V1YU9fMy1teE5CWVlCM3lpVTlJNUZyY3EzMGdoaUlPZFlBT0hUM09wTThHZFJPS0lSQkxmTDFEazV0ekExY1NqMktnQU5NZVJhS2NVTnlJMk81N2NSaFBrMVJkMGV0QUZOSFFCZi1fV3Qw",
     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUkhpek1SVGVIdGVpZlZtc3JyMFNaei14Q0N0dFlrTkpKc0pTci1rbl9zUGVLUEp6MmVaVHJCVnF2dWx2c2JYd0pPcFdQNWZuZE1YRVlVOEhJQmMzbnUtVW40Y0NjbEktOUtGVzVRNmRmWnhjMU92WUx4MjQ2Y2xxa01hQTJJTlJ2amZCM0VGMDgxWEwzNWNOLUhaV1NGT19nVWtTdmIyT2x3VEZLVDdzMUhld1dlY0I2bmZpTjlvN2RHZ3ZpYmhDam9EajZOX2Q3VlpBRHBRNkM4bjZfMV9ESWhpY0dOTjVWamlYdllR0gH0AUFVX3lxTE1NSGxsS0RKMnpSdGpEVFhtLXhHelF1R0NNaVlYQXZjemtxZWJqR3hNOG45cEdjVkNoQVg0OHV6bVNyZHd1ckNtUUl2SFlBTTl5NHUxal9Qd0VUSDVmZXlFem50bDVDUVl5aXBEWlRXZkNhcC1pWFRGQjY4Um9QRl9kQ2tjUDhUb01ncmpQakROdThGNHViSmNrYloxS0IzcUhZZWdZcmtBb1Q1T0tPYm1KNExDdGMzXzB3RUZOQ2dLcVpxMF91U2FNNC1RUUlmM3JscGI4MmhTc05fODczeHRUNTFVbTM4NjIwUURvUTMtcnJkanE",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZZVRQZGhxRWp2bHEzNzlqR0xEYUc5Wk83MmtpVHpmSm1xLUdKVVludk5XVzFhbENDQndNcUpCMjVmV2xkSnlsZ3pUU3I2QkVyR1dFZDJR",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYzRwbzFWY3hCUHpNa0JHVERJVjhsMXI5czFRQmJ5LTdSaWV3U2lpTDdPQXIxQ2FsQjNTTzVkYnlUTmF1Q0VHUzF1T29saExvUUNmZDNsY2JsWDQ2eUdmVVROWGVySDhMTGVFc1JQRWZLVGlva21TMWFveHRzNU5vb1NnQQ",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1M4dl9OWkV5S1llblAzeGUtTENRaU5EOTRxUGVmTTJSNTdUc3J1WXQzZ3YtaFFBQThpLVUwbHkzNXJJZFM0RURHWXZnM0Fudkp1SHlwYk50WkVmd3dIZjJRNUhWUFFqUDhsT1VMaUYyTFhiTUIyTjVrYVB4SXYxTU5RV3U",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxObldNV2lEZ1hia2dRZXdvekdrNkZSTXVGSnlpTkxsdE1DaDdxQ1g4QXUxYVd3QTU0Q0treXpwS0RTSklvMUdaLTd1WDQtbHZReWdjdFE5TTVud3g3VVJBNnNJR0lCRlZ6VjBOZmNnYmpDSWFPQUhtWVByRHdTQzJMRnhJcHhENXZOcWdHNQ",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZlRDV0h3Ym9SSmZaRWNXaU5jN0hadktqTl9ORXlhQ215aDN1cUNwak5jbTdHeXlRQVdpSEtNXzg4R1pjNHJiY3pQMmxRTDdnODlVRF9QQzRtR25IT2hRUUxLV2EwZnVEUk1RYm9mN2puSGVuOGpSeVJfR2NIQmpmMGUzUi1sVk5feHlXM1F3YmdqVmJrOTVfLQ",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNalVYZm5Qa3ljZTdIMjdpaW02WkdLdkZPbkZXeWc0X3dWcEwxUjNVelNVbzJBZ2dIQl9aOV9yRHdtMVNtMjNlMmd0QlB1bjNqTHlNd3RIX1Q3dHBtSldLWTJmWU1PbXE3YzdDVFlYdnR5Nnk3NEZoT25DWlNKaGN1SmtBbkJlZXhDUGlsek9GdzdaQnpvSnRLTHh3",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxPUGNLUHd3NWVzSlZJaUZYQmRkUF9EYWpyMEcxWU5INUVNZHhLRzRZNmh4Q294VG5UWDIzdDJ1M3RfV3dKOENDTGpBZ29FZ3hWX2E3QkpUV1JMdGFYcnNzc0hzMC1yWldCeDdmY01mTF9UN1pjNkoyYk5WbVN6ZWwzeFdob25pNG1lN2N5SEhsM1Nxc1FFeUhqNmZLMjg0UQ",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS3F2SUJKNS1VQnNWZm5FdlJ6d3hiZmNyZ3hENERjVWlKTDMydEE0ZjN5N1hPcDJpbWFnM0NMSy1hcHdHckxlMkEzdHhYc3dfOHZIekNFdk1USTRwSDRlNnQ2cjhiX2psaXJwVnRzOXlUYVBITmUyZlMxSnI2TDRwS1lwdThBemxwMU1GcGZFazdxQVR3bm9hbGxRQnFRY0JOWjBaWC1vNjl5bFp5QUg5Tzc3Tmg",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRW9fRHJXaHBMcm5vcC1tdjdmam1KRllIZklPaTc0MXZqQUt6VlR2Ty1KRGlYYmtwQ09PdzNBTlBPRzVWTENMN21ZM3lnX0Y4dDh0UUFDVEhGdEM4QUlEa2RkUkRkT0tqbHJsVGFYaGxlX0ZqdDh0LTZEb1MtVGhwSjZ0MzB5eUxUWVkyMmxyQVh5M19OeWs4V2NHMzdPUGVVYmtGdXFVcnZMQlZxU043SW1PUHZleC1jUmVv",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaGhTM3dXdnJlNk4wSUU3bFI2ODNWTXZHQzN3QlFVY3k4THZhXzYzMlMtblJURnU2alNjVl9HM1E3b3ZYdm12dHBvNFdDcW1nNjl5SHBmOVloOHE5NGdMTFNjeUJQVnpvSjg1dGtOR29BWWZNSExaS1BWWUFGTWZvM01GbHRkZUJMRk5TV2V0VS1Dd0dKbWVNdW1GbFIzVzY0UGFyN0ZIcnZVTGstM2UtbTJHMjhIeGFKWERZ0gHIAUFVX3lxTFB0RWNITFo4dUcyenVGZ0lzZTNUbmYyQzJkbUY0LTBtelpIYjRTenZkUS1sY2dyQ2ptWVNRd05QRWc5alU1V1Fpa0FXS1JQdFJTSGl6bTBlS1hRSVk0bV9weUpYcUg3Q0dEb1JZWEktaU5QY0VEZEN3blkyTnFKLXpmTTRnendvWHJ1Tm5RSlpFX2xxT2x3ZnFsMHhoZjljY01BZzB5dnZXd19xYi1CbXgwRWI3TklPWmdqb1FiQjRDaGh3Mm9CNVVv",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeXVWWmV4eW1TNjZCaDVudHV4THBidnRtaGxjTDl5T2pWVldHU0ZoRFZ1dlNNaTFmRGNoeWVlQk1jZXpqTlpLTkVaLUJPckpnRmRGUl9qWnZHanp2OHF2M0Q5SFhhZzZ2WGlucWs0V2VKTG5vNjJJRVhvWG9WXzE2dEFMOHA4WHFVYXhXOGFDeVB2QkZWSXRtakNQcnphSFlNUjA3Y081OTI5cXZhVGt6UjBxRzFhZ21BZF9BeUVn",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMjlXYnlLUXVYaEYwYjQ0em5YTEdpVnpVX2daVHFOTFR3TlQ3YUd6QXFsM1dNZ1oyNUFBeVU4dVUwVExzUFhFNEtTeG5SLV9JS0xnSkZKOVFZNUhlVHRmLXJmWm9MUHppX1hsb1d3a3pmM09WRlJQcnE0ektUZHB3WVFNTURQeTZvbEI3NDdWSUk1N19wdzNUYVNpZzVFRXczcWJYcHJMS2NDMWI3WXlLU1dVLVRobTdlUk9MZFBMM3BheEk",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeTY2ektMWFpndXRld19kZmlmNl92Wm84VUlQbnRtYmdoaEtyOG1DWTJXOHBCSTh0cjhodVJZZklIVkFMZWNWT01ZOUpBOW11OGNnbWJCWnpCZXRtOVdDMVNXTWY1MmtwVXlkelNMdzhGTERlOGdxS1ZoZjB6NHV6NVdzZTc0VE5HUTdCdjBieVdvV3hPcjRKcERRWUZia0dhNTBMSHZNbVU5bEgySklTTm4yZFRKQ1FPT2hTRlBoTnY4TURn",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXR0LVA0Ulg5ZGtUSlB6cW1Wdm03VlBOX280VWZXLW0wcnNJYzA3c0Fla0tXMXFkSllCUExXTTZMWDNPd3JvNjJCOTZtRktHNFBNWmJJZDZ1Y3FpZHRRUlhrZjUzTHB4TWN5OFJrMHpud2U1STFtTmhXZnU4RmNScHd6Sjc5YU5jQnhiNlVpOTdhQ0FvNGxZVDdhbEdpZ0hwNU1ya1lENFZyYUpHYlp3WThPSmNwbGwzOF9OclFvQzdRYV8w",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZFNFRjRkV0VaWHdCdGtLNXppOEJ3NUdmTzViZEtDai1Xb2tXVFNVVHROTHdhbkZkMkVIRVIyQXBlZmp2c1daRWpZUmtMdzNHTld6Z1BMZEVDWDBQMmlxejkwNU9lXzg1V2VVVUlMRUVYQm92bUpxdWdTbHVrNmtId2ZxZ3g1NWRUYVh4dExFV050UmNWZy16TV9sSnVCYVV2cW9IOG9nbDFjdjVMLTRIMUZRVHExcGpDTFdTNHhvTjVDeVEySS10M1V4WnI",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZEZ6dHNJZ0JQc3BYRzVHOHhOLWZobGwyNnMxa1JGUUVzUy1aZjdaSEpmWHhfWTNVVzNsWlVYU2RrMGF1OXBaajBQRXN3VjZPYU5zSWczNG9takNjSUZ4SG9QZm45b2VmQTRVN0lOXzdzOWd4U19hdjNlWjBWQjhyVGphRzl0YUtYQzlmanB0UW9ILUNXZVB5X3cwS2FaZElMbDBjd2tha1NfRnRzcG5mLVJnR0lYQ0hra1ZqTGM2RmhtWUd6RFp5VUR6N0c",
@@ -50,106 +44,6 @@
     "https://twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal"
   ],
   "recent_posts": [
-    {
-      "title": "Британський флот готує автономну систему знешкодження мін «Mako»",
-      "original_title": "UK Royal Navy Readies Project ‘Mako’ Autonomous Mine Neutralisation System for Deployment",
-      "summary": "У Військово‑морському флоті Великобританії продемонстровано Project Mako — автономну систему знешкодження мін, що поєднує безпілотні поверхневі судна Vahana з підводними роботами Rovtech Valor. Система дозволяє виявляти та нейтралізувати міни без участі особового складу, скорочуючи час розмінування та підвищуючи безпеку в умовах підвищеної загрози. Це підвищить оперативну спроможність флоту у відкритих морях і підтримає стратегічну мобільність сил НАТО.",
-      "source": "Naval News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://navalnews.com/naval-news/2026/12/uk-royal-navy-project-mako-autonomous-mcm",
-      "published": "2026-12-08T10:51:51+00:00"
-    },
-    {
-      "title": "Долар слабеє після даних про зайнятість, Bitcoin зростає",
-      "original_title": "Dollar weakens after US jobs data as Bitcoin rebounds - CEO Magazyn",
-      "summary": "Долар впав після публікації даних про зайнятість у США, а криптовалюта Bitcoin одночасно підскочила. Зниження вартості долара може вплинути на валютні та товарні ринки, тоді як відновлення Bitcoin вказує на реакцію інвесторів у криптосекторі.",
-      "source": "США · макроекономіка та ФРС",
-      "publisher": "CEO Magazyn",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYzRwbzFWY3hCUHpNa0JHVERJVjhsMXI5czFRQmJ5LTdSaWV3U2lpTDdPQXIxQ2FsQjNTTzVkYnlUTmF1Q0VHUzF1T29saExvUUNmZDNsY2JsWDQ2eUdmVVROWGVySDhMTGVFc1JQRWZLVGlva21TMWFveHRzNU5vb1NnQQ",
-      "published": "2026-12-08T12:31:23+00:00"
-    },
-    {
-      "title": "Німеччина відновила підрозділ повітряної оборони армії через 14 років після розпуску",
-      "original_title": "Germany restores Army air defense unit 14 years after disbanding the branch",
-      "summary": "Німеччина відновила власний підрозділ повітряної оборони армії, що було розпущено у 2012 р. Підрозділ отримує зброю Skyranger 30, а також IRIS‑T SLS/SLM, що дозволить ефективно протидіяти дронам і повітряним загрозам. Це підвищить обороноздатність сухопутних сил і забезпечить швидке реагування на аероризик у війні з Росією.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/global/europe/2026/12/08/germany-restores-army-air-defense-unit-14-years-after-disbanding-the-branch",
-      "published": "2026-12-08T12:34:01+00:00"
-    },
-    {
-      "title": "Putin: Non-oil revenues to exceed plan by $30bn in 2026",
-      "original_title": "Putin: Russia's non-oil and gas revenues may exceed plan by $30 bln in 2026 - marketscreener.com",
-      "summary": "Президент Володимир Путін заявив, що у 2026 р. доходи від нефти та газу можуть перевищити план на 30 млрд доларів. Це означає, що бюджетний баланс може стати позитивним, що підвищить фінансову автономію держави.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "marketscreener.com",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeTY2ektMWFpndXRld19kZmlmNl92Wm84VUlQbnRtYmdoaEtyOG1DWTJXOHBCSTh0cjhodVJZZklIVkFMZWNWT01ZOUpBOW11OGNnbWJCWnpCZXRtOVdDMVNXTWY1MmtwVXlkelNMdzhGTERlOGdxS1ZoZjB6NHV6NVdzZTc0VE5HUTdCdjBieVdvV3hPcjRKcERRWUZia0dhNTBMSHZNbVU5bEgySklTTm4yZFRKQ1FPT2hTRlBoTnY4TURn",
-      "published": "2026-12-08T12:41:38+00:00"
-    },
-    {
-      "title": "Alat Free Economic Zone boosts Azerbaijan's global standing",
-      "original_title": "Alat Free Economic Zone could turn Azerbaijan into a global middle power – COMMENT - TodayPress.tv",
-      "summary": "Alat Free Economic Zone could elevate Azerbaijan to a global middle power, according to a comment on TodayPress.tv. The zone's development is seen as a strategic move to enhance the country's economic influence.",
-      "source": "Коридори · IMEC",
-      "publisher": "TodayPress.tv",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS3F2SUJKNS1VQnNWZm5FdlJ6d3hiZmNyZ3hENERjVWlKTDMydEE0ZjN5N1hPcDJpbWFnM0NMSy1hcHdHckxlMkEzdHhYc3dfOHZIekNFdk1USTRwSDRlNnQ2cjhiX2psaXJwVnRzOXlUYVBITmUyZlMxSnI2TDRwS1lwdThBemxwMU1GcGZFazdxQVR3bm9hbGxRQnFRY0JOWjBaWC1vNjl5bFp5QUg5Tzc3Tmg",
-      "published": "2026-12-08T12:45:22+00:00"
-    },
-    {
-      "title": "India спрощує фінансові умови імпорту bulk Scotch",
-      "original_title": "India eases financial terms on bulk Scotch imports - Just Drinks",
-      "summary": "Індійський уряд пом’якшив фінансові умови для імпорту великогабаритних партій шотландського віскі. Зміна передбачає полегшення платежів або кредитних умов, що може спростити постачання Scotch в індійський ринок.",
-      "source": "Глобальна торгівля, СОТ і торговельні угоди",
-      "publisher": "Just Drinks",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObldNV2lEZ1hia2dRZXdvekdrNkZSTXVGSnlpTkxsdE1DaDdxQ1g4QXUxYVd3QTU0Q0treXpwS0RTSklvMUdaLTd1WDQtbHZReWdjdFE5TTVud3g3VVJBNnNJR0lCRlZ6VjBOZmNnYmpDSWFPQUhtWVByRHdTQzJMRnhJcHhENXZOcWdHNQ",
-      "published": "2026-12-08T13:03:35+00:00"
-    },
-    {
-      "title": "Японська економіка скорочується, Bitcoin чекає двох підвищень ставок",
-      "original_title": "Japan’s Economy Contracts as Bitcoin Faces Two Potential Rate Hikes Nine Days Apart - Kriptofoni",
-      "summary": "Японська економіка скоротилася, про що повідомляє Kriptofoni. У той же час Bitcoin перебуває під очікуванням двох можливих підвищень процентної ставки Банку Японії, розташованих у дев'ять днів один від одного. Це поєднання сигналізує про потенційний тиск на фінансові ринки та вартість криптовалюти.",
-      "source": "Японія · монетарна політика",
-      "publisher": "Kriptofoni",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM1M4dl9OWkV5S1llblAzeGUtTENRaU5EOTRxUGVmTTJSNTdUc3J1WXQzZ3YtaFFBQThpLVUwbHkzNXJJZFM0RURHWXZnM0Fudkp1SHlwYk50WkVmd3dIZjJRNUhWUFFqUDhsT1VMaUYyTFhiTUIyTjVrYVB4SXYxTU5RV3U",
-      "published": "2026-12-08T13:32:00+00:00"
-    },
-    {
-      "title": "Галфські держави мають розвивати власне озброєння до 2035 року",
-      "original_title": "To expand defense capabilities by 2035, Gulf nations should look inward: Report",
-      "summary": "У новому звіті німецької консалтингової компанії Horvath наголошується, що до 2035 року країни Перської затоки повинні орієнтуватися на внутрішнє виробництво безпілотних систем, середньорівневих ППО, високоспоживчих боєприпасів та програмного забезпечення бойових мереж. Це дозволить їм у перші 90 днів конфлікту покладатися на власні фабрики та національні дата‑центри, зменшуючи залежність від імпорту. Така локалізація підвищить оперативну готовність регіону та створить основу для швидшого реагування у випадку ескалації бойових дій.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/to-expand-defense-capabilities-by-2035-gulf-nations-should-look-inward-report",
-      "published": "2026-12-08T13:59:11+00:00"
-    },
-    {
-      "title": "EU переорієнтовує торгову політику на безпеку та конкурентоспроможність",
-      "original_title": "EU reshapes trade policy around economic security, competitiveness, WTO says - A News",
-      "summary": "Європейський Союз змінює свою торгову політику, ставлячи в центрі економічну безпеку та підвищення конкурентоспроможності, повідомляє Світова організація торгівлі (WTO). Це свідчить про новий підхід ЄС до зовнішньоекономічних відносин, орієнтований на захист стратегічних галузей.",
-      "source": "ЄС · макроекономіка та промисловість",
-      "publisher": "A News",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMjlXYnlLUXVYaEYwYjQ0em5YTEdpVnpVX2daVHFOTFR3TlQ3YUd6QXFsM1dNZ1oyNUFBeVU4dVUwVExzUFhFNEtTeG5SLV9JS0xnSkZKOVFZNUhlVHRmLXJmWm9MUHppX1hsb1d3a3pmM09WRlJQcnE0ektUZHB3WVFNTURQeTZvbEI3NDdWSUk1N19wdzNUYVNpZzVFRXczcWJYcHJMS2NDMWI3WXlLU1dVLVRobTdlUk9MZFBMM3BheEk",
-      "published": "2026-12-08T13:59:38+00:00"
-    },
-    {
-      "title": "Бундесвер відновив протиповітряну оборону у сухопутних військах",
-      "original_title": "Бундесвер відновив протиповітряну оборону у сухопутних військах",
-      "summary": "У Німеччині створено нові підрозділи ППО у сухопутних військах, спочатку озброєні легким зенітним ракетним комплексом Ozelot (дальність до 6 км, висота до 2 км). У перспективі планується закупівля систем Skyranger 30, IRIS‑T SLM та IRIS‑T SLS, а також формування ротного підрозділу протидії безпілотникам. Це підвищить захист наземних формувань від низьколітальних атак, включаючи дрони, і підготує армію до сучасних повітряних загроз.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/bundesver-vidnovyv-protypovitryanu-oboronu-u-suhoputnyh-vijskah",
-      "published": "2026-12-08T14:05:12+00:00"
-    },
     {
       "title": "Китай представив новий корабельний гелікоптер протипідводних операцій Z‑20F",
       "original_title": "China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers",
@@ -421,6 +315,26 @@
       "published": "2026-12-09T21:16:31+00:00"
     },
     {
+      "title": "НАТО‑група замінює підрозділ США в Україні, союзники посилюються: офіційний коментар",
+      "original_title": "As NATO group takes over from US Army’s Ukraine outfit, allies ‘stepping up’: Official",
+      "summary": "За словами офіційного представника, США залишають у своєму розпорядженні \"можливості\" для підтримки України та передачі набутого на полі бою досвіду. Нову роль у координації допомоги бере на себе група НАТО, що має розширені логістичні та розвідувальні ресурси, дозволяючи швидше адаптувати технології та тактику. Це посилить інтеграцію західних зусиль і підвищить ефективність оборони України проти російської агресії.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/as-nato-group-takes-over-from-us-armys-ukraine-outfit-allies-stepping-up-official",
+      "published": "2026-12-09T21:36:19+00:00"
+    },
+    {
+      "title": "Повітряні сили США відклали публікацію RFP Megatron до початку 2027 року",
+      "original_title": "Air Force pushes Megatron RFP to ‘early 2027’",
+      "summary": "Повітряні сили США перенесли фінальний запит пропозицій (RFP) на контрактний механізм Megatron на початок 2027 року, хоча спочатку планували опублікувати його у грудні. Megatron — це багатократний, безстроковий контракт, який об’єднує близько 50 програм C2 та Battle Network, і його розширення включає нові вимоги DAF Battle Network, що має підвищити уніфікованість і швидкість постачання систем. Така затримка дає час на уточнення технічних вимог і зменшує ризики довгострокової інтеграції, підвищуючи передбачуваність майбутніх полів бою.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/09/air-force-pushes-megatron-rfp-to-early-2027",
+      "published": "2026-12-09T21:39:17+00:00"
+    },
+    {
       "title": "Польща та Перу отримають нові системи РЕБ Viper Shield для F-16",
       "original_title": "Польські та перуанські F-16 оснастять новітнім РЕБ Viper Shield",
       "summary": "Компанія L3Harris отримала контракт на $544 млн від Lockheed Martin для постачання системи радіоелектронної боротьби AN/ALQ‑254(V)1 Viper Shield, яку планують встановити на F‑16 Польщі та Перу. Система захищає літаки від радарних та ракетних загроз, має програмно‑визначену архітектуру та може інтегруватися в нові Block 70/72, модернізовані версії або у підвісний контейнер. Це підвищить бойову стійкість флотилій F‑16 у цих країнах і розширить коло користувачів захищеної електронної техніки серед партнерів НАТО.",
@@ -529,6 +443,26 @@
       "channel": "economy",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaGhTM3dXdnJlNk4wSUU3bFI2ODNWTXZHQzN3QlFVY3k4THZhXzYzMlMtblJURnU2alNjVl9HM1E3b3ZYdm12dHBvNFdDcW1nNjl5SHBmOVloOHE5NGdMTFNjeUJQVnpvSjg1dGtOR29BWWZNSExaS1BWWUFGTWZvM01GbHRkZUJMRk5TV2V0VS1Dd0dKbWVNdW1GbFIzVzY0UGFyN0ZIcnZVTGstM2UtbTJHMjhIeGFKWERZ0gHIAUFVX3lxTFB0RWNITFo4dUcyenVGZ0lzZTNUbmYyQzJkbUY0LTBtelpIYjRTenZkUS1sY2dyQ2ptWVNRd05QRWc5alU1V1Fpa0FXS1JQdFJTSGl6bTBlS1hRSVk0bV9weUpYcUg3Q0dEb1JZWEktaU5QY0VEZEN3blkyTnFKLXpmTTRnendvWHJ1Tm5RSlpFX2xxT2x3ZnFsMHhoZjljY01BZzB5dnZXd19xYi1CbXgwRWI3TklPWmdqb1FiQjRDaGh3Mm9CNVVv",
       "published": "2026-12-10T03:47:53+00:00"
+    },
+    {
+      "title": "Hanwha Ocean, Lockheed Martin і ONEX об’єдналися для майбутніх підводних човнів ВМС Греції",
+      "original_title": "Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines",
+      "summary": "Трирічна угода між південнокорейським Hanwha Ocean, американським Lockheed Martin та грецьким ONEX передбачає підтримку майбутніх підводних човнів Військово-морських сил Греції та створення локального центру технічного обслуговування (MRO) у Греції. Спільна робота обіцяє інтеграцію передових технологій у нові субмарини, підвищуючи їхню бойову ефективність та забезпечуючи автономність у технічному обслуговуванні, що зміцнить обороноздатність Греції у Середземному морі.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines",
+      "published": "2026-12-10T08:41:49+00:00"
+    },
+    {
+      "title": "ЄС узгодив нові правила швидкого переміщення військ і техніки",
+      "original_title": "ЄС погодив нові правила для швидшого перекидання військ і техніки між країнами",
+      "summary": "Рада ЄС і Європейський парламент досягли попередньої політичної згоди щодо нового регламенту, який спростить транскордонні військові перевезення, встановивши єдиний термін видачі дозволу — не пізніше п'яти днів. Створюється Європейська цифрова інформаційна система військової мобільності (запуск до кінця 2029 р.) та спільний резерв транспортних можливостей «Solidarity Pool». Це має прискорити розгортання військ і техніки, забезпечити пріоритетний доступ до інфраструктури та розширити спрощені процедури й на партнерські країни НАТО, зокрема Україну та Молдову.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/yes-pogodyv-novi-pravyla-dlya-shvydshogo-perekydannya-vijsk-i-tehniky-mizh-krayinamy",
+      "published": "2026-12-10T10:29:25+00:00"
     }
   ]
 }

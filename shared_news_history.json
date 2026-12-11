@@ -4,97 +4,45 @@
     "https://breakingdefense.com/2026/12/house-senate-lawmakers-propose-restricting-t-7-training-over-pressing-concerns",
     "https://breakingdefense.com/2026/12/space-force-developing-new-plan-to-expand-us-launch-capacity",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe",
-    "https://defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations",
+    "https://consilium.europa.eu/en/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation",
     "https://defensenews.com/global/europe/2026/12/09/russia-escalates-global-tensions-by-deepening-ties-with-american-adversaries-zelenskyy-says",
     "https://defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet",
-    "https://defensescoop.com/2026/12/09/air-force-dji-drones-nuclear-security-training-operations",
     "https://defensescoop.com/2026/12/09/air-force-pushes-megatron-rfp-to-early-2027",
     "https://defensescoop.com/2026/12/09/electronic-warfare-modernization-emso-capabilities",
+    "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents",
     "https://defensescoop.com/2026/12/10/space-command-spacex-lt-gen-david-miller",
     "https://europarl.europa.eu/news/en/press-room/20261116IPR48916",
     "https://europarl.europa.eu/news/en/press-room/20261204IPR49241",
     "https://gov.uk/government/speeches/human-rights-day-joint-statement-to-the-osce-december-2026",
     "https://gov.uk/government/speeches/the-talibans-policies-towards-women-and-girls-are-a-profound-violation-of-fundamental-rights-uk-statement-at-the-un-security-council",
+    "https://gov.uk/government/speeches/uk-condemns-russian-disinformation-and-reaffirms-support-for-ukraine-uk-statement-to-the-osce",
     "https://itc.ua/news/900-km-s-himars-lockheed-martin-predstavyla-novuyu-raketu-dlya-evropy",
+    "https://middleeasteye.net/live-blog/live-blog-update/putin-congratulates-new-israeli-pm-eisenkot-hopes-constructive-ties",
+    "https://militarnyi.com/uk/news/evakuatsijnyj-nrk-ryatuye-dvoh-poranenyh",
     "https://militarnyi.com/uk/news/f-16-osnastyat-novitnim-reb-viper-shield",
-    "https://militarnyi.com/uk/news/minoborony-gotuye-zminy-kontraktiv-vijskovyh-vyplaty-zalezhatymut-vid-nebezpeky-ta-skladnosti-sluzhby",
     "https://militarnyi.com/uk/news/polshha-vyprobuvala-systemu-ppo-san",
     "https://militarnyi.com/uk/news/ukrayinska-bronetehnika-pratsyuye-kasetnymy",
     "https://militarnyi.com/uk/news/yes-pogodyv-novi-pravyla-dlya-shvydshogo-perekydannya-vijsk-i-tehniky-mizh-krayinamy",
+    "https://navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda",
     "https://navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines",
-    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSU9vd3VwV0dBT1QzeHBpdTZKTUNucmNhS19NYjByZ2N0QXRScU9UZmlqV0dVT1NoM21wR19jejNSZVB6TGh1S1pOcHlSS1VFTXpjVVNob0dkamZ6THBOTmhTd21KTm5HTUJyWGd5OFVnM25UcmdqRzdZbUdkOGRfQmF5M1RHNmJ4UHNMZUdHaXhDYVVKbG0tN2dIVEJzSHR5b1lUd21MVmM4V0JDeDctZUZjV212cnhwQmlxMTJLYUgyd0IwNkhPRlRIOS1TSnVYU2EzYnFoU0dEeDdhU2JnV2w0eTBPRWJQT2c",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLXRxWHg3bWdlOTZXTjI2WDJWT1ZxVFltdF9BQWNaX1FBZ052Sl9uc1dSVHUxV0FPaUstTGhRaHBtX2xtVGQ4V2lvUTAxa3lXYmxTdGppNm56UDhRTXpHSUtGWWNIRmFEajVRQmZtVU5ETDByZFdER0hOMlFJVGQwenhFUmoyVWFMZzlzRHB3NnNYWl9uZFZ0WDRGdzM5TnRwUzVoT0tYY0xxY0pLdWxOMHRKTmVhRzZtdTQ4U0tfZVpkbVdXeFZqM09FWDEwU1Y2SFhEVHFB",
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUzZSSHYyVmlqVFFGVmtCcW9fNmhfTjFDTy03QnZxdzhQNENhWXIyUXBfbmw2bHM5VkEzS211RzNveXRPNEV4VF8xQ3JFR2RvZFVoTEJrZW95aGcydXN4TFZqcWJROVVkbFJHTno4ZFBzck1vNWgtSlZZbnBpSkZUR0V1YU9fMy1teE5CWVlCM3lpVTlJNUZyY3EzMGdoaUlPZFlBT0hUM09wTThHZFJPS0lSQkxmTDFEazV0ekExY1NqMktnQU5NZVJhS2NVTnlJMk81N2NSaFBrMVJkMGV0QUZOSFFCZi1fV3Qw",
     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUkhpek1SVGVIdGVpZlZtc3JyMFNaei14Q0N0dFlrTkpKc0pTci1rbl9zUGVLUEp6MmVaVHJCVnF2dWx2c2JYd0pPcFdQNWZuZE1YRVlVOEhJQmMzbnUtVW40Y0NjbEktOUtGVzVRNmRmWnhjMU92WUx4MjQ2Y2xxa01hQTJJTlJ2amZCM0VGMDgxWEwzNWNOLUhaV1NGT19nVWtTdmIyT2x3VEZLVDdzMUhld1dlY0I2bmZpTjlvN2RHZ3ZpYmhDam9EajZOX2Q3VlpBRHBRNkM4bjZfMV9ESWhpY0dOTjVWamlYdllR0gH0AUFVX3lxTE1NSGxsS0RKMnpSdGpEVFhtLXhHelF1R0NNaVlYQXZjemtxZWJqR3hNOG45cEdjVkNoQVg0OHV6bVNyZHd1ckNtUUl2SFlBTTl5NHUxal9Qd0VUSDVmZXlFem50bDVDUVl5aXBEWlRXZkNhcC1pWFRGQjY4Um9QRl9kQ2tjUDhUb01ncmpQakROdThGNHViSmNrYloxS0IzcUhZZWdZcmtBb1Q1T0tPYm1KNExDdGMzXzB3RUZOQ2dLcVpxMF91U2FNNC1RUUlmM3JscGI4MmhTc05fODczeHRUNTFVbTM4NjIwUURvUTMtcnJkanE",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZZVRQZGhxRWp2bHEzNzlqR0xEYUc5Wk83MmtpVHpmSm1xLUdKVVludk5XVzFhbENDQndNcUpCMjVmV2xkSnlsZ3pUU3I2QkVyR1dFZDJR",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CVnU1anhvcEFDSi1VbHQwRXpLWXJVbUdfS0FLdVVHRjJJd3ctWUQwMGJock1GeDNiNHUyWGlvdUotaWxMbEtxNjVPT002dHQwQTc4cEZlaXpwbkFqTmt6a1FXZFhpU3NnZERqcUpPVzhyN2lBekE",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGJici14cDh0blFxdklLY1BHNW04V1U0ZVF5SUtoU1BMdFk1M21SQzhZSXBkZEJXZGg4VHZBSkNuVVpMM0czellpb0F2WUJCQWpaVV9oUFNteEpHUEFEOVZxa2JsRnpZc2dSYXJIX3JYWFQ5dU1xVUg0QmltdUtkZ18xWkthcXJKUjgxU2xlZms",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZlRDV0h3Ym9SSmZaRWNXaU5jN0hadktqTl9ORXlhQ215aDN1cUNwak5jbTdHeXlRQVdpSEtNXzg4R1pjNHJiY3pQMmxRTDdnODlVRF9QQzRtR25IT2hRUUxLV2EwZnVEUk1RYm9mN2puSGVuOGpSeVJfR2NIQmpmMGUzUi1sVk5feHlXM1F3YmdqVmJrOTVfLQ",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNalVYZm5Qa3ljZTdIMjdpaW02WkdLdkZPbkZXeWc0X3dWcEwxUjNVelNVbzJBZ2dIQl9aOV9yRHdtMVNtMjNlMmd0QlB1bjNqTHlNd3RIX1Q3dHBtSldLWTJmWU1PbXE3YzdDVFlYdnR5Nnk3NEZoT25DWlNKaGN1SmtBbkJlZXhDUGlsek9GdzdaQnpvSnRLTHh3",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRW9fRHJXaHBMcm5vcC1tdjdmam1KRllIZklPaTc0MXZqQUt6VlR2Ty1KRGlYYmtwQ09PdzNBTlBPRzVWTENMN21ZM3lnX0Y4dDh0UUFDVEhGdEM4QUlEa2RkUkRkT0tqbHJsVGFYaGxlX0ZqdDh0LTZEb1MtVGhwSjZ0MzB5eUxUWVkyMmxyQVh5M19OeWs4V2NHMzdPUGVVYmtGdXFVcnZMQlZxU043SW1PUHZleC1jUmVv",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRl9LNGJIOGp3UnM2dlc2V0V3bUIxMXJUenJhWEc5c3loLUJWQjVSQlQ0elZpQWNNejNkeDBBdGRVYnd1RmVPWlluN0JDMHhxZUdPZEFlTG0wTm43VGJFVHRJb05Qc3hSMHJONXpQYVhzN0FZY20xRDdrWk9PUEM2Q3BZa0psNEVLVjZpd2xlWXhPUnNFM1VueEJEUU9mNU5IMFNrNmN3",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTHdwX21XZjlPZUJHY2xqOUx3MFBOZXpLdWhqRTRvYkRxREdVUk0za0dmVWEtZ21NUDB0ZjV4RjVncHRrSzUzYVFocHoxYlRzeHhQbkd4S3RXRDlGLU8wTEZqMUxxMkVtcUVIRFZnTDh1LW55bmxoTWtQYVFNdVo1ZlhrNkJDbmdGQlg2UmlWeEFmLUlDd0gtTk0ta3JXekRvQndaMDhpZw",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdFZGekljdGxZcU02Wk1OT3ZwVklnTmpQcG1EY3p4RWljMFZ3ZzNhaU5NM0tycVhhN0V0S0xrcTVia3hIOXBrY2ZCS3Z6c0lUMXZNOWhfODdEczlnUmk1cVhONWxCSFU4VUFxNm1LV095RVFHTnhuTTFIcEZlYzBjRDRwWG5ISjFJSE9vV2tpZkJ0a2RMV0RCVFRHRzlabThaWWxtRFFBOE1feTZyNXJN",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcE9pUFM0alNIcjBzZUUzWlpVMzNuX3hrd3hSX3VyUkZ0RmZSVW4wZW5rZHVaM0Zfcm5BTFhOZjJYclk1cUw1Z0w0VndUbVZOWnlRQ2xGd3ppUnBMcl80ZEJHaEk0bTBKR01pckQwdGkzZnJ1YjNjVGVSb095WkZwTEdTUFBXbnNSOFhXaklVY05zTWZCcWZyT2syNjJRQTZocC1sYUJ4bzk4clJhV0xmbGdn",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaGhTM3dXdnJlNk4wSUU3bFI2ODNWTXZHQzN3QlFVY3k4THZhXzYzMlMtblJURnU2alNjVl9HM1E3b3ZYdm12dHBvNFdDcW1nNjl5SHBmOVloOHE5NGdMTFNjeUJQVnpvSjg1dGtOR29BWWZNSExaS1BWWUFGTWZvM01GbHRkZUJMRk5TV2V0VS1Dd0dKbWVNdW1GbFIzVzY0UGFyN0ZIcnZVTGstM2UtbTJHMjhIeGFKWERZ0gHIAUFVX3lxTFB0RWNITFo4dUcyenVGZ0lzZTNUbmYyQzJkbUY0LTBtelpIYjRTenZkUS1sY2dyQ2ptWVNRd05QRWc5alU1V1Fpa0FXS1JQdFJTSGl6bTBlS1hRSVk0bV9weUpYcUg3Q0dEb1JZWEktaU5QY0VEZEN3blkyTnFKLXpmTTRnendvWHJ1Tm5RSlpFX2xxT2x3ZnFsMHhoZjljY01BZzB5dnZXd19xYi1CbXgwRWI3TklPWmdqb1FiQjRDaGh3Mm9CNVVv",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXR0LVA0Ulg5ZGtUSlB6cW1Wdm03VlBOX280VWZXLW0wcnNJYzA3c0Fla0tXMXFkSllCUExXTTZMWDNPd3JvNjJCOTZtRktHNFBNWmJJZDZ1Y3FpZHRRUlhrZjUzTHB4TWN5OFJrMHpud2U1STFtTmhXZnU4RmNScHd6Sjc5YU5jQnhiNlVpOTdhQ0FvNGxZVDdhbEdpZ0hwNU1ya1lENFZyYUpHYlp3WThPSmNwbGwzOF9OclFvQzdRYV8w",
     "https://twz.com/air/f-15s-could-carry-a-whopping-70-laser-guided-rockets-with-new-adapters",
+    "https://twz.com/air/f-16-loss-over-may-have-involved-radar-lock-by-another-us-fighter",
     "https://twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal"
   ],
   "recent_posts": [
-    {
-      "title": "Потужність ВП планує купити китайські DJI-дрони для навчання ядерної безпеки",
-      "original_title": "Air Force moves to buy Chinese-made DJI drones to inform nuclear security training ops",
-      "summary": "ВП виявила \"операційну необхідність\" придбати кілька нових моделей DJI-дронів для 90-ої підрозділу безпеки ракет у Вайомінгу. Дрони мають унікальні протоколи, RF‑сигнатури та можливості польоту, що не дублюються американськими моделями, і забезпечують ефективне навчання у сценаріях протидії малим безпілотникам. Це підвищить готовність до ядерної безпеки та розширить можливості електронної війни.",
-      "source": "DefenseScoop",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensescoop.com/2026/12/09/air-force-dji-drones-nuclear-security-training-operations",
-      "published": "2026-12-09T12:00:00+00:00"
-    },
-    {
-      "title": "InvestmentFD відзначає зміни економічних умов у Європі",
-      "original_title": "InvestmentFD Highlights Changing Economic Conditions Across Europe's Major Financial Markets - TradingView",
-      "summary": "InvestmentFD у звіті на TradingView зазначив зміну економічних умов на провідних фінансових ринках Європи. Це підкреслює актуальність моніторингу макроекономічних тенденцій у регіоні.",
-      "source": "ЄС · макроекономіка та промисловість",
-      "publisher": "TradingView",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSU9vd3VwV0dBT1QzeHBpdTZKTUNucmNhS19NYjByZ2N0QXRScU9UZmlqV0dVT1NoM21wR19jejNSZVB6TGh1S1pOcHlSS1VFTXpjVVNob0dkamZ6THBOTmhTd21KTm5HTUJyWGd5OFVnM25UcmdqRzdZbUdkOGRfQmF5M1RHNmJ4UHNMZUdHaXhDYVVKbG0tN2dIVEJzSHR5b1lUd21MVmM4V0JDeDctZUZjV212cnhwQmlxMTJLYUgyd0IwNkhPRlRIOS1TSnVYU2EzYnFoU0dEeDdhU2JnV2w0eTBPRWJQT2c",
-      "published": "2026-12-09T12:14:32+00:00"
-    },
-    {
-      "title": "Румунія приєдналася до Німеччини у закупівлі систем SAMOC для Чорноморських операцій",
-      "original_title": "Romania joins Germany in buying air-defense tech for Black Sea operations",
-      "summary": "Румунський міністерство оборони підписало угоду про купівлю двох систем Surface-to-Air Missile Operations Center (SAMOC) від Airbus Defence and Space у рамках спільної закупівлі з Німеччиною в рамках ініціативи European Sky Shield Initiative. Вартість проєкту — близько 158,3 млн євро, фінансування забезпечують низьковідсоткові позики програми SAFE, а поставки заплановані на 2028‑2030 роки. SAMOC інтегрує датчики та перехоплювачі, дозволяючи командуванню координувати протиповітряні платформи та підвищити реакцію на загрози в Чорноморському регіоні.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations",
-      "published": "2026-12-09T12:17:16+00:00"
-    },
-    {
-      "title": "Російська економіка зросла у жовтні‑листопаді за рахунок державного та інвестиційного попиту",
-      "original_title": "Russia's economy kept growing in October-November on state and investment demand, central bank says - IntelliNews",
-      "summary": "За даними Центрального банку, економіка Росії продовжила зростати у жовтні‑листопаді, причому головними драйверами стали державний та інвестиційний попит.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "IntelliNews",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXR0LVA0Ulg5ZGtUSlB6cW1Wdm03VlBOX280VWZXLW0wcnNJYzA3c0Fla0tXMXFkSllCUExXTTZMWDNPd3JvNjJCOTZtRktHNFBNWmJJZDZ1Y3FpZHRRUlhrZjUzTHB4TWN5OFJrMHpud2U1STFtTmhXZnU4RmNScHd6Sjc5YU5jQnhiNlVpOTdhQ0FvNGxZVDdhbEdpZ0hwNU1ya1lENFZyYUpHYlp3WThPSmNwbGwzOF9OclFvQzdRYV8w",
-      "published": "2026-12-09T12:17:50+00:00"
-    },
-    {
-      "title": "Міноборони планує змінити контракти військових: виплати залежатимуть від небезпеки та складності служби",
-      "original_title": "Міноборони готує зміни контрактів військових: виплати залежатимуть від небезпеки та складності служби",
-      "summary": "Міністр оборони Єгеній Хмара оголосив про перегляд мотиваційних контрактів та системи додаткових виплат, які будуть прив'язуватись до рівня небезпеки та складності виконуваних завдань. Нові правила мають забезпечити виконання державних зобов'язань перед підписантами та підвищити мотивацію, зокрема операторів БПЛА та артилеристів. Очікується, що це підвищить боєздатність підрозділів за рахунок кращого фінансового стимулювання персоналу.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/minoborony-gotuye-zminy-kontraktiv-vijskovyh-vyplaty-zalezhatymut-vid-nebezpeky-ta-skladnosti-sluzhby",
-      "published": "2026-12-09T12:39:47+00:00"
-    },
-    {
-      "title": "Trafigura posted record 2026 profit, $8 bn dividend",
-      "original_title": "How Trafigura made a record 2026 profit and declared $8bn in dividends - Euronews.com",
-      "summary": "Trafigura повідомила про рекордний прибуток за 2026 рік і оголосила виплату дивідендів у розмірі 8 млрд доларів. Це свідчить про високі результати компанії на глобальних сировинних ринках та забезпечує значний грошовий потік для інвесторів.",
-      "source": "Глобальні сировинні ринки",
-      "publisher": "Euronews.com",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRW9fRHJXaHBMcm5vcC1tdjdmam1KRllIZklPaTc0MXZqQUt6VlR2Ty1KRGlYYmtwQ09PdzNBTlBPRzVWTENMN21ZM3lnX0Y4dDh0UUFDVEhGdEM4QUlEa2RkUkRkT0tqbHJsVGFYaGxlX0ZqdDh0LTZEb1MtVGhwSjZ0MzB5eUxUWVkyMmxyQVh5M19OeWs4V2NHMzdPUGVVYmtGdXFVcnZMQlZxU043SW1PUHZleC1jUmVv",
-      "published": "2026-12-09T12:48:22+00:00"
-    },
     {
       "title": "Lockheed Martin представила нову ракету JASSM‑ACE GL для Європи",
       "original_title": "900 км с HIMARS: <b>Lockheed Martin</b> представила новую ракету для Европы - ITC.ua",
@@ -336,6 +284,16 @@
       "published": "2026-12-10T22:03:13+00:00"
     },
     {
+      "title": "Проекти NDAA вимагатимуть від Пентагону розкривати інциденти з небезпечними та непередбаченими AI",
+      "original_title": "NDAA proposals would require DOD to reveal unsafe and unintended AI incidents",
+      "summary": "Конгрес включив у законопроект NDAA 2027 вимогу створити у Пентагоні централізований центр звітування про інциденти та вразливості ШІ, який буде збирати, аналізувати та усувати випадки збоїв, помилок і небажаних поведінкових сценаріїв систем штучного інтелекту. Це охоплює ШІ, що використовується в розвідці, дронах‑ройах, електронній війні та рекомендаціях щодо цілей, і має запобігти серйозним наслідкам, таким як випадкове вогневий ураження чи шкода цивільним. Новий механізм створить документовану базу даних для оцінки ризиків і підвищення безпеки під час швидкого впровадження передових техноло",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents",
+      "published": "2026-12-10T23:04:56+00:00"
+    },
+    {
       "title": "Кандидат на керівника Space Command спростував занепокоєння сенаторів щодо залежності від SpaceX",
       "original_title": "Space Command nominee confronts senators’ concerns over SpaceX reliance",
       "summary": "Лейтенант‑генерал Девід Міллер під час слухання перед Комітетом з озброєних сил США заявив, що наразі немає загроз здатності військових запускати супутники, незважаючи на відхід SpaceX від використання Falcon 9. Міністерство оборони планує посилити конкуренцію, підтримуючи ULA та Blue Origin, і продовжить переговори зі SpaceX щодо критичних місій. Сенатори підкреслювали ризики надмірної залежності від Starshield та інших сервісів SpaceX для національної безпеки.",
@@ -344,6 +302,16 @@
       "channel": "miltech",
       "link": "https://defensescoop.com/2026/12/10/space-command-spacex-lt-gen-david-miller",
       "published": "2026-12-10T23:21:28+00:00"
+    },
+    {
+      "title": "Втрату F‑16, ймовірно, спричинив радарний захоплення іншого американського істріляча",
+      "original_title": "F-16 Loss May Have Involved Radar Lock By Another U.S. Fighter",
+      "summary": "Потеря F‑16 біля Смуги Ормуза виявилася ймовірно результатом помилкового радарного захоплення іншого американського істріляча, без вистрілу зброї. Пілот еjected, був врятований дрон-лодкою, а ситуація підкреслює ризик помилкової ідентифікації в складному оперативному середовищі, де VID (визуальна ідентифікація) не була встановлена. Це підвищує увагу до ефективності електронної боротьби та радарних систем самозахисту F‑16, що може вплинути на протидію «friendly‑fire» у майбутньому.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/air/f-16-loss-over-may-have-involved-radar-lock-by-another-us-fighter",
+      "published": "2026-12-10T23:48:32+00:00"
     },
     {
       "title": "BAE Systems підписав 10‑річний контракт на обслуговування британського флоту Eurofighter Typhoon вартістю £3,85 млрд",
@@ -364,6 +332,126 @@
       "channel": "miltech",
       "link": "https://twz.com/air/f-15s-could-carry-a-whopping-70-laser-guided-rockets-with-new-adapters",
       "published": "2026-12-11T00:49:39+00:00"
+    },
+    {
+      "title": "Голова КНР Сі Цзіньпін візьме участь у саміті G20 в Маямі",
+      "original_title": "Chinese President Xi Jinping to attend G20 Summit in Miami, US - CGTN",
+      "summary": "Президент Китаю Сі Цзіньпін візьме участь у саміті G20, який відбудеться в Маямі, Сполучені Штати. Про це повідомило міжнародне медіа CGTN. Подія стосується участі китайського лідера у міжнародному саміті G20, що є офіційним дипломатичним заходом на найвищому рівні. Жодних інших додаткових деталей щодо двосторонніх зустрічей чи конкретних термінів проведення у джерелі не наведено.",
+      "source": "Bilateral Meetings",
+      "publisher": "CGTN",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdFZGekljdGxZcU02Wk1OT3ZwVklnTmpQcG1EY3p4RWljMFZ3ZzNhaU5NM0tycVhhN0V0S0xrcTVia3hIOXBrY2ZCS3Z6c0lUMXZNOWhfODdEczlnUmk1cVhONWxCSFU4VUFxNm1LV095RVFHTnhuTTFIcEZlYzBjRDRwWG5ISjFJSE9vV2tpZkJ0a2RMV0RCVFRHRzlabThaWWxtRFFBOE1feTZyNXJN",
+      "published": "2026-12-11T07:25:43+00:00"
+    },
+    {
+      "title": "BOJ може припинити «чарівне» керівництво ринків",
+      "original_title": "The days of BOJ's 'magic' guidance for markets may be numbered - Reuters",
+      "summary": "Bank of Japan (BOJ) розглядає можливість завершення своєї «чарівної» ринкової орієнтації, яка раніше використовувалась для впливу на очікування учасників. За словами аналітиків, це може змінити підхід інвесторів до монетарної політики Японії.",
+      "source": "Японія · монетарна політика",
+      "publisher": "Reuters",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRl9LNGJIOGp3UnM2dlc2V0V3bUIxMXJUenJhWEc5c3loLUJWQjVSQlQ0elZpQWNNejNkeDBBdGRVYnd1RmVPWlluN0JDMHhxZUdPZEFlTG0wTm43VGJFVHRJb05Qc3hSMHJONXpQYVhzN0FZY20xRDdrWk9PUEM2Q3BZa0psNEVLVjZpd2xlWXhPUnNFM1VueEJEUU9mNU5IMFNrNmN3",
+      "published": "2026-12-11T07:38:12+00:00"
+    },
+    {
+      "title": "Шейх Абдулла бін Заєд запросив Яїра Лапіда відвідати ОАЕ",
+      "original_title": "Sheikh Abdullah bin Zayed invites new Israeli Foreign Minister Yair Lapid to visit UAE - The National",
+      "summary": "Шейх Абдулла бін Заєд запросив новопризначеного міністра закордонних справ Ізраїлю Яїра Лапіда здійснити візит до Об'єднаних Арабських Еміратів. Запрошення стосується розвитку двосторонніх відносин та подальших дипломатичних контактів між державами.",
+      "source": "Bilateral Meetings",
+      "publisher": "The National",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLXRxWHg3bWdlOTZXTjI2WDJWT1ZxVFltdF9BQWNaX1FBZ052Sl9uc1dSVHUxV0FPaUstTGhRaHBtX2xtVGQ4V2lvUTAxa3lXYmxTdGppNm56UDhRTXpHSUtGWWNIRmFEajVRQmZtVU5ETDByZFdER0hOMlFJVGQwenhFUmoyVWFMZzlzRHB3NnNYWl9uZFZ0WDRGdzM5TnRwUzVoT0tYY0xxY0pLdWxOMHRKTmVhRzZtdTQ4U0tfZVpkbVdXeFZqM09FWDEwU1Y2SFhEVHFB",
+      "published": "2026-12-11T08:22:46+00:00"
+    },
+    {
+      "title": "Тунгстен у Південної Глобальної: шлях до зняття AI‑блокади",
+      "original_title": "Tungsten: The Global South’s Chance to Ease an AI Chokepoint - The China-Global South Project",
+      "summary": "The China‑Global South Project highlights that tungsten deposits in Global South countries could help alleviate the material bottleneck affecting artificial‑intelligence production, offering a potential supply‑side relief for the sector.",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "The China-Global South Project",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGJici14cDh0blFxdklLY1BHNW04V1U0ZVF5SUtoU1BMdFk1M21SQzhZSXBkZEJXZGg4VHZBSkNuVVpMM0czellpb0F2WUJCQWpaVV9oUFNteEpHUEFEOVZxa2JsRnpZc2dSYXJIX3JYWFQ5dU1xVUg0QmltdUtkZ18xWkthcXJKUjgxU2xlZms",
+      "published": "2026-12-11T08:28:45+00:00"
+    },
+    {
+      "title": "Велика Британія в ОБСЄ засудила російську кампанію дезінформації та атаки на Україну",
+      "original_title": "UK condemns Russian disinformation and reaffirms support for Ukraine: UK statement to the OSCE",
+      "summary": "У заяві Великої Британії до ОБСЄ посол Голланд засудив триваючі атаки Росії проти України та нещодавню дезінформаційну кампанію з використанням фальшивої розмови між британським і французьким лідерами. У листопаді Росія запустила рекордну кількість дронів і ракет, завдаючи ударів по цивільних та енергетичній інфраструктурі. Велика Британія наголосила на незмінній підтримці суверенітету та територіальної цілісності України, закликавши Москву припинити агресію та розпочати серйозні переговори щодо справедливого і тривалого миру.",
+      "source": "FCDO (Британія)",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://gov.uk/government/speeches/uk-condemns-russian-disinformation-and-reaffirms-support-for-ukraine-uk-statement-to-the-osce",
+      "published": "2026-12-11T08:42:04+00:00"
+    },
+    {
+      "title": "Ust‑Luga port hit in Leningrad Oblast",
+      "original_title": "Strategic Ust-Luga port struck in Russia's Leningrad Oblast - UkrMedia News",
+      "summary": "Уст‑Луга, стратегічний порт у Ленінградській області, зафіксовано під час атаки. Атака може тимчасово обмежити рух вантажів через порт, що важливий для російського морського експорту. Це підвищує ризики для логістики та міжнародної торгівлі у регіоні.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "UkrMedia News",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CVnU1anhvcEFDSi1VbHQwRXpLWXJVbUdfS0FLdVVHRjJJd3ctWUQwMGJock1GeDNiNHUyWGlvdUotaWxMbEtxNjVPT002dHQwQTc4cEZlaXpwbkFqTmt6a1FXZFhpU3NnZERqcUpPVzhyN2lBekE",
+      "published": "2026-12-11T08:59:46+00:00"
+    },
+    {
+      "title": "CGTN: Торговий профіцит Китаю – неправильне сприйняття",
+      "original_title": "China's trade surplus: A misunderstood narrative - CGTN",
+      "summary": "CGTN опублікувало матеріал під назвою «China's trade surplus: A misunderstood narrative». У статті стверджується, що існуюче уявлення про торговий профіцит Китаю є неправильним.",
+      "source": "Китай · макроекономіка та монетарна політика",
+      "publisher": "CGTN",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTHdwX21XZjlPZUJHY2xqOUx3MFBOZXpLdWhqRTRvYkRxREdVUk0za0dmVWEtZ21NUDB0ZjV4RjVncHRrSzUzYVFocHoxYlRzeHhQbkd4S3RXRDlGLU8wTEZqMUxxMkVtcUVIRFZnTDh1LW55bmxoTWtQYVFNdVo1ZlhrNkJDbmdGQlg2UmlWeEFmLUlDd0gtTk0ta3JXekRvQndaMDhpZw",
+      "published": "2026-12-11T09:16:31+00:00"
+    },
+    {
+      "title": "ЄС раджу схвалює нові закони для малих компаній та цифровізації",
+      "original_title": "Simplification: Council greenlights new laws to support growing businesses and fast-track digitalisation",
+      "summary": "Рада ЄС остаточно затвердила нові закони, що спрощують процедури для малих та середніх компаній, а також прискорюють цифровізацію. Це має підвищити конкурентоспроможність бізнесу та спростити доступ до спільних стандартів.",
+      "source": "Рада ЄС",
+      "publisher": "Рада ЄС",
+      "channel": "economy",
+      "link": "https://consilium.europa.eu/en/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation",
+      "published": "2026-12-11T09:18:00+00:00"
+    },
+    {
+      "title": "Франція розпочала програму розробки морського крилатого ракетоносника NCM Mk2 з MBDA",
+      "original_title": "France Launches NCM Mk2 Naval Cruise Missile Program with MBDA",
+      "summary": "У Франції та компанії MBDA підписали контракт на розробку та виробництво нової версії морського крилатого ракетоносника NCM Mk2 (MdCN Mk2). Планується початок поставок у 2030 році, що дозволить модернізувати флот з новим дальнім ударним потенціалом, підвищуючи здатність Франції здійснювати точні атаки на стратегічні цілі в морських зонах.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda",
+      "published": "2026-12-11T09:28:10+00:00"
+    },
+    {
+      "title": "IEA прогнозує зменшення надлишку на світовому ринку нафти у 2027 році",
+      "original_title": "World oil market to see smaller surplus in 2027, IEA says By Reuters - Investing.com",
+      "summary": "Міжнародне енергетичне агентство (IEA) повідомило, що у 2027 році надлишок на світовому ринку нафти буде меншим, ніж у попередні роки.",
+      "source": "Глобальні сировинні ринки",
+      "publisher": "Investing.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcE9pUFM0alNIcjBzZUUzWlpVMzNuX3hrd3hSX3VyUkZ0RmZSVW4wZW5rZHVaM0Zfcm5BTFhOZjJYclk1cUw1Z0w0VndUbVZOWnlRQ2xGd3ppUnBMcl80ZEJHaEk0bTBKR01pckQwdGkzZnJ1YjNjVGVSb095WkZwTEdTUFBXbnNSOFhXaklVY05zTWZCcWZyT2syNjJRQTZocC1sYUJ4bzk4clJhV0xmbGdn",
+      "published": "2026-12-11T09:43:38+00:00"
+    },
+    {
+      "title": "Путін привітав Айзенкота з призначенням прем'єром Ізраїлю",
+      "original_title": "Putin congratulates new Israeli PM Eisenkot, hopes for constructive ties",
+      "summary": "Кремль повідомив, що президент Росії Володимир Путін привітав Гаді Айзенкота з обранням на посаду прем'єр-міністра Ізраїлю. Прес-секретар Кремля Дмитро Пєсков зазначив, що Росія сподівається на продовження конструктивних аспектів відносин із Тель-Авівом. Він додав, що Москва послідовно виступає за мир і стабільність на Близькому Сході, попри наявні напруженості, пов'язані з діями Ізраїлю в Газі та посиленням партнерства Росії з Іраном.",
+      "source": "Middle East Eye",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://middleeasteye.net/live-blog/live-blog-update/putin-congratulates-new-israeli-pm-eisenkot-hopes-constructive-ties",
+      "published": "2026-12-11T09:51:53+00:00"
+    },
+    {
+      "title": "Наземний роботизований комплекс евакує в середньому двох поранених",
+      "original_title": "Один евакуаційний НРК у середньому рятує двох поранених – Медичні сили",
+      "summary": "За даними 1‑го окремого медичного батальйону, один наземний роботизований комплекс (НРК) у середньому евакуює двох поранених за весь період експлуатації, а окремий пристрій успішно транспортував 14 поранених. Тривалість служби НРК різниться: деякі втрачаються вже через 15 хвилин, інші працюють довше, що свідчить про необхідність удосконалення надійності. Використання НРК дозволяє знизити втрати під час транспортування, проте відсутність єдиної системи збору статистики у ЗСУ ускладнює оцєнку їхньої ефективності.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/evakuatsijnyj-nrk-ryatuye-dvoh-poranenyh",
+      "published": "2026-12-11T10:10:45+00:00"
     }
   ]
 }

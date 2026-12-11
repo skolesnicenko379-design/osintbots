@@ -1,238 +1,33 @@
 {
   "links": [
-    "https://breakingdefense.com/2026/12/as-nato-group-takes-over-from-us-armys-ukraine-outfit-allies-stepping-up-official",
-    "https://breakingdefense.com/2026/12/house-senate-lawmakers-propose-restricting-t-7-training-over-pressing-concerns",
-    "https://breakingdefense.com/2026/12/space-force-developing-new-plan-to-expand-us-launch-capacity",
-    "https://consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/11/simplification-council-greenlights-new-laws-to-support-growing-businesses-and-fast-track-digitalisation",
-    "https://defensenews.com/global/europe/2026/12/09/russia-escalates-global-tensions-by-deepening-ties-with-american-adversaries-zelenskyy-says",
     "https://defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet",
-    "https://defensescoop.com/2026/12/09/air-force-pushes-megatron-rfp-to-early-2027",
-    "https://defensescoop.com/2026/12/09/electronic-warfare-modernization-emso-capabilities",
+    "https://defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers",
     "https://defensescoop.com/2026/12/10/ndaa-proposals-for-dod-reporting-unsafe-ai-incidents",
     "https://defensescoop.com/2026/12/10/space-command-spacex-lt-gen-david-miller",
-    "https://europarl.europa.eu/news/en/press-room/20261116IPR48916",
-    "https://europarl.europa.eu/news/en/press-room/20261204IPR49241",
+    "https://defensescoop.com/2026/12/11/congress-ndaa-mq-9-reaper-mma-drone-programs",
     "https://gov.uk/government/speeches/human-rights-day-joint-statement-to-the-osce-december-2026",
     "https://gov.uk/government/speeches/the-talibans-policies-towards-women-and-girls-are-a-profound-violation-of-fundamental-rights-uk-statement-at-the-un-security-council",
     "https://gov.uk/government/speeches/uk-condemns-russian-disinformation-and-reaffirms-support-for-ukraine-uk-statement-to-the-osce",
-    "https://itc.ua/news/900-km-s-himars-lockheed-martin-predstavyla-novuyu-raketu-dlya-evropy",
     "https://middleeasteye.net/live-blog/live-blog-update/putin-congratulates-new-israeli-pm-eisenkot-hopes-constructive-ties",
     "https://militarnyi.com/uk/news/evakuatsijnyj-nrk-ryatuye-dvoh-poranenyh",
-    "https://militarnyi.com/uk/news/f-16-osnastyat-novitnim-reb-viper-shield",
+    "https://militarnyi.com/uk/news/geran-5-k5-k-gotovi-bloky-u-kytayi",
     "https://militarnyi.com/uk/news/polshha-vyprobuvala-systemu-ppo-san",
-    "https://militarnyi.com/uk/news/ukrayinska-bronetehnika-pratsyuye-kasetnymy",
     "https://militarnyi.com/uk/news/yes-pogodyv-novi-pravyla-dlya-shvydshogo-perekydannya-vijsk-i-tehniky-mizh-krayinamy",
     "https://navalnews.com/naval-news/2026/12/france-launches-ncm-mk2-naval-cruise-missile-mbda",
     "https://navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines",
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLXRxWHg3bWdlOTZXTjI2WDJWT1ZxVFltdF9BQWNaX1FBZ052Sl9uc1dSVHUxV0FPaUstTGhRaHBtX2xtVGQ4V2lvUTAxa3lXYmxTdGppNm56UDhRTXpHSUtGWWNIRmFEajVRQmZtVU5ETDByZFdER0hOMlFJVGQwenhFUmoyVWFMZzlzRHB3NnNYWl9uZFZ0WDRGdzM5TnRwUzVoT0tYY0xxY0pLdWxOMHRKTmVhRzZtdTQ4U0tfZVpkbVdXeFZqM09FWDEwU1Y2SFhEVHFB",
-    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUzZSSHYyVmlqVFFGVmtCcW9fNmhfTjFDTy03QnZxdzhQNENhWXIyUXBfbmw2bHM5VkEzS211RzNveXRPNEV4VF8xQ3JFR2RvZFVoTEJrZW95aGcydXN4TFZqcWJROVVkbFJHTno4ZFBzck1vNWgtSlZZbnBpSkZUR0V1YU9fMy1teE5CWVlCM3lpVTlJNUZyY3EzMGdoaUlPZFlBT0hUM09wTThHZFJPS0lSQkxmTDFEazV0ekExY1NqMktnQU5NZVJhS2NVTnlJMk81N2NSaFBrMVJkMGV0QUZOSFFCZi1fV3Qw",
-    "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUkhpek1SVGVIdGVpZlZtc3JyMFNaei14Q0N0dFlrTkpKc0pTci1rbl9zUGVLUEp6MmVaVHJCVnF2dWx2c2JYd0pPcFdQNWZuZE1YRVlVOEhJQmMzbnUtVW40Y0NjbEktOUtGVzVRNmRmWnhjMU92WUx4MjQ2Y2xxa01hQTJJTlJ2amZCM0VGMDgxWEwzNWNOLUhaV1NGT19nVWtTdmIyT2x3VEZLVDdzMUhld1dlY0I2bmZpTjlvN2RHZ3ZpYmhDam9EajZOX2Q3VlpBRHBRNkM4bjZfMV9ESWhpY0dOTjVWamlYdllR0gH0AUFVX3lxTE1NSGxsS0RKMnpSdGpEVFhtLXhHelF1R0NNaVlYQXZjemtxZWJqR3hNOG45cEdjVkNoQVg0OHV6bVNyZHd1ckNtUUl2SFlBTTl5NHUxal9Qd0VUSDVmZXlFem50bDVDUVl5aXBEWlRXZkNhcC1pWFRGQjY4Um9QRl9kQ2tjUDhUb01ncmpQakROdThGNHViSmNrYloxS0IzcUhZZWdZcmtBb1Q1T0tPYm1KNExDdGMzXzB3RUZOQ2dLcVpxMF91U2FNNC1RUUlmM3JscGI4MmhTc05fODczeHRUNTFVbTM4NjIwUURvUTMtcnJkanE",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZZVRQZGhxRWp2bHEzNzlqR0xEYUc5Wk83MmtpVHpmSm1xLUdKVVludk5XVzFhbENDQndNcUpCMjVmV2xkSnlsZ3pUU3I2QkVyR1dFZDJR",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CVnU1anhvcEFDSi1VbHQwRXpLWXJVbUdfS0FLdVVHRjJJd3ctWUQwMGJock1GeDNiNHUyWGlvdUotaWxMbEtxNjVPT002dHQwQTc4cEZlaXpwbkFqTmt6a1FXZFhpU3NnZERqcUpPVzhyN2lBekE",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGJici14cDh0blFxdklLY1BHNW04V1U0ZVF5SUtoU1BMdFk1M21SQzhZSXBkZEJXZGg4VHZBSkNuVVpMM0czellpb0F2WUJCQWpaVV9oUFNteEpHUEFEOVZxa2JsRnpZc2dSYXJIX3JYWFQ5dU1xVUg0QmltdUtkZ18xWkthcXJKUjgxU2xlZms",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZlRDV0h3Ym9SSmZaRWNXaU5jN0hadktqTl9ORXlhQ215aDN1cUNwak5jbTdHeXlRQVdpSEtNXzg4R1pjNHJiY3pQMmxRTDdnODlVRF9QQzRtR25IT2hRUUxLV2EwZnVEUk1RYm9mN2puSGVuOGpSeVJfR2NIQmpmMGUzUi1sVk5feHlXM1F3YmdqVmJrOTVfLQ",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNalVYZm5Qa3ljZTdIMjdpaW02WkdLdkZPbkZXeWc0X3dWcEwxUjNVelNVbzJBZ2dIQl9aOV9yRHdtMVNtMjNlMmd0QlB1bjNqTHlNd3RIX1Q3dHBtSldLWTJmWU1PbXE3YzdDVFlYdnR5Nnk3NEZoT25DWlNKaGN1SmtBbkJlZXhDUGlsek9GdzdaQnpvSnRLTHh3",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRl9LNGJIOGp3UnM2dlc2V0V3bUIxMXJUenJhWEc5c3loLUJWQjVSQlQ0elZpQWNNejNkeDBBdGRVYnd1RmVPWlluN0JDMHhxZUdPZEFlTG0wTm43VGJFVHRJb05Qc3hSMHJONXpQYVhzN0FZY20xRDdrWk9PUEM2Q3BZa0psNEVLVjZpd2xlWXhPUnNFM1VueEJEUU9mNU5IMFNrNmN3",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTHdwX21XZjlPZUJHY2xqOUx3MFBOZXpLdWhqRTRvYkRxREdVUk0za0dmVWEtZ21NUDB0ZjV4RjVncHRrSzUzYVFocHoxYlRzeHhQbkd4S3RXRDlGLU8wTEZqMUxxMkVtcUVIRFZnTDh1LW55bmxoTWtQYVFNdVo1ZlhrNkJDbmdGQlg2UmlWeEFmLUlDd0gtTk0ta3JXekRvQndaMDhpZw",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdFZGekljdGxZcU02Wk1OT3ZwVklnTmpQcG1EY3p4RWljMFZ3ZzNhaU5NM0tycVhhN0V0S0xrcTVia3hIOXBrY2ZCS3Z6c0lUMXZNOWhfODdEczlnUmk1cVhONWxCSFU4VUFxNm1LV095RVFHTnhuTTFIcEZlYzBjRDRwWG5ISjFJSE9vV2tpZkJ0a2RMV0RCVFRHRzlabThaWWxtRFFBOE1feTZyNXJN",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcE9pUFM0alNIcjBzZUUzWlpVMzNuX3hrd3hSX3VyUkZ0RmZSVW4wZW5rZHVaM0Zfcm5BTFhOZjJYclk1cUw1Z0w0VndUbVZOWnlRQ2xGd3ppUnBMcl80ZEJHaEk0bTBKR01pckQwdGkzZnJ1YjNjVGVSb095WkZwTEdTUFBXbnNSOFhXaklVY05zTWZCcWZyT2syNjJRQTZocC1sYUJ4bzk4clJhV0xmbGdn",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaGhTM3dXdnJlNk4wSUU3bFI2ODNWTXZHQzN3QlFVY3k4THZhXzYzMlMtblJURnU2alNjVl9HM1E3b3ZYdm12dHBvNFdDcW1nNjl5SHBmOVloOHE5NGdMTFNjeUJQVnpvSjg1dGtOR29BWWZNSExaS1BWWUFGTWZvM01GbHRkZUJMRk5TV2V0VS1Dd0dKbWVNdW1GbFIzVzY0UGFyN0ZIcnZVTGstM2UtbTJHMjhIeGFKWERZ0gHIAUFVX3lxTFB0RWNITFo4dUcyenVGZ0lzZTNUbmYyQzJkbUY0LTBtelpIYjRTenZkUS1sY2dyQ2ptWVNRd05QRWc5alU1V1Fpa0FXS1JQdFJTSGl6bTBlS1hRSVk0bV9weUpYcUg3Q0dEb1JZWEktaU5QY0VEZEN3blkyTnFKLXpmTTRnendvWHJ1Tm5RSlpFX2xxT2x3ZnFsMHhoZjljY01BZzB5dnZXd19xYi1CbXgwRWI3TklPWmdqb1FiQjRDaGh3Mm9CNVVv",
     "https://twz.com/air/f-15s-could-carry-a-whopping-70-laser-guided-rockets-with-new-adapters",
     "https://twz.com/air/f-16-loss-over-may-have-involved-radar-lock-by-another-us-fighter",
-    "https://twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal"
+    "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-219"
   ],
   "recent_posts": [
-    {
-      "title": "Lockheed Martin представила нову ракету JASSM‑ACE GL для Європи",
-      "original_title": "900 км с HIMARS: <b>Lockheed Martin</b> представила новую ракету для Европы - ITC.ua",
-      "summary": "Lockheed Martin оголосила про запуск нової ракети JASSM‑ACE GL, що має дальність 900 км і призначена для точних ударів по наземних цілях. Ракета розроблена для використання з HIMARS і літаків, що забезпечує гнучкість у бойових операціях. Її введення підвищить здатність Європейських сил до швидких, точних ударів і зміцнить оборонну позицію НАТО.",
-      "source": "Western Defense Industry",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://itc.ua/news/900-km-s-himars-lockheed-martin-predstavyla-novuyu-raketu-dlya-evropy",
-      "published": "2026-12-09T19:44:17+00:00"
-    },
-    {
-      "title": "Pentagon створює ExCom для аналізу «kill chain» електронної війни та виявлення прогалин",
-      "original_title": "Pentagon ExCom to oversee ‘kill chain’ analysis to identify capability gaps for electronic warfare",
-      "summary": "Виконавчий комітет Пентагону (ExCom) під керівництвом міністра оборони Майкла Даффі та віце-голови Об’єднаних штабів розпочав аналіз ланцюга ураження в електронній війні, щоб виявити прогалини у можливостях різних родів військ. Операції в електромагнітному спектрі (EMSO) інтегровані в літаки, кораблі та інші платформи, а нова система управління портфоліо дозволить точніше планувати закупівлі та розвивати технології. Це має підвищити готовність США до сучасних електронних загроз і стимулювати інновації в оборонному секторі.",
-      "source": "DefenseScoop",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensescoop.com/2026/12/09/electronic-warfare-modernization-emso-capabilities",
-      "published": "2026-12-09T20:47:21+00:00"
-    },
-    {
-      "title": "Дрони‑винищувачі ВПС США пролетіли 1 700 миль без супроводу",
-      "original_title": "USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal",
-      "summary": "U.S. Air Force YFQ-42 Vengeance і YFQ-44 Fury (Collaborative Combat Aircraft) пролетіли 1 700 морських миль (≈3 148 км) без супровідних літаків, здійснивши прямий переліт з бази Кріч у Неваді до Тіндалл у Флориді. Це демонструє автономну дальність і витратну ефективність безпілотних бойових літаків, що може суттєво розширити їх роль у стратегічних операціях. Така здатність підвищує оперативну гнучкість та ускладнює протидію противника, оскільки дрони можуть виконувати місії на великі відстані без підтримки наземних чи повітряних ресурсів.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal",
-      "published": "2026-12-09T20:58:55+00:00"
-    },
-    {
-      "title": "Inflation climbs to 7.5%, petrol up 1%",
-      "original_title": "Russia’s inflation rises to 7.5% as petrol prices jump 1% in a week - IntelliNews",
-      "summary": "Російська інфляція піднялася до 7,5 %. У тиждень ціни на бензин зростали на 1 %. Зростання інфляції підвищує вартість життя, а підвищення цін на паливо може вплинути на споживчі витрати.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "IntelliNews",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZlRDV0h3Ym9SSmZaRWNXaU5jN0hadktqTl9ORXlhQ215aDN1cUNwak5jbTdHeXlRQVdpSEtNXzg4R1pjNHJiY3pQMmxRTDdnODlVRF9QQzRtR25IT2hRUUxLV2EwZnVEUk1RYm9mN2puSGVuOGpSeVJfR2NIQmpmMGUzUi1sVk5feHlXM1F3YmdqVmJrOTVfLQ",
-      "published": "2026-12-09T21:07:32+00:00"
-    },
-    {
-      "title": "Українська бронетехніка розробляє 155‑мм касетні снаряди з дальністю понад 20 км",
-      "original_title": "Дальність понад 20 км: «Українська бронетехніка» працює над 155-мм касетними боєприпасами",
-      "summary": "Компанія «Українська бронетехніка» працює над власними 155‑мм касетними артилерійськими снарядами, які матимуть дальність польоту понад 20 км і вартуватимуть приблизно вдвічі дорожче звичайних уламково‑фугасних снарядів. Через підписання Конвенції про заборону касетних боєприпасів Європа не може стати партнером у розробці, тому українська компанія планує виготовляти їх лише для власного використання та експорту. За аналогією з американськими M483A1 та M864 такі боєприпаси можуть підвищити вогневу ефективність проти легкоброньованих цілей на великих відстанях.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/ukrayinska-bronetehnika-pratsyuye-kasetnymy",
-      "published": "2026-12-09T21:13:01+00:00"
-    },
-    {
-      "title": "Space Force розробляє новий план розширення запускової спроможності США",
-      "original_title": "Space Force developing new plan to expand US launch capacity",
-      "summary": "Сили космосу США ініціювали «launch acceleration initiative», щоб збільшити кількість запусків і зняти вузькі місця в інфраструктурі, підтримуючи комерційних провайдерів і нові партнерства. Проект спрямований на досягнення цілі Білого дому – понад 1000 запусків на рік до 2030 року, а також на заповнення потенційного розриву після відходу Falcon 9 від NSSL.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/space-force-developing-new-plan-to-expand-us-launch-capacity",
-      "published": "2026-12-09T21:16:31+00:00"
-    },
-    {
-      "title": "НАТО‑група замінює підрозділ США в Україні, союзники посилюються: офіційний коментар",
-      "original_title": "As NATO group takes over from US Army’s Ukraine outfit, allies ‘stepping up’: Official",
-      "summary": "За словами офіційного представника, США залишають у своєму розпорядженні \"можливості\" для підтримки України та передачі набутого на полі бою досвіду. Нову роль у координації допомоги бере на себе група НАТО, що має розширені логістичні та розвідувальні ресурси, дозволяючи швидше адаптувати технології та тактику. Це посилить інтеграцію західних зусиль і підвищить ефективність оборони України проти російської агресії.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/as-nato-group-takes-over-from-us-armys-ukraine-outfit-allies-stepping-up-official",
-      "published": "2026-12-09T21:36:19+00:00"
-    },
-    {
-      "title": "Повітряні сили США відклали публікацію RFP Megatron до початку 2027 року",
-      "original_title": "Air Force pushes Megatron RFP to ‘early 2027’",
-      "summary": "Повітряні сили США перенесли фінальний запит пропозицій (RFP) на контрактний механізм Megatron на початок 2027 року, хоча спочатку планували опублікувати його у грудні. Megatron — це багатократний, безстроковий контракт, який об’єднує близько 50 програм C2 та Battle Network, і його розширення включає нові вимоги DAF Battle Network, що має підвищити уніфікованість і швидкість постачання систем. Така затримка дає час на уточнення технічних вимог і зменшує ризики довгострокової інтеграції, підвищуючи передбачуваність майбутніх полів бою.",
-      "source": "DefenseScoop",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensescoop.com/2026/12/09/air-force-pushes-megatron-rfp-to-early-2027",
-      "published": "2026-12-09T21:39:17+00:00"
-    },
-    {
-      "title": "Польща та Перу отримають нові системи РЕБ Viper Shield для F-16",
-      "original_title": "Польські та перуанські F-16 оснастять новітнім РЕБ Viper Shield",
-      "summary": "Компанія L3Harris отримала контракт на $544 млн від Lockheed Martin для постачання системи радіоелектронної боротьби AN/ALQ‑254(V)1 Viper Shield, яку планують встановити на F‑16 Польщі та Перу. Система захищає літаки від радарних та ракетних загроз, має програмно‑визначену архітектуру та може інтегруватися в нові Block 70/72, модернізовані версії або у підвісний контейнер. Це підвищить бойову стійкість флотилій F‑16 у цих країнах і розширить коло користувачів захищеної електронної техніки серед партнерів НАТО.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/f-16-osnastyat-novitnim-reb-viper-shield",
-      "published": "2026-12-09T21:45:31+00:00"
-    },
-    {
-      "title": "Законодавці Палати представників і Сенату пропонують обмежити навчання T-7 через важливі проблеми",
-      "original_title": "House, Senate lawmakers propose restricting T-7 training over pressing concerns",
-      "summary": "Під час розгляду законопроекту у Конгресі запропоновано заборонити новим пілотам літати на T‑7 Red Hawk, поки не усунути недоліки у системах управління польотом, не підтвердиться тестування польотного envelope і не буде сертифіковано GBTS. Це підкреслює серйозні проблеми авіабезпеки, пов’язані з Boeing‑Red Hawk, і може затримати введення нового тренера, що замінює T‑38 Talon. Якщо затримки продовжаться, це вплине на підготовку пілотів до майбутніх платформ, таких як F‑47, і збільшить витрати на виправлення.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/house-senate-lawmakers-propose-restricting-t-7-training-over-pressing-concerns",
-      "published": "2026-12-09T21:47:32+00:00"
-    },
-    {
-      "title": "Трамп прагне провести ранню зустріч з новообраним прем’єр-міністром Ізраїлю",
-      "original_title": "Trump seeks early meeting with Israel’s incoming prime minister Gadi Eisenkot, source says - Ynetnews",
-      "summary": "Згідно з інформацією від джерела Ynetnews, новообраний прем’єр-міністр Ізраїлю Гаді Айзенкот може провести ранню зустріч із Дональдом Трампом. Подія стосується двосторонніх контактів на політичному рівні та дипломатичних відносин між США та Ізраїлем.",
-      "source": "Bilateral Meetings",
-      "publisher": "Ynetnews",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZZVRQZGhxRWp2bHEzNzlqR0xEYUc5Wk83MmtpVHpmSm1xLUdKVVludk5XVzFhbENDQndNcUpCMjVmV2xkSnlsZ3pUU3I2QkVyR1dFZDJR",
-      "published": "2026-12-09T21:52:50+00:00"
-    },
-    {
-      "title": "Зеленський: Росія посилює зв’язки з Північною Кореєю та Іраном, розширює війну",
-      "original_title": "Russia escalates global tensions by deepening ties with American adversaries, Zelenskyy says",
-      "summary": "Зеленський повідомив, що Росія планує направити ще 50 000 північнокорейських солдатів і посилює постачання зброї та технологій Ірану. Це розширює фронт конфлікту, підвищує ризик використання суміщеної техніки та безпілотників у регіонах Європи, створюючи нові гібридні загрози для безпеки НАТО.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/global/europe/2026/12/09/russia-escalates-global-tensions-by-deepening-ties-with-american-adversaries-zelenskyy-says",
-      "published": "2026-12-09T22:15:43+00:00"
-    },
-    {
-      "title": "Опитування Reuters: Банк Японії підвищить ставку в грудні",
-      "original_title": "Reuters poll signals December BoJ rate hike and further tightening as Japanese Yen rises - www.tmgm.com",
-      "summary": "Опитування Reuters передбачає, що у грудні Банк Японії підвищить облікову процентну ставку та продовжить політику подальшого жорсткого монетарного стискання. У той же час японська єна демонструє зростання вартості на валютних ринках.",
-      "source": "Японія · монетарна політика",
-      "publisher": "www.tmgm.com",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUzZSSHYyVmlqVFFGVmtCcW9fNmhfTjFDTy03QnZxdzhQNENhWXIyUXBfbmw2bHM5VkEzS211RzNveXRPNEV4VF8xQ3JFR2RvZFVoTEJrZW95aGcydXN4TFZqcWJROVVkbFJHTno4ZFBzck1vNWgtSlZZbnBpSkZUR0V1YU9fMy1teE5CWVlCM3lpVTlJNUZyY3EzMGdoaUlPZFlBT0hUM09wTThHZFJPS0lSQkxmTDFEazV0ekExY1NqMktnQU5NZVJhS2NVTnlJMk81N2NSaFBrMVJkMGV0QUZOSFFCZi1fV3Qw",
-      "published": "2026-12-10T01:09:46+00:00"
-    },
-    {
-      "title": "Європарламент і Рада погодили правову основу цифрового євро",
-      "original_title": "Press release - Digital euro deal: innovation to secure sovereignty, privacy and stability",
-      "summary": "Європейський парламент та Рада ЄС досягли угоди щодо правової рамки цифрового євро. Ця ініціатива має забезпечити громадянам та бізнесу безпечний та інноваційний спосіб оплат, а також зменшити залежність від неєвропейських провайдерів. Угода підкреслює пріоритет суверенітету, приватності та фінансової стальності в цифровій сфері ЄС.",
-      "source": "Європарламент",
-      "publisher": "Press releases - European Parliament",
-      "channel": "diplomacy",
-      "link": "https://europarl.europa.eu/news/en/press-room/20261116IPR48916",
-      "published": "2026-12-10T02:33:01+00:00"
-    },
-    {
-      "title": "Китай знову дозволив експорт галію в США",
-      "original_title": "First Since 2023: China Greenlights Gallium Exports to the U.S. - NAI500",
-      "summary": "Китай офіційно зняв обмеження на експорт галію до Сполучених Штатів – перший такий крок з 2023 року. Це відкриває нові можливості постачання критичного матеріалу для американської електроніки та оборонних технологій, зменшуючи ризики дефіциту.",
-      "source": "Китай · торгівля, угоди й обмеження",
-      "publisher": "NAI500",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNalVYZm5Qa3ljZTdIMjdpaW02WkdLdkZPbkZXeWc0X3dWcEwxUjNVelNVbzJBZ2dIQl9aOV9yRHdtMVNtMjNlMmd0QlB1bjNqTHlNd3RIX1Q3dHBtSldLWTJmWU1PbXE3YzdDVFlYdnR5Nnk3NEZoT25DWlNKaGN1SmtBbkJlZXhDUGlsek9GdzdaQnpvSnRLTHh3",
-      "published": "2026-12-10T02:48:12+00:00"
-    },
-    {
-      "title": "Рада та Парламент ЄС узгодили правила швидкого переміщення військ",
-      "original_title": "Military mobility: Council and Parliament strike a deal on fast-tracking the movement of troops and equipment across Europe",
-      "summary": "Рада ЄС і Європейський парламент досягли тимчасової політичної угоди щодо створення першого на рівні ЄС уніфікованого набору правил і процедур. Нові норми мають спростити та прискорити переміщення військ і військової техніки між країнами Європи.",
-      "source": "Рада ЄС",
-      "publisher": "Рада ЄС",
-      "channel": "economy",
-      "link": "https://consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe",
-      "published": "2026-12-10T03:20:00+00:00"
-    },
-    {
-      "title": "Domestic demand і демографія підтримають довгострокове зростання Індії",
-      "original_title": "Domestic demand, demographics to support India's long-term growth prospects despite global headwinds: Report - ANI News",
-      "summary": "Звіт стверджує, що внутрішній попит та сприятливі демографічні тенденції забезпечать довгострокові перспективи зростання індійської економіки, незважаючи на глобальні виклики.",
-      "source": "МВФ, ОЕСР і глобальні макроекономічні прогнози",
-      "publisher": "ANI News",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUkhpek1SVGVIdGVpZlZtc3JyMFNaei14Q0N0dFlrTkpKc0pTci1rbl9zUGVLUEp6MmVaVHJCVnF2dWx2c2JYd0pPcFdQNWZuZE1YRVlVOEhJQmMzbnUtVW40Y0NjbEktOUtGVzVRNmRmWnhjMU92WUx4MjQ2Y2xxa01hQTJJTlJ2amZCM0VGMDgxWEwzNWNOLUhaV1NGT19nVWtTdmIyT2x3VEZLVDdzMUhld1dlY0I2bmZpTjlvN2RHZ3ZpYmhDam9EajZOX2Q3VlpBRHBRNkM4bjZfMV9ESWhpY0dOTjVWamlYdllR0gH0AUFVX3lxTE1NSGxsS0RKMnpSdGpEVFhtLXhHelF1R0NNaVlYQXZjemtxZWJqR3hNOG45cEdjVkNoQVg0OHV6bVNyZHd1ckNtUUl2SFlBTTl5NHUxal9Qd0VUSDVmZXlFem50bDVDUVl5aXBEWlRXZkNhcC1pWFRGQjY4Um9QRl9kQ2tjUDhUb01ncmpQakROdThGNHViSmNrYloxS0IzcUhZZWdZcmtBb1Q1T0tPYm1KNExDdGMzXzB3RUZOQ2dLcVpxMF91U2FNNC1RUUlmM3JscGI4MmhTc05fODczeHRUNTFVbTM4NjIwUURvUTMtcnJkanE",
-      "published": "2026-12-10T03:21:00+00:00"
-    },
-    {
-      "title": "Європарламент і Рада погодили систему швидкого військового транспорту в ЄС",
-      "original_title": "Press release - Deal to secure military mobility in the EU",
-      "summary": "Депутати Європарламенту та переговірники Ради ЄС досягли угоди щодо створення нової системи для швидкого транспортування військ, обладнання та ресурсів через територію ЄС. Ця ініціатива спрямована на посилення обороноздатності Союзу. Про досягнення компромісу повідомили Комітет з питань безпеки та оборони та Комітет з транспорту й туризму. Угода фіксує формальний дипломатичний крок між законодавчими органами ЄС щодо гармонізації логістичних процесів у сфері оборони.",
-      "source": "Європарламент",
-      "publisher": "Press releases - European Parliament",
-      "channel": "diplomacy",
-      "link": "https://europarl.europa.eu/news/en/press-room/20261204IPR49241",
-      "published": "2026-12-10T03:23:01+00:00"
-    },
-    {
-      "title": "Fed підвищив ставки, незважаючи на тиск Трампа",
-      "original_title": "US Fed raises interest rates despite extraordinary Trump pressure - The New Indian Express",
-      "summary": "Федеральна резервна система США підвищила облікову процентну ставку, попри надзвичайний тиск з боку колишнього президента Дональда Трампа. Це свідчить про збереження монетарної політики незалежною від політичних впливів.",
-      "source": "США · макроекономіка та ФРС",
-      "publisher": "The New Indian Express",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaGhTM3dXdnJlNk4wSUU3bFI2ODNWTXZHQzN3QlFVY3k4THZhXzYzMlMtblJURnU2alNjVl9HM1E3b3ZYdm12dHBvNFdDcW1nNjl5SHBmOVloOHE5NGdMTFNjeUJQVnpvSjg1dGtOR29BWWZNSExaS1BWWUFGTWZvM01GbHRkZUJMRk5TV2V0VS1Dd0dKbWVNdW1GbFIzVzY0UGFyN0ZIcnZVTGstM2UtbTJHMjhIeGFKWERZ0gHIAUFVX3lxTFB0RWNITFo4dUcyenVGZ0lzZTNUbmYyQzJkbUY0LTBtelpIYjRTenZkUS1sY2dyQ2ptWVNRd05QRWc5alU1V1Fpa0FXS1JQdFJTSGl6bTBlS1hRSVk0bV9weUpYcUg3Q0dEb1JZWEktaU5QY0VEZEN3blkyTnFKLXpmTTRnendvWHJ1Tm5RSlpFX2xxT2x3ZnFsMHhoZjljY01BZzB5dnZXd19xYi1CbXgwRWI3TklPWmdqb1FiQjRDaGh3Mm9CNVVv",
-      "published": "2026-12-10T03:47:53+00:00"
-    },
     {
       "title": "Hanwha Ocean, Lockheed Martin і ONEX об’єдналися для майбутніх підводних човнів ВМС Греції",
       "original_title": "Hanwha Ocean, Lockheed Martin, and ONEX Team Up for Future Hellenic Navy Submarines",
@@ -452,6 +247,46 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/evakuatsijnyj-nrk-ryatuye-dvoh-poranenyh",
       "published": "2026-12-11T10:10:45+00:00"
+    },
+    {
+      "title": "Зростає співпраця ворогів у використанні безпілотників: нові дані про втрати США",
+      "original_title": "Adversary drone cooperation expands amid new, higher casualty numbers",
+      "summary": "У результаті удару безпілотника 1 березня в Кувейті загинуло шість американських військових, ще 43 отримали поранення, що вказує на підвищену смертність від ОWA‑UAS. Проте технології, такі як іранський Shahed‑136 та його російський варіант Geran‑2, масово виробляються і розповсюджуються серед Ірану, Росії, Китаю та Північної Кореї, посилюючи їх довготривалі ударні можливості. Це змушує Сполучені Штати та їхніх союзників посилювати розвідку, розробляти нові контр‑дронові системи та збільшувати оборонний бюджет для протидії такій загрозі.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers",
+      "published": "2026-12-11T21:01:42+00:00"
+    },
+    {
+      "title": "Конгрес захищає MQ‑9 Reaper від списання до 2031 року",
+      "original_title": "Congressional authorizers shield MQ-9 Reaper from cuts amid MMA advancement",
+      "summary": "У законопроекті NDAA 2027 Конгрес заборонив міністру повітряних сил США списувати чи виводити з експлуатації безпілотники MQ‑9 Reaper до жовтня 2031 року та вимагав підтримувати базовий рівень інвентарю. Сенат пропонує мінімум 180 одиниць до 1 жовтня 2028 року, тоді як у версії Палати такого порогу немає. Це забезпечить збереження здатності до розвідки та ударних операцій, поки розвивається заміна у вигляді програми Massed Modular Aircraft, що обіцяє значно дешевший дрон.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/11/congress-ndaa-mq-9-reaper-mma-drone-programs",
+      "published": "2026-12-11T21:11:16+00:00"
+    },
+    {
+      "title": "Bunker Talk: відкритий обговорення тижневих подій та тем",
+      "original_title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
+      "summary": "У цьому пості «Bunker Talk» учасники, включаючи інструкторів та сержантів, запрошують колег до неформального обговорення подій тижня, які не були висвітлені у офіційних звітах. Така платформа сприяє обміну практичними знаннями та ідеями щодо тактичних підходів, що може підвищити оперативну готовність підрозділів. Хоча новина не містить нових технічних даних, вона підкреслює важливість внутрішньої комунікації у військових колективах.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-219",
+      "published": "2026-12-11T22:05:00+00:00"
+    },
+    {
+      "title": "«Герань-5 К5-К»: китайські готові блоки та західноєвропейські компоненти в російській ракеті",
+      "original_title": "«Герань-5 К5-К»: готові блоки для ракети виготовляють у Китаї",
+      "summary": "У малогабаритній крилатій ракеті «Герань-5 К5-К» виявлено процесори Texas Instruments, генератори CTS, конденсатори Kyocera AVX, роз’єми Amphenol, навігаційні модулі SinoGNSS та китайський mesh‑модем XK‑F358. Блоки живлення, сервіси та турбореактивний двигун ТРД‑200 повністю збираються в Китаї і постачаються «Алабузі», що свідчить про продовження постачань західних компонентів попри санкції. Це підвищує ризик ефективної роботи ракет за рахунок комбінованих західних та китайських технологій, ускладнюючи їх виявлення та нейтралізацію.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/geran-5-k5-k-gotovi-bloky-u-kytayi",
+      "published": "2026-12-11T22:23:41+00:00"
     }
   ]
 }

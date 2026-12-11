@@ -1,16 +1,16 @@
 {
   "links": [
     "https://breakingdefense.com/2026/12/as-nato-group-takes-over-from-us-armys-ukraine-outfit-allies-stepping-up-official",
-    "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet",
     "https://breakingdefense.com/2026/12/house-senate-lawmakers-propose-restricting-t-7-training-over-pressing-concerns",
-    "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions",
     "https://breakingdefense.com/2026/12/space-force-developing-new-plan-to-expand-us-launch-capacity",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/10/military-mobility-council-and-parliament-strike-a-deal-on-fast-tracking-the-movement-of-troops-and-equipment-across-europe",
     "https://defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations",
     "https://defensenews.com/global/europe/2026/12/09/russia-escalates-global-tensions-by-deepening-ties-with-american-adversaries-zelenskyy-says",
+    "https://defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet",
     "https://defensescoop.com/2026/12/09/air-force-dji-drones-nuclear-security-training-operations",
     "https://defensescoop.com/2026/12/09/air-force-pushes-megatron-rfp-to-early-2027",
     "https://defensescoop.com/2026/12/09/electronic-warfare-modernization-emso-capabilities",
+    "https://defensescoop.com/2026/12/10/space-command-spacex-lt-gen-david-miller",
     "https://europarl.europa.eu/news/en/press-room/20261116IPR48916",
     "https://europarl.europa.eu/news/en/press-room/20261204IPR49241",
     "https://gov.uk/government/speeches/human-rights-day-joint-statement-to-the-osce-december-2026",
@@ -18,6 +18,7 @@
     "https://itc.ua/news/900-km-s-himars-lockheed-martin-predstavyla-novuyu-raketu-dlya-evropy",
     "https://militarnyi.com/uk/news/f-16-osnastyat-novitnim-reb-viper-shield",
     "https://militarnyi.com/uk/news/minoborony-gotuye-zminy-kontraktiv-vijskovyh-vyplaty-zalezhatymut-vid-nebezpeky-ta-skladnosti-sluzhby",
+    "https://militarnyi.com/uk/news/polshha-vyprobuvala-systemu-ppo-san",
     "https://militarnyi.com/uk/news/ukrayinska-bronetehnika-pratsyuye-kasetnymy",
     "https://militarnyi.com/uk/news/yes-pogodyv-novi-pravyla-dlya-shvydshogo-perekydannya-vijsk-i-tehniky-mizh-krayinamy",
     "https://navalnews.com/naval-news/2026/12/hanwha-ocean-lockheed-martin-onex-hellenic-navy-submarines",
@@ -27,76 +28,13 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZZVRQZGhxRWp2bHEzNzlqR0xEYUc5Wk83MmtpVHpmSm1xLUdKVVludk5XVzFhbENDQndNcUpCMjVmV2xkSnlsZ3pUU3I2QkVyR1dFZDJR",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZlRDV0h3Ym9SSmZaRWNXaU5jN0hadktqTl9ORXlhQ215aDN1cUNwak5jbTdHeXlRQVdpSEtNXzg4R1pjNHJiY3pQMmxRTDdnODlVRF9QQzRtR25IT2hRUUxLV2EwZnVEUk1RYm9mN2puSGVuOGpSeVJfR2NIQmpmMGUzUi1sVk5feHlXM1F3YmdqVmJrOTVfLQ",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNalVYZm5Qa3ljZTdIMjdpaW02WkdLdkZPbkZXeWc0X3dWcEwxUjNVelNVbzJBZ2dIQl9aOV9yRHdtMVNtMjNlMmd0QlB1bjNqTHlNd3RIX1Q3dHBtSldLWTJmWU1PbXE3YzdDVFlYdnR5Nnk3NEZoT25DWlNKaGN1SmtBbkJlZXhDUGlsek9GdzdaQnpvSnRLTHh3",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPUGNLUHd3NWVzSlZJaUZYQmRkUF9EYWpyMEcxWU5INUVNZHhLRzRZNmh4Q294VG5UWDIzdDJ1M3RfV3dKOENDTGpBZ29FZ3hWX2E3QkpUV1JMdGFYcnNzc0hzMC1yWldCeDdmY01mTF9UN1pjNkoyYk5WbVN6ZWwzeFdob25pNG1lN2N5SEhsM1Nxc1FFeUhqNmZLMjg0UQ",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRW9fRHJXaHBMcm5vcC1tdjdmam1KRllIZklPaTc0MXZqQUt6VlR2Ty1KRGlYYmtwQ09PdzNBTlBPRzVWTENMN21ZM3lnX0Y4dDh0UUFDVEhGdEM4QUlEa2RkUkRkT0tqbHJsVGFYaGxlX0ZqdDh0LTZEb1MtVGhwSjZ0MzB5eUxUWVkyMmxyQVh5M19OeWs4V2NHMzdPUGVVYmtGdXFVcnZMQlZxU043SW1PUHZleC1jUmVv",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaGhTM3dXdnJlNk4wSUU3bFI2ODNWTXZHQzN3QlFVY3k4THZhXzYzMlMtblJURnU2alNjVl9HM1E3b3ZYdm12dHBvNFdDcW1nNjl5SHBmOVloOHE5NGdMTFNjeUJQVnpvSjg1dGtOR29BWWZNSExaS1BWWUFGTWZvM01GbHRkZUJMRk5TV2V0VS1Dd0dKbWVNdW1GbFIzVzY0UGFyN0ZIcnZVTGstM2UtbTJHMjhIeGFKWERZ0gHIAUFVX3lxTFB0RWNITFo4dUcyenVGZ0lzZTNUbmYyQzJkbUY0LTBtelpIYjRTenZkUS1sY2dyQ2ptWVNRd05QRWc5alU1V1Fpa0FXS1JQdFJTSGl6bTBlS1hRSVk0bV9weUpYcUg3Q0dEb1JZWEktaU5QY0VEZEN3blkyTnFKLXpmTTRnendvWHJ1Tm5RSlpFX2xxT2x3ZnFsMHhoZjljY01BZzB5dnZXd19xYi1CbXgwRWI3TklPWmdqb1FiQjRDaGh3Mm9CNVVv",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeXVWWmV4eW1TNjZCaDVudHV4THBidnRtaGxjTDl5T2pWVldHU0ZoRFZ1dlNNaTFmRGNoeWVlQk1jZXpqTlpLTkVaLUJPckpnRmRGUl9qWnZHanp2OHF2M0Q5SFhhZzZ2WGlucWs0V2VKTG5vNjJJRVhvWG9WXzE2dEFMOHA4WHFVYXhXOGFDeVB2QkZWSXRtakNQcnphSFlNUjA3Y081OTI5cXZhVGt6UjBxRzFhZ21BZF9BeUVn",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXR0LVA0Ulg5ZGtUSlB6cW1Wdm03VlBOX280VWZXLW0wcnNJYzA3c0Fla0tXMXFkSllCUExXTTZMWDNPd3JvNjJCOTZtRktHNFBNWmJJZDZ1Y3FpZHRRUlhrZjUzTHB4TWN5OFJrMHpud2U1STFtTmhXZnU4RmNScHd6Sjc5YU5jQnhiNlVpOTdhQ0FvNGxZVDdhbEdpZ0hwNU1ya1lENFZyYUpHYlp3WThPSmNwbGwzOF9OclFvQzdRYV8w",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZFNFRjRkV0VaWHdCdGtLNXppOEJ3NUdmTzViZEtDai1Xb2tXVFNVVHROTHdhbkZkMkVIRVIyQXBlZmp2c1daRWpZUmtMdzNHTld6Z1BMZEVDWDBQMmlxejkwNU9lXzg1V2VVVUlMRUVYQm92bUpxdWdTbHVrNmtId2ZxZ3g1NWRUYVh4dExFV050UmNWZy16TV9sSnVCYVV2cW9IOG9nbDFjdjVMLTRIMUZRVHExcGpDTFdTNHhvTjVDeVEySS10M1V4WnI",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZEZ6dHNJZ0JQc3BYRzVHOHhOLWZobGwyNnMxa1JGUUVzUy1aZjdaSEpmWHhfWTNVVzNsWlVYU2RrMGF1OXBaajBQRXN3VjZPYU5zSWczNG9takNjSUZ4SG9QZm45b2VmQTRVN0lOXzdzOWd4U19hdjNlWjBWQjhyVGphRzl0YUtYQzlmanB0UW9ILUNXZVB5X3cwS2FaZElMbDBjd2tha1NfRnRzcG5mLVJnR0lYQ0hra1ZqTGM2RmhtWUd6RFp5VUR6N0c",
+    "https://twz.com/air/f-15s-could-carry-a-whopping-70-laser-guided-rockets-with-new-adapters",
     "https://twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal"
   ],
   "recent_posts": [
-    {
-      "title": "У законопроекті про оборону на $1,1 трлн не передбачено перейменування Пентагону та обмежень щодо Ірану",
-      "original_title": "In $1.1T defense policy bill, no Defense Department renaming or Iran restrictions",
-      "summary": "Конгрес представив компромісний варіант законопроекту про оборону FY27 з базовим бюджетом $1,14 трлн, залишивши назву \"Пентагон\" без змін і не ввівши обмежень операцій в Ірані. У документі закріплено створення нового об'єднаного командування AUTOWARCOM та надано багаторічні повноваження на закупівлю ключових озброєнь, включаючи автономні системи. Ці кроки зміцнюють індустріальну базу оборони, але залишають відкритим питання щодо фінансування та політичної підтримки щодо іранської війни.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions",
-      "published": "2026-12-09T02:20:26+00:00"
-    },
-    {
-      "title": "Президент Мозамбіку Шапо зустрівся із заступницею верховного комісара ООН з прав людини Дабо",
-      "original_title": "Mozambique: President Chapo holds talks with UN Deputy High Commissioner for Human Rights Awa Dabo - Club of Mozambique",
-      "summary": "Президент Мозамбіку Шапо провів офіційні переговори із заступницею Верховного комісара ООН з прав людини Авою Дабо. Під час зустрічі сторони обговорили питання співпраці у сфері захисту прав людини. Подія є офіційним міжнародним контактом на високому рівні між керівництвом держави та представником міжнародної організації.",
-      "source": "Bilateral Meetings",
-      "publisher": "Club of Mozambique",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZFNFRjRkV0VaWHdCdGtLNXppOEJ3NUdmTzViZEtDai1Xb2tXVFNVVHROTHdhbkZkMkVIRVIyQXBlZmp2c1daRWpZUmtMdzNHTld6Z1BMZEVDWDBQMmlxejkwNU9lXzg1V2VVVUlMRUVYQm92bUpxdWdTbHVrNmtId2ZxZ3g1NWRUYVh4dExFV050UmNWZy16TV9sSnVCYVV2cW9IOG9nbDFjdjVMLTRIMUZRVHExcGpDTFdTNHhvTjVDeVEySS10M1V4WnI",
-      "published": "2026-12-09T10:39:16+00:00"
-    },
-    {
-      "title": "Данія коригує оборонні інвестиції: менше танків, більше дронів для армії та гібридного флоту",
-      "original_title": "Denmark adjusts defense investments: Fewer tanks, more drones for army and hybrid naval fleet",
-      "summary": "Данія перенаправляє кошти з традиційних танків на безпілотні системи, зокрема дрони та протидронні технології, що підвищить оперативну гнучкість. Перевага у високотехнологічному ACES-платформі, що забезпечує спільне віртуальне поле бою та швидке прийняття рішень. Це дозволить армії ефективніше реагувати на сучасні загрози, зменшуючи залежність від важкої техніки.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet",
-      "published": "2026-12-09T11:00:00+00:00"
-    },
-    {
-      "title": "Китай розглядає критичні мінерали як інструмент проти обмежень у чіпах",
-      "original_title": "China Sees Critical Minerals as Weapon Against Chip Controls - WSJ",
-      "summary": "Китай вважає критичні мінерали засобом протидії зовнішнім обмеженням у сфері мікросхем. Така позиція вказує на можливе використання країною ресурсних ланцюгів для посилення переговорної ваги у глобальній технологічній конкуренції.",
-      "source": "Китай · торгівля, угоди й обмеження",
-      "publisher": "WSJ",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUGNLUHd3NWVzSlZJaUZYQmRkUF9EYWpyMEcxWU5INUVNZHhLRzRZNmh4Q294VG5UWDIzdDJ1M3RfV3dKOENDTGpBZ29FZ3hWX2E3QkpUV1JMdGFYcnNzc0hzMC1yWldCeDdmY01mTF9UN1pjNkoyYk5WbVN6ZWwzeFdob25pNG1lN2N5SEhsM1Nxc1FFeUhqNmZLMjg0UQ",
-      "published": "2026-12-09T11:15:00+00:00"
-    },
-    {
-      "title": "Oil Prices Stable Amid Middle East Threats and US Stock Build",
-      "original_title": "Oil Prices Hold Steady as Middle East Supply Threats Offset Larger-Than-Expected U.S. Inventory Builds - EnergyNow.com",
-      "summary": "Ціни на нафту залишилися стабільними, оскільки загрози постачання з Близького Сходу нейтралізували більший, ніж очікувалося, приріст запасів у США. Це свідчить про те, що геополітичний ризик продовжує підтримувати рівень цін, незважаючи на зростання внутрішніх запасів.",
-      "source": "США · економіка, торгівля й державна політика",
-      "publisher": "EnergyNow.com",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZEZ6dHNJZ0JQc3BYRzVHOHhOLWZobGwyNnMxa1JGUUVzUy1aZjdaSEpmWHhfWTNVVzNsWlVYU2RrMGF1OXBaajBQRXN3VjZPYU5zSWczNG9takNjSUZ4SG9QZm45b2VmQTRVN0lOXzdzOWd4U19hdjNlWjBWQjhyVGphRzl0YUtYQzlmanB0UW9ILUNXZVB5X3cwS2FaZElMbDBjd2tha1NfRnRzcG5mLVJnR0lYQ0hra1ZqTGM2RmhtWUd6RFp5VUR6N0c",
-      "published": "2026-12-09T11:29:00+00:00"
-    },
-    {
-      "title": "Парламентський комітет зовнішніх справ закликав Індію діяти в Арктиці",
-      "original_title": "Why the Parliamentary Committee on External Affairs has urged India to act on the Arctic soon - OpIndia",
-      "summary": "Парламентський комітет зовнішніх справ Індії закликав уряд розпочати активну політику в Арктиці найближчим часом. За словами комітету, це необхідно для захисту інтересів країни в регіоні та використання потенційних ресурсів, що може вплинути на зовнішньоекономічну стратегію.",
-      "source": "Коридори · Північ–Південь (INSTC)",
-      "publisher": "OpIndia",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeXVWWmV4eW1TNjZCaDVudHV4THBidnRtaGxjTDl5T2pWVldHU0ZoRFZ1dlNNaTFmRGNoeWVlQk1jZXpqTlpLTkVaLUJPckpnRmRGUl9qWnZHanp2OHF2M0Q5SFhhZzZ2WGlucWs0V2VKTG5vNjJJRVhvWG9WXzE2dEFMOHA4WHFVYXhXOGFDeVB2QkZWSXRtakNQcnphSFlNUjA3Y081OTI5cXZhVGt6UjBxRzFhZ21BZF9BeUVn",
-      "published": "2026-12-09T11:42:55+00:00"
-    },
     {
       "title": "Потужність ВП планує купити китайські DJI-дрони для навчання ядерної безпеки",
       "original_title": "Air Force moves to buy Chinese-made DJI drones to inform nuclear security training ops",
@@ -386,6 +324,46 @@
       "channel": "diplomacy",
       "link": "https://gov.uk/government/speeches/the-talibans-policies-towards-women-and-girls-are-a-profound-violation-of-fundamental-rights-uk-statement-at-the-un-security-council",
       "published": "2026-12-10T16:53:05+00:00"
+    },
+    {
+      "title": "Польща випробувала нову багаторівневу ППО SAN проти безпілотників",
+      "original_title": "Гармати, ракети та перехоплювачі: Польща випробувала систему ППО SAN",
+      "summary": "У місті Устка протестовано елементи системи ППО SAN, що включає 30‑мм і 35‑мм автоматичні гармати, 12,7‑мм кулемети WLKM (до 3600 пострілів/хв) та недорогі ракети APKWS. Система має відкриту архітектуру, поєднуючи радіоелектронну боротьбу, активні та пасивні датчики, що забезпечує багаторівневу захист від безпілотників. За планом до 2028 року буде розгорнуто 18 батарей, що значно підвищить протиповітряну оборону Польщі.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/polshha-vyprobuvala-systemu-ppo-san",
+      "published": "2026-12-10T22:03:13+00:00"
+    },
+    {
+      "title": "Кандидат на керівника Space Command спростував занепокоєння сенаторів щодо залежності від SpaceX",
+      "original_title": "Space Command nominee confronts senators’ concerns over SpaceX reliance",
+      "summary": "Лейтенант‑генерал Девід Міллер під час слухання перед Комітетом з озброєних сил США заявив, що наразі немає загроз здатності військових запускати супутники, незважаючи на відхід SpaceX від використання Falcon 9. Міністерство оборони планує посилити конкуренцію, підтримуючи ULA та Blue Origin, і продовжить переговори зі SpaceX щодо критичних місій. Сенатори підкреслювали ризики надмірної залежності від Starshield та інших сервісів SpaceX для національної безпеки.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/10/space-command-spacex-lt-gen-david-miller",
+      "published": "2026-12-10T23:21:28+00:00"
+    },
+    {
+      "title": "BAE Systems підписав 10‑річний контракт на обслуговування британського флоту Eurofighter Typhoon вартістю £3,85 млрд",
+      "original_title": "BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
+      "summary": "Компанія отримала 10‑річний договір на технічне обслуговування, інженерну підтримку та логістику 124 літаків Eurofighter Typhoon, розташованих переважно у північній Англії. За контрактом передбачено модернізацію озброєння, авіоніки та радарних систем, а також збереження 1,2 тисячі робочих місць у оборонному секторі. Це забезпечить безперервну бойову готовність британських винищувачів і підвищить їх роль у захисті повітряного простору НАТО.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet",
+      "published": "2026-12-11T00:01:00+00:00"
+    },
+    {
+      "title": "F-15 може нести до 70 лазерних ракет APKWS II з новими адаптерами",
+      "original_title": "F-15s Could Carry A Whopping 70 Laser-Guided Rockets With New Adapters",
+      "summary": "У США розробили адаптер, який дозволяє встановлювати 70‑мм ракетні підсистеми LAU‑131 на рейки, призначені для повітряних ракет AIM‑9 та AIM‑120. Завдяки цьому F‑15 може брати до десяти підсистем – по п'ять під кожним крилом – що дає загальну кількість 70 лазерних ракет APKWS II, що суттєво підвищує можливості протидії безпілотникам, зокрема в регіонах з високою загрозою дронів.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/air/f-15s-could-carry-a-whopping-70-laser-guided-rockets-with-new-adapters",
+      "published": "2026-12-11T00:49:39+00:00"
     }
   ]
 }

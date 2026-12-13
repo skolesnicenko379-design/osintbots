@@ -1,11 +1,15 @@
 {
   "links": [
     "http://africanews.com/2026/12/12/united-nations-security-council-votes-unanimously-to-extend-sanctions-on-sudan",
+    "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles",
     "https://breakingdefense.com/2026/12/senate-averts-shutdown-passes-funding-stopgap-with-money-for-dod-ai-shipbuilding",
     "https://defensenews.com/opinion/2026/12/11/adversary-drone-cooperation-expands-amid-new-higher-casualty-numbers",
     "https://defensescoop.com/2026/12/11/congress-ndaa-mq-9-reaper-mma-drone-programs",
+    "https://defensescoop.com/2026/12/11/intelligence-community-china-taiwan-warning-strategy",
     "https://gov.uk/government/speeches/the-united-kingdom-will-continue-working-with-syria-and-international-partners-to-help-secure-a-stable-prosperous-and-peaceful-future-for-all-syrians-",
+    "https://middleeasteye.net/live-blog/live-blog-update/iraqi-pm-and-us-special-envoy-tom-barrack-discuss-regional-developments",
     "https://middleeasteye.net/live-blog/live-blog-update/israels-new-defence-minister-looks-forward-deepening-cooperation-us",
+    "https://militarnyi.com/uk/news/finlyandiya-gotuye-novu-oboronu-kordonu-z-rf",
     "https://militarnyi.com/uk/news/geran-5-k5-k-gotovi-bloky-u-kytayi",
     "https://militarnyi.com/uk/news/minoborony-styagnulo-169-mln-grn-inozemnogo",
     "https://militarnyi.com/uk/news/polshha-zamovyla-nimetski-vector-ai",
@@ -14,12 +18,50 @@
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSGZFNV90NUpPVFVlS3lmVm42U3lkSVBnclQyZlhZQ2tHaEc5LWljSUdyU0ViWFM5ckhTMjd2MEJNYTJqZWxBaHQ2amhvWmtLMHRaTVNNUTFXV19JQzlfLV91WWRpVW05Z01Rc3hFRUJWellDNEZVRGJWanAwRHBiR3JZeWk5RnVLQzJWQzFHVGM5UGpmNVNfb3JnNHpETGFGdll6czlGdS1hSm5LeHduMjZiY28tLXNscERYZXJMeW1vUnFaM01kZC1qcDVFR3l2MjNFMVVB",
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd1pqOVV3WGlrVHM5cXZsV3pMdHRONHhld3ZLTHRqSy1qajZzYUVBUjMwS2pkcHhvNHcwdUlQc2l0cmhkVU8teWZkZ3lCT2FDOGktTkViT0tGMERLdWJES1UteVhLZDlwTGx0OFo3R3l2c3otektJVmRrZi0xZUk1UHBhTEpkaE03TGdMektGc3QwNXdpdGhFY2JkS1FtWGs1SGFNMC1Mbk85YkM1R3djcGRpZjVlRlJmdzVJanRjOV82WnlCSTVpM1NUYm9HM1pJVVpXaU9vcjQ",
     "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQ0ZEaklwRV9uTmVWN0w1aE9IQzExOW81NkgwVHJ0OWZkdGREcXJKdF9naFZrR1Q1RmdvU2MxaXl0VmlDdmpmQ2RUejFZWDNLZUhKT0NkQ2hmbDdLXzZITEhpSHJWYW1DZTdYRnA3SkF1VVZldmNNbUd1bFJrdXU5eGJwei12Z0VLbXQtc2xVMnBIMlJsME9iOFdsVkFaT29fQTlVZ3RLTzIxeVdZd2YxQW8wbUZadHJYUUtoRndBV2tUd0Exb3Q0eWwzMFI1b2lJbmJtZGhzZlZ1bmxoMHN3SDMzWjc5N2t4eVhJdjNXLU9STHlzRXJJ",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12VEJUOGd3UXRJZU51cG5VaVlHRWRsc3d2MVdKb0tvX01kRFl2SkZlU1BybHhHX3VxZW93V0ZvZDV5TE5taW00US1vWUFkY0dydC1ieTcwdmZqaFJV",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxObUF6Y19MN1Z0OHdtQjNXZElGUjJyanVLMzlRWldCdGdZTkxpSkZodnFlUlN5bkE2MXpSTk56MHJ6Y1U0eVpnZVlEQ3pTRG5Rb0xlWmlHTWhsNTIyblZhck9nLU9vbzdJSGxpMFJIckNlU2ZSdHRYakx3WGQwZ3g1T3YyRQ",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb0JZYUtBcGhpckRtaG5BOVBZQTlKMFo2Yk5zTGxOR1BZem4tSmYxM3lFVGdqeEdsSjBlN2FOWktCQ0swQmtzQ2xDV285SGZDU0FCTjk0US1pc3ZKQXM5c3UwdTVWVWVrandYU0xnQk1CcVpPeWVoWXdCNzE3V012QzlZVDdxdw",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSzV1MEY0Sm9FeEZwTzdYNXFmZ2VBejM0dHFHeC1rcUpIZWg1R3lMck14MjlMeWJnOF9jVWNnT21pRFVYY1FqbWtwdVZnQmlqUEFDTHZRdUx3Ni1ZeEJaMDlyei04QnJrb0pmWTU0SVdUaGFJOGsyd0E0eU04WXVkQUIyRVVmTXZlQjk1N05ZbnZEZlBV",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcDluaTFfY2NSWlFlRFNHQkpuaVhSbXBEUEhVaEdOeGhJZlV6bnRjNkFkRGc2R2EzLUprVU9LMmNHQXYyd2MzNk1MOHJXaUgwSnJNVldhR25RSnU3NDB1Sk9HZjFITWIyMlNWWnU0WHVtMXVhNDNhaHVmOGdqamZuZ3JEeHhSWlBWbmlBZ2E5TTZmMEZhWEE",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVGdnJfR0VMeUM1MHhRQ3ZOWnNPbUNzY3gxUHUxc1QyS1AyVnhwMF9pWHJOY0ZzdFAyQURtSW5QejZXSHVDRmYwSGdtMGhJYjlnd2VwdTJhTVkzeURGc1Fnb0FTeDJ0RlBlbzR3Sjd0dlNQNnJCU1JvME1wYXJoXzlzYzVCZ01GaFNFUHluZzR3RU52dXZLVC1hNmxDUUlLV0hzTHdVYzZodw",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEljWlJyYkZ4QUlGRXU2SFljWGtrZW90UzRITE84a25uX2FlOWwtN2h3UF9XelhlcXdzMjJ6bWxKcXR0dXBMdnVuQktNVEM1d2xMUHluaDFxTDNPNFpBRzVnWVZGYlJtbEZOR3d3Mzd6Q1ZERlhxcThtUlBHaFU5ckszbFlQMWQ0Zzk1Um4xZXlQc2FUOUcxcGxPTjJNUHlfclZlTGxISzNsVWFnQkVJUUFn",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdUNMb3FILWtQSEl4b0tTblRoNDctcldSMVJQbFJzR01xcl82N0ZEWlVFaXQxa0p3NzVXU2VPTXJ5Z0c2eFpHRW5sWFZzN2pkdmJrbGNNdm5VMm9ubHNqUkZkei1HZTNFSzllRlRJTWNNLWZtSEI4VDc0aVpMNGxNNExzTlgtc3BZTHBWcGd1NXVkZVdNd0RBY1RPVDRXNWJDZHhtVlAwVDZWbUJ6ak1ucGNmR1RMTnJjWGc",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS3U3R1RLNUNzYVJENlhWVExFdEtSYTlKdmZQODBqZERWcGhCOFdiZkZQYzJndVQxdzJrb2ZoSzNreVlUNWxQQTV5bG00TnM5UVdvZTM5d0dYNkxOWm5jMTctWVYwcktfdTgxaTd5aVJZYWdjMTM5Z2VhbHZ0MlljOHVlQjcxcnhhY3UtYzBhUEc2eGZsTGhTdjM2Mm9pVmdhMjBGN3hhUE92ZFJhZ20tbXU4S0JrT2FWOGRjOGJWN0laRTQ",
     "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-219",
+    "https://twz.com/news-features/china-showcases-hardened-aircraft-shelter-designed-to-protect-against-u-s-bunker-busters",
     "https://twz.com/news-features/saudi-arabia-is-sweeping-everything-off-the-artillery-shell-marketplace-ukrainian-arms-maker-warns"
   ],
   "recent_posts": [
+    {
+      "title": "Китай демонструє укріплене сховище для літаків, стійке до американських бомбардувальників",
+      "original_title": "China Showcases Hardened Aircraft Shelter Designed To Protect Against U.S. Bunker Busters",
+      "summary": "На Zhuhai Airshow компанія CITIC Heavy Industries представила модель укріпленого сховища для літаків, виконаного зі слоїв армованого бетону та високопрочного сталевого панциру, яке, за заявами, витримує вибухи потужністю 1 200‑1 800 МПа і захищає від бомб типу «bunker‑buster» вагою до 5 000 фунтів. Сховище розраховане на розміщення принаймні двох винищувачів J‑20, що вказує на його великі розміри та можливість масштабування під різні бази. Це підтверджує активну будівництво ПЛА‑захисних споруд у Китаї (близько 1 500 нових об’єктів з 2010‑х) і підвищує стійкість повітряних сил до високотехнолог",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/news-features/china-showcases-hardened-aircraft-shelter-designed-to-protect-against-u-s-bunker-busters",
+      "published": "2026-12-11T19:27:25+00:00"
+    },
+    {
+      "title": "Армія призначила Carnegie Robotics 606 млн доларів на розробку автономних логістичних транспортних засобів",
+      "original_title": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles",
+      "summary": "Армія США виділила 605,7 млн доларів компанії Carnegie Robotics на розробку системи автономного транспортування (ATV‑S). Підключення автономного програмного забезпечення до тактичних колісних транспортних засобів, зокрема Palletized Load System A2, дозволить зменшити кількість солдат у логістичних конвоїх і підвищити безпеку операцій. Очікується, що впровадження ATV‑S завершиться до 2036 року, що відкриє нові можливості для автономної підтримки фронту.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles",
+      "published": "2026-12-11T19:58:00+00:00"
+    },
+    {
+      "title": "Конгрес просить створити нову стратегію попередження Китаю та Тайваню, оскільки закінчується «вікно Дэвісона»",
+      "original_title": "Congress calls for new IC-led ‘China-Taiwan Warning Strategy’ as ‘Davidson Window’ nears its close",
+      "summary": "Конгрес пропонує створити нову команду розвідки, яка централізує дані про раннє попередження щодо потенційної агресії Китаю проти Тайваню. План передбачає розробку «Стратегії попередження Китаю-Тайваню», що забезпечить швидке сповіщення про зміни в позиціях КНР. Така ініціатива покликана підвищити координацію між військовими та розвідувальними структурами, зменшити ризик стратегічного сюрпризу і посилити здатність США реагувати на потенційну кризу в Тихому океані.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/11/intelligence-community-china-taiwan-warning-strategy",
+      "published": "2026-12-11T20:10:34+00:00"
+    },
     {
       "title": "Саудівська Аравія «загортає» весь ринок артилерійських снарядів, попереджає український виробник",
       "original_title": "Saudi Arabia Is “Sweeping Everything” Off The Artillery Shell Marketplace, Ukrainian Arms Maker Warns",
@@ -191,6 +233,26 @@
       "published": "2026-12-12T20:52:55+00:00"
     },
     {
+      "title": "Пакистан і Росія планують втілити 2030‑й рамковий план у реальну торгівлю",
+      "original_title": "Can Pakistan And Russia Turn The 2030 Framework Into Real Trade A Security Gains? - OpEd - Eurasia Review",
+      "summary": "У статті‑оп‑ед Eurasia Review розглядається, чи зможуть Пакистан і Росія перетворити 2030‑й рамковий план на реальну торгівлю та підвищення безпеки, що потенційно зміцнить їх економічні та стратегічні зв’язки.",
+      "source": "РФ · економіка, бюджет і зовнішня торгівля",
+      "publisher": "Eurasia Review",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS3U3R1RLNUNzYVJENlhWVExFdEtSYTlKdmZQODBqZERWcGhCOFdiZkZQYzJndVQxdzJrb2ZoSzNreVlUNWxQQTV5bG00TnM5UVdvZTM5d0dYNkxOWm5jMTctWVYwcktfdTgxaTd5aVJZYWdjMTM5Z2VhbHZ0MlljOHVlQjcxcnhhY3UtYzBhUEc2eGZsTGhTdjM2Mm9pVmdhMjBGN3hhUE92ZFJhZ20tbXU4S0JrT2FWOGRjOGJWN0laRTQ",
+      "published": "2026-12-12T23:59:59+00:00"
+    },
+    {
+      "title": "Прем'єр-міністри Канади та Індії оприлюднили спільну заяву про відносини",
+      "original_title": "Joint statement by Prime Minister Carney and Prime Minister Modi: Transforming Canada-India relations to strategically shape our shared future - Prime Minister of Canada",
+      "summary": "Прем'єр-міністр Канади та прем'єр-міністр Індії Моді виступили із совмесною заявою, присвяченою трансформації двосторонніх відносин між двома державами та стратегічному формуванню спільного майбутнього. Офіційний документ визначає основні напрямки подальшої взаємодії та партнерства між урядами країн на найвищому рівні.",
+      "source": "Treaties & Agreements",
+      "publisher": "Prime Minister of Canada",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEljWlJyYkZ4QUlGRXU2SFljWGtrZW90UzRITE84a25uX2FlOWwtN2h3UF9XelhlcXdzMjJ6bWxKcXR0dXBMdnVuQktNVEM1d2xMUHluaDFxTDNPNFpBRzVnWVZGYlJtbEZOR3d3Mzd6Q1ZERlhxcThtUlBHaFU5ckszbFlQMWQ0Zzk1Um4xZXlQc2FUOUcxcGxPTjJNUHlfclZlTGxISzNsVWFnQkVJUUFn",
+      "published": "2026-12-13T05:10:08+00:00"
+    },
+    {
       "title": "Польща замовила розвідувальні безпілотники Vector AI від Quantum Systems",
       "original_title": "Польща замовила німецькі безпілотники Vector AI, випробувані в Україні",
       "summary": "Польське Агентство озброєнь оголосило про замовлення кількох десятків комплектів тактичних безпілотників Vector AI з вертикальним зльотом і посадкою (eVTOL). Дрон має розмах крил 2,8 м, максимальну злітну масу 9,5 кг, дальність зв’язку понад 60 км і тривалість польоту до 3 годин, що суттєво розширює можливості ISR польських підрозділів. Завдяки швидкому розгортанню без потреби у злітно‑посадкових смугах, ці системи підвищать оперативну розвідку та спостереження на польсько‑українському фронті.",
@@ -199,6 +261,76 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/polshha-zamovyla-nimetski-vector-ai",
       "published": "2026-12-13T05:51:47+00:00"
+    },
+    {
+      "title": "Прем'єр Іраку та спецпосланець США обговорили регіональну стабільність",
+      "original_title": "Iraqi PM and US special envoy Tom Barrack discuss regional developments",
+      "summary": "Прем'єр-міністр Іраку Алі Фалех аль-Зайді зустрівся в суботу в Багдаді зі спецпосланцем США Томом Барраком. Під час переговорів сторони обговорили двосторонні відносини, регіональні процеси та зусилля щодо сприяння стабільності. За заявою медіаофісу прем'єр-міністра, уряд Іраку продовжує реформи для боротьби з корупцією, захисту державних коштів, зміцнення національного суверенітету та залучення інвестицій, зокрема від американських компаній.",
+      "source": "Middle East Eye",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://middleeasteye.net/live-blog/live-blog-update/iraqi-pm-and-us-special-envoy-tom-barrack-discuss-regional-developments",
+      "published": "2026-12-13T07:24:28+00:00"
+    },
+    {
+      "title": "Фінляндія планує багатошарову оборону кордону з РФ: протитанкові рови, безпілотники",
+      "original_title": "Міни, протитанкові рови та «кілзона»: Фінляндія готує нову систему оборони кордону з РФ",
+      "summary": "Фінляндія розробляє багатошарову систему захисту східного кордону, включаючи протитанкові рови, бетонні «зуби дракона», колючий дріт та так звану «зону знищення», де переважають безпілотні бойові системи. Інтеграція озброєних БПЛА у підрозділи артилерії та створення окремих безпілотних рот підвищить швидкість реакції та зменшить ризик втрат серед особового складу. Така оборона, орієнтована на складний рельєф і кліматичні умови, може суттєво ускладнити можливості Росії у проведенні прикордонних операцій.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/finlyandiya-gotuye-novu-oboronu-kordonu-z-rf",
+      "published": "2026-12-13T07:59:05+00:00"
+    },
+    {
+      "title": "Єгипет отримав $2,3 млрд після завершення оглядів МВФ",
+      "original_title": "Egypt gets access to $2.3bn as IMF completes final program reviews - Arab News",
+      "summary": "Міжнародний валютний фонд завершив фінальні огляди програми підтримки Єгипту, надавши країні доступ до $2,3 млрд. Ці кошти підсилюють фінансову стабільність Єгипту та забезпечують подальше виконання реформ, передбачених у програмі МВФ.",
+      "source": "МВФ, ОЕСР і глобальні макроекономічні прогнози",
+      "publisher": "Arab News",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVGdnJfR0VMeUM1MHhRQ3ZOWnNPbUNzY3gxUHUxc1QyS1AyVnhwMF9pWHJOY0ZzdFAyQURtSW5QejZXSHVDRmYwSGdtMGhJYjlnd2VwdTJhTVkzeURGc1Fnb0FTeDJ0RlBlbzR3Sjd0dlNQNnJCU1JvME1wYXJoXzlzYzVCZ01GaFNFUHluZzR3RU52dXZLVC1hNmxDUUlLV0hzTHdVYzZodw",
+      "published": "2026-12-13T08:06:09+00:00"
+    },
+    {
+      "title": "Долар США піднявся проти євро на фоні очікувань щодо ставок",
+      "original_title": "US dollar gains versus euro on rate outlook - The Business Times",
+      "summary": "Долар США зміцнився відносно євро, оскільки інвестори орієнтуються на перспективи монетарної політики. Підвищення вартості долара відображає очікування змін у процентних ставках, що впливає на валютний курс між США та Європою.",
+      "source": "США · економіка, торгівля й державна політика",
+      "publisher": "The Business Times",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdUNMb3FILWtQSEl4b0tTblRoNDctcldSMVJQbFJzR01xcl82N0ZEWlVFaXQxa0p3NzVXU2VPTXJ5Z0c2eFpHRW5sWFZzN2pkdmJrbGNNdm5VMm9ubHNqUkZkei1HZTNFSzllRlRJTWNNLWZtSEI4VDc0aVpMNGxNNExzTlgtc3BZTHBWcGd1NXVkZVdNd0RBY1RPVDRXNWJDZHhtVlAwVDZWbUJ6ak1ucGNmR1RMTnJjWGc",
+      "published": "2026-12-13T08:08:00+00:00"
+    },
+    {
+      "title": "Ізраїль у політичній кризі через напружені зв’язки з Європою",
+      "original_title": "‘It Is a Policy Crisis’: Israel’s strained European ties draw competing diagnoses - The Jerusalem Post",
+      "summary": "Ізраїль стикається з ускладненими відносинами з Європою, що називається політичною кризою. Аналітики пропонують різні діагнози причин цієї напруги.",
+      "source": "Коридори · IMEC",
+      "publisher": "The Jerusalem Post",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12VEJUOGd3UXRJZU51cG5VaVlHRWRsc3d2MVdKb0tvX01kRFl2SkZlU1BybHhHX3VxZW93V0ZvZDV5TE5taW00US1vWUFkY0dydC1ieTcwdmZqaFJV",
+      "published": "2026-12-13T08:10:44+00:00"
+    },
+    {
+      "title": "Europe adjusts US‑China ties amid Nvidia chip scandal",
+      "original_title": "Europe Recalibrates Ties With the U.S. and China as Nvidia Chip Scandal Deepens Suspicions - Wisevoter",
+      "summary": "Europe is redefining its relationships with the United States and China as a scandal involving Nvidia chips heightens suspicions. The shift reflects growing concerns over technology supply chains and geopolitical risks, influencing European trade and industrial policy toward both partners.",
+      "source": "Китай · економіка, торгівля й промисловість",
+      "publisher": "Wisevoter",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb0JZYUtBcGhpckRtaG5BOVBZQTlKMFo2Yk5zTGxOR1BZem4tSmYxM3lFVGdqeEdsSjBlN2FOWktCQ0swQmtzQ2xDV285SGZDU0FCTjk0US1pc3ZKQXM5c3UwdTVWVWVrandYU0xnQk1CcVpPeWVoWXdCNzE3V012QzlZVDdxdw",
+      "published": "2026-12-13T08:21:00+00:00"
+    },
+    {
+      "title": "EU представила нову торгову стратегію",
+      "original_title": "What does the EU’s new trade strategy mean for businesses? - Cyprus Mail",
+      "summary": "Європейський Союз ухвалив нову торгову стратегію. У статті Cyprus Mail розглядається, як це рішення може вплинути на компанії, що працюють у ЄС. Деталі щодо конкретних змін не надано.",
+      "source": "ЄС · торгівля, угоди й економічна безпека",
+      "publisher": "Cyprus Mail",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcDluaTFfY2NSWlFlRFNHQkpuaVhSbXBEUEhVaEdOeGhJZlV6bnRjNkFkRGc2R2EzLUprVU9LMmNHQXYyd2MzNk1MOHJXaUgwSnJNVldhR25RSnU3NDB1Sk9HZjFITWIyMlNWWnU0WHVtMXVhNDNhaHVmOGdqamZuZ3JEeHhSWlBWbmlBZ2E5TTZmMEZhWEE",
+      "published": "2026-12-13T08:30:00+00:00"
     }
   ]
 }

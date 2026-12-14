@@ -11,7 +11,6 @@
     "https://militarnyi.com/uk/news/rosiyany-pidtverdyly-vtratu-ka-52-pid-chas-vidbyttya-ataky-ukrayinskyh-droniv",
     "https://navalnews.com/naval-news/2026/12/norway-advances-procurement-of-new-standardized-vessels",
     "https://navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden",
-    "https://navalnews.com/naval-news/2026/12/uss-montana-operates-tetra-rov-western-pacific",
     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdVBuZGZocGpwRUZSbUZjU2pvc2NLU1FHQVFiTHUxWS1INTdkT1hNbXE4dFJVMmdyU0Z5cXZvbWEtVTdja28xQlB0ODc5YlhwVHlUNFRLYUZ6cXNYdmdyQ1JCRWVnYXBCWDdEMDktMlZCcks1bFU3bEJ6LVBFM0lqdmV4ZUl3UW5LTjYxaVVQQW1iY05wRWNpaG9aY19NOGt6bFFVTnk0cmc5Rk4ybW00b3BJbFR5Z3dYbUtqWkhSTDZZUTdqQjNNLW44THZfNlF3a1NjYS1mU2ZDT2tmekE",
     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYW9xUXl1YVF3VEQ4bGtmX1NZUGw0bGRYM0xNT3lYaTBvNkFnMkpabWl6RS1PQmpqRlNkLWQ4QVBwcE84dVV2UzIyakt0MmU3VTFyV3lMNHdXNDB5V01wX1Fab2U0eTFVWU5OMVFON0ZnUm1SVWRaYklVZjR3b1hhYzI1WDRwN2NfYjNDWnFINF9USF9KbnJSdjZheDBDLTd2ZEV2QndyTUpZVnJoYUhfdWRUWnVVV0JYUGVXeUR5RUZIZm5oaUhRbFd1VUthNEhVSnA5ZGN5N0dyWmxwSXlqRG1Sd2Zkejg1M2JrRjJBbkVkVDRi",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12VEJUOGd3UXRJZU51cG5VaVlHRWRsc3d2MVdKb0tvX01kRFl2SkZlU1BybHhHX3VxZW93V0ZvZDV5TE5taW00US1vWUFkY0dydC1ieTcwdmZqaFJV",
@@ -26,19 +25,10 @@
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeWctSi13RjI3WFE4cFBuV2ZqcWphd09sUDJTN3ZTaDZkeGNtcC00SGlSM2E2UE5oZkdsYUZhOGdJNm1fYnpqVG5IWHdNa1RTc292RzdnLWpjSGt4cTk1ZUh2alRiYXhtaWlRLWU5V0ZmeUFnYlBfaXFEOS1wanp2a2ljTEtDYk1YYUwtdVNSOXNFb3VMWmhON0REdXpmYlhGNVFfMmhmOWM2Wlg0QnRwLUt3",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdUNMb3FILWtQSEl4b0tTblRoNDctcldSMVJQbFJzR01xcl82N0ZEWlVFaXQxa0p3NzVXU2VPTXJ5Z0c2eFpHRW5sWFZzN2pkdmJrbGNNdm5VMm9ubHNqUkZkei1HZTNFSzllRlRJTWNNLWZtSEI4VDc0aVpMNGxNNExzTlgtc3BZTHBWcGd1NXVkZVdNd0RBY1RPVDRXNWJDZHhtVlAwVDZWbUJ6ak1ucGNmR1RMTnJjWGc",
     "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOWUU2Z09OaVd4bmE5SC00LUVGVThLbW1ZZHpvNHhaQUF0OXBYT1pVU09scmdXUXlUSGFFMjk3U2dyYVJSVF96NzdVOFB4dVlUUVlnVm5RcVJKalcwaHNyUFR1azJsMWZjd3RHTWFVcXhkSUR6YW9UOU1GUVBfWVlHTGdUN1dHNUFiMm1BOExadXplc3JFd0R6M2ZUYzhjVmJaNl9VYmhWYXNfQ0hDYkFJU3B4NVh4OXNjTy1ib1dDVzlycjF5ei1TRHcyelZVRmluRW9lakx2U0RGR0xvRU1qdEdZSEZEZUFrYTEwOHJOajFJakx2eXJoVnBVaTZOYUhoRC1DMThteWthaE9wX1YzNGZlczhoQUt3eWJXVWt4YVhOU1IxbVlDTXVYV1otRHRBWkl6Tnp6VHNXem9vd29Xaw",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS3U3R1RLNUNzYVJENlhWVExFdEtSYTlKdmZQODBqZERWcGhCOFdiZkZQYzJndVQxdzJrb2ZoSzNreVlUNWxQQTV5bG00TnM5UVdvZTM5d0dYNkxOWm5jMTctWVYwcktfdTgxaTd5aVJZYWdjMTM5Z2VhbHZ0MlljOHVlQjcxcnhhY3UtYzBhUEc2eGZsTGhTdjM2Mm9pVmdhMjBGN3hhUE92ZFJhZ20tbXU4S0JrT2FWOGRjOGJWN0laRTQ"
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS3U3R1RLNUNzYVJENlhWVExFdEtSYTlKdmZQODBqZERWcGhCOFdiZkZQYzJndVQxdzJrb2ZoSzNreVlUNWxQQTV5bG00TnM5UVdvZTM5d0dYNkxOWm5jMTctWVYwcktfdTgxaTd5aVJZYWdjMTM5Z2VhbHZ0MlljOHVlQjcxcnhhY3UtYzBhUEc2eGZsTGhTdjM2Mm9pVmdhMjBGN3hhUE92ZFJhZ20tbXU4S0JrT2FWOGRjOGJWN0laRTQ",
+    "https://theafricareport.com/439369/us-africa-week-ahead-trump-hosts-kenya-and-nigeria-at-g20"
   ],
   "recent_posts": [
-    {
-      "title": "Підводний човен USS Montana випустив і підняв ROV TETRA у західному Тихому океані",
-      "original_title": "USS Montana Operates Torpedo-Tube Launched TETRA ROV in Western Pacific",
-      "summary": "Підводний човен класу Virginia USS Montana (SSN 794) під час першого розгортання у західному Тихому океані успішно запустив і підняв дистанційно кероване підводне засобі (ROV) TETRA через торпедний трубопровід. Це дозволяє здійснювати реальний час контрольовані підводні розвідки, підвищуючи обізнаність про підводний простір та розширюючи можливості розвідки та виявлення загроз у регіоні.",
-      "source": "Naval News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://navalnews.com/naval-news/2026/12/uss-montana-operates-tetra-rov-western-pacific",
-      "published": "2026-12-12T20:52:55+00:00"
-    },
     {
       "title": "Пакистан і Росія планують втілити 2030‑й рамковий план у реальну торгівлю",
       "original_title": "Can Pakistan And Russia Turn The 2030 Framework Into Real Trade A Security Gains? - OpEd - Eurasia Review",
@@ -288,6 +278,16 @@
       "channel": "miltech",
       "link": "https://defensenews.com/video/2026/12/14/pay-increases-coming-for-troops-defense-news-weekly-full-episode-12-15-26",
       "published": "2026-12-14T14:07:53+00:00"
+    },
+    {
+      "title": "Президент США Дональд Трамп приймає лідерів Кенії, Нігерії та Єгипту на саміті G20 у Флориді",
+      "original_title": "US-Africa Week Ahead: Trump hosts Kenya and Nigeria at G20 summit",
+      "summary": "Цього тижня у Доралі, штат Флорида, президент США Дональд Трамп приймає президентів Кенії Вільяма Руто, Нігерії Болу Тінубу та Єгипту Абдель Фаттаха ас-Сісі для участі у саміті G20. За словами державного секретаря Марко Рубіо, форум зосереджений на економічних можливостях, енергетиці та спільному інвестуванні. Раніше кенійське міністерство гірничої промисловості обрало американський консорціум Frontier Minerals Consortium кращим претендентом на розробку родовищ ніобію та рідкісноземельних елементів на пагорбі Мріма.",
+      "source": "The Africa Report",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://theafricareport.com/439369/us-africa-week-ahead-trump-hosts-kenya-and-nigeria-at-g20",
+      "published": "2026-12-14T14:17:16+00:00"
     },
     {
       "title": "Франція випробувала імітатор маневрувальної бойової частини на ракеті SyLEx",

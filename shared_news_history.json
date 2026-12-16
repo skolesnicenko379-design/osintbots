@@ -1,117 +1,38 @@
 {
   "links": [
+    "http://africanews.com/2026/12/15/ghana-urges-end-to-strait-of-hormuz-stand-off-as-iran-puts-blame-on-us",
+    "http://africanews.com/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity",
     "https://breakingdefense.com/2026/12/beyond-the-tyranny-of-distance-rethinking-military-readiness-in-the-pacific",
     "https://breakingdefense.com/2026/12/eu-backs-visa-ban-for-foreign-personnel-who-served-with-russian-military",
+    "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/15/council-reaffirms-importance-of-eu-s-maritime-security-strategy",
+    "https://consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026",
+    "https://consilium.europa.eu/en/press/press-releases/2026/12/16/fishing-opportunities-for-2027-in-eu-and-non-eu-waters-council-reaches-agreement",
     "https://defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses",
     "https://defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria",
     "https://defensenews.com/video/2026/12/14/pay-increases-coming-for-troops-defense-news-weekly-full-episode-12-15-26",
+    "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day",
     "https://europarl.europa.eu/news/en/press-room/20261210IPR49331",
     "https://europarl.europa.eu/news/en/press-room/20261210IPR49332",
-    "https://middleeasteye.net/live-blog/live-blog-update/un-chief-calls-new-israeli-government-allow-gaza-aid",
+    "https://gov.uk/government/speeches/the-challenge-before-us-is-not-simply-to-recognise-young-peoples-contribution-to-peace-but-to-support-it-uk-statement-at-the-un-security-council",
     "https://militarnyi.com/uk/news/bmp-cv90-provalyly-protyminni-vyprobuvannya",
     "https://militarnyi.com/uk/news/frantsiya-vyprobuvala-imitator-manevruvalnoyi-bojovoyi-chastyny",
-    "https://militarnyi.com/uk/news/jaguar-serval-belgiya-posylyty-vijska",
-    "https://militarnyi.com/uk/news/rosiyany-pidtverdyly-vtratu-ka-52-pid-chas-vidbyttya-ataky-ukrayinskyh-droniv",
+    "https://militarnyi.com/uk/news/syly-oborony-atakuvaly-permskyj-porohovoj-zavod-shho-vyroblyaye-palyvo-dlya-balistychnyh-raket-rf",
     "https://militarnyi.com/uk/news/u-bolgariyi-zatrymaly-ukrayintsya-za-pidozroyu-v-pidgotovtsi-dyversij-na-krytychnij-infrastrukturi",
     "https://navalnews.com/naval-news/2026/12/kongsberg-nsm-sl-submarine-cruise-missile-spain-solo-funding",
     "https://navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden",
     "https://navalnews.com/naval-news/2026/12/us-diu-autonomous-vehicle-orchestrator-winners",
     "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQa0podDMxUVRUb01YcUhNMVZ5RjV4XzdsdEM2YmcwWUI0bWF2WHVTQ1lCV0k3UVpIRlNWRG0yX0Zhek8wNVF2a01Zc1JNU3hIVzZzeElwZzVVSExXbVdXXzBOck5SdjB2WVhrZWJlLVltazRveUZIZTFfeDluekotM29Relo1YmhGNmRWcGZiYkI4MExQeWZMQmgyZEVocE5oNVVHd0xoeDBvTl9oNERxVXZuWWFjVjgydlNsVXljUHpTRU9TNkk3MEdQTl9PYlNFTmlCZWNaMlJqa284TjhkaERVNWhTQndVbmdUdXJMZGVWOUd1YTNKNzRXd0vSAYICQVVfeXFMTkRpaTJ2ZVZuX1BkR0VxU3Z3bHNlTTQxNnB1eWtDaXd0eWZ0ckxqcUlfSWxBbmRTS0Z0cmFKTTlGV3hHcEgzYVZHYjN5dUZFaUpIOHMta2NlVlBXWFNfaVI0MUQ4ZXFJR05LbWxVMEY2Tmx1cFFfS09NMnhOa1FQaUdnNG93Wi1fTE1vcDJuQ0RoNE10aUljMEo4OEtHX1kwTnJBWFlCVHZCOV94SGZ6SVpFVElrSWVSM2pqT1l2YkhuYlNSWTJDSGt3aVZBQnd1NFA5RGEyWUo0MkhaaGRSSGloUDg4bVd1bXBPQWJ5dFZ5Wmd1Rk1DTWhxTWlOTGc3dmVn",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aRlU2aGRUeng5b1d5VzhKd2d1WlRQdDh4VGMtd1VZdVJwdFoydWNOR0FDc2RkN1VORGVnLUVqRkkwNmhxbkUwYlBPT0dOZXBfem90OUZhZjluMzh2M1NFTng2YXczVGpGZ3JxZFJRVXhXWlBCMF93NQ",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeUtHd0Jla214dk5KNXM0RnY3bGg4Rm9jMzhOanhza1hYSHFpVkZiM3JRNTN1YzlvOG5FZm9TRE5QWmVTV2RLejlVbkhDQXJDLTVCdVNKa2NpUlQ2dzFndXgtb2Rtc3AzS1h4dlpkX0xvdjdjTU1kVHk3VVNCXy1wb2tB",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcGc3N01BemxXZVVHODE2a3FfeFhQM21oZUllSG5OaUNxczNGRzcyaE84dVRQWkhCZHpNRmJKRURlR0I0b2N6Ykp5ZHdMOEdzSFIyS1lHNkRqaW5abEdYMnJqYm9HaE9SRk0zdUZoRHR4bzJzdWJ3T0dqM0pkNjZnaVlFdmQ",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSU51U0JNX2t3U0NCWC1fU1I0UmJhVXVQRzc0dlZGaVZsQWNWek1ibjNYaTlJY1RBMkUyYnpadHRaMXRwRnZkSE1ESW04bGNEQmMwR1RUbmtVNmNxVmxDSE9kOWdralZoN2s2a294Ti00Qm5yZ0xrR2Rxb0dVOVdOR0dXZkNrTjF5blpGY2N0Vks",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWIydXBIOE5ZSVBBWExZRTNEdFE4R25NTlk5ZjVBbXhVTUotdFZaWUVQd0ROOWFhSFpCY0xOR05YWkhtay1vSm1MTEEyM2h1aExQZGJNQlFwb3JyeWZpVW9helAwMVFjWW5YRFZ4dTdxT1VCbVR3T0ljckFpMXRCQzg3M1lLaHJQVkpVS3cyN08wZXlMSWc",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWXNrMXRxMnZhNzdINkVpU0tyS05MeTV2YkZDMGt6TUt3TGoxNWVZUUpsZHJDZzl5blNCTGFGX3BqdUVZUDVHdkhxdVJjMF9SZl9KVzl2RXVTbUFpQThlVkZkN29rM1IxcHVhSWltZU84QXJOOEQyTGpycjdtVXUzYlowODNNY3RxNVRZVDhpdjFNU0dNeFHSAZwBQVVfeXFMT3J4YVNMYUN0WFRDdnNXTHo2dksxYnd4ZUZEOHQydkVicVVOdFdlSlE2aUNmYlkzLUxXdEdXSC11UGFQTkU3X2ROMExpTVhoTHlhQm9aaEtvRDFiOFJlTWJFSmRuNDhob29uQlBORHB1M0lVeGhJWHd6UEF6WlRyVmxBWjdyVE5jVzVVSHpmRTNGa2pLQm12eEdNS0ti",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd29qMlRwSEVTTGt4NGxFb2MyR3M4UlpxdlEyUE96cWtxTm9VWEdiSjExbmtKZUM5VFlEdERxLVRDWFptNGJ3RjVlTU9odnNPckZveUdEcG5WeUV0ajJLVUhuTE9qUUZDcUlZMWVXdjNkUE8yclh5YlFqMkhqWEFXckhrSkVaYnVUdnFJVVBCMGFQRnItUW1QQXdVU2lVdWlwV1FkV2Nn",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeWctSi13RjI3WFE4cFBuV2ZqcWphd09sUDJTN3ZTaDZkeGNtcC00SGlSM2E2UE5oZkdsYUZhOGdJNm1fYnpqVG5IWHdNa1RTc292RzdnLWpjSGt4cTk1ZUh2alRiYXhtaWlRLWU5V0ZmeUFnYlBfaXFEOS1wanp2a2ljTEtDYk1YYUwtdVNSOXNFb3VMWmhON0REdXpmYlhGNVFfMmhmOWM2Wlg0QnRwLUt3",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmowUTZFWUJzN1A0OUlzbDVCY0Q5Y2FWZ3M2aWZrajIxQ1pETTBYOXZtQlZwRUdqSkhXd2xYRjY2RmNZUzk1T2hWU2VVRXdDdkF4WlY1WU5lemR6SktFam5UdzFFYmhMb0llQmtSdnpUa0ZKbDg3WkRlMTF4TWpkWjUtS05SV3NmUmxxNGNQRkctSDVZT21CRnBCN0MtakRoc3pUYkVRNTRNb3lES2pTN0owazdtdw",
-    "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOWUU2Z09OaVd4bmE5SC00LUVGVThLbW1ZZHpvNHhaQUF0OXBYT1pVU09scmdXUXlUSGFFMjk3U2dyYVJSVF96NzdVOFB4dVlUUVlnVm5RcVJKalcwaHNyUFR1azJsMWZjd3RHTWFVcXhkSUR6YW9UOU1GUVBfWVlHTGdUN1dHNUFiMm1BOExadXplc3JFd0R6M2ZUYzhjVmJaNl9VYmhWYXNfQ0hDYkFJU3B4NVh4OXNjTy1ib1dDVzlycjF5ei1TRHcyelZVRmluRW9lakx2U0RGR0xvRU1qdEdZSEZEZUFrYTEwOHJOajFJakx2eXJoVnBVaTZOYUhoRC1DMThteWthaE9wX1YzNGZlczhoQUt3eWJXVWt4YVhOU1IxbVlDTXVYV1otRHRBWkl6Tnp6VHNXem9vd29Xaw",
     "https://theafricareport.com/439369/us-africa-week-ahead-trump-hosts-kenya-and-nigeria-at-g20",
-    "https://twz.com/air/usaf-accelerating-1000-mile-range-air-to-air-missile-program"
+    "https://twz.com/air/usaf-accelerating-1000-mile-range-air-to-air-missile-program",
+    "https://twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims"
   ],
   "recent_posts": [
-    {
-      "title": "Росія підтвердила втрату гелікоптера Ка‑52 під час відбиття українських дронів",
-      "original_title": "Росіяни підтвердили втрату Ка-52 під час відбиття атаки українських дронів",
-      "summary": "Під час відбиття атаки українських безпілотників у Росії загинув командир екіпажу та штурман гелікоптера‑ударника Ка‑52. Ка‑52 – двомісний штурмовий вертоліт, озброєний 30‑мм автоматичною гарматою та ракетами, використовується для підтримки наземних сил. Втрата одного літака і досвідченого командира скорочує бойову спроможність російських ВПС у західному секторі.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/rosiyany-pidtverdyly-vtratu-ka-52-pid-chas-vidbyttya-ataky-ukrayinskyh-droniv",
-      "published": "2026-12-13T19:31:49+00:00"
-    },
-    {
-      "title": "Бельгійський парламент схвалив додаткову закупівлю бронемашин Serval і Jaguar",
-      "original_title": "Jaguar та Serval: Бельгія готується посилити сухопутні війська додатковими бронемашинами",
-      "summary": "Парламентський комітет Бельгії затвердив продовження закупівлі багатофункціональних бронемашин Serval та колісних розвідувальних машин Jaguar у рамках стратегічного партнерства CaMo з Францією. Ці машини підвищать мобільність та розвідувальні можливості сухопутних сил, забезпечуючи кращу сумісність з французькою армією. Додаткові поставки розширять арсенал Бельгії та зміцнять її обороноздатність у Європі.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/jaguar-serval-belgiya-posylyty-vijska",
-      "published": "2026-12-13T19:51:36+00:00"
-    },
-    {
-      "title": "Rare Earth Shortages Heighten Stakes for Trump‑Xi Meeting",
-      "original_title": "Rare Earth Shortages Raise the Stakes for Trump’s Meeting With Xi - The New York Times",
-      "summary": "Rare earth shortages are increasing the importance of the upcoming meeting between U.S. President Donald Trump and Chinese President Xi Jinping, according to The New York Times. The scarcity of these critical minerals, largely supplied by China, adds pressure to the bilateral talks.",
-      "source": "Китай · торгівля, угоди й обмеження",
-      "publisher": "The New York Times",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1aRlU2aGRUeng5b1d5VzhKd2d1WlRQdDh4VGMtd1VZdVJwdFoydWNOR0FDc2RkN1VORGVnLUVqRkkwNmhxbkUwYlBPT0dOZXBfem90OUZhZjluMzh2M1NFTng2YXczVGpGZ3JxZFJRVXhXWlBCMF93NQ",
-      "published": "2026-12-13T22:40:07+00:00"
-    },
-    {
-      "title": "ООН закликала новий уряд Ізраїлю збільшити постачання гуманітарної допомоги до Гази",
-      "original_title": "UN chief calls for new Israeli government to allow Gaza aid in",
-      "summary": "Управління ООН з координації гуманітарних питань звернулося до нового уряду Ізраїлю з вимогою збільшити обсяги гуманітарної допомоги до сектора Газа на тлі зимового періоду. Заступник генерального секретаря ООН з гуманітарних питань Том Флетчер зазначив, що за часів колишнього прем'єр-міністра Беньямін Нетаньягу відомство стикалося з перешкодами для доступу на територію. Водночас новий міністр закордонних справ Ізраїлю Яїр Лапід назвав страждання палестинців гуманітарною трагедією, що демонструє риторичну зміну порівняно з попередньою адміністрацією, хоча ізраїльські удари по Газі тривають.",
-      "source": "Middle East Eye",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "https://middleeasteye.net/live-blog/live-blog-update/un-chief-calls-new-israeli-government-allow-gaza-aid",
-      "published": "2026-12-13T23:20:01+00:00"
-    },
-    {
-      "title": "Зростає індикатор ділової впевненості BOJ, підкріплюючи підвищення ставок",
-      "original_title": "BOJ’s Key Business Sentiment Gauge Rises, Supporting Rate Hike - Bloomberg.com",
-      "summary": "Індикатор ділової впевненості, ключовий для Банку Японії, піднявся, що посилює аргументи на користь підвищення процентних ставок. Позитивна динаміка настроїв у бізнесі вважається підтримкою можливого кроку монетарної політики щодо підвищення ставок.",
-      "source": "Японія · монетарна політика",
-      "publisher": "Bloomberg.com",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeWctSi13RjI3WFE4cFBuV2ZqcWphd09sUDJTN3ZTaDZkeGNtcC00SGlSM2E2UE5oZkdsYUZhOGdJNm1fYnpqVG5IWHdNa1RTc292RzdnLWpjSGt4cTk1ZUh2alRiYXhtaWlRLWU5V0ZmeUFnYlBfaXFEOS1wanp2a2ljTEtDYk1YYUwtdVNSOXNFb3VMWmhON0REdXpmYlhGNVFfMmhmOWM2Wlg0QnRwLUt3",
-      "published": "2026-12-14T00:09:00+00:00"
-    },
-    {
-      "title": "Коста та Вон дер Лейен зустрілися з Кіним у Майамі",
-      "original_title": "Joint read-out from President António Costa and President Ursula von der Leyen following their meeting with President Xi Jinping, Miami, 13 December 2026 - Council, European Union",
-      "summary": "On 13 Dec 2026, Portuguese PM António Costa and EU Commission President Ursula von der Leyen met with Chinese President Xi Jinping in Miami. They issued a joint read‑out summarizing the discussion, reaffirming cooperation on trade, climate, security, and EU‑China relations. The read‑out was released by the Council of the European Union. It highlighted commitments to strengthen economic ties and address global challenges.",
-      "source": "Bilateral Meetings",
-      "publisher": "Council, European Union",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxOWUU2Z09OaVd4bmE5SC00LUVGVThLbW1ZZHpvNHhaQUF0OXBYT1pVU09scmdXUXlUSGFFMjk3U2dyYVJSVF96NzdVOFB4dVlUUVlnVm5RcVJKalcwaHNyUFR1azJsMWZjd3RHTWFVcXhkSUR6YW9UOU1GUVBfWVlHTGdUN1dHNUFiMm1BOExadXplc3JFd0R6M2ZUYzhjVmJaNl9VYmhWYXNfQ0hDYkFJU3B4NVh4OXNjTy1ib1dDVzlycjF5ei1TRHcyelZVRmluRW9lakx2U0RGR0xvRU1qdEdZSEZEZUFrYTEwOHJOajFJakx2eXJoVnBVaTZOYUhoRC1DMThteWthaE9wX1YzNGZlczhoQUt3eWJXVWt4YVhOU1IxbVlDTXVYV1otRHRBWkl6Tnp6VHNXem9vd29Xaw",
-      "published": "2026-12-14T00:28:01+00:00"
-    },
-    {
-      "title": "Індія та Канада підписали торгову угоду",
-      "original_title": "After India-Canada trade deal, raise the game at home - The Indian Express",
-      "summary": "Індія і Канада завершили переговори та підписали нову торгову угоду. Угода відкриває можливості для розширення двосторонньої торгівлі, що може підвищити обсяги експорту‑імпорту між країнами.",
-      "source": "Глобальні сировинні ринки",
-      "publisher": "The Indian Express",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWXNrMXRxMnZhNzdINkVpU0tyS05MeTV2YkZDMGt6TUt3TGoxNWVZUUpsZHJDZzl5blNCTGFGX3BqdUVZUDVHdkhxdVJjMF9SZl9KVzl2RXVTbUFpQThlVkZkN29rM1IxcHVhSWltZU84QXJOOEQyTGpycjdtVXUzYlowODNNY3RxNVRZVDhpdjFNU0dNeFHSAZwBQVVfeXFMT3J4YVNMYUN0WFRDdnNXTHo2dksxYnd4ZUZEOHQydkVicVVOdFdlSlE2aUNmYlkzLUxXdEdXSC11UGFQTkU3X2ROMExpTVhoTHlhQm9aaEtvRDFiOFJlTWJFSmRuNDhob29uQlBORHB1M0lVeGhJWHd6UEF6WlRyVmxBWjdyVE5jVzVVSHpmRTNGa2pLQm12eEdNS0ti",
-      "published": "2026-12-14T00:30:12+00:00"
-    },
-    {
-      "title": "Ізраїль просить ЄС зупинити санкції",
-      "original_title": "Eisenkot asks EU to halt moves to sanction Israel - Jewish Telegraphic Agency",
-      "summary": "Ізраїльський міністр закордонних справ Іцхак Ейзенкот закликав Європейський Союз припинити розгляд санкцій проти Ізраїлю. За його словами, подальші кроки щодо обмежень можуть ускладнити економічну співпрацю та торгівлю між ЄС і Ізраїлем.",
-      "source": "ЄС · економіка, торгівля й промислова політика",
-      "publisher": "Jewish Telegraphic Agency",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSU51U0JNX2t3U0NCWC1fU1I0UmJhVXVQRzc0dlZGaVZsQWNWek1ibjNYaTlJY1RBMkUyYnpadHRaMXRwRnZkSE1ESW04bGNEQmMwR1RUbmtVNmNxVmxDSE9kOWdralZoN2s2a294Ti00Qm5yZ0xrR2Rxb0dVOVdOR0dXZkNrTjF5blpGY2N0Vks",
-      "published": "2026-12-14T00:40:48+00:00"
-    },
     {
       "title": "Saab доставив перший бойовий катер CB90 CX Швеції",
       "original_title": "Saab delivers first Combat Boat 90 CX to Sweden",
@@ -331,6 +252,96 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/bmp-cv90-provalyly-protyminni-vyprobuvannya",
       "published": "2026-12-15T12:34:07+00:00"
+    },
+    {
+      "title": "Міністр закордонних справ Ірану заявив про умови відкриття Ормузької протоки",
+      "original_title": "Ghana urges end to Strait of Hormuz stand off as Iran puts blame on US",
+      "summary": "Під час візиту до Аккри у вівторок міністр закордонних справ Ірану заявив, що Ормузька протока може бути відкрита протягом двох днів, якщо Вашингтон виконає свої зобов'язання. Його ганський колега підкреслив необхідність припинення протистояння. Ця дипломатична взаємодія відбулася на тлі напруженості між Іраном та США щодо статусу протоки.",
+      "source": "Africanews",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "http://africanews.com/2026/12/15/ghana-urges-end-to-strait-of-hormuz-stand-off-as-iran-puts-blame-on-us",
+      "published": "2026-12-15T19:12:49+00:00"
+    },
+    {
+      "title": "Україна та Росія обмінялися по 500 військовополоненими",
+      "original_title": "Ukraine: Emotional scenes as 500 soldiers return from Russian captivity",
+      "summary": "У вівторок відбувся обмін 500 українськими військовослужбовцями, які повернулися з російського полону, та 500 російськими військовополоненими, яких відпустила Київська сторона. Ця подія стала першим етапом реалізації історичної угоди між двома країнами. Повернення супроводжувалося емоційними сценами радості та тривожного очікування серед рідних та колег. Обмін підтверджує встановлення формального дипломатичного контакту для вирішення гуманітарних питань у контексті конфлікту.",
+      "source": "Africanews",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "http://africanews.com/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity",
+      "published": "2026-12-15T21:05:13+00:00"
+    },
+    {
+      "title": "Великобританія підтвердила фінансування захисту правозахисників у Раді Безпеки ООН",
+      "original_title": "The challenge before us is not simply to recognise young people's contribution to peace, but to support it: UK statement at the UN Security Council",
+      "summary": "Посол Великої Британії в ООН Кейт Фостер під час засідання Ради Безпеки щодо молоді, миру та безпеки заявила про зобов'язання країни підтримувати повну участь молоді в миротворчості. Лондон наголосив, що з моменту створення Фонду миротворчих зусиль ООН внесено понад 200 млн фунтів стерлінгів. Крім того, Велика Британія виділила додаткові 6 млн фунтів на Глобальний фонд захисту «Lighthouse» для надання екстреної допомоги правозахисникам у зонах високого ризику.",
+      "source": "FCDO (Британія)",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://gov.uk/government/speeches/the-challenge-before-us-is-not-simply-to-recognise-young-peoples-contribution-to-peace-but-to-support-it-uk-statement-at-the-un-security-council",
+      "published": "2026-12-15T21:18:27+00:00"
+    },
+    {
+      "title": "Лідери G20 схвалили декларацію у Майамі",
+      "original_title": "G20 summit - Doral Declaration - Miami, United States, 14-15 December 2026",
+      "summary": "14‑15 грудня 2026 року лідери G20 зібралися в Майамі, США, і офіційно затвердили Doral Declaration. Прийняття декларації фіксує спільні позиції учасників щодо економічних та фінансових питань, що обговорювалися на саміті.",
+      "source": "Рада ЄС",
+      "publisher": "Рада ЄС",
+      "channel": "economy",
+      "link": "https://consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026",
+      "published": "2026-12-15T21:22:00+00:00"
+    },
+    {
+      "title": "Конгрес скасував правило, що спрощувало ухвалення $1,1 трлн оборонного законопроекту",
+      "original_title": "House scuttles rule to advance $1.1T defense policy bill",
+      "summary": "У Конгресі представники республіканців двічі об'єдналися з демократами, щоб скасувати правило, яке мало прискорити розгляд Національного оборонного законопроекту (NDAA) на $1,1 трлн. Це ускладнює процес ухвалення бюджету та може затримати фінансування оборонних програм, включаючи закупівлю нових систем озброєння. Наслідком може стати відстрочка модернізації військових платформ і зниження темпів постачання техніки.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill",
+      "published": "2026-12-15T22:20:09+00:00"
+    },
+    {
+      "title": "Середні безпілотні поверхневі судна можуть замінити авіаносці США у блокаді Ормузської протоки",
+      "original_title": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
+      "summary": "За словами виконуючого обов'язки міністра Військово-морських сил Хунґа Као, середні безпілотні поверхневі судна (MUSV) довжиною до 295 футів можуть виконувати різноманітні місії – від протипідводних операцій до носіїв сенсорів і довготривалих озброєнь. Використання їх дозволило б скоротити кількість необхідних есмінців класу Arleigh Burke майже вдвічі, замінивши 15 кораблів сімома. Однак серійне введення MUSV у склад флоту передбачено не раніше четвертого кварталу 2027 р., що ставить під сумнів їхню роль у довготривалій блокаді Ормузської протоки.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
+      "published": "2026-12-15T22:53:16+00:00"
+    },
+    {
+      "title": "Пентагон оголосив про нову автономну військову команду та план «Drone Dominance»",
+      "original_title": "DOD-led industry day, new Hegseth memo reflect Trump administration’s latest plans for Autonomous Warfare Command",
+      "summary": "На Industry Day у Вірджинії Міністр оборони Піт Хегсетх представив ініціативу Autonomous Warfare Command — чотиризірковий штаб, який має об’єднати розпорошені підрозділи безпілотників і робототехніки всіх родів військ. Під час заходу анонсовано вісім напрямків продукції «Elite 8» з загальним фінансуванням понад 10 млрд доларів, включаючи коротко‑ та довго‑дальність ударні дрони, підводні та наземні безпілотники, а також системи протидії дронам. Це свідчить про масштабний перехід до масового виробництва та швидшого впровадження автономних систем у бойових діях.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day",
+      "published": "2026-12-15T23:54:01+00:00"
+    },
+    {
+      "title": "Рада ЄС погодила рибальські квоти на 2027 рік",
+      "original_title": "Fishing opportunities for 2027 in EU and non-EU waters: Council reaches agreement",
+      "summary": "Рада Європейського Союзу досягла політичної угоди щодо рибальських можливостей у 2027 році в Атлантичному та Північному морях, а також у Середземному та Чорному морях. Угода визначає рамки розподілу квот для країн‑учасниць, що вплине на планування та обсяг рибальської діяльності в зазначених регіонах.",
+      "source": "Рада ЄС",
+      "publisher": "Рада ЄС",
+      "channel": "economy",
+      "link": "https://consilium.europa.eu/en/press/press-releases/2026/12/16/fishing-opportunities-for-2027-in-eu-and-non-eu-waters-council-reaches-agreement",
+      "published": "2026-12-16T02:07:00+00:00"
+    },
+    {
+      "title": "Сили оборони України атакували Пермський пороховий завод – виробник ракетного палива РФ",
+      "original_title": "Сили оборони атакували «Пермский пороховой завод», що виробляє паливо для балістичних ракет РФ",
+      "summary": "У ніч на 16 грудня українські Сили оборони завдали удару по ФКП «Пермський пороховий завод», ключовому підрозділі російського оборонно‑промислового комплексу, що виготовляє твердий ракетний паливний склад для міжконтинентальних ракет «Тополь», «Булава», «Ярс», а також реактивних систем «Град» і «Смерч». Пошкодження заводу може призвести до тимчасового скорочення постачання ракетного палива, що ускладнить виробництво та модернізацію стратегічних ракетних систем РФ. Оскільки завод входить до холдингу «Спецхимія», підконтрольного «Ростех», його часткове виведення з експлуатації може мати довгостр",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/syly-oborony-atakuvaly-permskyj-porohovoj-zavod-shho-vyroblyaye-palyvo-dlya-balistychnyh-raket-rf",
+      "published": "2026-12-16T05:59:36+00:00"
     }
   ]
 }

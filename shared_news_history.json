@@ -1,23 +1,31 @@
 {
   "links": [
+    "http://africanews.com/2026/12/17/mogadiscio-denonce-la-nomination-dun-emissaire-emirati-au-somaliland",
     "https://army-technology.com/analyst-comment/rise-of-european-neo-primes",
     "https://army-technology.com/features/forecast-israel-defence-market-data-2026-2035",
     "https://breakingdefense.com/2026/12/army-names-lockheed-deployment-manager-for-next-gen-command-and-control",
+    "https://breakingdefense.com/2026/12/congress-leaves-a-long-defense-to-do-list-heading-into-2027",
     "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment",
     "https://breakingdefense.com/2026/12/how-congress-is-tackling-the-right-to-repair-issue",
     "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal",
     "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/16/fishing-opportunities-for-2027-in-eu-and-non-eu-waters-council-reaches-agreement",
+    "https://consilium.europa.eu/en/press/press-releases/2026/12/17/media-advisory-accession-conferences-with-ukraine-republic-of-moldova-and-albania-of-18-december-2026",
+    "https://consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers",
+    "https://defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training",
     "https://defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial",
     "https://defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved",
     "https://defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program",
-    "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day",
     "https://defensescoop.com/2026/12/16/restructured-sentinel-program-expected-cost-minuteman-extension",
+    "https://defensescoop.com/2026/12/17/ai-medical-triage-device-sempulse-army-diu",
     "https://europarl.europa.eu/news/en/press-room/20261210IPR49335",
     "https://europarl.europa.eu/news/en/press-room/20261214IPR49385",
     "https://europarl.europa.eu/news/en/press-room/20261216IPR49438",
     "https://gov.uk/government/speeches/peace-operations-need-credible-exit-strategies-and-clear-partnerships-from-day-one-uk-statement-at-the-un-security-council",
     "https://gov.uk/government/speeches/russia-is-escalating-its-war-not-winding-it-down-uk-statement-to-the-fsc",
+    "https://gov.uk/government/speeches/special-envoy-speech-on-the-uk-freedom-of-religion-or-belief-forb-strategy-progress-report-december-2026",
+    "https://gov.uk/government/speeches/we-hope-this-can-be-a-moment-to-reinvigorate-the-two-state-solution-and-end-the-humanitarian-crisis-in-gaza-uk-statement-at-the-un-security-council",
+    "https://middleeasteye.net/live-blog/live-blog-update/israel-says-new-fm-visited-uae-first-foreign-trip",
     "https://middleeasteye.net/live-blog/live-blog-update/syrias-foreign-ministry-condemns-israeli-attack-un-site",
     "https://middleeasteye.net/news/family-appeal-against-deportation-bahraini-activist-lebanon-over-fake-interpol-warrant",
     "https://militarnyi.com/uk/news/bellingcat-pov-yazuye-foto-opublikovane-budanovym-iz-mozhlyvoyu-operatsiyeyu-gur-u-dr-kongo",
@@ -25,6 +33,7 @@
     "https://militarnyi.com/uk/news/gur-znyshhylo-rosijsku-systemu-reb-volna-kupol-garant-yaka-mala-glushyty-starlink",
     "https://militarnyi.com/uk/news/nimechchyna-vydilyaye-20-mlrd-taurus-neo",
     "https://militarnyi.com/uk/news/syly-oborony-atakuvaly-permskyj-porohovoj-zavod-shho-vyroblyaye-palyvo-dlya-balistychnyh-raket-rf",
+    "https://militarnyi.com/uk/news/systemu-freyja-pochaly-zbyraty-v-kompleks",
     "https://militarnyi.com/uk/news/u-gretsiyi-zapratsyuvav-zavod-bezpilotnyh",
     "https://militarnyi.com/uk/news/ukr-winfly-predstavyla-platformu-str-17",
     "https://navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron",
@@ -39,37 +48,22 @@
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZW41XzhTc0JLRktDMXNXckdsdVpJQlktb2dvNnZQQXRLM1VfeW5DYm5HbDZkT05mLXhZLUhYanZNd2dpRGZBNkhZa0pRVVRHd0hsNUxRUldRMHNuNkNrenhLWl9VcVUxeW4wR1E0MFJxaGhHNlQ0VmVUU1hlQThBNnBTYnk",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGI0NFg0MUZqY3kyN3dPRk8xUnRvQW1DSnBzLXd4dXdIc3htbEhvMjQwTlgwNE1lSGJYNnBxUGMtUU14dlByUV9UdWtXTkV2SElJZ2VCZTBBaVIxOVdKaG5tTHZ0aHMtcUg0VmlDZExUWGtfdm1saTlsOG01dzkzYVdCRHo",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaExGc2FUTXM0MTNtYncwOFFBUFh4RnY1Y0hnR3lmQlJaVVdZUFJJNmpNU2RKZTA5ZlRVRUNTcm1PSWlVeU5GODVGb2tQNzZhWndZdVJhRDg0cGJiVGlqRHJNT2sxaVBhV1BaaUdPY1ZuTHBKbWZVYV8wT2NZNXozODRBMG0wSndRbUQ5eFhxVQ",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeDdqM0pwczN0NFpTTUlWaXd4UXJFdHRSeno3OGo0V0VFMWZDTk5BRmtaeW5wcmJPNDdEc19fSDVQRmRtc0hmQXhKTDNNcnNNRUFSLUVJNk1KUkJ3bHl6QmVLTm05VW1NZnQwR2t0Zmh2VFVBOTZGX0ZkZFlwN0dGSDNfNlRUSHhndHE1NlA0bC0",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTZBNVE1NjdhaV92REhfTWttcWRQamxXN1JQNFNlQXYxbG5JT0NpOXpyVmV3eHNDQmNNOHhydU5hRUJEcUNjN1U1Y25pVjFZeWNxNVRRTEZMYUduR0t5ZzV2WDR0eGFnUkc2UE5lZ1IwY01ab3BUWTFGR29Mek9PZ3RnRER5UWVSR2JZSnpTeW5lQzdnZXoxQkM2bWtkbk0",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTk4T1ctOXRIR3lkOXRYdkxKTVVKRVRKdGowbDRxc3BfMXM1SFZzN3Z6X3o4WEVoTkdzWFBnZmJkWmQ3dzRWZEx2cEFTU2QyQlhaUWc1U0J5dUZpdVdRb3liQnJZcUlTMkJ3ZF85MmFlQXQwcGd1dDdaWUhPMm85TVVHcU1OQXRfN1JIX2FkNkxFU0dlRGM2cjg2V0dLMDQ",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHZsSGY1TG9sMFB4Y3BtMUlFMlNOY3JzVFZyNmVhX0F4NHYtT2pVMVI4RG4zdTl0a2djUDgtYnBYcnBHcjBIWHJTYmtySHlyNzdGaEkwdHJBUUpCNWlfLXRvcVczbjE0VE5ZQUlXU2FiVFhqR3ZRMV9lWHRqY09lXy1QVnJYZmhnS2UyMmY0UXVxa0U4RFNEd1VtRXBkc1FN",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUpxMkFuaHV4b0pkdEJJaWNWTU5ZSXlvajBMZGw4TFh5a3NCcW5sYURoVkhTWUg5QlNwa3lpT292ZWhleDFQa09ta0FUMVlwZWpFdmJfQTN5MGcwRkhZNE5CS1d3Q09wcUx2Y0s1bDIwTmZ4NmM1ZkhZT0V0cERIcjBpUGg0WWJVSmFGaXRxNkEtOUhyYjh3UEtmNVdraUFEVHBXdmVscmRjRTJKLVdRUmZ3",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNblJSS3gwTmU0Z3dQQWNCMnE3dDlzc08xYXp3emtoZm95UGZZQ3pib1RtUllrWmtnQ21ULUg4d3RSTG5WTzFVMWNsYm5OMUVqMEY2bnVZclM1UER0ZHZlOVB1Tm5hTllrT0VaV0dHTnBhUU96MjZoN2ZoUl9TN1hjQlVPZTlCY1JKR09jN21TR1lONjNwSWF0MXlzc3NJak5VT2lqZVo2V2hjRjA4Y0RFdUc5dw",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFh5ajJBb1JSTkQyYXVMZkJncXlkeTJwcGNyRWZOeVItWXdVLUNLQWJNYmFBUnJYeVI1d1FidjZMc0xfTm9sVUZmRFhfTWlfdWcyZDR2d0ZTNWtvUFNVVE8wQnUxOTNoazV0Wk1pWFZtaUxfX1Etemd4YlozVXpWRTV0TWpqWTVaaWZlWlJNNEg5VlRmUGRNNmdtWVhqSFpTZkZIU0ZfNmNRbmdiSW5ORDZTQ2dnNUtJYlE",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRlhLY0lnZGszRlJ2M0twaVNQbl9idEtYcHNidUZyZVRMSVQ2VmRHd3JzajdtVzRTQ3FGanJRTmZuRUNxRm02bHhXcGxlaW13SWJvaUtIT0Q3cXRxX2liQkU0Z183aUthYmhkSklmRmFCN3RfWnJNRnV0N185Sm9GSHY5TmxjUnprMXFDRHpzVUlYMnJRUXBxUXNQTVdjSTN2LUFDeFc4SlB2bkY3RGJGRDl6eVJ2b0E1S01XNHVR",
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOWxWMXdtS3RFcDFEYmtkS1RYVGFmeVB4d2FZOG9BUlF4Xzdha1FoaHN5bEhxY05KajdyYU5XZll0S1lYbmR0UVRKVDRrVVdiUmdJS0lqRTI3dUtjSmtXeFNMVXBhVUJPdXJHV1BKZXVGWk9PVWlYVE8xOFlWNm1udjM2aWo3TXR6SHV2SUU5MU16VWtIajNqbldrUGdybkhMaGplWTBTNUZWYlpmMWNQSzN0QTVTU2E2NUpoYmRqbw",
     "https://twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators",
     "https://twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test",
     "https://twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf",
-    "https://twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
     "https://twz.com/sponsored-content/lockheed-martin-eyes-larger-more-challenging-targets-for-laser-weapons"
   ],
   "recent_posts": [
-    {
-      "title": "Середні безпілотні поверхневі судна можуть замінити авіаносці США у блокаді Ормузської протоки",
-      "original_title": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
-      "summary": "За словами виконуючого обов'язки міністра Військово-морських сил Хунґа Као, середні безпілотні поверхневі судна (MUSV) довжиною до 295 футів можуть виконувати різноманітні місії – від протипідводних операцій до носіїв сенсорів і довготривалих озброєнь. Використання їх дозволило б скоротити кількість необхідних есмінців класу Arleigh Burke майже вдвічі, замінивши 15 кораблів сімома. Однак серійне введення MUSV у склад флоту передбачено не раніше четвертого кварталу 2027 р., що ставить під сумнів їхню роль у довготривалій блокаді Ормузської протоки.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
-      "published": "2026-12-15T22:53:16+00:00"
-    },
-    {
-      "title": "Пентагон оголосив про нову автономну військову команду та план «Drone Dominance»",
-      "original_title": "DOD-led industry day, new Hegseth memo reflect Trump administration’s latest plans for Autonomous Warfare Command",
-      "summary": "На Industry Day у Вірджинії Міністр оборони Піт Хегсетх представив ініціативу Autonomous Warfare Command — чотиризірковий штаб, який має об’єднати розпорошені підрозділи безпілотників і робототехніки всіх родів військ. Під час заходу анонсовано вісім напрямків продукції «Elite 8» з загальним фінансуванням понад 10 млрд доларів, включаючи коротко‑ та довго‑дальність ударні дрони, підводні та наземні безпілотники, а також системи протидії дронам. Це свідчить про масштабний перехід до масового виробництва та швидшого впровадження автономних систем у бойових діях.",
-      "source": "DefenseScoop",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day",
-      "published": "2026-12-15T23:54:01+00:00"
-    },
     {
       "title": "Рада ЄС погодила рибальські квоти на 2027 рік",
       "original_title": "Fishing opportunities for 2027 in EU and non-EU waters: Council reaches agreement",
@@ -491,6 +485,16 @@
       "published": "2026-12-17T12:49:43+00:00"
     },
     {
+      "title": "Сомалі засудило призначення еміратського посланника в Сомаліленді",
+      "original_title": "Mogadiscio dénonce la nomination d’un émissaire émirati au Somaliland",
+      "summary": "Уряд Сомалі офіційно засудив призначення Об'єднаними Арабськими Еміратами свого представника в регіоні Сомаліленд, який проголосив незалежність у 1991 році. Могадішо кваліфікувало цей дипломатичний крок як грубе порушення суверенітету держави. Заява відображає загострення напруженості між центральним урядом Сомалі та ОАЕ на тлі спроб еміратів встановити прямі дипломатичні контакти з регіоном, який Могадішо вважає частиною своєї території.",
+      "source": "Africanews",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "http://africanews.com/2026/12/17/mogadiscio-denonce-la-nomination-dun-emissaire-emirati-au-somaliland",
+      "published": "2026-12-17T15:00:11+00:00"
+    },
+    {
       "title": "Гучні інвестиції, скромна поставка: підйом європейських «нео‑прайм»",
       "original_title": "Loud money, quiet delivery: rise of the European ‘neo-primes’?",
       "summary": "Після початку війни в Україні європейський оборонний ринок став більш динамічним, з'являються нові великі підрядники – так звані «нео‑прайм». Вони отримують значні фінансові ресурси, проте їхня виробнича потужність ще обмежена, що призводить до затримок у постачанні. Така ситуація може підвищити технологічну автономність Європи, хоча реальний вплив на бойові можливості залежатиме від швидкості масштабування виробництва.",
@@ -499,6 +503,26 @@
       "channel": "miltech",
       "link": "https://army-technology.com/analyst-comment/rise-of-european-neo-primes",
       "published": "2026-12-17T15:00:39+00:00"
+    },
+    {
+      "title": "Рішення Банку Японії впливає на торгівлю фінансуванням єна",
+      "original_title": "Bank of Japan Policy Decision Puts Yen Funding Trades in Focus - kalkine.ca",
+      "summary": "Банківське рішення Японії привернуло увагу до операцій фінансування в єнах, підкреслюючи їхню роль у поточних ринкових умовах.",
+      "source": "Японія · монетарна політика",
+      "publisher": "kalkine.ca",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHZsSGY1TG9sMFB4Y3BtMUlFMlNOY3JzVFZyNmVhX0F4NHYtT2pVMVI4RG4zdTl0a2djUDgtYnBYcnBHcjBIWHJTYmtySHlyNzdGaEkwdHJBUUpCNWlfLXRvcVczbjE0VE5ZQUlXU2FiVFhqR3ZRMV9lWHRqY09lXy1QVnJYZmhnS2UyMmY0UXVxa0U4RFNEd1VtRXBkc1FN",
+      "published": "2026-12-17T16:14:00+00:00"
+    },
+    {
+      "title": "EU планує конференції з приєднання України, Молдови та Албанії",
+      "original_title": "Media advisory - Accession conferences with Ukraine, Republic of Moldova and Albania of 18 December 2026",
+      "summary": "Рада ЄС оголосила про проведення конференцій з приєднання України, Республіки Молдова та Албанії 18 грудня 2026 року. У повідомленні зазначено лише приблизний графік та можливості для прес‑акредитації.",
+      "source": "Рада ЄС",
+      "publisher": "Рада ЄС",
+      "channel": "economy",
+      "link": "https://consilium.europa.eu/en/press/press-releases/2026/12/17/media-advisory-accession-conferences-with-ukraine-republic-of-moldova-and-albania-of-18-december-2026",
+      "published": "2026-12-17T16:25:00+00:00"
     },
     {
       "title": "ГУР знищило російську РЕБ‑систему «Волна Купол Гарант», що глушила Starlink",
@@ -529,6 +553,136 @@
       "channel": "miltech",
       "link": "https://twz.com/sponsored-content/lockheed-martin-eyes-larger-more-challenging-targets-for-laser-weapons",
       "published": "2026-12-17T16:33:39+00:00"
+    },
+    {
+      "title": "Russian Refining at Post-Soviet Low",
+      "original_title": "Russian Oil Refining Hits Post-Soviet Low Amid Mounting Industry Pressures - Modern Diplomacy",
+      "summary": "Russian refining volumes have fallen to the lowest level since the Soviet era, reflecting mounting industry pressures. This decline could tighten supply and influence global oil prices.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "Modern Diplomacy",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNblJSS3gwTmU0Z3dQQWNCMnE3dDlzc08xYXp3emtoZm95UGZZQ3pib1RtUllrWmtnQ21ULUg4d3RSTG5WTzFVMWNsYm5OMUVqMEY2bnVZclM1UER0ZHZlOVB1Tm5hTllrT0VaV0dHTnBhUU96MjZoN2ZoUl9TN1hjQlVPZTlCY1JKR09jN21TR1lONjNwSWF0MXlzc3NJak5VT2lqZVo2V2hjRjA4Y0RFdUc5dw",
+      "published": "2026-12-17T16:40:50+00:00"
+    },
+    {
+      "title": "EU Council suspends extended producer responsibility for small packaging producers",
+      "original_title": "Simplification: Council greenlights law to cut red tape for small packaging producers",
+      "summary": "Council adopted regulation suspending extended producer responsibility for small packaging producers. The measure removes the obligation for producers with packaging volumes below the threshold to manage end‑of‑life waste, reducing compliance costs. It aims to streamline operations for small businesses within the EU market.",
+      "source": "Рада ЄС",
+      "publisher": "Рада ЄС",
+      "channel": "economy",
+      "link": "https://consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers",
+      "published": "2026-12-17T16:43:00+00:00"
+    },
+    {
+      "title": "Рада ЄС проведе 12-ту конференцію з приєднання Албанії 18 грудня 2026 року",
+      "original_title": "12th Accession Conference with Albania, 18 December 2026 - Council, European Union",
+      "summary": "Рада Європейського Союзу оголосила про проведення 12-ї Конференції з приєднання з Албанією, яка запланована на 18 грудня 2026 року. Подія відбудеться в рамках офіційного переговорного процесу щодо розширення ЄС та подальшої інтеграції країни до Європейського Союзу. Очікується розгляд ключових етапів виконання критеріїв членства та подальших кроків у двосторонніх відносинах між ЄС та Албанією.",
+      "source": "EU Diplomacy",
+      "publisher": "Council, European Union",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTZBNVE1NjdhaV92REhfTWttcWRQamxXN1JQNFNlQXYxbG5JT0NpOXpyVmV3eHNDQmNNOHhydU5hRUJEcUNjN1U1Y25pVjFZeWNxNVRRTEZMYUduR0t5ZzV2WDR0eGFnUkc2UE5lZ1IwY01ab3BUWTFGR29Mek9PZ3RnRER5UWVSR2JZSnpTeW5lQzdnZXoxQkM2bWtkbk0",
+      "published": "2026-12-17T16:49:31+00:00"
+    },
+    {
+      "title": "Fitch прогнозує падіння Brent до $55 у 2027",
+      "original_title": "Fitch Sees Brent Falling To $55 In 2027 If Regional Conflict Ends Swiftly - Forbes Middle East",
+      "summary": "Fitch прогнозує, що при швидкому завершенні регіонального конфлікту ціна на нафту Brent може впасти до $55 за барель у 2027 році. Прогноз базується на очікуванні стабілізації постачань після закінчення конфлікту.",
+      "source": "Енергетика та LNG",
+      "publisher": "Forbes Middle East",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRlhLY0lnZGszRlJ2M0twaVNQbl9idEtYcHNidUZyZVRMSVQ2VmRHd3JzajdtVzRTQ3FGanJRTmZuRUNxRm02bHhXcGxlaW13SWJvaUtIT0Q3cXRxX2liQkU0Z183aUthYmhkSklmRmFCN3RfWnJNRnV0N185Sm9GSHY5TmxjUnprMXFDRHpzVUlYMnJRUXBxUXNQTVdjSTN2LUFDeFc4SlB2bkY3RGJGRDl6eVJ2b0E1S01XNHVR",
+      "published": "2026-12-17T16:54:23+00:00"
+    },
+    {
+      "title": "Російське нафтоперероблення на рівні пострадянських мінімумів",
+      "original_title": "Exclusive-Russian oil refining remains at post-Soviet lows, sources say - Yahoo Finance UK",
+      "summary": "За даними джерел, обсяг нафтопереробки в Росії залишився на найнижчому рівні з часів радянської епохи. Це свідчить про суттєве зниження використання нафтопереробних потужностей у країні, що може впливати на внутрішнє постачання паливних продуктів.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "Yahoo Finance UK",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeDdqM0pwczN0NFpTTUlWaXd4UXJFdHRSeno3OGo0V0VFMWZDTk5BRmtaeW5wcmJPNDdEc19fSDVQRmRtc0hmQXhKTDNNcnNNRUFSLUVJNk1KUkJ3bHl6QmVLTm05VW1NZnQwR2t0Zmh2VFVBOTZGX0ZkZFlwN0dGSDNfNlRUSHhndHE1NlA0bC0",
+      "published": "2026-12-17T17:09:11+00:00"
+    },
+    {
+      "title": "Велика Британія виступила із заявою щодо ситуації в Газі та нового уряду Ізраїлю в ООН",
+      "original_title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
+      "summary": "Постійна представниця Великої Британії при ООН Сара Макінтош виступила на засіданні Ради Безпеки ООН щодо Близького Сходу. Вона привітала формування нового уряду Ізраїлю на чолі з прем'єр-міністром Ейзенкотом та закликала до повної реалізації мирного плану для Гази, доставки гуманітарної допомоги та припинення розширення поселень на Західному березі.",
+      "source": "FCDO (Британія)",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://gov.uk/government/speeches/we-hope-this-can-be-a-moment-to-reinvigorate-the-two-state-solution-and-end-the-humanitarian-crisis-in-gaza-uk-statement-at-the-un-security-council",
+      "published": "2026-12-17T17:21:06+00:00"
+    },
+    {
+      "title": "Візит Таріка Рахмана до Індії перебуває в процесі підготовки",
+      "original_title": "Tarique Rahman's Visit To India In 'Pipeline', Says Bangladesh Minister Humaiun Kobir - NDTV",
+      "summary": "Міністр Бангладеш Хумаюн Кобір повідомив, що майбутній візит Таріка Рахмана до Індії наразі перебуває в процесі підготовки та обговорення. Дипломатична подія стосується офіційних контактів між представниками держав, що відображає поточний стан двосторонніх відносин та планів щодо взаємних візитів на високому рівні.",
+      "source": "Treaties & Agreements",
+      "publisher": "NDTV",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOWxWMXdtS3RFcDFEYmtkS1RYVGFmeVB4d2FZOG9BUlF4Xzdha1FoaHN5bEhxY05KajdyYU5XZll0S1lYbmR0UVRKVDRrVVdiUmdJS0lqRTI3dUtjSmtXeFNMVXBhVUJPdXJHV1BKZXVGWk9PVWlYVE8xOFlWNm1udjM2aWo3TXR6SHV2SUU5MU16VWtIajNqbldrUGdybkhMaGplWTBTNUZWYlpmMWNQSzN0QTVTU2E2NUpoYmRqbw",
+      "published": "2026-12-17T17:29:46+00:00"
+    },
+    {
+      "title": "Британський спецпосланець обговорив у Києві переслідування релігійних громад у росії",
+      "original_title": "Special Envoy speech on the UK Freedom of Religion or Belief (FoRB) Strategy progress report, December 2026",
+      "summary": "Спеціальний посланець Великої Британії з питань свободи релігії чи переконань Девід Сміт відвідав Україну у червні, де обговорив переслідування релігійних громад на тимчасово окупованих росією територіях. Під час візиту сторони розглянули питання затримання духовенства та обмеження свободи богослужінь, а також домовилися про спільні зусилля для привернення міжнародної уваги до цих порушень через ООН та інші платформи.",
+      "source": "FCDO (Британія)",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://gov.uk/government/speeches/special-envoy-speech-on-the-uk-freedom-of-religion-or-belief-forb-strategy-progress-report-december-2026",
+      "published": "2026-12-17T17:36:44+00:00"
+    },
+    {
+      "title": "Новий міністр закордонних справ Ізраїлю відвідав ОАЕ",
+      "original_title": "Israel says new Foreign Minister Lapid visited UAE on first foreign trip",
+      "summary": "Міністр закордонних справ Ізраїлю Яїр Лапід у четвер здійснив свій перший офіційний візит за кордон до Об'єднаних Арабських Еміратів. Під час зустрічі з еміратським колегою Абдуллою бін Заїдом Нахайяном сторони провели «розгорнуті переговори» та обговорили поглиблення двосторонньої співпраці. Лапід закликав до відродження двох ініціатив, запущених раніше: Неґевського форуму та економічного блоку I2U2, який об'єднує Ізраїль, ОАЕ, Індію та США. Про це повідомило ізраїльське МЗС у заяві, оприлюдненій після повернення міністра додому.",
+      "source": "Middle East Eye",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://middleeasteye.net/live-blog/live-blog-update/israel-says-new-fm-visited-uae-first-foreign-trip",
+      "published": "2026-12-17T17:55:04+00:00"
+    },
+    {
+      "title": "Sempulse розробляє прототип AI-інструменту для тріажу після конкурсу DIU та Армії",
+      "original_title": "Sempulse prototyping AI triage device following DIU, Army prize challenge",
+      "summary": "Sempulse представила прототип HaloCRM, що поєднує сенсор Halo з AI‑алгоритмом для швидкого виявлення внутрішніх кровотеч. Система передає дані в NGC2, дозволяючи командирів швидко оцінювати стан поранених і розподіляти медичні ресурси. Це може значно скоротити час реакції на фронті та підвищити виживаність солдатів.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/17/ai-medical-triage-device-sempulse-army-diu",
+      "published": "2026-12-17T17:55:20+00:00"
+    },
+    {
+      "title": "Конгрес залишає довгий список оборонних завдань на 2027 рік",
+      "original_title": "Congress leaves a long defense to-do list heading into 2027",
+      "summary": "Конгрес ухвалив тимчасовий фінансовий пакет, але не вирішив ключові оборонні питання, що залишилися на 2027 рік. Це означає, що планування та закупівля нових систем, таких як авіація чи ракетні комплекси, можуть затриматися, що вплине на готовність української армії до майбутніх загроз.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/congress-leaves-a-long-defense-to-do-list-heading-into-2027",
+      "published": "2026-12-17T18:01:00+00:00"
+    },
+    {
+      "title": "Перший ескадрон, який збив японські літаки у Другій світовій війні, відновлено для підготовки пілотів F‑35",
+      "original_title": "First squadron to shoot down Japanese plane in WWII resurrected for F-35 training",
+      "summary": "47‑й істребний ескадрон, відомий як \"Термiти\", знову активовано як підрозділ підготовки пілотів F‑35A Lightning II на базі Еґлін, Флорида, у складі резервного підрозділу 944‑го істребного крил. Ескадрон буде навчати майбутніх льотчиків новітнього стелс‑літака, що підвищить готовність та кількість кваліфікованих пілотів у ВПС США, а також зберігає історичну спадщину підрозділу, який у 1941 році збив перші японські літаки.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training",
+      "published": "2026-12-17T18:08:54+00:00"
+    },
+    {
+      "title": "Freyja: інтеграція компонентів у єдиний антибалістичний комплекс, заплановано серійне виробництво 2027",
+      "original_title": "Систему Freyja почали збирати в єдиний комплекс — Зеленський",
+      "summary": "Проєкт Freyja переходить до етапу інтеграції окремих компонентів у єдиний антибалістичний комплекс. За даними президента, перша європейська система має запрацювати у 2027 році, а серійне виробництво планується до кінця того ж року. У США затверджено оборонний законопроєкт на 2027 фінансовий рік обсягом близько 1,15 трильйона доларів, що забезпечить фінансування розробки та виробництва Freyja.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/systemu-freyja-pochaly-zbyraty-v-kompleks",
+      "published": "2026-12-17T18:20:39+00:00"
     }
   ]
 }

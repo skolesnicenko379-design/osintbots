@@ -10,9 +10,11 @@
     "https://breakingdefense.com/2026/12/how-congress-is-tackling-the-right-to-repair-issue",
     "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal",
     "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm",
+    "https://breakingdefense.com/2026/12/powering-americas-drone-dominance-starts-with-domestic-battery-manufacturing",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/17/media-advisory-accession-conferences-with-ukraine-republic-of-moldova-and-albania-of-18-december-2026",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers",
     "https://defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training",
+    "https://defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027",
     "https://defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial",
     "https://defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved",
     "https://defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program",
@@ -25,11 +27,13 @@
     "https://gov.uk/government/speeches/peace-operations-need-credible-exit-strategies-and-clear-partnerships-from-day-one-uk-statement-at-the-un-security-council",
     "https://gov.uk/government/speeches/russia-is-escalating-its-war-not-winding-it-down-uk-statement-to-the-fsc",
     "https://gov.uk/government/speeches/special-envoy-speech-on-the-uk-freedom-of-religion-or-belief-forb-strategy-progress-report-december-2026",
+    "https://gov.uk/government/speeches/the-united-kingdom-remains-committed-to-ensuring-that-un-peacekeeping-is-an-effective-tool-for-maintaining-international-peace-and-security-uk-stateme",
     "https://gov.uk/government/speeches/we-hope-this-can-be-a-moment-to-reinvigorate-the-two-state-solution-and-end-the-humanitarian-crisis-in-gaza-uk-statement-at-the-un-security-council",
     "https://middleeasteye.net/live-blog/live-blog-update/israel-says-new-fm-visited-uae-first-foreign-trip",
     "https://middleeasteye.net/live-blog/live-blog-update/syrias-foreign-ministry-condemns-israeli-attack-un-site",
     "https://middleeasteye.net/news/family-appeal-against-deportation-bahraini-activist-lebanon-over-fake-interpol-warrant",
     "https://militarnyi.com/uk/news/bellingcat-pov-yazuye-foto-opublikovane-budanovym-iz-mozhlyvoyu-operatsiyeyu-gur-u-dr-kongo",
+    "https://militarnyi.com/uk/news/drony-atakuvaly-aviabazu-v-lypetsku-vybuhy",
     "https://militarnyi.com/uk/news/g7-ukrayina-17-mlrd-grn-aktyvy-rf",
     "https://militarnyi.com/uk/news/gur-znyshhylo-rosijsku-systemu-reb-volna-kupol-garant-yaka-mala-glushyty-starlink",
     "https://militarnyi.com/uk/news/nimechchyna-vydilyaye-20-mlrd-taurus-neo",
@@ -42,10 +46,12 @@
     "https://navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning",
     "https://navalnews.com/naval-news/2026/12/brazilian-navy-commissions-former-hms-bulwark-lpd-as-ndm-oiapoque",
     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcThNRjROd0t2dzJCemlLV0dhemlwV2d4dEE3MG1zTk15TExvbkFCcmlEZGw0bmppRnZhaUtxd3RicUd3bFZZWE9HSFBMWVdoWW9KWURYcXVhdDFRNERCeWpXRTZMaHN6YVVyQmllUzBiblJTS240dmtfSUlHeUhPVjhuakN0eHVsV1J1cFZMU0phMVI5SWllOUlaMWFDYjAteUU0STJvRkUtVThhUGs1cC1tQk4zOHFTTThia1RxNkZOOW5kdVBqbmdzemtZbnpMbmE4Mk9JcmRIWnJMMkhzaXktZTk1R0tIV1ZSdTlyVGlzSnhfU2JDeQ",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb3FNLThVQW42V2RXempDX2w2S2p6a0Y0eUxfRXN6VGttS0RCQUhsSnVuQzktNms5T3RWc1ZyRmhjcUp0dDc0YTlxOTdQVzJMNkZDckVYSldrZ2E1OU83LXVZUWNsaDJpbnlTRTM4QjNkdGQ5UndmdDVFb0QycWtMSHVMa0RUbU1ZZ1Zadl9MZ2taSzROM2dZbkhNUDBNUkFpNUN2a1A1Qk4yYk03Zm9ta05LUDhhZmptNU94dmdtQkJZVVRvS3hDT3Bfd2NSZkFvV2c",
     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYzJCUnlMUC0tTExfSUpDUVhHeGhpMUJncnFjTWU1cVJYdU9mbDJPXzJwUEVYQ29YSVRjYkxxWkdIZGE1Rk5nTVp1MnJRZm9Rc3B2d1dDRWIwNkh1emluTkw1UHZFaFBQQ0NDTDNNQmdyT3ZMaGJhMnkxR3VRT0VwTkdoYTJ0ckhlUHhvZmx0LUl3Sm9VV3VDN3llV3llRmtaa2hUWWI2RFlMZ0pRS2IxM2psWXlDQmM2Q1J1WGxQMHZlYlNfSUY4QmRkQ3pVNE1GMThBUENPZlZSZ2w4Smc",
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTHVTNmFaT3I1c1ZMYVJIcjhiYjQ3cVdPQ3JuY1ljajRGOG45NEV6WHBsQV9WdWRrWVVFTHhRaDNtaENyR19QTjlESHp0T0s4NjY2WXY3VV9iSXdkM3Q0b0lzcDFVQ1JnTkFxVUJLbVR2YmJIT0ZydEtqZGlvb1NiNGtfSGxKcGtLemphd09NYjJ1WVpoSlZGQmJUWWRqVzVURXpZbVpyYmI5bFAwdWFDdEREYmxuRUd4Zmw2Vkx3Uld0SGFxT0xkZF9IR0NaakpVMV9kVkFoUVFYMkJNdUdXb1pmeDQtaVkwaFNF",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WVEZDRzNCdm5CTVd2d2dpUHlpb0xnVVNQdHI3X2ZmeUM1bEFzZy1oUDg3VGp0aWxnM1lZeG84M2JENUk4ajNjQXRMLWI0Q2N6eU5Z",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jTVdCVUczaXpjNUZheW53blZtYV9NZUE0aXQtU2I0bjcxeUxjeV9tQ3ZHUFNXeUZUSU1lNGV6YURGa2tqeWxzSG55TUQ1RjAxU0UwQlBycw",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pd1VBREF5ZkRjUFRqZldmZTBuWTB6M015WlpoQ3AyZzNhNFA3dGdpb1h0X0dzOXI1aTlzUEJCaDVzY2RvWDhLanNpekxVbmJSbnd6S25qRjA4cEE0bjBwSTRQRjc",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XbmNXOUxJREJHZmxrVUNKZko4ai1oam5hakxBZlVJTE5KMlFrLXhvRTY3UW91WEdON2lCemJjS0N3SjJXbkJFYklYWWEyR05xRk5FZ0t3ZkI2Z3hudDZWUFdyRU5tMTEyNUFXbDNOV3lWdDg",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZW41XzhTc0JLRktDMXNXckdsdVpJQlktb2dvNnZQQXRLM1VfeW5DYm5HbDZkT05mLXhZLUhYanZNd2dpRGZBNkhZa0pRVVRHd0hsNUxRUldRMHNuNkNrenhLWl9VcVUxeW4wR1E0MFJxaGhHNlQ0VmVUU1hlQThBNnBTYnk",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGI0NFg0MUZqY3kyN3dPRk8xUnRvQW1DSnBzLXd4dXdIc3htbEhvMjQwTlgwNE1lSGJYNnBxUGMtUU14dlByUV9UdWtXTkV2SElJZ2VCZTBBaVIxOVdKaG5tTHZ0aHMtcUg0VmlDZExUWGtfdm1saTlsOG01dzkzYVdCRHo",
@@ -57,9 +63,11 @@
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUpxMkFuaHV4b0pkdEJJaWNWTU5ZSXlvajBMZGw4TFh5a3NCcW5sYURoVkhTWUg5QlNwa3lpT292ZWhleDFQa09ta0FUMVlwZWpFdmJfQTN5MGcwRkhZNE5CS1d3Q09wcUx2Y0s1bDIwTmZ4NmM1ZkhZT0V0cERIcjBpUGg0WWJVSmFGaXRxNkEtOUhyYjh3UEtmNVdraUFEVHBXdmVscmRjRTJKLVdRUmZ3",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNblJSS3gwTmU0Z3dQQWNCMnE3dDlzc08xYXp3emtoZm95UGZZQ3pib1RtUllrWmtnQ21ULUg4d3RSTG5WTzFVMWNsYm5OMUVqMEY2bnVZclM1UER0ZHZlOVB1Tm5hTllrT0VaV0dHTnBhUU96MjZoN2ZoUl9TN1hjQlVPZTlCY1JKR09jN21TR1lONjNwSWF0MXlzc3NJak5VT2lqZVo2V2hjRjA4Y0RFdUc5dw",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQUJ0d2ptUUhMUkhVUXQ0cG5qZUM1b2E3bGxIbloyTkp1VV92bW55V3V1X0RPVFRPcDY1TnpJcVNZUHdoMUdGRGFhMVNtZldIclRFUzdWRFY0MF8tMVNMZmE0dzdyY2JQU2ZuS0hoMENiVVF1Q2JMTjZoZi1ROXM2NmtuTUVSZV9XRGhsemtnYWpwaUR1Z2hhLUxDM0hrQ3h0czlycExqWlJDTXhxaUFhZDU4V2VvR3p4YXc",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFh5ajJBb1JSTkQyYXVMZkJncXlkeTJwcGNyRWZOeVItWXdVLUNLQWJNYmFBUnJYeVI1d1FidjZMc0xfTm9sVUZmRFhfTWlfdWcyZDR2d0ZTNWtvUFNVVE8wQnUxOTNoazV0Wk1pWFZtaUxfX1Etemd4YlozVXpWRTV0TWpqWTVaaWZlWlJNNEg5VlRmUGRNNmdtWVhqSFpTZkZIU0ZfNmNRbmdiSW5ORDZTQ2dnNUtJYlE",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRlhLY0lnZGszRlJ2M0twaVNQbl9idEtYcHNidUZyZVRMSVQ2VmRHd3JzajdtVzRTQ3FGanJRTmZuRUNxRm02bHhXcGxlaW13SWJvaUtIT0Q3cXRxX2liQkU0Z183aUthYmhkSklmRmFCN3RfWnJNRnV0N185Sm9GSHY5TmxjUnprMXFDRHpzVUlYMnJRUXBxUXNQTVdjSTN2LUFDeFc4SlB2bkY3RGJGRDl6eVJ2b0E1S01XNHVR",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOWxWMXdtS3RFcDFEYmtkS1RYVGFmeVB4d2FZOG9BUlF4Xzdha1FoaHN5bEhxY05KajdyYU5XZll0S1lYbmR0UVRKVDRrVVdiUmdJS0lqRTI3dUtjSmtXeFNMVXBhVUJPdXJHV1BKZXVGWk9PVWlYVE8xOFlWNm1udjM2aWo3TXR6SHV2SUU5MU16VWtIajNqbldrUGdybkhMaGplWTBTNUZWYlpmMWNQSzN0QTVTU2E2NUpoYmRqbw",
+    "https://twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark",
     "https://twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators",
     "https://twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test",
     "https://twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat",
@@ -598,6 +606,16 @@
       "published": "2026-12-17T17:09:11+00:00"
     },
     {
+      "title": "Автомобільні ринки реагують на китайську конкуренцію",
+      "original_title": "How different auto markets are responding to Chinese competition - Automotive Logistics",
+      "summary": "Automotive Logistics повідомляє, що різні авторинки по світу адаптуються до зростаючої конкуренції з боку китайських виробників. У статті розглядаються реакції ринків, проте конкретних даних не наведено.",
+      "source": "Китай · макроекономіка та монетарна політика",
+      "publisher": "Automotive Logistics",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb3FNLThVQW42V2RXempDX2w2S2p6a0Y0eUxfRXN6VGttS0RCQUhsSnVuQzktNms5T3RWc1ZyRmhjcUp0dDc0YTlxOTdQVzJMNkZDckVYSldrZ2E1OU83LXVZUWNsaDJpbnlTRTM4QjNkdGQ5UndmdDVFb0QycWtMSHVMa0RUbU1ZZ1Zadl9MZ2taSzROM2dZbkhNUDBNUkFpNUN2a1A1Qk4yYk03Zm9ta05LUDhhZmptNU94dmdtQkJZVVRvS3hDT3Bfd2NSZkFvV2c",
+      "published": "2026-12-17T17:09:59+00:00"
+    },
+    {
       "title": "Велика Британія виступила із заявою щодо ситуації в Газі та нового уряду Ізраїлю в ООН",
       "original_title": "We hope this can be a moment to reinvigorate the two-state solution and end the humanitarian crisis in Gaza: UK statement at the UN Security Council",
       "summary": "Постійна представниця Великої Британії при ООН Сара Макінтош виступила на засіданні Ради Безпеки ООН щодо Близького Сходу. Вона привітала формування нового уряду Ізраїлю на чолі з прем'єр-міністром Ейзенкотом та закликала до повної реалізації мирного плану для Гази, доставки гуманітарної допомоги та припинення розширення поселень на Західному березі.",
@@ -678,6 +696,46 @@
       "published": "2026-12-17T18:20:39+00:00"
     },
     {
+      "title": "Фонд оборони ЄС фінансуватиме раілгун, лазери та дрон-саї в 2027 році",
+      "original_title": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
+      "summary": "У 2027 році ЄС виділить 1 млрд євро на проекти з раілгуном, високопотужними лазерами та технологіями слідкування за дрон-саї, що підвищить оборонні можливості регіону. Ці системи дозволять швидко реагувати на хіперсоничні ракети та забезпечать нові форми бойових дій у морському та повітряному просторах.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027",
+      "published": "2026-12-17T18:45:00+00:00"
+    },
+    {
+      "title": "EA-18G Growler тепер озброєний AIM-9X Sidewinder і має позначку знищення дронів",
+      "original_title": "EA-18G Growler Now Armed With AIM-9X Sidewinder Spotted Wearing Drone Kill Mark",
+      "summary": "На борту EA‑18G Growler, що розміщений на борту USS George H.W. Bush, встановлено один AIM‑9X Sidewinder на зовнішній позиції лівого крила, а також три електронні боєприпаси AN/ALQ‑99 і два резервні баків. Згідно з повідомленням, це перший раз, коли Growler здійснив повітряно‑повітряний вбивство з використанням Sidewinder, що підкреслює новий потенціал швидких літаків у флоті як активних захисників від безпілотників і крилатих ракет. Фото, що ілюструє позначку «дрон‑kill», було зроблено 15 грудня, хоча візуальне підписання помилкове.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark",
+      "published": "2026-12-17T18:47:22+00:00"
+    },
+    {
+      "title": "Китай і США змагаються за критичні мінерали",
+      "original_title": "China, the United States, and the Battle for Critical Minerals: Strategic Control, Supply Chains, and Geopolitical Power - www.inss.org.il",
+      "summary": "Стаття описує змагання між Китаєм і Сполученими Штатами за стратегічний контроль над постачанням критичних мінералів. Вона підкреслює важливість цих ресурсів для ланцюгів постачання у високотехнологічних і оборонних галузях та їхнє геополітичне значення.",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "www.inss.org.il",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pd1VBREF5ZkRjUFRqZldmZTBuWTB6M015WlpoQ3AyZzNhNFA3dGdpb1h0X0dzOXI1aTlzUEJCaDVzY2RvWDhLanNpekxVbmJSbnd6S25qRjA4cEE0bjBwSTRQRjc",
+      "published": "2026-12-17T20:12:52+00:00"
+    },
+    {
+      "title": "США будують вітчизняну батарейну індустрію для підтримки лідерства у дронах",
+      "original_title": "Powering America’s drone dominance starts with domestic battery manufacturing",
+      "summary": "Компанія Sion Power у Тусоні, Арізона, випускає літій‑металеві акумулятори Licerion Strike™ з енергоємністю вдвічі вищою за провідні літій‑іонні аналоги, що дозволяє подвоїти час польоту дронів при зниженні їх ваги. Це демонструє, що створення внутрішнього ланцюга постачання батарей може суттєво підвищити автономність і боєздатність американських безпілотників, посилюючи їх стратегічну роль у обороні.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/powering-americas-drone-dominance-starts-with-domestic-battery-manufacturing",
+      "published": "2026-12-17T20:16:26+00:00"
+    },
+    {
       "title": "Німеччина інвестує $22 млрд у нові ракети Taurus, танки Leopard та літаки Global 8000",
       "original_title": "From Taurus to Leopards: Germany splashes $22 billion on major defense programs",
       "summary": "Парламент Німеччини схвалив закупівлю ракет Taurus NEO, нових танків Leopard 2A8 та шести бізнес-літаків Global 8000 на суму близько 20,7 млрд євро. Taurus NEO – це довгодальне крилаті ракети з високою точністю, а Leopard 2A8 забезпечать підвищену броню та вогневу міць, а Global 8000 підвищать мобільність та дипломатичні можливості ВПС. Такий пакет значно посилює здатність Німеччини до далекобійних ударів, наземних операцій та стратегічних повітряних перевезень.",
@@ -708,6 +766,26 @@
       "published": "2026-12-17T20:54:55+00:00"
     },
     {
+      "title": "Великобританія закликала до підзвітності за злочини проти миротворців ООН",
+      "original_title": "The United Kingdom remains committed to ensuring that UN peacekeeping is an effective tool for maintaining international peace and security: UK statement at the UN Security Council",
+      "summary": "Посол Великої Британії при ООН Кейт Фостер на засіданні Ради Безпеки щодо злочинів проти миротворців засудила атаки на персонал ООН, які можуть кваліфікуватися як воєнні злочини. Вона наголосила на необхідності практичної співпраці держав-господарів, ООН та країн-донорів для збору доказів та судового переслідування. Особливу увагу приділено збереженню доказів під час завершення місій, оскільки дві третіх загиблих миротворців загинули в операціях, які вже закрито.",
+      "source": "FCDO (Британія)",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://gov.uk/government/speeches/the-united-kingdom-remains-committed-to-ensuring-that-un-peacekeeping-is-an-effective-tool-for-maintaining-international-peace-and-security-uk-stateme",
+      "published": "2026-12-17T21:12:56+00:00"
+    },
+    {
+      "title": "Дрони атакували авіабазу в Липецьку, збитий БПЛА за 5 км",
+      "original_title": "Дрони атакували авіабазу в Липецьку: вибухи пролунали за 5 км від неї",
+      "summary": "Українські безпілотники атакували російський аеродром у Липецьку, а один із БПЛА був збитий за 5 км від об’єкта. На базі розміщено Су‑27, Су‑30СМ, Су‑35С, Су‑57, Су‑34 та Як‑130, що робить її стратегічно важливою. Удар демонструє здатність України здійснювати далекобійні операції, одночасно підкреслюючи ефективність російської системи ППО, що знищила дрон.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/drony-atakuvaly-aviabazu-v-lypetsku-vybuhy",
+      "published": "2026-12-17T21:16:09+00:00"
+    },
+    {
       "title": "Фінляндія замінить 130‑мм гармати на ізраїльські самохідні САУ ATMOS",
       "original_title": "Замість 130-мм берегових гармат: ВМС Фінляндії переозброяться на ізраїльські САУ ATMOS",
       "summary": "Фінські Військово‑морські сили придбають 155‑мм самохідну гаубицю ATMOS (Autonomous Truck Mounted Ordnance System) від Elbit Systems Land, яка встановлена на шасі вантажівки і має автоматизовану систему управління вогнем. Дальність ураження перевищує 40 км залежно від типу боєприпасу, а 52‑калібрний ствол забезпечує високу точність і швидкість розгортання. Заміну застарілих 130‑мм берегових гармат на ATMOS підвищить вогневу потужність та мобільність флоту, дозволяючи ефективніше підтримувати морські операції та захищати прибережні території.",
@@ -716,6 +794,16 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/vms-finlyandiyi-pereozbroyatsya-sau-atmos",
       "published": "2026-12-17T21:43:06+00:00"
+    },
+    {
+      "title": "Україна робить ще один крок до членства в ЄС",
+      "original_title": "Wartime Ukraine takes another big step toward future EU membership - Atlantic Council",
+      "summary": "Atlantic Council повідомляє, що під час війни Україна здійснила ще один важливий крок у напрямку майбутнього членства в Європейському Союзі. Це свідчить про продовження реформ та інтеграційних процесів, які підтримуються ЄС.",
+      "source": "ЄС · торгівля, угоди й економічна безпека",
+      "publisher": "Atlantic Council",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQUJ0d2ptUUhMUkhVUXQ0cG5qZUM1b2E3bGxIbloyTkp1VV92bW55V3V1X0RPVFRPcDY1TnpJcVNZUHdoMUdGRGFhMVNtZldIclRFUzdWRFY0MF8tMVNMZmE0dzdyY2JQU2ZuS0hoMENiVVF1Q2JMTjZoZi1ROXM2NmtuTUVSZV9XRGhsemtnYWpwaUR1Z2hhLUxDM0hrQ3h0czlycExqWlJDTXhxaUFhZDU4V2VvR3p4YXc",
+      "published": "2026-12-17T22:43:00+00:00"
     }
   ]
 }

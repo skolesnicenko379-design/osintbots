@@ -2,6 +2,7 @@
   "links": [
     "http://africanews.com/2026/12/15/ghana-urges-end-to-strait-of-hormuz-stand-off-as-iran-puts-blame-on-us",
     "http://africanews.com/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity",
+    "https://breakingdefense.com/2026/12/army-names-lockheed-deployment-manager-for-next-gen-command-and-control",
     "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future",
     "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill",
     "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm",
@@ -11,9 +12,13 @@
     "https://defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses",
     "https://defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria",
     "https://defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial",
+    "https://defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program",
     "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day",
+    "https://defensescoop.com/2026/12/16/restructured-sentinel-program-expected-cost-minuteman-extension",
     "https://europarl.europa.eu/news/en/press-room/20261210IPR49331",
     "https://europarl.europa.eu/news/en/press-room/20261210IPR49332",
+    "https://europarl.europa.eu/news/en/press-room/20261214IPR49385",
+    "https://europarl.europa.eu/news/en/press-room/20261216IPR49438",
     "https://gov.uk/government/speeches/peace-operations-need-credible-exit-strategies-and-clear-partnerships-from-day-one-uk-statement-at-the-un-security-council",
     "https://gov.uk/government/speeches/russia-is-escalating-its-war-not-winding-it-down-uk-statement-to-the-fsc",
     "https://gov.uk/government/speeches/the-challenge-before-us-is-not-simply-to-recognise-young-peoples-contribution-to-peace-but-to-support-it-uk-statement-at-the-un-security-council",
@@ -24,16 +29,21 @@
     "https://militarnyi.com/uk/news/tysyachi-udarnyh-droniv-hx-2-vidpravyly-do-nimetskoyi-brygady-v-lytvi",
     "https://militarnyi.com/uk/news/u-bolgariyi-zatrymaly-ukrayintsya-za-pidozroyu-v-pidgotovtsi-dyversij-na-krytychnij-infrastrukturi",
     "https://militarnyi.com/uk/news/u-gretsiyi-zapratsyuvav-zavod-bezpilotnyh",
+    "https://militarnyi.com/uk/news/ukr-winfly-predstavyla-platformu-str-17",
     "https://navalnews.com/naval-news/2026/12/brazilian-navy-commissions-former-hms-bulwark-lpd-as-ndm-oiapoque",
     "https://navalnews.com/naval-news/2026/12/kongsberg-nsm-sl-submarine-cruise-missile-spain-solo-funding",
     "https://navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates",
     "https://navalnews.com/naval-news/2026/12/us-diu-autonomous-vehicle-orchestrator-winners",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYzJCUnlMUC0tTExfSUpDUVhHeGhpMUJncnFjTWU1cVJYdU9mbDJPXzJwUEVYQ29YSVRjYkxxWkdIZGE1Rk5nTVp1MnJRZm9Rc3B2d1dDRWIwNkh1emluTkw1UHZFaFBQQ0NDTDNNQmdyT3ZMaGJhMnkxR3VRT0VwTkdoYTJ0ckhlUHhvZmx0LUl3Sm9VV3VDN3llV3llRmtaa2hUWWI2RFlMZ0pRS2IxM2psWXlDQmM2Q1J1WGxQMHZlYlNfSUY4QmRkQ3pVNE1GMThBUENPZlZSZ2w4Smc",
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WVEZDRzNCdm5CTVd2d2dpUHlpb0xnVVNQdHI3X2ZmeUM1bEFzZy1oUDg3VGp0aWxnM1lZeG84M2JENUk4ajNjQXRMLWI0Q2N6eU5Z",
     "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQa0podDMxUVRUb01YcUhNMVZ5RjV4XzdsdEM2YmcwWUI0bWF2WHVTQ1lCV0k3UVpIRlNWRG0yX0Zhek8wNVF2a01Zc1JNU3hIVzZzeElwZzVVSExXbVdXXzBOck5SdjB2WVhrZWJlLVltazRveUZIZTFfeDluekotM29Relo1YmhGNmRWcGZiYkI4MExQeWZMQmgyZEVocE5oNVVHd0xoeDBvTl9oNERxVXZuWWFjVjgydlNsVXljUHpTRU9TNkk3MEdQTl9PYlNFTmlCZWNaMlJqa284TjhkaERVNWhTQndVbmdUdXJMZGVWOUd1YTNKNzRXd0vSAYICQVVfeXFMTkRpaTJ2ZVZuX1BkR0VxU3Z3bHNlTTQxNnB1eWtDaXd0eWZ0ckxqcUlfSWxBbmRTS0Z0cmFKTTlGV3hHcEgzYVZHYjN5dUZFaUpIOHMta2NlVlBXWFNfaVI0MUQ4ZXFJR05LbWxVMEY2Tmx1cFFfS09NMnhOa1FQaUdnNG93Wi1fTE1vcDJuQ0RoNE10aUljMEo4OEtHX1kwTnJBWFlCVHZCOV94SGZ6SVpFVElrSWVSM2pqT1l2YkhuYlNSWTJDSGt3aVZBQnd1NFA5RGEyWUo0MkhaaGRSSGloUDg4bVd1bXBPQWJ5dFZ5Wmd1Rk1DTWhxTWlOTGc3dmVn",
     "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeUtHd0Jla214dk5KNXM0RnY3bGg4Rm9jMzhOanhza1hYSHFpVkZiM3JRNTN1YzlvOG5FZm9TRE5QWmVTV2RLejlVbkhDQXJDLTVCdVNKa2NpUlQ2dzFndXgtb2Rtc3AzS1h4dlpkX0xvdjdjTU1kVHk3VVNCXy1wb2tB",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGI0NFg0MUZqY3kyN3dPRk8xUnRvQW1DSnBzLXd4dXdIc3htbEhvMjQwTlgwNE1lSGJYNnBxUGMtUU14dlByUV9UdWtXTkV2SElJZ2VCZTBBaVIxOVdKaG5tTHZ0aHMtcUg0VmlDZExUWGtfdm1saTlsOG01dzkzYVdCRHo",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcGc3N01BemxXZVVHODE2a3FfeFhQM21oZUllSG5OaUNxczNGRzcyaE84dVRQWkhCZHpNRmJKRURlR0I0b2N6Ykp5ZHdMOEdzSFIyS1lHNkRqaW5abEdYMnJqYm9HaE9SRk0zdUZoRHR4bzJzdWJ3T0dqM0pkNjZnaVlFdmQ",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWIydXBIOE5ZSVBBWExZRTNEdFE4R25NTlk5ZjVBbXhVTUotdFZaWUVQd0ROOWFhSFpCY0xOR05YWkhtay1vSm1MTEEyM2h1aExQZGJNQlFwb3JyeWZpVW9helAwMVFjWW5YRFZ4dTdxT1VCbVR3T0ljckFpMXRCQzg3M1lLaHJQVkpVS3cyN08wZXlMSWc",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd29qMlRwSEVTTGt4NGxFb2MyR3M4UlpxdlEyUE96cWtxTm9VWEdiSjExbmtKZUM5VFlEdERxLVRDWFptNGJ3RjVlTU9odnNPckZveUdEcG5WeUV0ajJLVUhuTE9qUUZDcUlZMWVXdjNkUE8yclh5YlFqMkhqWEFXckhrSkVaYnVUdnFJVVBCMGFQRnItUW1QQXdVU2lVdWlwV1FkV2Nn",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUpxMkFuaHV4b0pkdEJJaWNWTU5ZSXlvajBMZGw4TFh5a3NCcW5sYURoVkhTWUg5QlNwa3lpT292ZWhleDFQa09ta0FUMVlwZWpFdmJfQTN5MGcwRkhZNE5CS1d3Q09wcUx2Y0s1bDIwTmZ4NmM1ZkhZT0V0cERIcjBpUGg0WWJVSmFGaXRxNkEtOUhyYjh3UEtmNVdraUFEVHBXdmVscmRjRTJKLVdRUmZ3",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmowUTZFWUJzN1A0OUlzbDVCY0Q5Y2FWZ3M2aWZrajIxQ1pETTBYOXZtQlZwRUdqSkhXd2xYRjY2RmNZUzk1T2hWU2VVRXdDdkF4WlY1WU5lemR6SktFam5UdzFFYmhMb0llQmtSdnpUa0ZKbDg3WkRlMTF4TWpkWjUtS05SV3NmUmxxNGNQRkctSDVZT21CRnBCN0MtakRoc3pUYkVRNTRNb3lES2pTN0owazdtdw",
     "https://twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight",
     "https://twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims"
@@ -408,6 +418,106 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/u-gretsiyi-zapratsyuvav-zavod-bezpilotnyh",
       "published": "2026-12-16T18:48:12+00:00"
+    },
+    {
+      "title": "Пентагон розширює програму Drone Dominance: нові «Elite 8» категорії дронів",
+      "original_title": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
+      "summary": "Під час Industry Day у Вірджинії Міністр оборони Піт Хегсетх оголосив про розширення програми Drone Dominance, яка тепер включатиме вісім категорій – від ударних дронів до систем протидії дронам. Кожна категорія має окремий бюджет, зокрема системи протидії дронам – 4,9 млрд доларів. Це дозволить збільшити кількість автономних систем у бойових діях, підвищуючи швидкість реакції та зниження витрат на одиницю.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program",
+      "published": "2026-12-16T20:10:17+00:00"
+    },
+    {
+      "title": "Армія назвала Lockheed менеджером розгортання для системи командування наступного покоління",
+      "original_title": "Army names Lockheed ‘deployment manager’ for Next Gen Command and Control",
+      "summary": "Армія оголосила про призначення Lockheed менеджером розгортання нової системи командування та контролю (C2) наступного покоління, передбачивши бюджет у $90 млн. Це забезпечить координацію розробки та впровадження як програмного, так і апаратного забезпечення, інтегруючи їх з існуючими мережевими можливостями. Такий крок прискорить модернізацію C2, підвищуючи швидкість прийняття рішень та ефективність управління підрозділами на полі бою.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/army-names-lockheed-deployment-manager-for-next-gen-command-and-control",
+      "published": "2026-12-16T20:48:58+00:00"
+    },
+    {
+      "title": "WINFLY представила квадрокоптер STR 17 для підйому дронів‑перехоплювачів",
+      "original_title": "Літаючий носій перехоплювачів — українська WINFLY представила платформу STR 17",
+      "summary": "Квадрокоптер STR 17 від WINFLY здатний піднімати дрони‑перехоплювачі до 3 км, утримувати їх 10 хв, а загальний час польоту з вантажем – до 35 хв. Платформа оснащена Starlink, ELRS‑резервом, 17‑дюймовими гвинтами, 3 камерами і може перевозити до 6 кг у логістичній модифікації. Це дозволяє швидко розміщувати перехоплювачі над ціллю, зменшуючи час і заряд, що підвищує оперативну готовність і ефективність протидії дронів.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/ukr-winfly-predstavyla-platformu-str-17",
+      "published": "2026-12-16T21:46:08+00:00"
+    },
+    {
+      "title": "Прем'єр-міністри Карні та Вонг оприлюднили спільну заяву щодо стійкості ланцюгів постачання",
+      "original_title": "Joint statement by Prime Minister Carney and Prime Minister Wong on supply chain resilience - Prime Minister of Canada",
+      "summary": "Прем'єр-міністр Канади та прем'єр-міністр Вонг ухвалили спільну заяву, присвячену питанням забезпечення стійкості ланцюгів постачання. Офіційний документ визначає важливість двосторонньої взаємодії для стабільності економічних та логістичних процесів. Інших деталей щодо додаткових угод чи конкретних механізмів реалізації у тексті джерела не наведено.",
+      "source": "Treaties & Agreements",
+      "publisher": "Prime Minister of Canada",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUpxMkFuaHV4b0pkdEJJaWNWTU5ZSXlvajBMZGw4TFh5a3NCcW5sYURoVkhTWUg5QlNwa3lpT292ZWhleDFQa09ta0FUMVlwZWpFdmJfQTN5MGcwRkhZNE5CS1d3Q09wcUx2Y0s1bDIwTmZ4NmM1ZkhZT0V0cERIcjBpUGg0WWJVSmFGaXRxNkEtOUhyYjh3UEtmNVdraUFEVHBXdmVscmRjRTJKLVdRUmZ3",
+      "published": "2026-12-16T21:46:37+00:00"
+    },
+    {
+      "title": "Переструктуризація програми Sentinel підвищує очікувану вартість до $185 млрд, продовжує Minuteman III",
+      "original_title": "Restructured Sentinel program yields $185B expected cost, Minuteman extension",
+      "summary": "Air Force представила новий діапазон вартості програми Sentinel – від $155 млрд (цільовий) до $185 млрд (базовий 2020 р.), що більше ніж удвічі перевищує первісну оцінку $77,7 млрд. Програма передбачає закупівлю 659 міжконтинентальних ракет, будівництво 450 шахт і 24 командних центрів, а також подовжить експлуатацію існуючої системи Minuteman III до 2040‑х років. Це збільшує фінансове навантаження, але зберігає ядерний стримуючий потенціал США до завершення переходу.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/16/restructured-sentinel-program-expected-cost-minuteman-extension",
+      "published": "2026-12-16T22:25:41+00:00"
+    },
+    {
+      "title": "Європарламент, Рада ЄС та Єврокомісія підписали спільну декларацію на 2027 рік",
+      "original_title": "Press release - EU priorities for 2027: competitiveness, resilience and affordability",
+      "summary": "Президенти Європейського парламенту Роберта Мецола, Ради ЄС Міхал Мартін та Європейської комісії Урсула фон дер Ляєн підписали спільну декларацію щодо пріоритетів ЄС на 2027 рік. Документ спрямований на зміцнення конкурентоспроможності Європи, безпеки, соціального моделі, єдиного ринку та підтримки України до кінця 2027 року. Підписання відбулося в рамках реалізації дорожньої карти «Один Європа, Один Ринок» та існуючих міжурядових домовленостей щодо покращення законодавчого процесу.",
+      "source": "Європарламент",
+      "publisher": "Press releases - European Parliament",
+      "channel": "diplomacy",
+      "link": "https://europarl.europa.eu/news/en/press-room/20261214IPR49385",
+      "published": "2026-12-16T22:30:00+00:00"
+    },
+    {
+      "title": "Мецола: підтримка України має тривати, ЄЦБ отримав нового голову",
+      "original_title": "Press release - Metsola to EU leaders: “Our resolve and support to Ukraine must continue”",
+      "summary": "Президент Європарламенту Роберта Мецола на Європейській раді заявила, що фінансова підтримка та рішучість щодо України мають продовжуватися, оскільки лише Київ готовий до мирних переговорів. Вона повідомила про передачу комітетам регламенту щодо інструменту координаційної підтримки України на 2027 рік. Також Мецола підтвердила, що парламент схвалив Пабло Ернандеса де Коса президентом ЄЦБ, а також досягнута трилогічна угода щодо цифрового євро та інших пакетів.",
+      "source": "Європарламент",
+      "publisher": "Press releases - European Parliament",
+      "channel": "diplomacy",
+      "link": "https://europarl.europa.eu/news/en/press-room/20261216IPR49438",
+      "published": "2026-12-16T23:27:00+00:00"
+    },
+    {
+      "title": "India and EU завершили торгівельну угоду після 25 років переговорів",
+      "original_title": "\"History Created After 25 Years Of Talks\": Piyush Goyal On EU Trade Deal - شبكة تواصل الإخبارية",
+      "summary": "Індійський міністр торгівлі Пійуш Гойал заявив, що підписано історичну угоду між Індією та ЄС, завершивши 25‑річний процес переговорів. Угода відкриває нові можливості для взаємної торгівлі, знижуючи бар’єри та розширюючи економічне співробітництво між сторонами.",
+      "source": "ЄС · економіка, торгівля й промислова політика",
+      "publisher": "شبكة تواصل الإخبارية",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WVEZDRzNCdm5CTVd2d2dpUHlpb0xnVVNQdHI3X2ZmeUM1bEFzZy1oUDg3VGp0aWxnM1lZeG84M2JENUk4ajNjQXRMLWI0Q2N6eU5Z",
+      "published": "2026-12-16T23:31:48+00:00"
+    },
+    {
+      "title": "Трафік залізничних експресів Китай‑Європа продовжує зростати",
+      "original_title": "China–Europe Railway Express Traffic Continues to Surge - The Jamestown Foundation",
+      "summary": "Згідно з повідомленням The Jamestown Foundation, обсяг залізничних експресних перевезень між Китаєм і Європою продовжує зростати. Це свідчить про посилення ролі залізничного транспорту у міжнародній торгівлі, що може впливати на логістичні ланцюги та конкурентоспроможність морських маршрутів.",
+      "source": "Китай · економіка, торгівля й промисловість",
+      "publisher": "The Jamestown Foundation",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGI0NFg0MUZqY3kyN3dPRk8xUnRvQW1DSnBzLXd4dXdIc3htbEhvMjQwTlgwNE1lSGJYNnBxUGMtUU14dlByUV9UdWtXTkV2SElJZ2VCZTBBaVIxOVdKaG5tTHZ0aHMtcUg0VmlDZExUWGtfdm1saTlsOG01dzkzYVdCRHo",
+      "published": "2026-12-16T23:49:43+00:00"
+    },
+    {
+      "title": "US Moving Industry May Rebound by 2028",
+      "original_title": "When America Hesitates, Opportunity Doesn't: Why the U.S. Moving Industry Could Be Poised for a 2028 Rebound! - Substack",
+      "summary": "Автор стверджує, що американська індустрія переїздів може відновитися до 2028 року, незважаючи на поточну нерішучість ринку. За його словами, це створює можливості для інвесторів і компаній у галузі.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "Substack",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYzJCUnlMUC0tTExfSUpDUVhHeGhpMUJncnFjTWU1cVJYdU9mbDJPXzJwUEVYQ29YSVRjYkxxWkdIZGE1Rk5nTVp1MnJRZm9Rc3B2d1dDRWIwNkh1emluTkw1UHZFaFBQQ0NDTDNNQmdyT3ZMaGJhMnkxR3VRT0VwTkdoYTJ0ckhlUHhvZmx0LUl3Sm9VV3VDN3llV3llRmtaa2hUWWI2RFlMZ0pRS2IxM2psWXlDQmM2Q1J1WGxQMHZlYlNfSUY4QmRkQ3pVNE1GMThBUENPZlZSZ2w4Smc",
+      "published": "2026-12-16T23:51:26+00:00"
     }
   ]
 }

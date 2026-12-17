@@ -5,6 +5,7 @@
     "https://breakingdefense.com/2026/12/army-names-lockheed-deployment-manager-for-next-gen-command-and-control",
     "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future",
     "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill",
+    "https://breakingdefense.com/2026/12/how-congress-is-tackling-the-right-to-repair-issue",
     "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/15/council-reaffirms-importance-of-eu-s-maritime-security-strategy",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026",
@@ -12,6 +13,7 @@
     "https://defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses",
     "https://defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria",
     "https://defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial",
+    "https://defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved",
     "https://defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program",
     "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day",
     "https://defensescoop.com/2026/12/16/restructured-sentinel-program-expected-cost-minuteman-extension",
@@ -25,6 +27,7 @@
     "https://middleeasteye.net/live-blog/live-blog-update/syrias-foreign-ministry-condemns-israeli-attack-un-site",
     "https://middleeasteye.net/news/family-appeal-against-deportation-bahraini-activist-lebanon-over-fake-interpol-warrant",
     "https://militarnyi.com/uk/news/bmp-cv90-provalyly-protyminni-vyprobuvannya",
+    "https://militarnyi.com/uk/news/nimechchyna-vydilyaye-20-mlrd-taurus-neo",
     "https://militarnyi.com/uk/news/syly-oborony-atakuvaly-permskyj-porohovoj-zavod-shho-vyroblyaye-palyvo-dlya-balistychnyh-raket-rf",
     "https://militarnyi.com/uk/news/tysyachi-udarnyh-droniv-hx-2-vidpravyly-do-nimetskoyi-brygady-v-lytvi",
     "https://militarnyi.com/uk/news/u-bolgariyi-zatrymaly-ukrayintsya-za-pidozroyu-v-pidgotovtsi-dyversij-na-krytychnij-infrastrukturi",
@@ -45,6 +48,7 @@
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUpxMkFuaHV4b0pkdEJJaWNWTU5ZSXlvajBMZGw4TFh5a3NCcW5sYURoVkhTWUg5QlNwa3lpT292ZWhleDFQa09ta0FUMVlwZWpFdmJfQTN5MGcwRkhZNE5CS1d3Q09wcUx2Y0s1bDIwTmZ4NmM1ZkhZT0V0cERIcjBpUGg0WWJVSmFGaXRxNkEtOUhyYjh3UEtmNVdraUFEVHBXdmVscmRjRTJKLVdRUmZ3",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmowUTZFWUJzN1A0OUlzbDVCY0Q5Y2FWZ3M2aWZrajIxQ1pETTBYOXZtQlZwRUdqSkhXd2xYRjY2RmNZUzk1T2hWU2VVRXdDdkF4WlY1WU5lemR6SktFam5UdzFFYmhMb0llQmtSdnpUa0ZKbDg3WkRlMTF4TWpkWjUtS05SV3NmUmxxNGNQRkctSDVZT21CRnBCN0MtakRoc3pUYkVRNTRNb3lES2pTN0owazdtdw",
+    "https://twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators",
     "https://twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight",
     "https://twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims"
   ],
@@ -430,6 +434,16 @@
       "published": "2026-12-16T20:10:17+00:00"
     },
     {
+      "title": "Як Конгрес вирішує проблему \"право на ремонт\"",
+      "original_title": "How Congress is tackling the ‘right to repair’ issue",
+      "summary": "Конгрес включив нові положення до National Defense Authorization Act, що дозволяють військовим ремонтувати власне обладнання, зменшуючи залежність від зовнішніх постачальників. Це може скоротити час простою і знизити витрати, але й викликає занепокоєння індустрії щодо захисту інтелектуальної власності. Уряд очікує, що зміни підвищать оперативну готовність та зменшать ризики, пов’язані з відсутністю доступу до запчастин.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/how-congress-is-tackling-the-right-to-repair-issue",
+      "published": "2026-12-16T20:40:25+00:00"
+    },
+    {
       "title": "Армія назвала Lockheed менеджером розгортання для системи командування наступного покоління",
       "original_title": "Army names Lockheed ‘deployment manager’ for Next Gen Command and Control",
       "summary": "Армія оголосила про призначення Lockheed менеджером розгортання нової системи командування та контролю (C2) наступного покоління, передбачивши бюджет у $90 млн. Це забезпечить координацію розробки та впровадження як програмного, так і апаратного забезпечення, інтегруючи їх з існуючими мережевими можливостями. Такий крок прискорить модернізацію C2, підвищуючи швидкість прийняття рішень та ефективність управління підрозділами на полі бою.",
@@ -438,6 +452,16 @@
       "channel": "miltech",
       "link": "https://breakingdefense.com/2026/12/army-names-lockheed-deployment-manager-for-next-gen-command-and-control",
       "published": "2026-12-16T20:48:58+00:00"
+    },
+    {
+      "title": "Німеччина інвестує 20 млрд євро в 15 проєктів, серед яких Leopard 2 та TAURUS NEO",
+      "original_title": "Німеччина виділяє понад €20 млрд на 15 оборонних проєктів, серед яких танки Leopard 2, ракети TAURUS NEO та супутники",
+      "summary": "Бюджетний комітет Бундестагу схвалив 15 оборонних проєктів на суму понад 20 млрд євро, включаючи закупівлю 75 танків Leopard 2A8, модернізованих крилатих ракет TAURUS NEO з європейським двигуном та великі контракти на артилерійські боєприпаси та протитанкові міни. Такі інвестиції суттєво підвищать вогневу міць німецьких сухопутних і повітряних сил, посилять їхню інтеграцію в системи НАТО та зменшать залежність від американських технологій.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/nimechchyna-vydilyaye-20-mlrd-taurus-neo",
+      "published": "2026-12-16T21:13:02+00:00"
     },
     {
       "title": "WINFLY представила квадрокоптер STR 17 для підйому дронів‑перехоплювачів",
@@ -518,6 +542,26 @@
       "channel": "economy",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYzJCUnlMUC0tTExfSUpDUVhHeGhpMUJncnFjTWU1cVJYdU9mbDJPXzJwUEVYQ29YSVRjYkxxWkdIZGE1Rk5nTVp1MnJRZm9Rc3B2d1dDRWIwNkh1emluTkw1UHZFaFBQQ0NDTDNNQmdyT3ZMaGJhMnkxR3VRT0VwTkdoYTJ0ckhlUHhvZmx0LUl3Sm9VV3VDN3llV3llRmtaa2hUWWI2RFlMZ0pRS2IxM2psWXlDQmM2Q1J1WGxQMHZlYlNfSUY4QmRkQ3pVNE1GMThBUENPZlZSZ2w4Smc",
       "published": "2026-12-16T23:51:26+00:00"
+    },
+    {
+      "title": "Армія США розглядає портативні системи кисню для нових танкокрилів MV‑75 Cheyenne II",
+      "original_title": "Reach Of Army MV-75 Cheyenne II Tiltrotors Could Be Boosted With Portable Oxygen Generators",
+      "summary": "Армія США шукає портативні системи кисню типу roll‑on/roll‑off для танкокрилів MV‑75 Cheyenne II, які мають забезпечити два пілоти і одного члена екіпажу протягом близько семи годин на висотах до 18 000 футів. Пристрій має вміщатися у відсік об’ємом 2,5 кубічних футів і не вимагати постійних модифікацій літака. Таке рішення дозволить танкокрилам виконувати довгі самостійні польоти на великих висотах, збільшуючи їхню тактичну дальність і гнучкість у майбутніх операціях.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators",
+      "published": "2026-12-17T00:36:33+00:00"
+    },
+    {
+      "title": "Сенатори готуються працювати у вихідні, оскільки NDAA ще не ухвалений",
+      "original_title": "Senators prepared to work through weekend as NDAA remains unresolved",
+      "summary": "Сенат планує залишитися у Вашингтоні до вихідних, щоб ухвалити NDAA – щорічний закон про фінансування армії. У переговорах обговорюється включення обмежень фінансування війни в Ірані, що може скоротити витрати, які вже склали близько 47 млрд доларів. Прийняття закону забезпечить безперервність постачання озброєнь та підтримку бойових підрозділів, а затримка може ускладнити фінансування операцій.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved",
+      "published": "2026-12-17T01:20:54+00:00"
     }
   ]
 }

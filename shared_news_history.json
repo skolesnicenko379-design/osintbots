@@ -1,15 +1,12 @@
 {
   "links": [
-    "http://africanews.com/2026/12/15/ghana-urges-end-to-strait-of-hormuz-stand-off-as-iran-puts-blame-on-us",
-    "http://africanews.com/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity",
+    "https://army-technology.com/analyst-comment/rise-of-european-neo-primes",
     "https://army-technology.com/features/forecast-israel-defence-market-data-2026-2035",
     "https://breakingdefense.com/2026/12/army-names-lockheed-deployment-manager-for-next-gen-command-and-control",
-    "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future",
     "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment",
-    "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill",
     "https://breakingdefense.com/2026/12/how-congress-is-tackling-the-right-to-repair-issue",
+    "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal",
     "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm",
-    "https://consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/16/fishing-opportunities-for-2027-in-eu-and-non-eu-waters-council-reaches-agreement",
     "https://defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial",
     "https://defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved",
@@ -21,20 +18,18 @@
     "https://europarl.europa.eu/news/en/press-room/20261216IPR49438",
     "https://gov.uk/government/speeches/peace-operations-need-credible-exit-strategies-and-clear-partnerships-from-day-one-uk-statement-at-the-un-security-council",
     "https://gov.uk/government/speeches/russia-is-escalating-its-war-not-winding-it-down-uk-statement-to-the-fsc",
-    "https://gov.uk/government/speeches/the-challenge-before-us-is-not-simply-to-recognise-young-peoples-contribution-to-peace-but-to-support-it-uk-statement-at-the-un-security-council",
     "https://middleeasteye.net/live-blog/live-blog-update/syrias-foreign-ministry-condemns-israeli-attack-un-site",
     "https://middleeasteye.net/news/family-appeal-against-deportation-bahraini-activist-lebanon-over-fake-interpol-warrant",
     "https://militarnyi.com/uk/news/bellingcat-pov-yazuye-foto-opublikovane-budanovym-iz-mozhlyvoyu-operatsiyeyu-gur-u-dr-kongo",
     "https://militarnyi.com/uk/news/g7-ukrayina-17-mlrd-grn-aktyvy-rf",
+    "https://militarnyi.com/uk/news/gur-znyshhylo-rosijsku-systemu-reb-volna-kupol-garant-yaka-mala-glushyty-starlink",
     "https://militarnyi.com/uk/news/nimechchyna-vydilyaye-20-mlrd-taurus-neo",
     "https://militarnyi.com/uk/news/syly-oborony-atakuvaly-permskyj-porohovoj-zavod-shho-vyroblyaye-palyvo-dlya-balistychnyh-raket-rf",
-    "https://militarnyi.com/uk/news/tysyachi-udarnyh-droniv-hx-2-vidpravyly-do-nimetskoyi-brygady-v-lytvi",
     "https://militarnyi.com/uk/news/u-gretsiyi-zapratsyuvav-zavod-bezpilotnyh",
     "https://militarnyi.com/uk/news/ukr-winfly-predstavyla-platformu-str-17",
     "https://navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron",
     "https://navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning",
     "https://navalnews.com/naval-news/2026/12/brazilian-navy-commissions-former-hms-bulwark-lpd-as-ndm-oiapoque",
-    "https://navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates",
     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcThNRjROd0t2dzJCemlLV0dhemlwV2d4dEE3MG1zTk15TExvbkFCcmlEZGw0bmppRnZhaUtxd3RicUd3bFZZWE9HSFBMWVdoWW9KWURYcXVhdDFRNERCeWpXRTZMaHN6YVVyQmllUzBiblJTS240dmtfSUlHeUhPVjhuakN0eHVsV1J1cFZMU0phMVI5SWllOUlaMWFDYjAteUU0STJvRkUtVThhUGs1cC1tQk4zOHFTTThia1RxNkZOOW5kdVBqbmdzemtZbnpMbmE4Mk9JcmRIWnJMMkhzaXktZTk1R0tIV1ZSdTlyVGlzSnhfU2JDeQ",
     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYzJCUnlMUC0tTExfSUpDUVhHeGhpMUJncnFjTWU1cVJYdU9mbDJPXzJwUEVYQ29YSVRjYkxxWkdIZGE1Rk5nTVp1MnJRZm9Rc3B2d1dDRWIwNkh1emluTkw1UHZFaFBQQ0NDTDNNQmdyT3ZMaGJhMnkxR3VRT0VwTkdoYTJ0ckhlUHhvZmx0LUl3Sm9VV3VDN3llV3llRmtaa2hUWWI2RFlMZ0pRS2IxM2psWXlDQmM2Q1J1WGxQMHZlYlNfSUY4QmRkQ3pVNE1GMThBUENPZlZSZ2w4Smc",
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTHVTNmFaT3I1c1ZMYVJIcjhiYjQ3cVdPQ3JuY1ljajRGOG45NEV6WHBsQV9WdWRrWVVFTHhRaDNtaENyR19QTjlESHp0T0s4NjY2WXY3VV9iSXdkM3Q0b0lzcDFVQ1JnTkFxVUJLbVR2YmJIT0ZydEtqZGlvb1NiNGtfSGxKcGtLemphd09NYjJ1WVpoSlZGQmJUWWRqVzVURXpZbVpyYmI5bFAwdWFDdEREYmxuRUd4Zmw2Vkx3Uld0SGFxT0xkZF9IR0NaakpVMV9kVkFoUVFYMkJNdUdXb1pmeDQtaVkwaFNF",
@@ -50,101 +45,11 @@
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFh5ajJBb1JSTkQyYXVMZkJncXlkeTJwcGNyRWZOeVItWXdVLUNLQWJNYmFBUnJYeVI1d1FidjZMc0xfTm9sVUZmRFhfTWlfdWcyZDR2d0ZTNWtvUFNVVE8wQnUxOTNoazV0Wk1pWFZtaUxfX1Etemd4YlozVXpWRTV0TWpqWTVaaWZlWlJNNEg5VlRmUGRNNmdtWVhqSFpTZkZIU0ZfNmNRbmdiSW5ORDZTQ2dnNUtJYlE",
     "https://twz.com/air/reach-of-army-mv-75-cheyenne-ii-tiltrotors-could-be-boosted-with-portable-oxygen-generators",
     "https://twz.com/land/ursa-majors-bid-for-a-3-million-hypersonic-missile-gets-another-flight-test",
-    "https://twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight",
     "https://twz.com/news-features/oil-tankers-face-new-threat-in-northern-persian-gulf",
-    "https://twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims"
+    "https://twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
+    "https://twz.com/sponsored-content/lockheed-martin-eyes-larger-more-challenging-targets-for-laser-weapons"
   ],
   "recent_posts": [
-    {
-      "title": "Міністр закордонних справ Ірану заявив про умови відкриття Ормузької протоки",
-      "original_title": "Ghana urges end to Strait of Hormuz stand off as Iran puts blame on US",
-      "summary": "Під час візиту до Аккри у вівторок міністр закордонних справ Ірану заявив, що Ормузька протока може бути відкрита протягом двох днів, якщо Вашингтон виконає свої зобов'язання. Його ганський колега підкреслив необхідність припинення протистояння. Ця дипломатична взаємодія відбулася на тлі напруженості між Іраном та США щодо статусу протоки.",
-      "source": "Africanews",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "http://africanews.com/2026/12/15/ghana-urges-end-to-strait-of-hormuz-stand-off-as-iran-puts-blame-on-us",
-      "published": "2026-12-15T19:12:49+00:00"
-    },
-    {
-      "title": "Німецька 45‑та танкова бригада в Литві отримала тисячі ударних дронів HX‑2",
-      "original_title": "Тисячі ударних дронів HX-2 відправили до німецької бригади в Литві",
-      "summary": "Компанія Helsing передала німецькій 45‑й танковій бригаді в Литві тисячі ударних безпілотників HX‑2. Дрон‑літак має електричний двигун, дальність до 100 км, швидкість 220 км/год, вагу близько 12 кг і оснащений ШІ для розпізнавання цілей, що дозволяє ефективно уражати артилерію та бронетехніку. Це значно підвищить вогневу потужність підрозділу та його здатність стримувати потенційну російську агресію на східному фланзі НАТО.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/tysyachi-udarnyh-droniv-hx-2-vidpravyly-do-nimetskoyi-brygady-v-lytvi",
-      "published": "2026-12-15T21:02:17+00:00"
-    },
-    {
-      "title": "Україна та Росія обмінялися по 500 військовополоненими",
-      "original_title": "Ukraine: Emotional scenes as 500 soldiers return from Russian captivity",
-      "summary": "У вівторок відбувся обмін 500 українськими військовослужбовцями, які повернулися з російського полону, та 500 російськими військовополоненими, яких відпустила Київська сторона. Ця подія стала першим етапом реалізації історичної угоди між двома країнами. Повернення супроводжувалося емоційними сценами радості та тривожного очікування серед рідних та колег. Обмін підтверджує встановлення формального дипломатичного контакту для вирішення гуманітарних питань у контексті конфлікту.",
-      "source": "Africanews",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "http://africanews.com/2026/12/15/ukraine-emotional-scenes-as-500-soldiers-return-from-russian-captivity",
-      "published": "2026-12-15T21:05:13+00:00"
-    },
-    {
-      "title": "Великобританія підтвердила фінансування захисту правозахисників у Раді Безпеки ООН",
-      "original_title": "The challenge before us is not simply to recognise young people's contribution to peace, but to support it: UK statement at the UN Security Council",
-      "summary": "Посол Великої Британії в ООН Кейт Фостер під час засідання Ради Безпеки щодо молоді, миру та безпеки заявила про зобов'язання країни підтримувати повну участь молоді в миротворчості. Лондон наголосив, що з моменту створення Фонду миротворчих зусиль ООН внесено понад 200 млн фунтів стерлінгів. Крім того, Велика Британія виділила додаткові 6 млн фунтів на Глобальний фонд захисту «Lighthouse» для надання екстреної допомоги правозахисникам у зонах високого ризику.",
-      "source": "FCDO (Британія)",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "https://gov.uk/government/speeches/the-challenge-before-us-is-not-simply-to-recognise-young-peoples-contribution-to-peace-but-to-support-it-uk-statement-at-the-un-security-council",
-      "published": "2026-12-15T21:18:27+00:00"
-    },
-    {
-      "title": "Лідери G20 схвалили декларацію у Майамі",
-      "original_title": "G20 summit - Doral Declaration - Miami, United States, 14-15 December 2026",
-      "summary": "14‑15 грудня 2026 року лідери G20 зібралися в Майамі, США, і офіційно затвердили Doral Declaration. Прийняття декларації фіксує спільні позиції учасників щодо економічних та фінансових питань, що обговорювалися на саміті.",
-      "source": "Рада ЄС",
-      "publisher": "Рада ЄС",
-      "channel": "economy",
-      "link": "https://consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026",
-      "published": "2026-12-15T21:22:00+00:00"
-    },
-    {
-      "title": "Естонський план оборони відстрочує запуск балістичних ракет, передбачає майбутнє CV90",
-      "original_title": "Estonian defense plan delays ballistic missile push, outlines CV90 future",
-      "summary": "Естонський міністр оборони Мартін Херем заявив, що план оборони країни відклали закупівлю нових балістичних ракет, зосередившись на модернізації наземних сил. У документі передбачено поступове впровадження шведських бойових машин CV90, які важать близько 30 тонн, оснащені 30‑мм автоматом та підвищеною захищеністю. Така зміна пріоритетів підвищить мобільність та вогневу потужність Естонії у протистоянні з Росією.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future",
-      "published": "2026-12-15T21:30:56+00:00"
-    },
-    {
-      "title": "Lockheed Martin провів перший випуск рамджетного PrSM‑4 з HIMARS",
-      "original_title": "We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch",
-      "summary": "Lockheed Martin здійснив перший польотний випробувальний запуск ракети Precision Strike Missile Increment 4, оснащеної рамджетом, з системи HIMARS. Ракета здатна перейти від бустерного прискорювача до рамджетного двигуна в польоті, що забезпечує дальність до 1 000 км – приблизно вдвічі більше за базову версію. Така дальність і можливість ураження як наземних, так і рухомих морських цілей значно розширює бойові можливості армії США.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/land/we-get-our-best-look-at-lockheeds-ramjet-powered-prsm-increment-4-after-its-first-himars-flight",
-      "published": "2026-12-15T21:34:42+00:00"
-    },
-    {
-      "title": "Південна Корея схвалила додаткове виробництво ракет Haeryong для фрегатів FFX",
-      "original_title": "South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates",
-      "summary": "DAPA Південної Кореї затвердила масове виробництво тактичних наземних ракет Haeryong, які будуть встановлені на фрегати класу FFX Batch‑I‑IV. Ракети мають дальність близько 300 км, 500‑кг бойову частину та можуть запускатися з вертикальних пускових установок, що значно розширює можливості фрегатів у проведенні точкових ударів по наземних цілях. Це підвищує вогневу потужність корейського флоту та його стратегічну стійкість у регіоні.",
-      "source": "Naval News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates",
-      "published": "2026-12-15T21:56:00+00:00"
-    },
-    {
-      "title": "Конгрес скасував правило, що спрощувало ухвалення $1,1 трлн оборонного законопроекту",
-      "original_title": "House scuttles rule to advance $1.1T defense policy bill",
-      "summary": "У Конгресі представники республіканців двічі об'єдналися з демократами, щоб скасувати правило, яке мало прискорити розгляд Національного оборонного законопроекту (NDAA) на $1,1 трлн. Це ускладнює процес ухвалення бюджету та може затримати фінансування оборонних програм, включаючи закупівлю нових систем озброєння. Наслідком може стати відстрочка модернізації військових платформ і зниження темпів постачання техніки.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/house-scuttles-rule-to-advance-1-1t-defense-policy-bill",
-      "published": "2026-12-15T22:20:09+00:00"
-    },
     {
       "title": "Середні безпілотні поверхневі судна можуть замінити авіаносці США у блокаді Ормузської протоки",
       "original_title": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
@@ -584,6 +489,46 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/g7-ukrayina-17-mlrd-grn-aktyvy-rf",
       "published": "2026-12-17T12:49:43+00:00"
+    },
+    {
+      "title": "Гучні інвестиції, скромна поставка: підйом європейських «нео‑прайм»",
+      "original_title": "Loud money, quiet delivery: rise of the European ‘neo-primes’?",
+      "summary": "Після початку війни в Україні європейський оборонний ринок став більш динамічним, з'являються нові великі підрядники – так звані «нео‑прайм». Вони отримують значні фінансові ресурси, проте їхня виробнича потужність ще обмежена, що призводить до затримок у постачанні. Така ситуація може підвищити технологічну автономність Європи, хоча реальний вплив на бойові можливості залежатиме від швидкості масштабування виробництва.",
+      "source": "Army Technology",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://army-technology.com/analyst-comment/rise-of-european-neo-primes",
+      "published": "2026-12-17T15:00:39+00:00"
+    },
+    {
+      "title": "ГУР знищило російську РЕБ‑систему «Волна Купол Гарант», що глушила Starlink",
+      "original_title": "ГУР знищило російську систему РЕБ “Волна Купол Гарант”, яка мала глушити Starlink",
+      "summary": "Система «Волна Купол Гарант» складалася з кількох причепів з направленими супутниковими антенами, які створювали радіоперешкоди на площі близько 20 км², блокуючи сигнали наземних терміналів Starlink. Її вартість оцінювали у 150 млн рублів (≈1,8 млн USD), тому знищення знижує можливості російських військ у електронній боротьбі та підвищує стійкість української супутникової зв'язкової мережі.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/gur-znyshhylo-rosijsku-systemu-reb-volna-kupol-garant-yaka-mala-glushyty-starlink",
+      "published": "2026-12-17T16:28:36+00:00"
+    },
+    {
+      "title": "Elbit (Ізраїль) і Diehl (Німеччина) створять завод ракет у рамках $5 млрд угоди",
+      "original_title": "Israel’s Elbit, Germany’s Diehl to set up missile shop as part of $5 billion deal",
+      "summary": "Ізраїльська Elbit Systems і німецька Diehl Defence підписали два паралельних контракти на суму $5 млрд: один на постачання навчальних ракет і точних ракет EXTRA (дальність до 150 км) та другий — на виготовлення артилерійських ракет і створення виробничої лінії в Німеччині на 10 років. Угода забезпечить Bundeswehr довготривалі можливості точного ураження цілей, зменшить залежність від зовнішніх постачань і зміцнить європейську оборонну промисловість.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal",
+      "published": "2026-12-17T16:30:29+00:00"
+    },
+    {
+      "title": "Lockheed Martin розширює лазерні системи: нові потужні цілі та портативні рішення",
+      "original_title": "Lockheed Martin Eyes Larger, More Challenging Targets For Laser Weapons",
+      "summary": "Компанія анонсувала розробку контейнеризованих лазерних установок, здатних збивати крилаті ракети, а також модернізовану систему HELIOS для есмінців класу Arleigh Burke. Тепер розробляються потужніші лазери для підвищення вогневої міці проти великих цілей і підвісні лазери для літаків і гвинтокрилів, що розширює можливості протиповітряної оборони та захисту сил.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/sponsored-content/lockheed-martin-eyes-larger-more-challenging-targets-for-laser-weapons",
+      "published": "2026-12-17T16:33:39+00:00"
     }
   ]
 }

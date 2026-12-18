@@ -1,20 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzlWZkxobkFxOVNpOEoxRDIxQmt1dUdnZDZ3Qi1IOUdXTEtCTWo3NTJPbmphdXBCbnp3aDNsSGs4WXpiekFVYUhIRHJnQUFacFJMSFV4WlVpVTFQQjNCRXZ2cHlienNfVXdONEJIQzNnclcyemN6bjQxa0wxYmxxUkI4OEZkNHRpRzNYbUd6OGcybHhLSEV6cGVGWVhqWTJVLTJvbg?oc=5",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-claims-us-mq-i-drone-shot-down-southern-coast",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxObVFBRWNTOVlKblQ5Y3Y1bXBuM0VPTGVXdVBkVkFCYmFPbVJvSk9WN211a19NWHFkejduQS03UDZCbWtMQi1HOWotOTROdjZyc1E2U1JMYVVsUFpFbmpyVEw5dnNlXzgzT0RqODBvY1Z1enhMYXRLX2pXUWF4bTk1WUd1T0NUcXBEYUwxOXZyRWk5bEoxeElPT0NLX2o5Sll1YUlWekRR?oc=5",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-immediate-response-any-us-israeli-attack-slams-gulf-nations",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41bFJSQnNWSjBBbjlmSVh4YWtsTlBqVEVNUFBLdHlDejgwM0NWVHZCZXRscjc2NG9ycjA4bnlibXdnQ2VLOHlkdUFHWHlxdm9kZlVzRXFfUFppNG02SVEw?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQlhYYWwtTFBLQkFYbUlueE96c1l5YjRId09tSWpZWVRzSFg3TXNZd3FoT3FJRU03eHgtZ1BNOXA1UWdZOW8wT3hjTEtXTHgwN1o0dE9kVkJRczRPaDlzbk90SUppSDFiNGh3dDlPXzh3VkJnUF84Q3haWmtCN3FZNE1fNHlSZVZFdjFTTF9jb2xWRFhBcVpzVnVPajhwQ2poWllkcg?oc=5",
-    "http://www.africanews.com/2026/11/13/france-escalates-algeria-trade-dispute-to-eu-level/",
-    "https://news.google.com/rss/articles/CBMickFVX3lxTFAwa01QeVlWb1dpMDlnblVvSnN5RzFfZk9Bb0R1b2JHZmlSbmNPYzZVdzRONmNxNHh2cm5zdkZ6ZllyR2dwOFVUM0pjWFJ6NzIyYkdhWGFoV2FiRXVJNUl2d2stdUNsTy1GWlBqY1UyUERmUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRUdqWEdpRF9BUjlkX01OY1ZQLVJ4NkJkbVY3OTNhcUZ6elAzNm9rRi1vM1pmN05UTXA2azVLUURBTGx4czZNR19vNFljeXVsVFZ2amQxMTVfd0VCdUE5TzdYNURnQlZlaV9TYWFhdmJ5N1ZzeXZOdWtKRzlDNHRYVnFzb3VjWWtOTTJhV3lMNEFfM2M?oc=5",
-    "https://www.consilium.europa.eu/en/press/press-releases/2026/11/13/weekly-schedule-of-president-antonio-costa/",
-    "https://www.consilium.europa.eu/en/press/press-releases/2026/11/13/forward-look-2026/",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1NNlNEWGtJNWJwVDhHV01YUDVsM1R0SGxkNW9hSUI4Y2Rhc3lTV1ZOaTN2MkNUanhpcm9aR1FoWFV1Q0E1TTdscW9pQVp5U0tXN2ZHTDVITko2OE9GNndHTUp2SHdaM2JnaUg2cnhuTUNZUHM1dV9OYnRyT2Q?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSXlRYnFQOXplb2swYjhzVXRmM0l6dFNOcTJKVWh6cGZmQ2FoSElQUEdSaXlsLW1Yc01fWEYtNTFGODVrOXRHQUFhbHlHanI3d3pQcHFNOHExY216QkVOYmdGQlBzTTdVS1lrYk5CejF3b0pielYzUWlwTjVSRmZHcVVSbWk4U1lsaFBHN2tUYmtJTHowREE?oc=5",
-    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdUxPTXlwTjlSYmNQbmFqNm90X0dOeUJQeVNxQVRvS3lwd2JtTkh5VjVHcnJtUVpiVElublVoUHhMTG90WTRjX01CaDgzQ3dUbHVMV2FWU2M0TFZoRHB3RjFoUkc3cVpzSWV5RlI5djdvWDk1R1hYVFdBWU5EYTZOMDZfV2ZDVHdhMTBsSG1sNnp5bVJNNkFyQ2oybUNzLXlwaktDbnk2LW1oN2NZMl9rdWswdk5KcUtvVEctaXUzNmFPR3BJSGVoN1dSLUhhWVBaMXVj?oc=5",
-    "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQT21Ca1ItdjMtVUowa3hvMkltUHBhNV8wNml6UURmb1p4cDRPaS1NSUZ0SW45d0MxeEtxeDZwZXZGNndJN3lrRjU2elFSZzIzRXJKeE1VY2hpVWhNX194b25LWDNUdzRTUzdYOWIxLWJiTE8td0N5aXZtTUlVMTk4bGg4YkZuWjAyOTV4ZlhiZ0ZldmNUWVF4M21MLUdNRGt0bzNJdEtQcVJaMDR0d2pWYkFOeHFjbDRWQ2FCcmhBNEFNVUtCTWtlQ045b2x3VEVndTBYam9aVzI2R3hsY1lqb0dIUjZYd03SAe4BQVVfeXFMTlNoTVRrTl80VVNENWRhVjdpX3o1Z1Y5WHZQcHhNblQyZGY1RE9yVzNXaU83X084ZW1NX2o1Sl9Galc0UnAzeHlwT2tPellTUGdla2htR2NhY2FVZVlhV0hUSEw5ZHlzQWt0MU5SX21xbjJwZEN4aktvS3VDNE5JQjJjTU9HMEp3YmV2TVJobUwtOGtseEVPRzhfVkNUOHRFQ2FIdWdIVFU3c3Iyekt6d1czekJJUFFGX0JjZFhMZGlObHVUdnBiUkpzbGRZOHU2SzJYVzJqZEstSHY5Q0JDN2FCRUFXcUdaUUtzS0Y3UQ?oc=5",
     "http://www.africanews.com/2026/11/14/united-states-nationwide-ground-stop-lifted-after-longest-shutdown-since-2001/",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHJYLVFnbkRaNlVEOHhTQzJFQS14S1dlQWV0czJFZUNrTHBpMkUtMS1CRlU2cHEtZW1LVWN6OVNUeU9maE9FaUIxdmJ1eGNxY2NSTEFkN1VibFJKOXBBaXBSVTZ0ZnBSeHZsZE0zeVpkWEJIRGZlbFZvN09NUnNaZHVySXZDdl9IRlV5akF3X0V5ekdvdWM5UFdBQVVYV2oxSjAtMlBGNWllVVdEcWF2UmlBTWV6VFE?oc=5",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS2FIVmNoWjZoU0VpN0l6NlVCWndCTzhDN3pqWnptb2NIS2lvNFAxRVVOMExkc0s4Wnk0a0NmbkVUNEZ5U05rYlozZ2xUZ29lTC0tYWh5UEdfcS1rV1FYeGFGUjlVYVNHM3A4Z1Qxc0lnNk1XX21LbVBVVy1iS1BxQUJIeUdaUQ?oc=5",
@@ -1199,23 +1184,24 @@
     "https://www.theafricareport.com/439573/nigerias-oilfield-handover-is-creating-a-bigger-prize/",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQS3p1aC1Rbm9yN09WMW1ERWR5cnRGY0hEcWVlQ0JWbzdZRW1sUGdXRE1sZ1RNNkhqVWpRTEVaTFVYUXlnODQ0ZkhGa3RCOXV5V0pYbXl1bVVNd2VLS3NfSDdiZk5wRmRXb2JraUhEUHB6TUpyWGJNWWxDN2xxa2JnUTFrZUpBaXNOVVFHakpPa19vbkw3cDRJcTdWSjBGbVR2b0Frd1lUZFA5dGFaMTZRazZjdl9Vd9IBuwFBVV95cUxNY2FyYVZyQlVGZnFfRW1ZWE03Qk9jS0VDMXhjZGRSaDdmS09oU2FKbW9mRF9hUzNMaFh3YmRmTF9XOXlOWWhVdU9zRUd2a2dQSmx1RTdQTEtTS09HRjVCVlgycTVqeS1SNWhndkdzVFNlTzAxWDFqb25wRUtNek9UVUxDNjZkTXVyVjcyUVRGSjk0NGxzVEFNZnJyVDJsUmFVd0VzNWk0VzdlcjMyZUJJMUZOUmtEc1QxeTg0?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSS1jSTlSSllUemlZaEJJdXlqc2doY1VzRW96MDBnOEV6b1Eyei1BVXhxWmY3VjBfLWYxelhOMlJEZUxNSFJPMlBDUEJPM0N3NHBON25sVVpXd2NYRGIzb3lkSnk4VFpNdjJUaE5BdmY2U0I5TlFaQW90SHo3Q2Nlc1Q0cjN2NXlKTlZ6NThQb1l4Tm5VY2t5eGRGMGw0Y0Vq?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OWU02endfdUxyeF9paTRBZUdhd0VEOW8ydVRUc2g0cU96MlBJVTVybHoxT0hscWVqZUU1YWI1Q3dyYm4wUVByY01hM1Q0ZUEzMklIZ2dMT29zT3J0SXlxejl2Q0toY0psaE5BNkxld2NfcFdIUExoVVBiVQ?oc=5"
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OWU02endfdUxyeF9paTRBZUdhd0VEOW8ydVRUc2g0cU96MlBJVTVybHoxT0hscWVqZUU1YWI1Q3dyYm4wUVByY01hM1Q0ZUEzMklIZ2dMT29zT3J0SXlxejl2Q0toY0psaE5BNkxld2NfcFdIUExoVVBiVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQVBraldEZmx6ZVRldVgza192YVNJZURSdHVxRm5HM3F0SWxUQmhOMUVHYjhaNE1uSENxU0dmRnV4WTBfNnYwQU5DMjZqZXhXeFU0R0dHUjJwUHE1WXMwb0V6OTg0c2NJUV90Q3hjc21TbHEtbHhJenVUR0FmRlR1UzZfdTU1NDNI?oc=5",
+    "https://www.middleeasteye.net/news/iranian-press-review-war-damage-deepens-gas-crisis",
+    "http://www.africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police/",
+    "http://www.africanews.com/2026/12/18/uganda-plans-to-cut-its-domestic-borrowing-to-fund-public-spending/",
+    "http://www.africanews.com/2026/12/18/pix-of-the-day-18-december-2026-thousands-of-haitians-flee-for-shelter/",
+    "https://www.theafricareport.com/440134/nigeria-2027-how-obi-beat-tinubu-in-lagos-and-can-he-do-it-again/",
+    "https://www.middleeasteye.net/news/israel-detains-elderly-woman-returning-gaza-and-denies-her-cancer-treatment",
+    "https://www.theafricareport.com/440046/why-every-african-insurer-now-wants-to-be-a-bank-according-to-old-mutuals-chinaka/",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLWRPSXZ5UFRjdUd5SUZpMmRRMzNFaGZGV29ib1QwV1BMSmhQZ2NaYTI5NDZ2akU0eXprb1p2SkExeFJ6RjhEdzRpRDgtcGl1TGlteGNEcFBoVWFJT01BN2Q4Y1JaNGYwUDM4VUZvOUJhbk5fMThuTERZNUtFNnBhcUVnWXR3SzV6djU5SHJaRFpxMXlLaGtEejlNenFrMXdjaHpacXNfZFZtU3U1THI0Vw?oc=5",
+    "https://www.theafricareport.com/439797/cart-before-the-horse-mcc-support-to-laggard-drc-raises-concerns/",
+    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPek0wN3FjcmNyY21mRzVGeW1XNFZtSGpBU1QtcW55NWpTNDVlTXBpYnRrdlNNUDB0SVdLWWQwNzdEOGM3S2loZUlnNzNmLUhOVUdmRXJRYXpRZjEtYXVUS3FlY19wOGV2MXdSdjd1WUZGZFF4ZDAwcWdWYWUxVUhYQUNlcWVRWVJJMm40eFdaQjQ4SUJ1RjlPcVFVRGN3cTRHV3NFSlBkQXNRc1Q0NlJrV2I5dFhDZTFyOU40b0dIT1ZOMXJkTk5wdW9jakdHU2szbktlc3pqVGR0STgzaVBFVjNwcXJYTDd2Ync?oc=5",
+    "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/enlargement-eu-and-albania-provisionally-close-negotiations-on-trans-european-networks/",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaUtrd2JKVTF2Nk9qYzNocHlkT0RQU3RPZGdiVXEyZGtKZGN6WDcwb19ESUR0MTU3REpwU0FPaVRIanNkQjFMZVVRaUhiWW16S21Cc28ydkdpWHNvTlpjbE1fb2NnNjZSTEplelBwSGhmY05XUmsxVXByR1VrMmV1QmtOM3hydmdMQ05WOVBGNVVLcldtY0xaUjNrWG5BNmlfaVp1S1B4TE5oNms3SDVTMy1RVXJQUmVmQm5CY1F6b3o2RG9uOEJGMUxqQmFlcnJSRDBN0gHYAUFVX3lxTE5PSnlWc1lzczEtLV9VR0xrNlJReWM4d2ozOHJucWw4SkRQUGZJZ2Z4SHg1ZHQ5TjkydEF6OU5WTENjU2R4bFhlNzlSaHJqQ2dvY3NLd1pDUHVEVUIwQmx1OFBEc1pOSWdEN0VoMElLWUdFMUtoT0d4WGVSb2d0b0dYMnpaVlZ6MHo5aFY2U1VXRzZ0b2o3ZERBU3AtUnpITTVDYzd4ZnlWWGNIMVZlVnQ0SnpBYnZlZ0ZRdHd4LXVFTzJRMFFMSUFCVjZkZGpEc1EtSmEtdDctZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3ktT2UtZ09weGxobVhVbkZCUlFzZ1JZQzMxbEhXR2RWR3JhbDRscERlbFFoc2dsQkF4MVVBaWFSaVJCcFhYY3VzVE03a3FhcTJnTDMtSnpHakRpV0JDRE9sSHN3cTNrZ2dvTEliQ1FTQlVUY2VmLTUzME9pb3VScllXeTRLWVA4R0huM0NtZXhQdWZjRTl1NG9JVGxCbTQ2S05SaUVhZVNkZE0wNkZ3eWRhUQ?oc=5",
+    "https://www.consilium.europa.eu/en/press/press-releases/2026/12/18/guatemala-council-upholds-restrictive-measures-for-another-year/"
   ],
   "recent_posts": [
-    {
-      "title": "Коста та Вон дер Лейен зустрілися з Кіним у Майамі",
-      "summary": "On 13 Dec 2026, Portuguese PM António Costa and EU Commission President Ursula von der Leyen met with Chinese President Xi Jinping in Miami. They issued a joint read‑out summarizing the discussion, reaffirming cooperation on trade, climate, security, and EU‑China relations. The read‑out was released by the Council of the European Union. It highlighted commitments to strengthen economic ties and address global challenges.",
-      "source": "Bilateral Meetings",
-      "publisher": "Council, European Union",
-      "published": "2026-12-14T00:28:01+00:00"
-    },
-    {
-      "title": "ООН закликала новий уряд Ізраїлю збільшити постачання гуманітарної допомоги до Гази",
-      "summary": "Управління ООН з координації гуманітарних питань звернулося до нового уряду Ізраїлю з вимогою збільшити обсяги гуманітарної допомоги до сектора Газа на тлі зимового періоду. Заступник генерального секретаря ООН з гуманітарних питань Том Флетчер зазначив, що за часів колишнього прем'єр-міністра Беньямін Нетаньягу відомство стикалося з перешкодами для доступу на територію. Водночас новий міністр закордонних справ Ізраїлю Яїр Лапід назвав страждання палестинців гуманітарною трагедією, що демонструє",
-      "source": "Middle East Eye",
-      "publisher": "",
-      "published": "2026-12-13T23:20:01+00:00"
-    },
     {
       "title": "Президент США Дональд Трамп приймає лідерів Кенії, Нігерії та Єгипту на саміті G20 у Флориді",
       "summary": "Цього тижня у Доралі, штат Флорида, президент США Дональд Трамп приймає президентів Кенії Вільяма Руто, Нігерії Болу Тінубу та Єгипту Абдель Фаттаха ас-Сісі для участі у саміті G20. За словами державного секретаря Марко Рубіо, форум зосереджений на економічних можливостях, енергетиці та спільному інвестуванні. Раніше кенійське міністерство гірничої промисловості обрало американський консорціум Frontier Minerals Consortium кращим претендентом на розробку родовищ ніобію та рідкісноземельних елемен",
@@ -1411,6 +1397,20 @@
       "source": "China Diplomacy",
       "publisher": "中华人民共和国外交部",
       "published": "2026-12-17T12:55:00+00:00"
+    },
+    {
+      "title": "Єгипет підписав угоду з Board of Peace про навчання поліції Гази",
+      "summary": "Єгипет підписав угоду з підтримуваною США Радою миру (Board of Peace) для допомоги у навчанні цивільних поліцейських рекрутів у Газі. Про це оголосила Рада у четвер. За словами офіційного представника організації, цей крок є частиною плану демілітаризації території та відновлення правопорядку. Угода передбачає конкретну співпрацю між Єгиптом та міжнародним органом, створеним за ініціативою США, з метою формування миротворчих сил у регіоні.",
+      "source": "Africanews",
+      "publisher": "",
+      "published": "2026-12-18T12:46:13+00:00"
+    },
+    {
+      "title": "ЄС і Албанія попередньо закрили переговори щодо транснаєвропейських мереж",
+      "summary": "Європейський Союз та Албанія офіційно попередньо завершили переговори щодо розділу про транснаєвропейські мережі в межах процесу розширення ЄС. Про це повідомила Рада Європейського Союзу. Попереднє закриття переговорів є черговим етапом на шляху інтеграції країни до Європейського Союзу та виконання необхідних критеріїв для подальшого просування в переговорному процесі щодо вступу.",
+      "source": "EU Diplomacy",
+      "publisher": "Council, European Union",
+      "published": "2026-12-18T12:26:01+00:00"
     }
   ]
 }

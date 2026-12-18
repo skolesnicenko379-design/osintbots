@@ -8,6 +8,7 @@
     "https://breakingdefense.com/2026/12/cerberus-finalizes-buy-of-airbus-us-space-business",
     "https://breakingdefense.com/2026/12/congress-leaves-a-long-defense-to-do-list-heading-into-2027",
     "https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program",
+    "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns",
     "https://breakingdefense.com/2026/12/from-taurus-to-leopards-germany-splashes-22-billion-on-major-defense-programs",
     "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment",
     "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal",
@@ -18,6 +19,7 @@
     "https://consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers",
     "https://defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training",
     "https://defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027",
+    "https://defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components",
     "https://defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine",
     "https://defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time",
     "https://defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved",
@@ -26,6 +28,7 @@
     "https://defensescoop.com/2026/12/16/restructured-sentinel-program-expected-cost-minuteman-extension",
     "https://defensescoop.com/2026/12/17/ai-medical-triage-device-sempulse-army-diu",
     "https://defensescoop.com/2026/12/17/marine-corps-recruiting-warrant-officers-c2-interface-control",
+    "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster",
     "https://europarl.europa.eu/news/en/press-room/20261214IPR49385",
     "https://europarl.europa.eu/news/en/press-room/20261216IPR49438",
     "https://gov.uk/government/speeches/special-envoy-speech-on-the-uk-freedom-of-religion-or-belief-forb-strategy-progress-report-december-2026",
@@ -34,15 +37,14 @@
     "https://middleeasteye.net/live-blog/live-blog-update/israel-says-new-fm-visited-uae-first-foreign-trip",
     "https://middleeasteye.net/live-blog/live-blog-update/un-vote-lebanon-peacekeeper-proposal-expected-friday-report-says",
     "https://militarnyi.com/uk/news/bellingcat-pov-yazuye-foto-opublikovane-budanovym-iz-mozhlyvoyu-operatsiyeyu-gur-u-dr-kongo",
+    "https://militarnyi.com/uk/news/brazyliia-dovede-chyselnist-gripen-e-do-52-shtuk-do-2036-roku-vze-dozamovyla-16-odynyts",
     "https://militarnyi.com/uk/news/csis-oprylyudnyv-zvit-pro-dyversiyi-rf",
     "https://militarnyi.com/uk/news/drony-atakuvaly-aviabazu-v-lypetsku-vybuhy",
     "https://militarnyi.com/uk/news/g7-ukrayina-17-mlrd-grn-aktyvy-rf",
     "https://militarnyi.com/uk/news/gur-znyshhylo-rosijsku-systemu-reb-volna-kupol-garant-yaka-mala-glushyty-starlink",
     "https://militarnyi.com/uk/news/lytva-peredala-1-j-dyviziyi-partiyu-nrk",
-    "https://militarnyi.com/uk/news/nimechchyna-vydilyaye-20-mlrd-taurus-neo",
     "https://militarnyi.com/uk/news/rakety-ta-bezpilotnyky-atakuvaly-zaliznychnu-chastynu-krymskogo-mostu-ruh-potyagiv-zupynyly",
     "https://militarnyi.com/uk/news/systemu-freyja-pochaly-zbyraty-v-kompleks",
-    "https://militarnyi.com/uk/news/ukr-winfly-predstavyla-platformu-str-17",
     "https://militarnyi.com/uk/news/vms-finlyandiyi-pereozbroyatsya-sau-atmos",
     "https://navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron",
     "https://navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning",
@@ -73,7 +75,6 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHFjU3UyZHpqN1B6czQ2VkxhNmY2S0tSZEtudlFub3k0VnhfVURERWtWQ09ueEw0dDh2VDkwd0kwTW53bjNOYUxRblRPRUcyaENGYV9kUGl4ZngxdnRBRG1oeW94VjVPRnFWMWtHSm1hRFFrUHR0aWYzUDk0N01kSXUzUnZtQUlYNm1YYzVTc0NhR3lnUHpsN3owM1FkRW5N",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHZsSGY1TG9sMFB4Y3BtMUlFMlNOY3JzVFZyNmVhX0F4NHYtT2pVMVI4RG4zdTl0a2djUDgtYnBYcnBHcjBIWHJTYmtySHlyNzdGaEkwdHJBUUpCNWlfLXRvcVczbjE0VE5ZQUlXU2FiVFhqR3ZRMV9lWHRqY09lXy1QVnJYZmhnS2UyMmY0UXVxa0U4RFNEd1VtRXBkc1FN",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWJNTFpVTGdDR3V3MUdHT0F6UWFmUlJDcHJQMFVrbUVWbGhhWjBLWXpYMndmeldjQ0NRUUcxbG0tdDZhcXhKSHFrVXNheXZabUthdXcwTWFDUDdNRkxINXRCOUhsMWJWUHFaOVJKVWdQSXF0RXdVcWdBUUQ0VEFnRUJqbGtFMjBsVVJzZ0Z0V1hyclJGVHJyUW1oLVZ3YWNkYW91V3FFVGdBbjloeUlOTA",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUpxMkFuaHV4b0pkdEJJaWNWTU5ZSXlvajBMZGw4TFh5a3NCcW5sYURoVkhTWUg5QlNwa3lpT292ZWhleDFQa09ta0FUMVlwZWpFdmJfQTN5MGcwRkhZNE5CS1d3Q09wcUx2Y0s1bDIwTmZ4NmM1ZkhZT0V0cERIcjBpUGg0WWJVSmFGaXRxNkEtOUhyYjh3UEtmNVdraUFEVHBXdmVscmRjRTJKLVdRUmZ3",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNblJSS3gwTmU0Z3dQQWNCMnE3dDlzc08xYXp3emtoZm95UGZZQ3pib1RtUllrWmtnQ21ULUg4d3RSTG5WTzFVMWNsYm5OMUVqMEY2bnVZclM1UER0ZHZlOVB1Tm5hTllrT0VaV0dHTnBhUU96MjZoN2ZoUl9TN1hjQlVPZTlCY1JKR09jN21TR1lONjNwSWF0MXlzc3NJak5VT2lqZVo2V2hjRjA4Y0RFdUc5dw",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0E1NkRGbktGYURXdkptaVN6Zk9xVjhyT2YxREtreFczU1JUUUxmVFJJQm1Pd3Z3c3ByUDRiUk1OU0Nua3FnaElYbml6WDlOVGZfQkNDYVMwWWQ5Ymh1dmp2OW1rSV9JY25nb09WZFUwWWZLRHRMNzBONS1iQ1BtV1VMdUg0dXZOTUlXby1CdWhqR0FTXzhFdF9BQ1IwYlpBM1JZU1owVUJLWEIzVVRKZW1FNGo",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2JaMnQzakJkRWR2ZXFwbjFsenI0dmRLS2dSaVJFdzdFTVdtQmxVTGZhT0dQMVZIQzFZSUxrUS05X2hDNkYwMXdmZGtLekFRaFM2N0ptODh5YUI5VnJDd3Q4ekd3c2FJTm5EbjhtUmI3aXFqUVhCMjlfeW9neVVUeDRsODFzSUdwdTRiLWRsRHRLZ2xhLU9LUktNZjdJT1FmcEx0NUtVaWFNcS03RVcydk9HeWcweDTSAbcBQVVfeXFMTWFsTkRuLWFLVEFWQlNQSnZLZVYzZFFiZHV6bG0weVdVTEZpTnFtbHhFNWhwYUY2QzRuYXdUV1pjUnVra3ZtaTZMS19CbW1iYk1SNExWMHpSU3lJTE5OOEJjQUlCa3UxamZsZ3lTNG85T0Z2VG03VjQ4c1pZZ01QNkZRRVRsN1hMQkIwTktUdlVBTzJxRFpjQ2VZbnJFZXZfSmhOWGs4WGhYU19VN2xEWU1ZdmZkbkZR",
@@ -90,36 +91,6 @@
     "https://twz.com/sponsored-content/lockheed-martin-eyes-larger-more-challenging-targets-for-laser-weapons"
   ],
   "recent_posts": [
-    {
-      "title": "Німеччина інвестує 20 млрд євро в 15 проєктів, серед яких Leopard 2 та TAURUS NEO",
-      "original_title": "Німеччина виділяє понад €20 млрд на 15 оборонних проєктів, серед яких танки Leopard 2, ракети TAURUS NEO та супутники",
-      "summary": "Бюджетний комітет Бундестагу схвалив 15 оборонних проєктів на суму понад 20 млрд євро, включаючи закупівлю 75 танків Leopard 2A8, модернізованих крилатих ракет TAURUS NEO з європейським двигуном та великі контракти на артилерійські боєприпаси та протитанкові міни. Такі інвестиції суттєво підвищать вогневу міць німецьких сухопутних і повітряних сил, посилять їхню інтеграцію в системи НАТО та зменшать залежність від американських технологій.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/nimechchyna-vydilyaye-20-mlrd-taurus-neo",
-      "published": "2026-12-16T21:13:02+00:00"
-    },
-    {
-      "title": "WINFLY представила квадрокоптер STR 17 для підйому дронів‑перехоплювачів",
-      "original_title": "Літаючий носій перехоплювачів — українська WINFLY представила платформу STR 17",
-      "summary": "Квадрокоптер STR 17 від WINFLY здатний піднімати дрони‑перехоплювачі до 3 км, утримувати їх 10 хв, а загальний час польоту з вантажем – до 35 хв. Платформа оснащена Starlink, ELRS‑резервом, 17‑дюймовими гвинтами, 3 камерами і може перевозити до 6 кг у логістичній модифікації. Це дозволяє швидко розміщувати перехоплювачі над ціллю, зменшуючи час і заряд, що підвищує оперативну готовність і ефективність протидії дронів.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/ukr-winfly-predstavyla-platformu-str-17",
-      "published": "2026-12-16T21:46:08+00:00"
-    },
-    {
-      "title": "Прем'єр-міністри Карні та Вонг оприлюднили спільну заяву щодо стійкості ланцюгів постачання",
-      "original_title": "Joint statement by Prime Minister Carney and Prime Minister Wong on supply chain resilience - Prime Minister of Canada",
-      "summary": "Прем'єр-міністр Канади та прем'єр-міністр Вонг ухвалили спільну заяву, присвячену питанням забезпечення стійкості ланцюгів постачання. Офіційний документ визначає важливість двосторонньої взаємодії для стабільності економічних та логістичних процесів. Інших деталей щодо додаткових угод чи конкретних механізмів реалізації у тексті джерела не наведено.",
-      "source": "Treaties & Agreements",
-      "publisher": "Prime Minister of Canada",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUpxMkFuaHV4b0pkdEJJaWNWTU5ZSXlvajBMZGw4TFh5a3NCcW5sYURoVkhTWUg5QlNwa3lpT292ZWhleDFQa09ta0FUMVlwZWpFdmJfQTN5MGcwRkhZNE5CS1d3Q09wcUx2Y0s1bDIwTmZ4NmM1ZkhZT0V0cERIcjBpUGg0WWJVSmFGaXRxNkEtOUhyYjh3UEtmNVdraUFEVHBXdmVscmRjRTJKLVdRUmZ3",
-      "published": "2026-12-16T21:46:37+00:00"
-    },
     {
       "title": "Переструктуризація програми Sentinel підвищує очікувану вартість до $185 млрд, продовжує Minuteman III",
       "original_title": "Restructured Sentinel program yields $185B expected cost, Minuteman extension",
@@ -969,6 +940,46 @@
       "channel": "diplomacy",
       "link": "http://africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police",
       "published": "2026-12-18T12:46:13+00:00"
+    },
+    {
+      "title": "Фінський флот обирає ізраїльську артилерію ATMOS замість стаціонарних прибережних гармат",
+      "original_title": "Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns",
+      "summary": "Фінляндія вибрала ізраїльську самохідну артилерію ATMOS для заміни фіксованих прибережних гармат. Система ATMOS — 155‑мм самохідний гаубичний комплекс на гусеничному шасі, що забезпечує високу мобільність, швидку реакцію та можливість інтеграції у мережеве управління. Це підвищить гнучкість і ефективність прибережної оборони Фінської морської сили.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns",
+      "published": "2026-12-18T15:51:34+00:00"
+    },
+    {
+      "title": "США підписали контракт на $500 млн з DZYNE для розширення арсеналу протидії дронам",
+      "original_title": "U.S. military adding to counter-drone arsenal via $500M contract award to DZYNE",
+      "summary": "Pentagon уклав контракт типу IDIQ на $500 млн з DZYNE Technologies для постачання комерційних систем протидії безпілотникам та малим безпілотникам, включаючи портативні системи Dronebuster. Угода передбачає перший замовлення на понад $860 тис. для західного командування армії, що підвищить мобільність та швидкість реагування на загрози дронів у рамках ініціативи Domestic Shield. Додання технологій до онлайн‑ринку C‑UAS спростить закупівлі та пришвидшить модернізацію протидії безпілотникам у збройних силах США.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster",
+      "published": "2026-12-18T16:07:05+00:00"
+    },
+    {
+      "title": "RTX передала підряд GM на виготовлення компонентів ракет Tomahawk",
+      "original_title": "RTX awards subcontract to GM for Tomahawk missile components",
+      "summary": "RTX підписала підряд з підрозділом оборони General Motors на виготовлення деталей для ракет Tomahawk у рамках 7‑річного контракту на $22,9 млрд, виданого Raytheon. Tomahawk — довготривала керована крилата ракета, що використовується США проти наземних і морських цілей. Залучення виробничих потужностей автопрому може прискорити серійне виробництво та підвищити здатність США до довготривалих ударних операцій.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components",
+      "published": "2026-12-18T16:10:00+00:00"
+    },
+    {
+      "title": "Бразилія замовила ще 16 винищувачів Gripen E, загальна кількість – 52 до 2036 року",
+      "original_title": "Бразилія доведе чисельність Gripen E до 52 штук до 2036 року. Вже дозамовила 16 одиниць",
+      "summary": "Saab підписала угоду на постачання 16 додаткових Gripen E (JAS 39) вартістю 2,15 млрд доларів, що підвищить загальну кількість літаків у бразильському флоті до 52 до 2036 р. Окрім 28 одиничних Gripen E, контракт включає і двомісні Gripen F, розширюючи можливості ПВО та підвищуючи локальну виробничу базу в Бразилії. Це зміцнює стратегічне партнерство Saab‑Бразилія та забезпечує країні сучасну надзвукову авіацію для заміни старих F‑5.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/brazyliia-dovede-chyselnist-gripen-e-do-52-shtuk-do-2036-roku-vze-dozamovyla-16-odynyts",
+      "published": "2026-12-18T16:11:51+00:00"
     }
   ]
 }

@@ -3,6 +3,7 @@
     "http://africanews.com/2026/12/17/mogadiscio-denonce-la-nomination-dun-emissaire-emirati-au-somaliland",
     "https://army-technology.com/analyst-comment/rise-of-european-neo-primes",
     "https://army-technology.com/features/forecast-israel-defence-market-data-2026-2035",
+    "https://army-technology.com/news/defence-concerns-emerge-from-uks-hope-for-britain-plan",
     "https://breakingdefense.com/2026/12/army-names-lockheed-deployment-manager-for-next-gen-command-and-control",
     "https://breakingdefense.com/2026/12/cerberus-finalizes-buy-of-airbus-us-space-business",
     "https://breakingdefense.com/2026/12/congress-leaves-a-long-defense-to-do-list-heading-into-2027",
@@ -13,12 +14,14 @@
     "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal",
     "https://breakingdefense.com/2026/12/nuclear-threats-justify-further-investment-in-the-sentinel-icbm",
     "https://breakingdefense.com/2026/12/powering-americas-drone-dominance-starts-with-domestic-battery-manufacturing",
+    "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/17/media-advisory-accession-conferences-with-ukraine-republic-of-moldova-and-albania-of-18-december-2026",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers",
     "https://defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training",
     "https://defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027",
     "https://defensenews.com/industry/techwatch/2026/12/16/army-sends-crewless-cargo-ship-on-90-day-logistics-trial",
     "https://defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine",
+    "https://defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time",
     "https://defensenews.com/pentagon/2026/12/16/senators-prepared-to-work-through-weekend-as-ndaa-remains-unresolved",
     "https://defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program",
     "https://defensenews.com/video/2026/12/17/congress-passes-sweeping-veterans-benefits-bill",
@@ -26,7 +29,6 @@
     "https://defensescoop.com/2026/12/16/restructured-sentinel-program-expected-cost-minuteman-extension",
     "https://defensescoop.com/2026/12/17/ai-medical-triage-device-sempulse-army-diu",
     "https://defensescoop.com/2026/12/17/marine-corps-recruiting-warrant-officers-c2-interface-control",
-    "https://europarl.europa.eu/news/en/press-room/20261210IPR49335",
     "https://europarl.europa.eu/news/en/press-room/20261214IPR49385",
     "https://europarl.europa.eu/news/en/press-room/20261216IPR49438",
     "https://gov.uk/government/speeches/peace-operations-need-credible-exit-strategies-and-clear-partnerships-from-day-one-uk-statement-at-the-un-security-council",
@@ -52,28 +54,35 @@
     "https://navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron",
     "https://navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning",
     "https://navalnews.com/naval-news/2026/12/brazilian-navy-commissions-former-hms-bulwark-lpd-as-ndm-oiapoque",
+    "https://navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion",
     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcThNRjROd0t2dzJCemlLV0dhemlwV2d4dEE3MG1zTk15TExvbkFCcmlEZGw0bmppRnZhaUtxd3RicUd3bFZZWE9HSFBMWVdoWW9KWURYcXVhdDFRNERCeWpXRTZMaHN6YVVyQmllUzBiblJTS240dmtfSUlHeUhPVjhuakN0eHVsV1J1cFZMU0phMVI5SWllOUlaMWFDYjAteUU0STJvRkUtVThhUGs1cC1tQk4zOHFTTThia1RxNkZOOW5kdVBqbmdzemtZbnpMbmE4Mk9JcmRIWnJMMkhzaXktZTk1R0tIV1ZSdTlyVGlzSnhfU2JDeQ",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb3FNLThVQW42V2RXempDX2w2S2p6a0Y0eUxfRXN6VGttS0RCQUhsSnVuQzktNms5T3RWc1ZyRmhjcUp0dDc0YTlxOTdQVzJMNkZDckVYSldrZ2E1OU83LXVZUWNsaDJpbnlTRTM4QjNkdGQ5UndmdDVFb0QycWtMSHVMa0RUbU1ZZ1Zadl9MZ2taSzROM2dZbkhNUDBNUkFpNUN2a1A1Qk4yYk03Zm9ta05LUDhhZmptNU94dmdtQkJZVVRvS3hDT3Bfd2NSZkFvV2c",
     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYzJCUnlMUC0tTExfSUpDUVhHeGhpMUJncnFjTWU1cVJYdU9mbDJPXzJwUEVYQ29YSVRjYkxxWkdIZGE1Rk5nTVp1MnJRZm9Rc3B2d1dDRWIwNkh1emluTkw1UHZFaFBQQ0NDTDNNQmdyT3ZMaGJhMnkxR3VRT0VwTkdoYTJ0ckhlUHhvZmx0LUl3Sm9VV3VDN3llV3llRmtaa2hUWWI2RFlMZ0pRS2IxM2psWXlDQmM2Q1J1WGxQMHZlYlNfSUY4QmRkQ3pVNE1GMThBUENPZlZSZ2w4Smc",
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRF9XMzFReWR5S2NjcHh4a29nSWlTMHgwVEhIZGx3RVplSElyaXBMUjEwN1NpZGdyTWpJU0pHaFZ2Zjg1R2Y5a2hHb0l0Y0VOelFmVHhWT25JOHpnUFhNUHZ6NG9SVTR6T21BTml4S1lrQjFlTWlZMlAwd1M5WHU2TXk0S29FOG1seE4za3dpdkJ2SUszbXdvVkZFOHplUFE5MEtDTjc2NHc3ZGxXWlF2R0pmejFvaFo4eTloSUUybHhmT0ZLaUdvUVVaOTZmQVpKaWNwZEpqNnNUendDZFZPX0xzWdIB6AFBVV95cUxOY2R4dXhJSTRTaE1UN1g0bW1LNVNRT0pjbWxSY3VoQWlsVFJqMExQSWNrZHVuLVRLQVV5V0RLRTNKdXNTOXp6LVllUnBJcGl2YTJqWjRLS2ZEV21ZUXduRDd3N3UzMEF2UkwwekFnZFpJdnlCTnFYekVmaEZGXzRYMVZoWS1zWWZoVm1IUllZWkJnWWwtZ0xRb2xRVG9jQjZPbmdsOWxmNnRFU2Q1OWlIdnJjdE9yc1JPbndsU3M0NkNmSDVGcnpyNmRRS19TV21PRVBibWxFcnQzY1AwX2djSW1rZm5IRXFw",
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY3kyclNybXJRS1VqOHBCWjZibU1wTEVQNXpDSGU1NXJ6NEY5Rmttc2xTXzNncjRJdW5kb1lfazMxSmFQdXZ0SEdvdzhNb0ltdGk1R1pvNTkzTE5JLUxheHhfYWN0NEtwUlgtcGg1b3piSVFNTlFvYWwzVS11WFVSampQcTBLRUxWT1A4Rl9lcVhqVzJtMU1CWnRGbjlURjMwMEZKTUdZczgyaE9aWXFnY2IteFByN29VZUN5NEJCcEdCdlhXZ3VZbzRGZDRJbmZWdjh6TXJ3UXpLa3Faa3l3eEhJQ2hRZw",
     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmNxTTI1VFNycFladm5BQ1VwY1JQMWg4eGxjcVRCcV8wVVZvcWNVZVhJcWhQRy1IcjNuZ0ZpdXEwbndETG1JbkZZX3A2ek00czdqaXY5eHV2ZmloVzl0ckQwQTZhZ2JmMGRTMmZ2X3dzTGNBTG5aT3RZZ3QxTjUzOV9PejhfNFpXSzczaE5iYlVLMUJOOV9Dc2Y1TUlOMTRuQUJScHdYSl80YUpFQk5hbVBreGNQZTNmT0k5ejNkU1NOLXktTmdVSnd1ZUdHR3NTS2pXTC1jbkpyUnNnai1kUEE3R1ZfYTZ5",
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTHVTNmFaT3I1c1ZMYVJIcjhiYjQ3cVdPQ3JuY1ljajRGOG45NEV6WHBsQV9WdWRrWVVFTHhRaDNtaENyR19QTjlESHp0T0s4NjY2WXY3VV9iSXdkM3Q0b0lzcDFVQ1JnTkFxVUJLbVR2YmJIT0ZydEtqZGlvb1NiNGtfSGxKcGtLemphd09NYjJ1WVpoSlZGQmJUWWRqVzVURXpZbVpyYmI5bFAwdWFDdEREYmxuRUd4Zmw2Vkx3Uld0SGFxT0xkZF9IR0NaakpVMV9kVkFoUVFYMkJNdUdXb1pmeDQtaVkwaFNF",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WVEZDRzNCdm5CTVd2d2dpUHlpb0xnVVNQdHI3X2ZmeUM1bEFzZy1oUDg3VGp0aWxnM1lZeG84M2JENUk4ajNjQXRMLWI0Q2N6eU5Z",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jTVdCVUczaXpjNUZheW53blZtYV9NZUE0aXQtU2I0bjcxeUxjeV9tQ3ZHUFNXeUZUSU1lNGV6YURGa2tqeWxzSG55TUQ1RjAxU0UwQlBycw",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pd1VBREF5ZkRjUFRqZldmZTBuWTB6M015WlpoQ3AyZzNhNFA3dGdpb1h0X0dzOXI1aTlzUEJCaDVzY2RvWDhLanNpekxVbmJSbnd6S25qRjA4cEE0bjBwSTRQRjc",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNakhTU0k3U0JZMUV3UHdqQzVhSTJUaW4xdDRzRzg0QWRaWjVXSnhIaVdGd282ZWMxUmx1NGhLeDBnSGZqd1d2RlJweGVaU2p0R1dJN21rclBCSFVCUVlLSUFsTWxJdExLQmc",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XbmNXOUxJREJHZmxrVUNKZko4ai1oam5hakxBZlVJTE5KMlFrLXhvRTY3UW91WEdON2lCemJjS0N3SjJXbkJFYklYWWEyR05xRk5FZ0t3ZkI2Z3hudDZWUFdyRU5tMTEyNUFXbDNOV3lWdDg",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OWU02endfdUxyeF9paTRBZUdhd0VEOW8ydVRUc2g0cU96MlBJVTVybHoxT0hscWVqZUU1YWI1Q3dyYm4wUVByY01hM1Q0ZUEzMklIZ2dMT29zT3J0SXlxejl2Q0toY0psaE5BNkxld2NfcFdIUExoVVBiVQ",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcW5DOUdsVE5mZ1dWVFhIT0RPSDVFcGJZWEtxU0UxbExYb3dmUFQ5U01td1E4Z2NuNkRsNWFaRW5hZ2JkMUVmYldtcHJVQ1RXTWJRS3ctcHNIQkRqdWUyX3VCVEUyVGQzVE9MSjJjMHpoZXQwN3p0Y2pwUVE2UmRBbA",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZW41XzhTc0JLRktDMXNXckdsdVpJQlktb2dvNnZQQXRLM1VfeW5DYm5HbDZkT05mLXhZLUhYanZNd2dpRGZBNkhZa0pRVVRHd0hsNUxRUldRMHNuNkNrenhLWl9VcVUxeW4wR1E0MFJxaGhHNlQ0VmVUU1hlQThBNnBTYnk",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbGI0NFg0MUZqY3kyN3dPRk8xUnRvQW1DSnBzLXd4dXdIc3htbEhvMjQwTlgwNE1lSGJYNnBxUGMtUU14dlByUV9UdWtXTkV2SElJZ2VCZTBBaVIxOVdKaG5tTHZ0aHMtcUg0VmlDZExUWGtfdm1saTlsOG01dzkzYVdCRHo",
     "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaExGc2FUTXM0MTNtYncwOFFBUFh4RnY1Y0hnR3lmQlJaVVdZUFJJNmpNU2RKZTA5ZlRVRUNTcm1PSWlVeU5GODVGb2tQNzZhWndZdVJhRDg0cGJiVGlqRHJNT2sxaVBhV1BaaUdPY1ZuTHBKbWZVYV8wT2NZNXozODRBMG0wSndRbUQ5eFhxVQ",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeDdqM0pwczN0NFpTTUlWaXd4UXJFdHRSeno3OGo0V0VFMWZDTk5BRmtaeW5wcmJPNDdEc19fSDVQRmRtc0hmQXhKTDNNcnNNRUFSLUVJNk1KUkJ3bHl6QmVLTm05VW1NZnQwR2t0Zmh2VFVBOTZGX0ZkZFlwN0dGSDNfNlRUSHhndHE1NlA0bC0",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTEd6SHprdGphalNkS1RRdnh0YXVnYllyZ1Y1MjNqNTNNQU1TREs5SjE2RE9LMTlRb29LeE1iWHpjNWZxZmp6X1NJb2xSbjVLZXJETlpRa09WYi1DbnZtaGlmVTFlNDdPeTUxZHdXRVBrYWVqWFZiT05UMmp3NnllX1dja3ktZlB3aV9kWEZBS2t4MXB1R1lLUg",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTZBNVE1NjdhaV92REhfTWttcWRQamxXN1JQNFNlQXYxbG5JT0NpOXpyVmV3eHNDQmNNOHhydU5hRUJEcUNjN1U1Y25pVjFZeWNxNVRRTEZMYUduR0t5ZzV2WDR0eGFnUkc2UE5lZ1IwY01ab3BUWTFGR29Mek9PZ3RnRER5UWVSR2JZSnpTeW5lQzdnZXoxQkM2bWtkbk0",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTk4T1ctOXRIR3lkOXRYdkxKTVVKRVRKdGowbDRxc3BfMXM1SFZzN3Z6X3o4WEVoTkdzWFBnZmJkWmQ3dzRWZEx2cEFTU2QyQlhaUWc1U0J5dUZpdVdRb3liQnJZcUlTMkJ3ZF85MmFlQXQwcGd1dDdaWUhPMm85TVVHcU1OQXRfN1JIX2FkNkxFU0dlRGM2cjg2V0dLMDQ",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHFjU3UyZHpqN1B6czQ2VkxhNmY2S0tSZEtudlFub3k0VnhfVURERWtWQ09ueEw0dDh2VDkwd0kwTW53bjNOYUxRblRPRUcyaENGYV9kUGl4ZngxdnRBRG1oeW94VjVPRnFWMWtHSm1hRFFrUHR0aWYzUDk0N01kSXUzUnZtQUlYNm1YYzVTc0NhR3lnUHpsN3owM1FkRW5N",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHZsSGY1TG9sMFB4Y3BtMUlFMlNOY3JzVFZyNmVhX0F4NHYtT2pVMVI4RG4zdTl0a2djUDgtYnBYcnBHcjBIWHJTYmtySHlyNzdGaEkwdHJBUUpCNWlfLXRvcVczbjE0VE5ZQUlXU2FiVFhqR3ZRMV9lWHRqY09lXy1QVnJYZmhnS2UyMmY0UXVxa0U4RFNEd1VtRXBkc1FN",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWJNTFpVTGdDR3V3MUdHT0F6UWFmUlJDcHJQMFVrbUVWbGhhWjBLWXpYMndmeldjQ0NRUUcxbG0tdDZhcXhKSHFrVXNheXZabUthdXcwTWFDUDdNRkxINXRCOUhsMWJWUHFaOVJKVWdQSXF0RXdVcWdBUUQ0VEFnRUJqbGtFMjBsVVJzZ0Z0V1hyclJGVHJyUW1oLVZ3YWNkYW91V3FFVGdBbjloeUlOTA",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxObUpxMkFuaHV4b0pkdEJJaWNWTU5ZSXlvajBMZGw4TFh5a3NCcW5sYURoVkhTWUg5QlNwa3lpT292ZWhleDFQa09ta0FUMVlwZWpFdmJfQTN5MGcwRkhZNE5CS1d3Q09wcUx2Y0s1bDIwTmZ4NmM1ZkhZT0V0cERIcjBpUGg0WWJVSmFGaXRxNkEtOUhyYjh3UEtmNVdraUFEVHBXdmVscmRjRTJKLVdRUmZ3",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNblJSS3gwTmU0Z3dQQWNCMnE3dDlzc08xYXp3emtoZm95UGZZQ3pib1RtUllrWmtnQ21ULUg4d3RSTG5WTzFVMWNsYm5OMUVqMEY2bnVZclM1UER0ZHZlOVB1Tm5hTllrT0VaV0dHTnBhUU96MjZoN2ZoUl9TN1hjQlVPZTlCY1JKR09jN21TR1lONjNwSWF0MXlzc3NJak5VT2lqZVo2V2hjRjA4Y0RFdUc5dw",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0E1NkRGbktGYURXdkptaVN6Zk9xVjhyT2YxREtreFczU1JUUUxmVFJJQm1Pd3Z3c3ByUDRiUk1OU0Nua3FnaElYbml6WDlOVGZfQkNDYVMwWWQ5Ymh1dmp2OW1rSV9JY25nb09WZFUwWWZLRHRMNzBONS1iQ1BtV1VMdUg0dXZOTUlXby1CdWhqR0FTXzhFdF9BQ1IwYlpBM1JZU1owVUJLWEIzVVRKZW1FNGo",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2JaMnQzakJkRWR2ZXFwbjFsenI0dmRLS2dSaVJFdzdFTVdtQmxVTGZhT0dQMVZIQzFZSUxrUS05X2hDNkYwMXdmZGtLekFRaFM2N0ptODh5YUI5VnJDd3Q4ekd3c2FJTm5EbjhtUmI3aXFqUVhCMjlfeW9neVVUeDRsODFzSUdwdTRiLWRsRHRLZ2xhLU9LUktNZjdJT1FmcEx0NUtVaWFNcS03RVcydk9HeWcweDTSAbcBQVVfeXFMTWFsTkRuLWFLVEFWQlNQSnZLZVYzZFFiZHV6bG0weVdVTEZpTnFtbHhFNWhwYUY2QzRuYXdUV1pjUnVra3ZtaTZMS19CbW1iYk1SNExWMHpSU3lJTE5OOEJjQUlCa3UxamZsZ3lTNG85T0Z2VG03VjQ4c1pZZ01QNkZRRVRsN1hMQkIwTktUdlVBTzJxRFpjQ2VZbnJFZXZfSmhOWGs4WGhYU19VN2xEWU1ZdmZkbkZR",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQUJ0d2ptUUhMUkhVUXQ0cG5qZUM1b2E3bGxIbloyTkp1VV92bW55V3V1X0RPVFRPcDY1TnpJcVNZUHdoMUdGRGFhMVNtZldIclRFUzdWRFY0MF8tMVNMZmE0dzdyY2JQU2ZuS0hoMENiVVF1Q2JMTjZoZi1ROXM2NmtuTUVSZV9XRGhsemtnYWpwaUR1Z2hhLUxDM0hrQ3h0czlycExqWlJDTXhxaUFhZDU4V2VvR3p4YXc",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMFh5ajJBb1JSTkQyYXVMZkJncXlkeTJwcGNyRWZOeVItWXdVLUNLQWJNYmFBUnJYeVI1d1FidjZMc0xfTm9sVUZmRFhfTWlfdWcyZDR2d0ZTNWtvUFNVVE8wQnUxOTNoazV0Wk1pWFZtaUxfX1Etemd4YlozVXpWRTV0TWpqWTVaaWZlWlJNNEg5VlRmUGRNNmdtWVhqSFpTZkZIU0ZfNmNRbmdiSW5ORDZTQ2dnNUtJYlE",
@@ -89,16 +98,6 @@
     "https://twz.com/sponsored-content/lockheed-martin-eyes-larger-more-challenging-targets-for-laser-weapons"
   ],
   "recent_posts": [
-    {
-      "title": "Європарламент схвалив торговельні та інвестиційні угоди з Індонезією",
-      "original_title": "Press release - More trade with Indonesia, less dependence on China",
-      "summary": "У середу Європейський парламент офіційно схвалив дві важливі торговельні та інвестиційні угоди з Індонезією. Як зазначається у повідомленні Комітету з міжнародної торгівлі, ці домовленості ухвалено в межах зусиль Європейського Союзу, спрямованих на диверсифікацію своїх економічних зв'язків та зменшення залежності від Китаю. Процедуру розгляду та затвердження документів провели євродепутати під час офіційного засідання.",
-      "source": "Європарламент",
-      "publisher": "Press releases - European Parliament",
-      "channel": "diplomacy",
-      "link": "https://europarl.europa.eu/news/en/press-room/20261210IPR49335",
-      "published": "2026-12-16T11:20:50+00:00"
-    },
     {
       "title": "Ядерні загрози вимагають подальших інвестицій у міжконтинентальну ракету Sentinel",
       "original_title": "Nuclear threats justify further investment in the Sentinel ICBM",
@@ -490,6 +489,16 @@
       "published": "2026-12-17T12:49:43+00:00"
     },
     {
+      "title": "Посол Китаю у Швеції зустрівся з представниками торговельної ради",
+      "original_title": "Chinese Ambassador to Sweden Zhou Limin Meets with Board Members of Sweden-China Trade Council - 中华人民共和国外交部",
+      "summary": "Посол Китаю у Швеції Чжоу Лімін провів зустріч із членами правління Шведо-китайської торговельної ради. Подія відбулася в межах офіційних дипломатичних та економічних контактів між представництвом Китайської Народної Республіки та бізнес-колами Швеції. Інших деталей переговорів у джерелі не наведено.",
+      "source": "China Diplomacy",
+      "publisher": "中华人民共和国外交部",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OWU02endfdUxyeF9paTRBZUdhd0VEOW8ydVRUc2g0cU96MlBJVTVybHoxT0hscWVqZUU1YWI1Q3dyYm4wUVByY01hM1Q0ZUEzMklIZ2dMT29zT3J0SXlxejl2Q0toY0psaE5BNkxld2NfcFdIUExoVVBiVQ",
+      "published": "2026-12-17T12:55:00+00:00"
+    },
+    {
       "title": "Сомалі засудило призначення еміратського посланника в Сомаліленді",
       "original_title": "Mogadiscio dénonce la nomination d’un émissaire émirati au Somaliland",
       "summary": "Уряд Сомалі офіційно засудив призначення Об'єднаними Арабськими Еміратами свого представника в регіоні Сомаліленд, який проголосив незалежність у 1991 році. Могадішо кваліфікувало цей дипломатичний крок як грубе порушення суверенітету держави. Заява відображає загострення напруженості між центральним урядом Сомалі та ОАЕ на тлі спроб еміратів встановити прямі дипломатичні контакти з регіоном, який Могадішо вважає частиною своєї території.",
@@ -508,6 +517,16 @@
       "channel": "miltech",
       "link": "https://army-technology.com/analyst-comment/rise-of-european-neo-primes",
       "published": "2026-12-17T15:00:39+00:00"
+    },
+    {
+      "title": "Появляються ознаки занепокоєння щодо плану 'Hope for Britain' у Великій Британії",
+      "original_title": "Defence concerns emerge from UK’s ‘Hope for Britain’ plan",
+      "summary": "План 'Hope for Britain' включає довгострокові інвестиції у військову техніку, але залишає значні проміжки без конкретних рішень. Це викликає занепокоєння щодо здатності країни швидко реагувати на загрози. Підтримка нових систем озброєнь, таких як безпілотники та радіолокаційні комплекси, залишатиметься незрозумілою без уточнень.",
+      "source": "Army Technology",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://army-technology.com/news/defence-concerns-emerge-from-uks-hope-for-britain-plan",
+      "published": "2026-12-17T15:46:04+00:00"
     },
     {
       "title": "Рішення Банку Японії впливає на торгівлю фінансуванням єна",
@@ -580,6 +599,16 @@
       "published": "2026-12-17T16:43:00+00:00"
     },
     {
+      "title": "Греція отримала третю фрегату FDI, Naval Group доставив три кораблі за рік",
+      "original_title": "Greece Receives Third FDI Frigate as Naval Group Delivers Three Ships in One Year",
+      "summary": "Фрегата FDI HN «Formion» (F603) передана в руки Грецької армії у конфігурації Standard 1, що відповідає умовам контракту, як і лідер «Kimon». Це підвищує оперативну готовність грецького флоту, забезпечуючи модернізовані системи ППО, ПСО та ПСУ, що критично для протидії підводним та повітряним загрозам у Середземному морі.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion",
+      "published": "2026-12-17T16:45:08+00:00"
+    },
+    {
       "title": "Рада ЄС проведе 12-ту конференцію з приєднання Албанії 18 грудня 2026 року",
       "original_title": "12th Accession Conference with Albania, 18 December 2026 - Council, European Union",
       "summary": "Рада Європейського Союзу оголосила про проведення 12-ї Конференції з приєднання з Албанією, яка запланована на 18 грудня 2026 року. Подія відбудеться в рамках офіційного переговорного процесу щодо розширення ЄС та подальшої інтеграції країни до Європейського Союзу. Очікується розгляд ключових етапів виконання критеріїв членства та подальших кроків у двосторонніх відносинах між ЄС та Албанією.",
@@ -598,6 +627,16 @@
       "channel": "economy",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRlhLY0lnZGszRlJ2M0twaVNQbl9idEtYcHNidUZyZVRMSVQ2VmRHd3JzajdtVzRTQ3FGanJRTmZuRUNxRm02bHhXcGxlaW13SWJvaUtIT0Q3cXRxX2liQkU0Z183aUthYmhkSklmRmFCN3RfWnJNRnV0N185Sm9GSHY5TmxjUnprMXFDRHpzVUlYMnJRUXBxUXNQTVdjSTN2LUFDeFc4SlB2bkY3RGJGRDl6eVJ2b0E1S01XNHVR",
       "published": "2026-12-17T16:54:23+00:00"
+    },
+    {
+      "title": "Голосування в Палаті представників США відхилило закон про оборону, що викликає побоювання про перший провал",
+      "original_title": "US House rejects defense policy bill, raising concern it may fail for the first time",
+      "summary": "Палата представників США відхилила National Defense Authorization Act (NDAA) у голосуванні 216 проти 205, що стало першим можливим провалом цього законодавчого пакету з 1961 року. Відмова обмежить фінансування зброї, підвищення зарплат військових та нові проекти, що може знизити оборонну готовність. Водночас це підштовхує Конгрес до перегляду бюджету та розгляду альтернативних шляхів фінансування оборони.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time",
+      "published": "2026-12-17T16:59:43+00:00"
     },
     {
       "title": "Морська піхота оголосила про набор солдатів, які бажають стати офіцерами-спеціалістами з управління інтерфейсами C2",
@@ -728,6 +767,16 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/systemu-freyja-pochaly-zbyraty-v-kompleks",
       "published": "2026-12-17T18:20:39+00:00"
+    },
+    {
+      "title": "Rocket Lab завершив придбання Iridium, створивши вертикально інтегрований супутниковий бізнес",
+      "original_title": "Rocket Lab wraps up Iridium buy, solidifying vertical integration push",
+      "summary": "Rocket Lab завершив купівлю Iridium, отримавши 66‑супутникову LEO‑констеляцію та права на діапазон L‑band, що використовуються Пентагоном. Це робить компанію однією з небагатьох, які самі розробляють, запускають і експлуатують глобальну мережу супутників, і посилює її позиції у конкуренції з SpaceX за контракти NSSL. Завдяки цьому Rocket Lab зможе пропонувати як запускові послуги, так і власні комунікаційні рішення для військових та комерційних користувачів.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push",
+      "published": "2026-12-17T18:29:00+00:00"
     },
     {
       "title": "Фонд оборони ЄС фінансуватиме раілгун, лазери та дрон-саї в 2027 році",
@@ -958,6 +1007,56 @@
       "channel": "economy",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRF9XMzFReWR5S2NjcHh4a29nSWlTMHgwVEhIZGx3RVplSElyaXBMUjEwN1NpZGdyTWpJU0pHaFZ2Zjg1R2Y5a2hHb0l0Y0VOelFmVHhWT25JOHpnUFhNUHZ6NG9SVTR6T21BTml4S1lrQjFlTWlZMlAwd1M5WHU2TXk0S29FOG1seE4za3dpdkJ2SUszbXdvVkZFOHplUFE5MEtDTjc2NHc3ZGxXWlF2R0pmejFvaFo4eTloSUUybHhmT0ZLaUdvUVVaOTZmQVpKaWNwZEpqNnNUendDZFZPX0xzWdIB6AFBVV95cUxOY2R4dXhJSTRTaE1UN1g0bW1LNVNRT0pjbWxSY3VoQWlsVFJqMExQSWNrZHVuLVRLQVV5V0RLRTNKdXNTOXp6LVllUnBJcGl2YTJqWjRLS2ZEV21ZUXduRDd3N3UzMEF2UkwwekFnZFpJdnlCTnFYekVmaEZGXzRYMVZoWS1zWWZoVm1IUllZWkJnWWwtZ0xRb2xRVG9jQjZPbmdsOWxmNnRFU2Q1OWlIdnJjdE9yc1JPbndsU3M0NkNmSDVGcnpyNmRRS19TV21PRVBibWxFcnQzY1AwX2djSW1rZm5IRXFw",
       "published": "2026-12-18T02:03:18+00:00"
+    },
+    {
+      "title": "Нафта трохи впала після двох днів різкого зростання",
+      "original_title": "Oil prices edge lower after two days of sharp gains - Anadolu Ajansı",
+      "summary": "Після двох днів різкого підйому цін на нафту, торги сьогодні показали незначне зниження. Це свідчить про короткострокову корекцію ринку після попереднього підйому.",
+      "source": "Глобальні сировинні ринки",
+      "publisher": "Anadolu Ajansı",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTEd6SHprdGphalNkS1RRdnh0YXVnYllyZ1Y1MjNqNTNNQU1TREs5SjE2RE9LMTlRb29LeE1iWHpjNWZxZmp6X1NJb2xSbjVLZXJETlpRa09WYi1DbnZtaGlmVTFlNDdPeTUxZHdXRVBrYWVqWFZiT05UMmp3NnllX1dja3ktZlB3aV9kWEZBS2t4MXB1R1lLUg",
+      "published": "2026-12-18T07:03:11+00:00"
+    },
+    {
+      "title": "Іранська економіка працює, незважаючи на серйозні труднощі",
+      "original_title": "Iranian economy remains functioning despite severe distress - The Jerusalem Post",
+      "summary": "The Jerusalem Post повідомляє, що іранська економіка залишилася функціональною, хоча стикається з серйозними труднощами. Це свідчить про здатність економічних структур країни підтримувати операційну діяльність попри значний економічний тиск.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "The Jerusalem Post",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNakhTU0k3U0JZMUV3UHdqQzVhSTJUaW4xdDRzRzg0QWRaWjVXSnhIaVdGd282ZWMxUmx1NGhLeDBnSGZqd1d2RlJweGVaU2p0R1dJN21rclBCSFVCUVlLSUFsTWxJdExLQmc",
+      "published": "2026-12-18T07:05:39+00:00"
+    },
+    {
+      "title": "RBA Cuts First, Fed Doubts Later in 2027 Outlook",
+      "original_title": "AUD/USD 2027 Outlook: RBA Cuts First, Fed Doubts Later - Forex.com",
+      "summary": "RBA is projected to cut rates in 2027, while the Fed is expected to remain uncertain about future tightening. This divergence may support the AUD against the USD as Australian policy becomes more accommodative.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "Forex.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHFjU3UyZHpqN1B6czQ2VkxhNmY2S0tSZEtudlFub3k0VnhfVURERWtWQ09ueEw0dDh2VDkwd0kwTW53bjNOYUxRblRPRUcyaENGYV9kUGl4ZngxdnRBRG1oeW94VjVPRnFWMWtHSm1hRFFrUHR0aWYzUDk0N01kSXUzUnZtQUlYNm1YYzVTc0NhR3lnUHpsN3owM1FkRW5N",
+      "published": "2026-12-18T07:35:25+00:00"
+    },
+    {
+      "title": "ЄС наклав штраф €1,91 млрд на TikTok",
+      "original_title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act - The European Sting",
+      "summary": "Європейська комісія наклала на TikTok штраф у розмірі 1,91 млрд євро за порушення вимог Digital Services Act. Штраф є одним із найбільших у рамках нових правил щодо онлайн‑платформ. Це підкреслює посилення регуляторного тиску на цифрові сервіси в ЄС.",
+      "source": "ЄС · макроекономіка та промисловість",
+      "publisher": "The European Sting",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0E1NkRGbktGYURXdkptaVN6Zk9xVjhyT2YxREtreFczU1JUUUxmVFJJQm1Pd3Z3c3ByUDRiUk1OU0Nua3FnaElYbml6WDlOVGZfQkNDYVMwWWQ5Ymh1dmp2OW1rSV9JY25nb09WZFUwWWZLRHRMNzBONS1iQ1BtV1VMdUg0dXZOTUlXby1CdWhqR0FTXzhFdF9BQ1IwYlpBM1JZU1owVUJLWEIzVVRKZW1FNGo",
+      "published": "2026-12-18T07:59:31+00:00"
+    },
+    {
+      "title": "Комісія виплатила майже 3 млрд євро, підписала оборонне партнерство",
+      "original_title": "Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership - The European Sting",
+      "summary": "Європейська Комісія виплатила майже 3 млрд євро за програмою Ukraine Facility та підписала Угоду про оборонне промислове партнерство між ЄС і Україною. Це підтверджує подальше фінансове підкріплення України та розширення співпраці у військовій промисловості.",
+      "source": "ЄС · макроекономіка та промисловість",
+      "publisher": "The European Sting",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY3kyclNybXJRS1VqOHBCWjZibU1wTEVQNXpDSGU1NXJ6NEY5Rmttc2xTXzNncjRJdW5kb1lfazMxSmFQdXZ0SEdvdzhNb0ltdGk1R1pvNTkzTE5JLUxheHhfYWN0NEtwUlgtcGg1b3piSVFNTlFvYWwzVS11WFVSampQcTBLRUxWT1A4Rl9lcVhqVzJtMU1CWnRGbjlURjMwMEZKTUdZczgyaE9aWXFnY2IteFByN29VZUN5NEJCcEdCdlhXZ3VZbzRGZDRJbmZWdjh6TXJ3UXpLa3Faa3l3eEhJQ2hRZw",
+      "published": "2026-12-18T08:03:29+00:00"
     }
   ]
 }

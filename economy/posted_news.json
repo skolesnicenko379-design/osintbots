@@ -1,11 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mTm9IWUkwa2RuU1NtZkRRdDhHdVgzNkI4YjZLN1FCZE9YbXZSdElJNWZmOXZTbjluSVc5dzl5WGFDb0JTeTl3aHNvY29jdURLTTBWYjdWRzRvSWYwOGU3dDljLWFjOTd0a0lsalVybmo5Yzc1ZVE?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHR4c196M1c0RmFIamltbHJyU2VETG5rbW5nY0RMeTVXX1dHOE1iREJKSl9VcTU2blRRTUo2blhrRVV2anB6eWltNUlqLUNEeGk1NVZCQjIzY1RWZkl5VmdtQVE2VHB0NVBoTWpnZGtQVkkzczRXdUpvREhLX1JXeld6eDhvRFA5RFNjVkI4alJ0cVNGanczMWlyLVFWT3B2WFRXNnI1VmNVWGktVW1LemFlbw?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mdVpXTkFQQjlfZzExYzBUdTBIc1YtZVVMRWZuX1pQTzN5MmE1N2hQSnY4akhYQS1SaXRmRnZJTkp6OFNnTGh4WEVreTVZd08ya001SjM2LWtfT0hEZU1DLUxBSDE?oc=5",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZUJ6TGVyQzNjcEk4RUJ3UzAycmV6YkFaTHdtSW1GZzVOUy13X2NTMlI4UmNLZDRkN09JMzloZS1tcFNfSy1DX2hxUEZXQ0l4NWwtemdYTHN4di1VNV9uSDNpZGx3Qm1YVU15Xy00NnpPU0hMdUloRFdLZ243S01fREg3elVKaXhIUHlEblJYMXdrbm90VnVTN0QtZFNJVU9DLWZBN0VxZ21DV0g4Z1BhWE8wUVhINDNVX0NMcy1CTWxTa2c3X1E3ZU8wTHg?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVnZTTXM1eEI1WWI3c2UwSUo0Y3VzOWFaMG5hWk1CQ2RWc1RSYUdHNkxJeFZMVHQ4VWJic2pHeHJkNWMtcF9BaXVQY2JzYnZpTlZDQ1I0OXRXR19ZU2hNNG9vTnRJc2Vjc2dJSENPYTFwZGE5aURkdWRua2FMWGhIbTFQUnN1eks2LTVhazdUTjcxWEpyMUVuT1JqQUdlMlRFcTh2dg?oc=5",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeGtLNVozZHU0dXdfSDlmREd3YWNyYlZhTFN0dFVidlp5eEJuN0ZfeHJBOFhEUmI2dmpPbHV0VUVXZjJSRkxIR1FSWXBsT0JodGxaRngzSXJtRkN4RDBIUEhPSU1RQ2ZER1F1NEl6M3JwVUdvT2FvOW50UFlDSmNkRVlEZkpyZGltZnBBaDNNVlJESWh6dWUyOXRVOUZhWGh6Rk9LY0ZRNGl6TG1fV2ZjNFlDZWxUMkxrNXZnTGx3cXdhdTVjSF9GemFLeGc0c05fVzkyZ3d30gHbAUFVX3lxTFBzV0QxbHY1emV1UjVsazNIRnVIb1VOVndJMER6WDBpclJhZmNQcjVxWE5zLWwtQU0yUHdTMWp6ZmxJbTdQRklZUGlmUTYwY3ZiX3dOOVpEWEZCU3I2aW5fdGNYZ0FXdWRyTmM0QWxTQ25DeEJDc1FhYnVQOVBtZ2RreVh1bHoySzZCcGVKeUtkSjNCbmQ5Tmx1OXFPdDlLSlpxa2JvdnFFcFlPdTVZV19SbnA1RWZtTkJZQ2JwMzM1YXlYTTU0RzQxTzZsYVRQRFJubjVxMkJ0dm5uSQ?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdE53dE5pdlVDMDR4d0ptbXRtZHJHS3ZVblR3UVo1blVkSkRZWWt2YXlYckc2WjZpSHlTdGNnUzJKTkowblFzYVpqclMxRDQ0Mk5VWU01WE9vWk9PNl9pX0gtU0UwODl4R0lOTHZuS1JQV3BNNG94UThNcHpkbjFtemYzUXdfa2g1Sm9qbGk4RmtnY0NjcklzRXltaElJV0VP?oc=5",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMWgydTV0d1JhNFBORzhpZ0RES1YtMTNmc0tnMzJ2N01sYlhZTnlUNE5MSFRieVJQVWxYTmt3UzdmZF9uczBBbHN3UGNGSjhJQ0RjdWxvUEVWSlpUM3djSjNXcFdqZjExMWtJUFJzMElQWmhoRkpobmFiTzgweWZ0VkFSYWVRZUczWV8ydTZNbGlxX2ExOXJKMUhn?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDZNLTlXNGhyTUhSWXZuOGd2WXZJckdDZTFhN1YtVDFTRC0xQWtYcThnQndsa1lXZmRyaUk2eDF0b3dNeTYxUm5aUHVlMEFXdm1OdUNacTVDaWZPTVpTRmlzQ1B1RlluWEtUSDJlTXJpTW1US3JjNld1T3YtN05ISk9nUVpLVy11Q3gtUTY4bl80WWY0N0xPRHBHbkVLclZEa2pSUlZYOTMzd1R2M3FNSE5TVlA?oc=5",
@@ -1199,44 +1193,15 @@
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRF9XMzFReWR5S2NjcHh4a29nSWlTMHgwVEhIZGx3RVplSElyaXBMUjEwN1NpZGdyTWpJU0pHaFZ2Zjg1R2Y5a2hHb0l0Y0VOelFmVHhWT25JOHpnUFhNUHZ6NG9SVTR6T21BTml4S1lrQjFlTWlZMlAwd1M5WHU2TXk0S29FOG1seE4za3dpdkJ2SUszbXdvVkZFOHplUFE5MEtDTjc2NHc3ZGxXWlF2R0pmejFvaFo4eTloSUUybHhmT0ZLaUdvUVVaOTZmQVpKaWNwZEpqNnNUendDZFZPX0xzWdIB6AFBVV95cUxOY2R4dXhJSTRTaE1UN1g0bW1LNVNRT0pjbWxSY3VoQWlsVFJqMExQSWNrZHVuLVRLQVV5V0RLRTNKdXNTOXp6LVllUnBJcGl2YTJqWjRLS2ZEV21ZUXduRDd3N3UzMEF2UkwwekFnZFpJdnlCTnFYekVmaEZGXzRYMVZoWS1zWWZoVm1IUllZWkJnWWwtZ0xRb2xRVG9jQjZPbmdsOWxmNnRFU2Q1OWlIdnJjdE9yc1JPbndsU3M0NkNmSDVGcnpyNmRRS19TV21PRVBibWxFcnQzY1AwX2djSW1rZm5IRXFw?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2JaMnQzakJkRWR2ZXFwbjFsenI0dmRLS2dSaVJFdzdFTVdtQmxVTGZhT0dQMVZIQzFZSUxrUS05X2hDNkYwMXdmZGtLekFRaFM2N0ptODh5YUI5VnJDd3Q4ekd3c2FJTm5EbjhtUmI3aXFqUVhCMjlfeW9neVVUeDRsODFzSUdwdTRiLWRsRHRLZ2xhLU9LUktNZjdJT1FmcEx0NUtVaWFNcS03RVcydk9HeWcweDTSAbcBQVVfeXFMTWFsTkRuLWFLVEFWQlNQSnZLZVYzZFFiZHV6bG0weVdVTEZpTnFtbHhFNWhwYUY2QzRuYXdUV1pjUnVra3ZtaTZMS19CbW1iYk1SNExWMHpSU3lJTE5OOEJjQUlCa3UxamZsZ3lTNG85T0Z2VG03VjQ4c1pZZ01QNkZRRVRsN1hMQkIwTktUdlVBTzJxRFpjQ2VZbnJFZXZfSmhOWGs4WGhYU19VN2xEWU1ZdmZkbkZR?oc=5",
     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmNxTTI1VFNycFladm5BQ1VwY1JQMWg4eGxjcVRCcV8wVVZvcWNVZVhJcWhQRy1IcjNuZ0ZpdXEwbndETG1JbkZZX3A2ek00czdqaXY5eHV2ZmloVzl0ckQwQTZhZ2JmMGRTMmZ2X3dzTGNBTG5aT3RZZ3QxTjUzOV9PejhfNFpXSzczaE5iYlVLMUJOOV9Dc2Y1TUlOMTRuQUJScHdYSl80YUpFQk5hbVBreGNQZTNmT0k5ejNkU1NOLXktTmdVSnd1ZUdHR3NTS2pXTC1jbkpyUnNnai1kUEE3R1ZfYTZ5?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcW5DOUdsVE5mZ1dWVFhIT0RPSDVFcGJZWEtxU0UxbExYb3dmUFQ5U01td1E4Z2NuNkRsNWFaRW5hZ2JkMUVmYldtcHJVQ1RXTWJRS3ctcHNIQkRqdWUyX3VCVEUyVGQzVE9MSjJjMHpoZXQwN3p0Y2pwUVE2UmRBbA?oc=5"
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcW5DOUdsVE5mZ1dWVFhIT0RPSDVFcGJZWEtxU0UxbExYb3dmUFQ5U01td1E4Z2NuNkRsNWFaRW5hZ2JkMUVmYldtcHJVQ1RXTWJRS3ctcHNIQkRqdWUyX3VCVEUyVGQzVE9MSjJjMHpoZXQwN3p0Y2pwUVE2UmRBbA?oc=5",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNFFPZk4teFFWejZrSUE2YjM5N3lHbmdhWFpMazM4VGQwbjFFcWZOLTJMcFJpUVJzekdwZWNlaHJOQk0zMGlkUnRhQnYzaUtDTl83eVJTYlZpMHFHbTNmYkN5WGJnVHFMWkdMUXRGZmxFaFdNUEhFTWZKdWhScFpDdVhoMGZMdEpudmdpVjc1bw?oc=5",
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNakhTU0k3U0JZMUV3UHdqQzVhSTJUaW4xdDRzRzg0QWRaWjVXSnhIaVdGd282ZWMxUmx1NGhLeDBnSGZqd1d2RlJweGVaU2p0R1dJN21rclBCSFVCUVlLSUFsTWxJdExLQmc?oc=5",
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY3kyclNybXJRS1VqOHBCWjZibU1wTEVQNXpDSGU1NXJ6NEY5Rmttc2xTXzNncjRJdW5kb1lfazMxSmFQdXZ0SEdvdzhNb0ltdGk1R1pvNTkzTE5JLUxheHhfYWN0NEtwUlgtcGg1b3piSVFNTlFvYWwzVS11WFVSampQcTBLRUxWT1A4Rl9lcVhqVzJtMU1CWnRGbjlURjMwMEZKTUdZczgyaE9aWXFnY2IteFByN29VZUN5NEJCcEdCdlhXZ3VZbzRGZDRJbmZWdjh6TXJ3UXpLa3Faa3l3eEhJQ2hRZw?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHFjU3UyZHpqN1B6czQ2VkxhNmY2S0tSZEtudlFub3k0VnhfVURERWtWQ09ueEw0dDh2VDkwd0kwTW53bjNOYUxRblRPRUcyaENGYV9kUGl4ZngxdnRBRG1oeW94VjVPRnFWMWtHSm1hRFFrUHR0aWYzUDk0N01kSXUzUnZtQUlYNm1YYzVTc0NhR3lnUHpsN3owM1FkRW5N?oc=5",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTEd6SHprdGphalNkS1RRdnh0YXVnYllyZ1Y1MjNqNTNNQU1TREs5SjE2RE9LMTlRb29LeE1iWHpjNWZxZmp6X1NJb2xSbjVLZXJETlpRa09WYi1DbnZtaGlmVTFlNDdPeTUxZHdXRVBrYWVqWFZiT05UMmp3NnllX1dja3ktZlB3aV9kWEZBS2t4MXB1R1lLUg?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0E1NkRGbktGYURXdkptaVN6Zk9xVjhyT2YxREtreFczU1JUUUxmVFJJQm1Pd3Z3c3ByUDRiUk1OU0Nua3FnaElYbml6WDlOVGZfQkNDYVMwWWQ5Ymh1dmp2OW1rSV9JY25nb09WZFUwWWZLRHRMNzBONS1iQ1BtV1VMdUg0dXZOTUlXby1CdWhqR0FTXzhFdF9BQ1IwYlpBM1JZU1owVUJLWEIzVVRKZW1FNGo?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "Китай і США планують продовжити торгову перемир'я",
-      "original_title": "China says it and the US will work to extend their trade truce - DNE Africa",
-      "summary": "Китай заявив, що разом зі Сполученими Штатами працюватиме над продовженням їхньої торгової перемир'я. Це свідчить про намір обох країн зберегти стабільність у двосторонніх торгових відносинах у найближчий період.",
-      "source": "Китай · торгівля, угоди й обмеження",
-      "publisher": "DNE Africa"
-    },
-    {
-      "title": "EU ввела санкції проти банку MBank (Киргизстан)",
-      "original_title": "EU Sanctions Kyrgyzstan’s Largest Bank MBank Over Russia Evasion - Global Banking & Finance Review",
-      "summary": "Європейський Союз включив у санкційний список MBank, найбільший банк Киргизстану, через порушення правил, пов'язаних з Росією. Це обмежує банку доступ до фінансових ринків ЄС і може ускладнити його міжнародні операції.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "Global Banking & Finance Review"
-    },
-    {
-      "title": "EU та Індія підписали торгову угоду",
-      "original_title": "EU and India sign a trade deal. Investment is the next test - Decode39",
-      "summary": "Європейський Союз і Індія підписали торгову угоду. За словами джерела, наступним етапом буде забезпечення інвестицій, що стане випробуванням нових економічних зв'язків.",
-      "source": "ЄС · економіка, торгівля й промислова політика",
-      "publisher": "Decode39"
-    },
-    {
-      "title": "WTO panel розпочне розгляд нових тарифів США на Бразилію",
-      "original_title": "WTO panel to examine additional US tariffs on Brazilian goods - Fort Worth Star-Telegram",
-      "summary": "Панель Світової організації торгівлі (WTO) розпочне розгляд додаткових тарифів, запроваджених США щодо бразильських товарів. Це формальний крок у вирішенні торгового спору між країнами, який може вплинути на обсяг двосторонньої торгівлі та умови імпорту.",
-      "source": "США · економіка, торгівля й державна політика",
-      "publisher": "Fort Worth Star-Telegram"
-    },
-    {
-      "title": "Індонезія вважає Азербайджан шлюзом до Середнього коридору",
-      "original_title": "Indonesia sees Azerbaijan as strategic gateway to Middle Corridor and European markets [EXCLUSIVE] - AzerNews",
-      "summary": "Індонезія розглядає Азербайджан як стратегічний шлюз до Середнього коридору та європейських ринків. Це підкреслює інтерес країни до використання транзитних можливостей, які надає азербайджанська інфраструктура, для розширення торгівлі та логістики між Азією та Європою.",
-      "source": "Коридори · Середній і Транскаспійський",
-      "publisher": "AzerNews"
-    },
     {
       "title": "Yen dips below 162/USD ahead of expected BoJ hike",
       "original_title": "Japanese Yen returns below 162.00 as markets brace for another BoJ rate hike - FXStreet",
@@ -1341,6 +1306,41 @@
       "summary": "Khmer Times reports that India should pursue the IMEC goal. The article emphasizes the importance of this initiative for India's strategic and economic interests.",
       "source": "Коридори · IMEC",
       "publisher": "Khmer Times"
+    },
+    {
+      "title": "Іранська економіка працює, незважаючи на серйозні труднощі",
+      "original_title": "Iranian economy remains functioning despite severe distress - The Jerusalem Post",
+      "summary": "The Jerusalem Post повідомляє, що іранська економіка залишилася функціональною, хоча стикається з серйозними труднощами. Це свідчить про здатність економічних структур країни підтримувати операційну діяльність попри значний економічний тиск.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "The Jerusalem Post"
+    },
+    {
+      "title": "Комісія виплатила майже 3 млрд євро, підписала оборонне партнерство",
+      "original_title": "Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership - The European Sting",
+      "summary": "Європейська Комісія виплатила майже 3 млрд євро за програмою Ukraine Facility та підписала Угоду про оборонне промислове партнерство між ЄС і Україною. Це підтверджує подальше фінансове підкріплення України та розширення співпраці у військовій промисловості.",
+      "source": "ЄС · макроекономіка та промисловість",
+      "publisher": "The European Sting"
+    },
+    {
+      "title": "RBA Cuts First, Fed Doubts Later in 2027 Outlook",
+      "original_title": "AUD/USD 2027 Outlook: RBA Cuts First, Fed Doubts Later - Forex.com",
+      "summary": "RBA is projected to cut rates in 2027, while the Fed is expected to remain uncertain about future tightening. This divergence may support the AUD against the USD as Australian policy becomes more accommodative.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "Forex.com"
+    },
+    {
+      "title": "Нафта трохи впала після двох днів різкого зростання",
+      "original_title": "Oil prices edge lower after two days of sharp gains - Anadolu Ajansı",
+      "summary": "Після двох днів різкого підйому цін на нафту, торги сьогодні показали незначне зниження. Це свідчить про короткострокову корекцію ринку після попереднього підйому.",
+      "source": "Глобальні сировинні ринки",
+      "publisher": "Anadolu Ajansı"
+    },
+    {
+      "title": "ЄС наклав штраф €1,91 млрд на TikTok",
+      "original_title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act - The European Sting",
+      "summary": "Європейська комісія наклала на TikTok штраф у розмірі 1,91 млрд євро за порушення вимог Digital Services Act. Штраф є одним із найбільших у рамках нових правил щодо онлайн‑платформ. Це підкреслює посилення регуляторного тиску на цифрові сервіси в ЄС.",
+      "source": "ЄС · макроекономіка та промисловість",
+      "publisher": "The European Sting"
     }
   ]
 }

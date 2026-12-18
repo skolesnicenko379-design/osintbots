@@ -11,6 +11,7 @@
     "https://breakingdefense.com/2026/12/europe-selects-mbda-led-consortium-to-advance-hypersonic-interceptor-program",
     "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns",
     "https://breakingdefense.com/2026/12/from-taurus-to-leopards-germany-splashes-22-billion-on-major-defense-programs",
+    "https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review",
     "https://breakingdefense.com/2026/12/from-the-iran-war-to-the-mecca-pact-the-middle-easts-year-of-strategic-realignment",
     "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal",
     "https://breakingdefense.com/2026/12/outgoing-hasc-cyber-chair-talks-cybercom-cyber-rules-of-engagement-and-more",
@@ -20,6 +21,7 @@
     "https://consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers",
     "https://defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training",
     "https://defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027",
+    "https://defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units",
     "https://defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components",
     "https://defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine",
     "https://defensenews.com/news/pentagon-congress/2026/12/17/us-house-rejects-defense-policy-bill-raising-concern-it-may-fail-for-the-first-time",
@@ -41,6 +43,7 @@
     "https://militarnyi.com/uk/news/drony-atakuvaly-aviabazu-v-lypetsku-vybuhy",
     "https://militarnyi.com/uk/news/g7-ukrayina-17-mlrd-grn-aktyvy-rf",
     "https://militarnyi.com/uk/news/gur-znyshhylo-rosijsku-systemu-reb-volna-kupol-garant-yaka-mala-glushyty-starlink",
+    "https://militarnyi.com/uk/news/kolumbiia-zvernulasia-do-ukrayiny-po-dopomohu-dlia-stvorennia-antydronovoho-shchyta",
     "https://militarnyi.com/uk/news/lytva-peredala-1-j-dyviziyi-partiyu-nrk",
     "https://militarnyi.com/uk/news/rakety-ta-bezpilotnyky-atakuvaly-zaliznychnu-chastynu-krymskogo-mostu-ruh-potyagiv-zupynyly",
     "https://militarnyi.com/uk/news/systemu-freyja-pochaly-zbyraty-v-kompleks",
@@ -48,6 +51,7 @@
     "https://navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron",
     "https://navalnews.com/naval-news/2026/12/australia-austal-mogami-frigate-local-build-planning",
     "https://navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion",
+    "https://navalnews.com/naval-news/2026/12/hii-delivers-uss-arkansas-ssn-800-us-navy",
     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcThNRjROd0t2dzJCemlLV0dhemlwV2d4dEE3MG1zTk15TExvbkFCcmlEZGw0bmppRnZhaUtxd3RicUd3bFZZWE9HSFBMWVdoWW9KWURYcXVhdDFRNERCeWpXRTZMaHN6YVVyQmllUzBiblJTS240dmtfSUlHeUhPVjhuakN0eHVsV1J1cFZMU0phMVI5SWllOUlaMWFDYjAteUU0STJvRkUtVThhUGs1cC1tQk4zOHFTTThia1RxNkZOOW5kdVBqbmdzemtZbnpMbmE4Mk9JcmRIWnJMMkhzaXktZTk1R0tIV1ZSdTlyVGlzSnhfU2JDeQ",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb3FNLThVQW42V2RXempDX2w2S2p6a0Y0eUxfRXN6VGttS0RCQUhsSnVuQzktNms5T3RWc1ZyRmhjcUp0dDc0YTlxOTdQVzJMNkZDckVYSldrZ2E1OU83LXVZUWNsaDJpbnlTRTM4QjNkdGQ5UndmdDVFb0QycWtMSHVMa0RUbU1ZZ1Zadl9MZ2taSzROM2dZbkhNUDBNUkFpNUN2a1A1Qk4yYk03Zm9ta05LUDhhZmptNU94dmdtQkJZVVRvS3hDT3Bfd2NSZkFvV2c",
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRF9XMzFReWR5S2NjcHh4a29nSWlTMHgwVEhIZGx3RVplSElyaXBMUjEwN1NpZGdyTWpJU0pHaFZ2Zjg1R2Y5a2hHb0l0Y0VOelFmVHhWT25JOHpnUFhNUHZ6NG9SVTR6T21BTml4S1lrQjFlTWlZMlAwd1M5WHU2TXk0S29FOG1seE4za3dpdkJ2SUszbXdvVkZFOHplUFE5MEtDTjc2NHc3ZGxXWlF2R0pmejFvaFo4eTloSUUybHhmT0ZLaUdvUVVaOTZmQVpKaWNwZEpqNnNUendDZFZPX0xzWdIB6AFBVV95cUxOY2R4dXhJSTRTaE1UN1g0bW1LNVNRT0pjbWxSY3VoQWlsVFJqMExQSWNrZHVuLVRLQVV5V0RLRTNKdXNTOXp6LVllUnBJcGl2YTJqWjRLS2ZEV21ZUXduRDd3N3UzMEF2UkwwekFnZFpJdnlCTnFYekVmaEZGXzRYMVZoWS1zWWZoVm1IUllZWkJnWWwtZ0xRb2xRVG9jQjZPbmdsOWxmNnRFU2Q1OWlIdnJjdE9yc1JPbndsU3M0NkNmSDVGcnpyNmRRS19TV21PRVBibWxFcnQzY1AwX2djSW1rZm5IRXFw",
@@ -958,6 +962,46 @@
       "channel": "diplomacy",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVdzWGV4NUZ0X3g4a0JLMXk4bFFxWmdLcnlzYVNvOHEwUUVjVDFWY2FtblFyZlExMXI1cEpmVVdyamtBNzN6YXFiYnBLS3FFMnItMnoxXzhENmJyQUlRNGhkWldZOGlyN2NJaGRyRWF0NjkxMXpreWplRGtTc0tVZ1c3M1VZNDEw",
       "published": "2026-12-18T19:35:45+00:00"
+    },
+    {
+      "title": "Військово-морські сили США отримали підводний човен класу Вірджинія «Арканзас» (SSN‑800)",
+      "original_title": "U.S. Navy Receives Virginia-Class Submarine Arkansas (SSN 800)",
+      "summary": "18 грудня 2026 року компанія HII у підрозділі Newport News Shipbuilding передала Військово-морському флоту США підводний човен класу Вірджинія «Арканзас» (SSN‑800) після успішних морських випробувань. Це 27‑й субмарина цього класу і остання поставка Block IV від NNS, після чого завод переходить на будівництво Block V і VI, що передбачають покращені акустичні та бойові характеристики. Додання «Арканзас» посилює підводний флот США, підвищуючи його можливості у швидкій атаці, розвідці та протиповітряній обороні.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/hii-delivers-uss-arkansas-ssn-800-us-navy",
+      "published": "2026-12-18T19:42:19+00:00"
+    },
+    {
+      "title": "2026 рік армії США: зміна керівництва, модернізація арктичних бойових дій та новий план кампанії",
+      "original_title": "From the departure of two top Army leaders to a new campaign plan: 2026 in review",
+      "summary": "У 2026 році армія США зазнала суттєвих змін у керівництві: два високопоставлених генерали залишили посади, а виконуючим обов'язки голови штабу став генерал Крістофер ЛаНеве, що передбачає більш централізоване управління. Паралельно розпочато програму модернізації арктичних бойових дій, включаючи розробку легших, дешевших боєприпасів та спеціалізованого озброєння для холодних умов. Ці кроки мають підвищити оперативну готовність армії у нових географічних театрах та забезпечити ефективніше використання ресурсів у майбутніх конфліктах.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review",
+      "published": "2026-12-18T20:00:00+00:00"
+    },
+    {
+      "title": "Німеччина підписала $1,9 млрд контракт на мобільні Patriot та $4 млрд угоду на ракетні боєприпаси",
+      "original_title": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
+      "summary": "Raytheon отримав замовлення на виготовлення вантажних систем Patriot з новітніми датчиками та можливістю швидкого розгортання, що підвищить захист від дронів і ракет. Diehl Defence у співпраці з ізраїльським Elbit Systems розробить ракетні боєприпаси EXTRA для системи EuroPULS, здатні уражати цілі на відстані понад 60 миль з високою точністю. Обидва контракти значно посилять мобільність та дальність ударних можливостей німецьких сухопутних сил.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units",
+      "published": "2026-12-18T20:13:53+00:00"
+    },
+    {
+      "title": "Колумбія просить Україну допомогти у створенні антидронового щита",
+      "original_title": "Колумбія звернулася до України по допомогу для створення антидронового щита",
+      "summary": "Колумбія, стикаючись з 358 камикадзе‑атаками дронів у 2023 р., запросила український досвід у створенні систем протидії безпілотникам. Україна готова надати технології радіочастотного глушіння, радіолокаційного виявлення та інтеграції наземних щитів, а також розглядає можливість локального виробництва. Це може значно підвищити обороноздатність колумбійських сил і зміцнити двосторонню військово‑технічну співпрацю.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/kolumbiia-zvernulasia-do-ukrayiny-po-dopomohu-dlia-stvorennia-antydronovoho-shchyta",
+      "published": "2026-12-18T20:21:56+00:00"
     }
   ]
 }

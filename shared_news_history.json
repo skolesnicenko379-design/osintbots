@@ -77,6 +77,7 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHZsSGY1TG9sMFB4Y3BtMUlFMlNOY3JzVFZyNmVhX0F4NHYtT2pVMVI4RG4zdTl0a2djUDgtYnBYcnBHcjBIWHJTYmtySHlyNzdGaEkwdHJBUUpCNWlfLXRvcVczbjE0VE5ZQUlXU2FiVFhqR3ZRMV9lWHRqY09lXy1QVnJYZmhnS2UyMmY0UXVxa0U4RFNEd1VtRXBkc1FN",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWJNTFpVTGdDR3V3MUdHT0F6UWFmUlJDcHJQMFVrbUVWbGhhWjBLWXpYMndmeldjQ0NRUUcxbG0tdDZhcXhKSHFrVXNheXZabUthdXcwTWFDUDdNRkxINXRCOUhsMWJWUHFaOVJKVWdQSXF0RXdVcWdBUUQ0VEFnRUJqbGtFMjBsVVJzZ0Z0V1hyclJGVHJyUW1oLVZ3YWNkYW91V3FFVGdBbjloeUlOTA",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNblJSS3gwTmU0Z3dQQWNCMnE3dDlzc08xYXp3emtoZm95UGZZQ3pib1RtUllrWmtnQ21ULUg4d3RSTG5WTzFVMWNsYm5OMUVqMEY2bnVZclM1UER0ZHZlOVB1Tm5hTllrT0VaV0dHTnBhUU96MjZoN2ZoUl9TN1hjQlVPZTlCY1JKR09jN21TR1lONjNwSWF0MXlzc3NJak5VT2lqZVo2V2hjRjA4Y0RFdUc5dw",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZU9FS1RVejRSOWVoMzVzOW1HdVhCeUFCaHJDYlpSNFJlNkR4MVUzMzA4RXhDY0VBV0dfSnpwYmpBUGVkNzVQR1ZkdFZlQ0NaOVZYV1UwQXlzMWI1cnRtRm5HV3M4SnhaTmlfNDhhVDQwbVhlRXNGcXNVZTdUY3N1MDJwVTZjUkhFM0pKX3pYUk5JWEx5dEVTMkpSN1ZsdjIwWUJ0bWdzNlplWGtWbzNiNjlkaUM",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0E1NkRGbktGYURXdkptaVN6Zk9xVjhyT2YxREtreFczU1JUUUxmVFJJQm1Pd3Z3c3ByUDRiUk1OU0Nua3FnaElYbml6WDlOVGZfQkNDYVMwWWQ5Ymh1dmp2OW1rSV9JY25nb09WZFUwWWZLRHRMNzBONS1iQ1BtV1VMdUg0dXZOTUlXby1CdWhqR0FTXzhFdF9BQ1IwYlpBM1JZU1owVUJLWEIzVVRKZW1FNGo",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2JaMnQzakJkRWR2ZXFwbjFsenI0dmRLS2dSaVJFdzdFTVdtQmxVTGZhT0dQMVZIQzFZSUxrUS05X2hDNkYwMXdmZGtLekFRaFM2N0ptODh5YUI5VnJDd3Q4ekd3c2FJTm5EbjhtUmI3aXFqUVhCMjlfeW9neVVUeDRsODFzSUdwdTRiLWRsRHRLZ2xhLU9LUktNZjdJT1FmcEx0NUtVaWFNcS03RVcydk9HeWcweDTSAbcBQVVfeXFMTWFsTkRuLWFLVEFWQlNQSnZLZVYzZFFiZHV6bG0weVdVTEZpTnFtbHhFNWhwYUY2QzRuYXdUV1pjUnVra3ZtaTZMS19CbW1iYk1SNExWMHpSU3lJTE5OOEJjQUlCa3UxamZsZ3lTNG85T0Z2VG03VjQ4c1pZZ01QNkZRRVRsN1hMQkIwTktUdlVBTzJxRFpjQ2VZbnJFZXZfSmhOWGs4WGhYU19VN2xEWU1ZdmZkbkZR",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQUJ0d2ptUUhMUkhVUXQ0cG5qZUM1b2E3bGxIbloyTkp1VV92bW55V3V1X0RPVFRPcDY1TnpJcVNZUHdoMUdGRGFhMVNtZldIclRFUzdWRFY0MF8tMVNMZmE0dzdyY2JQU2ZuS0hoMENiVVF1Q2JMTjZoZi1ROXM2NmtuTUVSZV9XRGhsemtnYWpwaUR1Z2hhLUxDM0hrQ3h0czlycExqWlJDTXhxaUFhZDU4V2VvR3p4YXc",
@@ -1002,6 +1003,16 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/kolumbiia-zvernulasia-do-ukrayiny-po-dopomohu-dlia-stvorennia-antydronovoho-shchyta",
       "published": "2026-12-18T20:21:56+00:00"
+    },
+    {
+      "title": "Перу та Південна Корея підписали меморандум про торгівлю",
+      "original_title": "Peru and South Korea sign memorandum on cooperation to promote trade - Agencia Andina",
+      "summary": "Перу та Південна Корея офіційно підписали меморандум про співпрацю, спрямований на сприяння розвитку двосторонньої торгівлі. Ця дипломатична угода зафіксована агентством Agencia Andina та свідчить про намір обох держав поглибити економічні зв'язки. Документ встановлює рамки для подальшої взаємодії у сфері зовнішньоекономічної діяльності, що є конкретним кроком у міжнародних відносинах між країнами Латинської Америки та Азії.",
+      "source": "Treaties & Agreements",
+      "publisher": "Agencia Andina",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZU9FS1RVejRSOWVoMzVzOW1HdVhCeUFCaHJDYlpSNFJlNkR4MVUzMzA4RXhDY0VBV0dfSnpwYmpBUGVkNzVQR1ZkdFZlQ0NaOVZYV1UwQXlzMWI1cnRtRm5HV3M4SnhaTmlfNDhhVDQwbVhlRXNGcXNVZTdUY3N1MDJwVTZjUkhFM0pKX3pYUk5JWEx5dEVTMkpSN1ZsdjIwWUJ0bWdzNlplWGtWbzNiNjlkaUM",
+      "published": "2026-12-18T21:35:37+00:00"
     }
   ]
 }

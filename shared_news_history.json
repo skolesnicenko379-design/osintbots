@@ -9,11 +9,13 @@
     "https://defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units",
     "https://defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components",
     "https://defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners",
+    "https://defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator",
     "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster",
     "https://defensescoop.com/2026/12/18/gao-report-military-operations-southern-border",
     "https://gov.uk/government/speeches/this-resolution-provides-clarity-on-the-timeline-for-unifils-withdrawal-uk-explanation-of-vote-at-the-un-security-council",
     "https://middleeasteye.net/live-blog/live-blog-update/hezbollah-says-un-resolution-ignores-israeli-occupation-south-lebanon",
     "https://middleeasteye.net/news/france-moves-normalise-ties-israel-without-demanding-concessions-palestine",
+    "https://militarnyi.com/uk/news/administratsiia-trampa-v-obkhid-konhresu-prodast-izrayiliu-zbroiu-na-mayze-7-miliardiv",
     "https://militarnyi.com/uk/news/brazyliia-dovede-chyselnist-gripen-e-do-52-shtuk-do-2036-roku-vze-dozamovyla-16-odynyts",
     "https://militarnyi.com/uk/news/drony-atakuvaly-try-sudna-bilia-rumuniyi-odne-z-nykh-priamuvalo-do-ukrayiny",
     "https://militarnyi.com/uk/news/kolumbiia-zvernulasia-do-ukrayiny-po-dopomohu-dlia-stvorennia-antydronovoho-shchyta",
@@ -29,16 +31,20 @@
     "https://navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls",
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbG0tTmlxQW1RbEFCYmFFRTJ1aTVYQUZ6WHltdUFMUkxoRjRNZXBDcW1SSzhfeGZUb09EalVXcFhiRE81UzVHOWllUEQyN3U2NENQTVdGYUxyMnZnRnJWWExVdDlpRXVmYkNJZ0hHS2pSbGJwN2JISGVrMUxKdjdXUHRHWHNDektFNVNqbUV3S1M0d2lPVlA3Vi11a19XMkxfUEJrczM5RS1TNWJDZkdySGtDWGJLdDViTnIwcW93TXFVUVBJdGl6ckxxUkZyc0k3X0dSdQ",
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOFpVdWhubkJXVU52R3Foc0R3SlU3LTR1LXZhd3dpbVFzMlRaRF8wYUpySVlCQnJsZUxDRm9GSDhla0J4NDZtOHVybElLc3JaS1ZoMmhka0tQSHlLckExUU1hUkdtNnZyZUxvU2lQV2JqTEU5R3h1R2thanNnUGFTY0Izc1BkN1E2eko4dVNxZnFZc1RhdVQ4OEhNTnNtYWo3TnVLM29fYkpTVS00VllhNjQ4cFlYTnQxbHBsVUh0UkpxeG9UQXZuckdqVXlFdEh4N182MDE4RFJ2SnZXLXROalNR",
-    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRF9XMzFReWR5S2NjcHh4a29nSWlTMHgwVEhIZGx3RVplSElyaXBMUjEwN1NpZGdyTWpJU0pHaFZ2Zjg1R2Y5a2hHb0l0Y0VOelFmVHhWT25JOHpnUFhNUHZ6NG9SVTR6T21BTml4S1lrQjFlTWlZMlAwd1M5WHU2TXk0S29FOG1seE4za3dpdkJ2SUszbXdvVkZFOHplUFE5MEtDTjc2NHc3ZGxXWlF2R0pmejFvaFo4eTloSUUybHhmT0ZLaUdvUVVaOTZmQVpKaWNwZEpqNnNUendDZFZPX0xzWdIB6AFBVV95cUxOY2R4dXhJSTRTaE1UN1g0bW1LNVNRT0pjbWxSY3VoQWlsVFJqMExQSWNrZHVuLVRLQVV5V0RLRTNKdXNTOXp6LVllUnBJcGl2YTJqWjRLS2ZEV21ZUXduRDd3N3UzMEF2UkwwekFnZFpJdnlCTnFYekVmaEZGXzRYMVZoWS1zWWZoVm1IUllZWkJnWWwtZ0xRb2xRVG9jQjZPbmdsOWxmNnRFU2Q1OWlIdnJjdE9yc1JPbndsU3M0NkNmSDVGcnpyNmRRS19TV21PRVBibWxFcnQzY1AwX2djSW1rZm5IRXFw",
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY3kyclNybXJRS1VqOHBCWjZibU1wTEVQNXpDSGU1NXJ6NEY5Rmttc2xTXzNncjRJdW5kb1lfazMxSmFQdXZ0SEdvdzhNb0ltdGk1R1pvNTkzTE5JLUxheHhfYWN0NEtwUlgtcGg1b3piSVFNTlFvYWwzVS11WFVSampQcTBLRUxWT1A4Rl9lcVhqVzJtMU1CWnRGbjlURjMwMEZKTUdZczgyaE9aWXFnY2IteFByN29VZUN5NEJCcEdCdlhXZ3VZbzRGZDRJbmZWdjh6TXJ3UXpLa3Faa3l3eEhJQ2hRZw",
     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPek0wN3FjcmNyY21mRzVGeW1XNFZtSGpBU1QtcW55NWpTNDVlTXBpYnRrdlNNUDB0SVdLWWQwNzdEOGM3S2loZUlnNzNmLUhOVUdmRXJRYXpRZjEtYXVUS3FlY19wOGV2MXdSdjd1WUZGZFF4ZDAwcWdWYWUxVUhYQUNlcWVRWVJJMm40eFdaQjQ4SUJ1RjlPcVFVRGN3cTRHV3NFSlBkQXNRc1Q0NlJrV2I5dFhDZTFyOU40b0dIT1ZOMXJkTk5wdW9jakdHU2szbktlc3pqVGR0STgzaVBFVjNwcXJYTDd2Ync",
     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZGs1c3VWQnVvc05PWVFKalNFdEVodTktNzhKdl9JSk1yY3lwZGxHc0IzcHZxaUNuUUdQTlk1d3dXTTVmR0JuR29WR2trNDFpQ2w2SzNJdGI4UXhoOGs3c1BuSlpzTHJkSTNaZnBqTzI5TUJFLWtBRmx1UXRWeVRBLU0tcXA3a1dEUDBTa3hESTZoX3Vna2lTRmp6VVBwUWFYU3NjVDJ3SEdkOG15ZVdPYWZkSnNCUXI5bzRfMWtoNTBYb0dIOHBSYVNWZGZsZVo0M3pabzE3bUhMcmt1R2p5Z1dKNlg3YmFxenZtejRVZXk",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tMHB2NGJWdlRKZlNFSm5ad3JNQ0hJWWNfdS1pWXdJV2VpdFBROGNuTzYtN2ZpT05hYzBxN0NOR3RHTm1IMzM5b0lpamxYSXhELXZ1cU9LektDLVVZbFFmd1F1b9IBaEFVX3lxTE10VmM4QmN0U1gxaC1pR09WUEk0MFFxd3FHN3pyRDEtQWJwMTFoTGpmY1IwZmRiczVQczIzTjBKUFdIeUd5akprYzBGaWtBNXo5eE9BRGJoanhUdC1zc0d2ODVkX0VpZVNB",
+    "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IVXYyaVlCNDd5a2xYaklvaHlzOWo1aGdfQk53Tk5GdW9fVm9aSEpxXzloWnNFM0p4b05pSmY5d2h6WHFEMXFQazJNMy1FV0VQYTRwa1B1OEFMMnEwU2VTbQ",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5icHltYlNsQUlZV2RvaWVNbkwzSGw0Wm5oYmN2anFueTBVY0Nzd0xzWXFiNHdDaDZhSndlQjJ0RjVMT210T21yX1o1NzdxN0VjbnVzdkpJNno5dVIxR2N1a19JSEtoWlVT",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNakhTU0k3U0JZMUV3UHdqQzVhSTJUaW4xdDRzRzg0QWRaWjVXSnhIaVdGd282ZWMxUmx1NGhLeDBnSGZqd1d2RlJweGVaU2p0R1dJN21rclBCSFVCUVlLSUFsTWxJdExLQmc",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE40NGx1ZTdzLUhVQ2RGQ1dFd04zeVZPM3dSUE05SURMWUs2MWQ2TkFpU1hpVHI1QmdoRTRsZDJhOXdzcUc0bmNLUS1zT2ExWWo1dldCY3ZwdXR0YUV1dV8xUXdOUDYwOVAzZlktNFlPT3FGbHM5T2V1SWM1VkY",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb3pTblkwdzlFQVdOOUJkeVRxckZTLVlDc1pkMTVwbm5tRW8xcUVmWHVFQWhqYXc1VzNyYjI2cnNwN2duTWd6cjZxOG9YX29IdGhnUW1hMUhoN0d2YmNsSk8yU3gzaWUxSHN2TGRudXNXZURMUFlnVUVnWFdmSTNMdzdSTQ",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVdzWGV4NUZ0X3g4a0JLMXk4bFFxWmdLcnlzYVNvOHEwUUVjVDFWY2FtblFyZlExMXI1cEpmVVdyamtBNzN6YXFiYnBLS3FFMnItMnoxXzhENmJyQUlRNGhkWldZOGlyN2NJaGRyRWF0NjkxMXpreWplRGtTc0tVZ1c3M1VZNDEw",
     "https://news.google.com/rss/articles/CBMikAJBVV95cUxOcG5PV2x4OWtsWHVmdW1yODZiaWJLT25ILWs3bU5tN1hPNFU0ZjJGTWZqWk9mOFFmVGw2TUU4OXJ2WGs0WGZfWXJGRmx4cDREOG1RRlE4WHpLLWh1VUhRQjZ4eEhEaFdFM0ZWbDFPMFRDbDAtWlF3YmxWWGZXM1BPbDR3Q0MxLWhWcXBqRHdBU2pvOXJ2UVRGaGtGZVNNRUc3Wll3Nm1WdlA2YnVDQzFNWEF3eTRjdkFSaEZKODB5Sk44SDJyaElpUktCRm5IaVFIVDFYUm9KTDJET21GaVd4bXBmVndaN05hZTA3UFpZYjJhZ1cxOUloYjYxd05ValFMd0dWRER6RWlZY1l5X0ZTdNIBlgJBVV95cUxPbnZORFVjWHc2ZW9GY0tOX3I0SnJ3V3ZFRGE2U2hzemNTU0JxN29LcXRKYXFxTXRZZGVzVWtscFFGQjFFakQ4SFF2LWlWWmU3MWppWGVoXzRYX1d4SmM2RGJoS292X2ViNzNORlR0U2c1UzVMd2dmS3FlRUU3M2xjYWJacGlnT3dmeW1PVEFzOG5NZkdtWHIyaEM2anBIS3ZoTlFWbUxOeElaeG44dmpRUm16YmVNdGdYZ3UwZTVSSl9abmVHZGNPR2NvTWhZU293Y3F5eUtfYW04VVJlYXBxUVRrdUlqUjQ3b29sRzRUUkdzWkk3UDZKR2dfUGlTbjQzaEN5ZHBoSUt5X2ppMjdVbEVIQng5dw",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTEd6SHprdGphalNkS1RRdnh0YXVnYllyZ1Y1MjNqNTNNQU1TREs5SjE2RE9LMTlRb29LeE1iWHpjNWZxZmp6X1NJb2xSbjVLZXJETlpRa09WYi1DbnZtaGlmVTFlNDdPeTUxZHdXRVBrYWVqWFZiT05UMmp3NnllX1dja3ktZlB3aV9kWEZBS2t4MXB1R1lLUg",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWF9LeXJsRmt0Ni1FRC10ZlRfeHdZOUlDMUV5ZW9YOEhTVkNLNGszWTBlWnNDMkJHd1BJbk9HOEIteEpKR0pUSFBTUmxKRGc3NUJBRU1DQ1hOSV9hb3gtN19aS29IRHdrVVR2VEZyaE9pX0NQRHF5azVOZjdBQ29nUXg1WVc3aFVDdHctS1NWcS1tN0Zqang1c2FPWjY",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcnZKbTcxUkdIR1NZUE9oR2syNzVVUC16dG9DemJnVkhGWTYyQWRycjR5SW11ZngyRXhoWkh2TVFyeEtCNy1VemVicjRwTnhJOW9OdXZwY1IyZ3FtcVdlNUloWk5VdC0yNnVHcy1kY3BFcmI3dEE3ZFNMX2puYm5BWndmeUE2ZEI4aUhLZ012Wkd6QU9oUWI0YjNlLTk",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSWotbVQ2Q2dOTmlfaFA4UmtxemxkYmExdzRnLUpmOHdlaGRTaEUtYm9mQ05COGtRY21jNl9BYUQyRG9VQVl0enlmM29PbHpjbmJpMHctb3FvVElJTXpPd0xET3ZkcVMya1RqNVRqNERPcjFLT1lKLUlxVGdMT19EV3hOeDdzTEgtcWoyWWZnNVdKQkd4dHJrb1NQcWMzUE0",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHFjU3UyZHpqN1B6czQ2VkxhNmY2S0tSZEtudlFub3k0VnhfVURERWtWQ09ueEw0dDh2VDkwd0kwTW53bjNOYUxRblRPRUcyaENGYV9kUGl4ZngxdnRBRG1oeW94VjVPRnFWMWtHSm1hRFFrUHR0aWYzUDk0N01kSXUzUnZtQUlYNm1YYzVTc0NhR3lnUHpsN3owM1FkRW5N",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX3puRS16b2RUa1NHWlpkNEs0bDhRbWZVbkJmUHhLbEUxVlhxYXByRXh4VVJKUThZYWsxc24zcnJuVzA5bmZnTVUtTzlGY3JJSFBRUEoxRkxRQjE2T0lBT2ZNYWNnN2p1RUVjYjhlNmlPSHdvN1RDNF81V0M5T3pmNkk4WFZONW0yT2o4bHU2Zko5eXBiQzhqTHlFWFlJR0FHSF9Hd3hyYkw",
@@ -48,24 +54,16 @@
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0E1NkRGbktGYURXdkptaVN6Zk9xVjhyT2YxREtreFczU1JUUUxmVFJJQm1Pd3Z3c3ByUDRiUk1OU0Nua3FnaElYbml6WDlOVGZfQkNDYVMwWWQ5Ymh1dmp2OW1rSV9JY25nb09WZFUwWWZLRHRMNzBONS1iQ1BtV1VMdUg0dXZOTUlXby1CdWhqR0FTXzhFdF9BQ1IwYlpBM1JZU1owVUJLWEIzVVRKZW1FNGo",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQlUyd2NqZlhmT3JkQ3p3bmh6SDFZTEZtNUZoSTZTa21nRzZlRkFzM2JXb0FzWTdycjEtUDJoWF8tTnFCbGdQZjVielpRbEpHVlJiR0xkbjJlVTFvY2I4OFk4YllDal9aTzRVWC1USl9taGlmdzJ3N2ZEUjlYdWdEeXdzOGJqQkczenZhZ1RpcXlFQWNyaV94M0ViWE42YjdhWEhkNEt2QS12cjN4YWVSdmxwT190UWNZMUxVRXB5S1J4Zw",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMG1Ka29PM0N2Y05ZT0ZBX3pDc1RZUWV4YnR4cUFpRXNQWkdtUEU3NUdCMWJwQTE2aXJXLXhNcExoQXdfTmVlMmw3RTZDNDdEeGlvbWZDd1FpMVFab252cVNBODZPYnRucVpROUxrOGFLUWhGcGtGenpzbW5hckpUWWxBQUZYekRGM1d0REF6VzAzSlZtRlhTNEhEVGhtMVBPRXJLR0JELXltVzQzUXk0QkRwTmFRV0p4WGhpZ1lLUjk2M3c",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnktdUxZODBuS1EwekFtRGZ2MkxfV0NKSHA1YUpLcm5vZHlEQVFJckVFTTVLRGYxc0dZZkN5NG9BeTNQM0ZvbVJITm9PWVhDZ043dTRWR09udkktMk9jTUZpanNSOFFhd1MxWTdPdEl4b2d4MEFCSnl1cVpYVEFrZGdjNkFpYVdZUGNUaS1aLXdJU3R2VXRJSElpcDRFSURZako2eF9XZDZXNjhDV3JvTlJKSDV5a0R4RkNObFRYckZxY2FGV09ITTR3",
     "https://twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
     "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-220",
     "https://twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
+    "https://twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
     "https://twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair",
     "https://twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan"
   ],
   "recent_posts": [
-    {
-      "title": "Yen падає, ринки готуються до підвищення ставок Банку Японії",
-      "original_title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023 - The Economic Times",
-      "summary": "Йєн впав, а інвестори готуються до можливого підвищення процентної ставки Банком Японії. Долар одночасно демонструє найсильніший зріст з 2023 року.",
-      "source": "Японія · монетарна політика",
-      "publisher": "The Economic Times",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRF9XMzFReWR5S2NjcHh4a29nSWlTMHgwVEhIZGx3RVplSElyaXBMUjEwN1NpZGdyTWpJU0pHaFZ2Zjg1R2Y5a2hHb0l0Y0VOelFmVHhWT25JOHpnUFhNUHZ6NG9SVTR6T21BTml4S1lrQjFlTWlZMlAwd1M5WHU2TXk0S29FOG1seE4za3dpdkJ2SUszbXdvVkZFOHplUFE5MEtDTjc2NHc3ZGxXWlF2R0pmejFvaFo4eTloSUUybHhmT0ZLaUdvUVVaOTZmQVpKaWNwZEpqNnNUendDZFZPX0xzWdIB6AFBVV95cUxOY2R4dXhJSTRTaE1UN1g0bW1LNVNRT0pjbWxSY3VoQWlsVFJqMExQSWNrZHVuLVRLQVV5V0RLRTNKdXNTOXp6LVllUnBJcGl2YTJqWjRLS2ZEV21ZUXduRDd3N3UzMEF2UkwwekFnZFpJdnlCTnFYekVmaEZGXzRYMVZoWS1zWWZoVm1IUllZWkJnWWwtZ0xRb2xRVG9jQjZPbmdsOWxmNnRFU2Q1OWlIdnJjdE9yc1JPbndsU3M0NkNmSDVGcnpyNmRRS19TV21PRVBibWxFcnQzY1AwX2djSW1rZm5IRXFw",
-      "published": "2026-12-18T02:03:18+00:00"
-    },
     {
       "title": "Дрони та ракети вдарили по залізничній частині Кримського мосту: рух потягів зупинено",
       "original_title": "Ракети та безпілотники атакували залізничну частину Кримського мосту: рух потягів зупинили",
@@ -215,6 +213,26 @@
       "channel": "miltech",
       "link": "https://navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships",
       "published": "2026-12-18T17:12:16+00:00"
+    },
+    {
+      "title": "Україна знову атакувала залізничну частину мосту Керчь",
+      "original_title": "Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span",
+      "summary": "Українські сили вдарили по залізничному розділу мосту Керчь, за даними слідства, пошкоджено понад 100 м треку та частину арки. Залізнична секція важча для знищення, тому ймовірно, що удар не призведе до повного припинення руху потягів, але тимчасово обмежить транспортний потік.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
+      "published": "2026-12-18T17:29:09+00:00"
+    },
+    {
+      "title": "Сенатор критикує Трампа за підтримку Путіна у переговорів про Україну",
+      "original_title": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
+      "summary": "Сенатор Тім Тіллс, Р-н КН, критикує Трампа за підтримку Путіна у переговорів про Україну, заявивши, що це суперечить американським інтересам. Його заяви підкреслюють розрив у зовнішній політиці США, що може знизити вплив США у переговорному процесі. Це може вплинути на рішення про військову допомогу Україні, оскільки підтримка Путіна розмножує внутрішній розкол.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator",
+      "published": "2026-12-18T17:36:40+00:00"
     },
     {
       "title": "Вироблено 500 бронетранспортерів Patria 6x6 для ЗСУ та Європи",
@@ -567,6 +585,26 @@
       "published": "2026-12-19T14:12:56+00:00"
     },
     {
+      "title": "Молдова отримає ПЗРК RBS 70 NG у складі нової ППО‑угоди з Saab",
+      "original_title": "Який функціонал отримає ППО Молдови, якщо до угоди із Saab увійдуть ПЗРК RBS 70 NG - Defense Express",
+      "summary": "У межах нової угоди з Saab Молдова отримає наземні протиракетні комплекси RBS 70 NG, які керуються лазерним прицілом і мають дальність до 8 км, здатні збивати безпілотники, гвинтокри та літаки низької висоти. Ці системи підвищать короткодальну ППО країни, заповнивши прогалини в захисті проти повітряних загроз і посилять загальну обороноздатність регіону.",
+      "source": "Defense Express",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMG1Ka29PM0N2Y05ZT0ZBX3pDc1RZUWV4YnR4cUFpRXNQWkdtUEU3NUdCMWJwQTE2aXJXLXhNcExoQXdfTmVlMmw3RTZDNDdEeGlvbWZDd1FpMVFab252cVNBODZPYnRucVpROUxrOGFLUWhGcGtGenpzbW5hckpUWWxBQUZYekRGM1d0REF6VzAzSlZtRlhTNEhEVGhtMVBPRXJLR0JELXltVzQzUXk0QkRwTmFRV0p4WGhpZ1lLUjk2M3c",
+      "published": "2026-12-19T15:37:00+00:00"
+    },
+    {
+      "title": "Українські фармацевтики готуються до ЄС: нові правила та інвестиції",
+      "original_title": "Ukrainian pharmaceuticals on the path to the EU: new market rules, investment and manufacturing development prospects - Interfax-Ukraine",
+      "summary": "Українські фармацевтичні компанії планують інтеграцію в європейський ринок, орієнтуючись на нові правила ЄС. У статті зазначено перспективи залучення інвестицій та розвитку виробничих потужностей у цьому секторі.",
+      "source": "ЄС · макроекономіка та промисловість",
+      "publisher": "Interfax-Ukraine",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tMHB2NGJWdlRKZlNFSm5ad3JNQ0hJWWNfdS1pWXdJV2VpdFBROGNuTzYtN2ZpT05hYzBxN0NOR3RHTm1IMzM5b0lpamxYSXhELXZ1cU9LektDLVVZbFFmd1F1b9IBaEFVX3lxTE10VmM4QmN0U1gxaC1pR09WUEk0MFFxd3FHN3pyRDEtQWJwMTFoTGpmY1IwZmRiczVQczIzTjBKUFdIeUd5akprYzBGaWtBNXo5eE9BRGJoanhUdC1zc0d2ODVkX0VpZVNB",
+      "published": "2026-12-19T16:47:51+00:00"
+    },
+    {
       "title": "Новий голова Комітету оборони США попереджає про надмірні витрати програми ICBM Sentinel",
       "original_title": "Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair",
       "summary": "Наступний голова Комітету з озброєнь Палати представників США зауважив, що вартість міжконтинентальної балістичної ракети LGM‑35A Sentinel зросла до $155‑185 млрд, що вдвічі перевищує початкову оцінку. Перенесення введення в експлуатацію з 2029 року на початок‑середину 2030‑х та затримка заміни старих Minuteman III створює ризик скорочення фінансування інших оборонних програм. За словами представника Адама Сміта, такі витрати підривають ефективність стратегічного стримування без потреби у нових ICBM.",
@@ -595,6 +633,56 @@
       "channel": "diplomacy",
       "link": "https://middleeasteye.net/news/france-moves-normalise-ties-israel-without-demanding-concessions-palestine",
       "published": "2026-12-19T18:49:30+00:00"
+    },
+    {
+      "title": "Трампа продасть Ізраїлю зброю на майже 7 млрд доларів, обійшовши Конгрес",
+      "original_title": "Адміністрація Трампа в обхід Конгресу продасть Ізраїлю зброю на майже $7 мільярдів",
+      "summary": "У 18 грудня Білий дім ухвалив продаж наступального озброєння Ізраїлю на суму майже 7 млрд доларів, включаючи три пакети, з яких $2,8 млрд фінансуються за рахунок американської військової допомоги та ізраїльських коштів. Пакети містять десятки тисяч важких авіабомб і обладнання для авіаударів, що підвищить авіаційні можливості Ізраїлю. Операція, проведена під час парламентської перерви, може спровокувати політичну суперечку та вплинути на баланс сил у регіоні, оскільки зброя підвищить оборонну готовність Ізраїлю проти потенційних загроз.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/administratsiia-trampa-v-obkhid-konhresu-prodast-izrayiliu-zbroiu-na-mayze-7-miliardiv",
+      "published": "2026-12-19T19:52:04+00:00"
+    },
+    {
+      "title": "Хорватія отримала €7 млрд іноземних інвестицій – максимум у ЄС",
+      "original_title": "Croatia receives €7 billion from abroad, the highest share of GDP in the EU - Croatia Week",
+      "summary": "Хорватія отримала іноземних інвестицій на суму €7 млрд, що становить найвищу частку від ВВП серед країн ЄС. Це свідчить про значний притік зовнішнього капіталу до країни.",
+      "source": "ЄС · макроекономіка та промисловість",
+      "publisher": "Croatia Week",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb3pTblkwdzlFQVdOOUJkeVRxckZTLVlDc1pkMTVwbm5tRW8xcUVmWHVFQWhqYXc1VzNyYjI2cnNwN2duTWd6cjZxOG9YX29IdGhnUW1hMUhoN0d2YmNsSk8yU3gzaWUxSHN2TGRudXNXZURMUFlnVUVnWFdmSTNMdzdSTQ",
+      "published": "2026-12-19T20:03:25+00:00"
+    },
+    {
+      "title": "EU заборонить імпорт російського СПГ з 1 січня",
+      "original_title": "The European Union Will Completely Halt Russian LNG Imports Starting January 1 - SFG Media",
+      "summary": "З 1 січня Європейський Союз повністю припинить імпорт російського зрідженого природного газу. Це рішення виключає будь‑які поставки російського СПГ до країн‑членів ЄС, що вплине на енергетичні потоки та торгівлю газом між Росією та Європою.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "SFG Media",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IVXYyaVlCNDd5a2xYaklvaHlzOWo1aGdfQk53Tk5GdW9fVm9aSEpxXzloWnNFM0p4b05pSmY5d2h6WHFEMXFQazJNMy1FV0VQYTRwa1B1OEFMMnEwU2VTbQ",
+      "published": "2026-12-19T20:31:21+00:00"
+    },
+    {
+      "title": "Президент ОАЕ та прем'єр Ізраїлю обговорили зв'язки під час телефонної розмови",
+      "original_title": "UAE president, Israeli PM discuss ties in phone call - Arab News",
+      "summary": "Президент Об'єднаних Арабських Еміратів та прем'єр-міністр Ізраїлю провели телефонну розмову, під час якої обговорили двосторонні відносини між країнами. Ця дипломатична взаємодія зафіксована виданням Arab News як офіційний контакт на найвищому рівні. Матеріал підтверджує факт проведення дзвінка та його тематичну спрямованість на розвиток зв'язків, що відповідає критеріям міжнародної дипломатії.",
+      "source": "Bilateral Meetings",
+      "publisher": "Arab News",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWF9LeXJsRmt0Ni1FRC10ZlRfeHdZOUlDMUV5ZW9YOEhTVkNLNGszWTBlWnNDMkJHd1BJbk9HOEIteEpKR0pUSFBTUmxKRGc3NUJBRU1DQ1hOSV9hb3gtN19aS29IRHdrVVR2VEZyaE9pX0NQRHF5azVOZjdBQ29nUXg1WVc3aFVDdHctS1NWcS1tN0Zqang1c2FPWjY",
+      "published": "2026-12-19T21:22:54+00:00"
+    },
+    {
+      "title": "Goldman Sachs підвищує обережність щодо ризику рецесії в США у 2027 році",
+      "original_title": "US Recession Risk in 2027: Why Goldman Sachs Is Growing More Cautious - Coinpaper",
+      "summary": "Goldman Sachs заявив про зростаючий ризик рецесії в США до 2027 року, підкреслюючи підвищену обережність у своїх економічних прогнозах. Це сигналізує про можливу зміну інвестиційних стратегій та очікувань щодо майбутньої макроекономічної динаміки.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "Coinpaper",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcnZKbTcxUkdIR1NZUE9oR2syNzVVUC16dG9DemJnVkhGWTYyQWRycjR5SW11ZngyRXhoWkh2TVFyeEtCNy1VemVicjRwTnhJOW9OdXZwY1IyZ3FtcVdlNUloWk5VdC0yNnVHcy1kY3BFcmI3dEE3ZFNMX2puYm5BWndmeUE2ZEI4aUhLZ012Wkd6QU9oUWI0YjNlLTk",
+      "published": "2026-12-19T21:54:52+00:00"
     }
   ]
 }

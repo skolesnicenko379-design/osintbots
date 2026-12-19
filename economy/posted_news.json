@@ -1,11 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdE53dE5pdlVDMDR4d0ptbXRtZHJHS3ZVblR3UVo1blVkSkRZWWt2YXlYckc2WjZpSHlTdGNnUzJKTkowblFzYVpqclMxRDQ0Mk5VWU01WE9vWk9PNl9pX0gtU0UwODl4R0lOTHZuS1JQV3BNNG94UThNcHpkbjFtemYzUXdfa2g1Sm9qbGk4RmtnY0NjcklzRXltaElJV0VP?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMWgydTV0d1JhNFBORzhpZ0RES1YtMTNmc0tnMzJ2N01sYlhZTnlUNE5MSFRieVJQVWxYTmt3UzdmZF9uczBBbHN3UGNGSjhJQ0RjdWxvUEVWSlpUM3djSjNXcFdqZjExMWtJUFJzMElQWmhoRkpobmFiTzgweWZ0VkFSYWVRZUczWV8ydTZNbGlxX2ExOXJKMUhn?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDZNLTlXNGhyTUhSWXZuOGd2WXZJckdDZTFhN1YtVDFTRC0xQWtYcThnQndsa1lXZmRyaUk2eDF0b3dNeTYxUm5aUHVlMEFXdm1OdUNacTVDaWZPTVpTRmlzQ1B1RlluWEtUSDJlTXJpTW1US3JjNld1T3YtN05ISk9nUVpLVy11Q3gtUTY4bl80WWY0N0xPRHBHbkVLclZEa2pSUlZYOTMzd1R2M3FNSE5TVlA?oc=5",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNd0pVcWYyaHVzbEpnSVdTaDJGZVFpbXY2cnlsYTBreEh5VmFMOUh4NlplSUJ4N2U4WVJrUG9Hb2pBcDd0bi0tUkJ3YklVSmc1dzE2c19rMS1XaUZhcWpod011TGU0OUpIcFk1cFFNdmU4ZGUwQnBSSW1idUJrMW1BVnNYYlFhMFctYUxHcTBZNTFoUDBHdHBNclpKV1dOcUpIYWlkWjdobXVrYUM2VXAwQzZENlJKaWdGV2ZZZWN1M2Z5Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxOMWU5RzhOck1NeGFwUENhUFFIQloxUzNCOG1ZbER3ZkwzQmlBeWdrUWVUczlpM2tuNVQyMm84MGNEYVFGYk9DWmhzVkxSenFhczFWeUZNU1hxUHJ1VTZjMG1NSXMtT3FsY3ZxYTFNM0Z4aFcxMUJsa3RHbzZrUjVKbW4xMVA0bUZxam4yNktob0xVeVdBME9QZ2hIM2pmd9IBVkFVX3lxTFA5WHpNcFB1Q0hJZFBja2ZPT1M5SmJIOHBGLS0wR1dhODg1SFJVYXNVSFRfWnNRc0FQbURJeHlwcF81bUE4YkNqY0h2NE1HWHY1QXNnblBR?oc=5",
-    "https://www.consilium.europa.eu/en/press/press-releases/2026/10/16/remarks-by-president-antonio-costa-at-the-joint-doorstep-with-presidents-volodymyr-zelenskyy-and-ursula-von-der-leyen/",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxORDZ2MVpQMVRaN2h4M3VkSnZrUm9icS1EbEVrbDd4bk1lZ1FRZk1saklxUnlyZm5sWHdFSjQ0UDZwWlJWTUdxaUlQdDVHRTRkcHBpXzZlTTlBSmdfbFdVZFVVRVptZnlpMGVmcmlTUEhXdTJudHZQdXl2em8yVm11bENUWFA1YzhscFB0cHFaQ2k0Q20wbzI2T25uRQ?oc=5",
     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LSzJLUzJ5Yk1TWnFIZ2U2am9QTUQwNkRjVUIzSXJ1aU42UWgtZndId1ZnS0pWeEdhYlgxOUc3bng1bkNva0NVVGZhZTBOekM3dXZB?oc=5",
     "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50VVJ5cUxzd0ZCM0dISnpXTGM2ckZLLUxqbHJaWGhoZ1BscEpTMEY0dTdxMVJqeUVUaFhBT0JYX3lFQ0UtZ1dsLWNJSGlpYmphTXZhMA?oc=5",
@@ -1199,44 +1193,15 @@
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY3kyclNybXJRS1VqOHBCWjZibU1wTEVQNXpDSGU1NXJ6NEY5Rmttc2xTXzNncjRJdW5kb1lfazMxSmFQdXZ0SEdvdzhNb0ltdGk1R1pvNTkzTE5JLUxheHhfYWN0NEtwUlgtcGg1b3piSVFNTlFvYWwzVS11WFVSampQcTBLRUxWT1A4Rl9lcVhqVzJtMU1CWnRGbjlURjMwMEZKTUdZczgyaE9aWXFnY2IteFByN29VZUN5NEJCcEdCdlhXZ3VZbzRGZDRJbmZWdjh6TXJ3UXpLa3Faa3l3eEhJQ2hRZw?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHFjU3UyZHpqN1B6czQ2VkxhNmY2S0tSZEtudlFub3k0VnhfVURERWtWQ09ueEw0dDh2VDkwd0kwTW53bjNOYUxRblRPRUcyaENGYV9kUGl4ZngxdnRBRG1oeW94VjVPRnFWMWtHSm1hRFFrUHR0aWYzUDk0N01kSXUzUnZtQUlYNm1YYzVTc0NhR3lnUHpsN3owM1FkRW5N?oc=5",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTEd6SHprdGphalNkS1RRdnh0YXVnYllyZ1Y1MjNqNTNNQU1TREs5SjE2RE9LMTlRb29LeE1iWHpjNWZxZmp6X1NJb2xSbjVLZXJETlpRa09WYi1DbnZtaGlmVTFlNDdPeTUxZHdXRVBrYWVqWFZiT05UMmp3NnllX1dja3ktZlB3aV9kWEZBS2t4MXB1R1lLUg?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0E1NkRGbktGYURXdkptaVN6Zk9xVjhyT2YxREtreFczU1JUUUxmVFJJQm1Pd3Z3c3ByUDRiUk1OU0Nua3FnaElYbml6WDlOVGZfQkNDYVMwWWQ5Ymh1dmp2OW1rSV9JY25nb09WZFUwWWZLRHRMNzBONS1iQ1BtV1VMdUg0dXZOTUlXby1CdWhqR0FTXzhFdF9BQ1IwYlpBM1JZU1owVUJLWEIzVVRKZW1FNGo?oc=5"
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0E1NkRGbktGYURXdkptaVN6Zk9xVjhyT2YxREtreFczU1JUUUxmVFJJQm1Pd3Z3c3ByUDRiUk1OU0Nua3FnaElYbml6WDlOVGZfQkNDYVMwWWQ5Ymh1dmp2OW1rSV9JY25nb09WZFUwWWZLRHRMNzBONS1iQ1BtV1VMdUg0dXZOTUlXby1CdWhqR0FTXzhFdF9BQ1IwYlpBM1JZU1owVUJLWEIzVVRKZW1FNGo?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbG0tTmlxQW1RbEFCYmFFRTJ1aTVYQUZ6WHltdUFMUkxoRjRNZXBDcW1SSzhfeGZUb09EalVXcFhiRE81UzVHOWllUEQyN3U2NENQTVdGYUxyMnZnRnJWWExVdDlpRXVmYkNJZ0hHS2pSbGJwN2JISGVrMUxKdjdXUHRHWHNDektFNVNqbUV3S1M0d2lPVlA3Vi11a19XMkxfUEJrczM5RS1TNWJDZkdySGtDWGJLdDViTnIwcW93TXFVUVBJdGl6ckxxUkZyc0k3X0dSdQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQX3puRS16b2RUa1NHWlpkNEs0bDhRbWZVbkJmUHhLbEUxVlhxYXByRXh4VVJKUThZYWsxc24zcnJuVzA5bmZnTVUtTzlGY3JJSFBRUEoxRkxRQjE2T0lBT2ZNYWNnN2p1RUVjYjhlNmlPSHdvN1RDNF81V0M5T3pmNkk4WFZONW0yT2o4bHU2Zko5eXBiQzhqTHlFWFlJR0FHSF9Hd3hyYkw?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV3pOZ3RPVWg2VEdyX3FTWlpzdW5aV0RCaEtWX192MUdLbnpsQlpWaWhUY2VWTG8tTnpra3Y2MDRGM09MeE9oOC1ZUWkzcGxJNHVZT2ZfM1RYVWRYcjNMSTZka2pSc2FIUDI2U0NJTk82Q25nNjlCMXhnLUZudEg1a0RGRWdMYW9PN2FnRUdKRGktUGF5bVhibUI1YzJ2ZXFiZWJ4ejYyUVA5SWowNFQ3Tw?oc=5",
+    "https://news.google.com/rss/articles/CBMikAJBVV95cUxOcG5PV2x4OWtsWHVmdW1yODZiaWJLT25ILWs3bU5tN1hPNFU0ZjJGTWZqWk9mOFFmVGw2TUU4OXJ2WGs0WGZfWXJGRmx4cDREOG1RRlE4WHpLLWh1VUhRQjZ4eEhEaFdFM0ZWbDFPMFRDbDAtWlF3YmxWWGZXM1BPbDR3Q0MxLWhWcXBqRHdBU2pvOXJ2UVRGaGtGZVNNRUc3Wll3Nm1WdlA2YnVDQzFNWEF3eTRjdkFSaEZKODB5Sk44SDJyaElpUktCRm5IaVFIVDFYUm9KTDJET21GaVd4bXBmVndaN05hZTA3UFpZYjJhZ1cxOUloYjYxd05ValFMd0dWRER6RWlZY1l5X0ZTdNIBlgJBVV95cUxPbnZORFVjWHc2ZW9GY0tOX3I0SnJ3V3ZFRGE2U2hzemNTU0JxN29LcXRKYXFxTXRZZGVzVWtscFFGQjFFakQ4SFF2LWlWWmU3MWppWGVoXzRYX1d4SmM2RGJoS292X2ViNzNORlR0U2c1UzVMd2dmS3FlRUU3M2xjYWJacGlnT3dmeW1PVEFzOG5NZkdtWHIyaEM2anBIS3ZoTlFWbUxOeElaeG44dmpRUm16YmVNdGdYZ3UwZTVSSl9abmVHZGNPR2NvTWhZU293Y3F5eUtfYW04VVJlYXBxUVRrdUlqUjQ3b29sRzRUUkdzWkk3UDZKR2dfUGlTbjQzaEN5ZHBoSUt5X2ppMjdVbEVIQng5dw?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTE8zdkVmWnpBRkxnLTNoelhrQ3ozQndGWUI0eWh4bnZBTTBCTjN6blJ0NEtuSE12bXNDamE0UnBTVm1fZUtDV1J4TmFVbDVEZ192OXVMNUJoeEdTNnFJM2NfbEk5aW9pTzlZSnEzdFF3?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "Yen dips below 162/USD ahead of expected BoJ hike",
-      "original_title": "Japanese Yen returns below 162.00 as markets brace for another BoJ rate hike - FXStreet",
-      "summary": "The Japanese yen slipped below the 162 per dollar mark. Market participants are now expecting another interest‑rate hike by the Bank of Japan. The move reflects heightened anticipation of tighter monetary policy in Japan.",
-      "source": "Японія · монетарна політика",
-      "publisher": "FXStreet"
-    },
-    {
-      "title": "Російське нафтоперероблення на рівні пострадянських мінімумів",
-      "original_title": "Exclusive-Russian oil refining remains at post-Soviet lows, sources say - Yahoo Finance UK",
-      "summary": "За даними джерел, обсяг нафтопереробки в Росії залишився на найнижчому рівні з часів радянської епохи. Це свідчить про суттєве зниження використання нафтопереробних потужностей у країні, що може впливати на внутрішнє постачання паливних продуктів.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "Yahoo Finance UK"
-    },
-    {
-      "title": "EU Council suspends extended producer responsibility for small packaging producers",
-      "original_title": "Simplification: Council greenlights law to cut red tape for small packaging producers",
-      "summary": "Council adopted regulation suspending extended producer responsibility for small packaging producers. The measure removes the obligation for producers with packaging volumes below the threshold to manage end‑of‑life waste, reducing compliance costs. It aims to streamline operations for small busines",
-      "source": "Рада ЄС",
-      "publisher": "Рада ЄС"
-    },
-    {
-      "title": "Fitch прогнозує падіння Brent до $55 у 2027",
-      "original_title": "Fitch Sees Brent Falling To $55 In 2027 If Regional Conflict Ends Swiftly - Forbes Middle East",
-      "summary": "Fitch прогнозує, що при швидкому завершенні регіонального конфлікту ціна на нафту Brent може впасти до $55 за барель у 2027 році. Прогноз базується на очікуванні стабілізації постачань після закінчення конфлікту.",
-      "source": "Енергетика та LNG",
-      "publisher": "Forbes Middle East"
-    },
-    {
-      "title": "Рішення Банку Японії впливає на торгівлю фінансуванням єна",
-      "original_title": "Bank of Japan Policy Decision Puts Yen Funding Trades in Focus - kalkine.ca",
-      "summary": "Банківське рішення Японії привернуло увагу до операцій фінансування в єнах, підкреслюючи їхню роль у поточних ринкових умовах.",
-      "source": "Японія · монетарна політика",
-      "publisher": "kalkine.ca"
-    },
     {
       "title": "Russian Refining at Post-Soviet Low",
       "original_title": "Russian Oil Refining Hits Post-Soviet Low Amid Mounting Industry Pressures - Modern Diplomacy",
@@ -1341,6 +1306,41 @@
       "summary": "Європейська комісія наклала на TikTok штраф у розмірі 1,91 млрд євро за порушення вимог Digital Services Act. Штраф є одним із найбільших у рамках нових правил щодо онлайн‑платформ. Це підкреслює посилення регуляторного тиску на цифрові сервіси в ЄС.",
       "source": "ЄС · макроекономіка та промисловість",
       "publisher": "The European Sting"
+    },
+    {
+      "title": "Hong Kong Arbitration Week 2026: Africa‑Asia Business Dispute Trends",
+      "original_title": "Hong Kong Arbitration Week 2026: Anatomy of Africa-Asia Business and Disputes Trends - Wolters Kluwer",
+      "summary": "На Hong Kong Arbitration Week 2026, організованому Wolters Kluwer, розглянуто актуальні тенденції у сфері бізнесу та комерційних спорів між Африкою та Азією. За підсумками заходу відзначено зростання транзакцій між цими регіонами та підвищений інтерес до арбітражу в Гонконзі як нейтрального майданчи",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "Wolters Kluwer"
+    },
+    {
+      "title": "Іран: економіка скорочується на 10,8% у першій половині року",
+      "original_title": "Iran’s economy shrinks 10.8% in first half as war and blockade cut oil exports - IntelliNews",
+      "summary": "У першій половині 2023 року економіка Ірану зменшилася на 10,8 %, що пов’язано з війною та блокадою, що обмежили нафтові експортні потоки. Це підкреслює вплив зовнішніх обмежень на внутрішній ринок.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "IntelliNews"
+    },
+    {
+      "title": "India‑EU FTA to Double Trade in Five Years",
+      "original_title": "India-EU FTA Aims to Double Trade in Five Years, Create New Opportunities: PM Modi - DD India",
+      "summary": "Прем'єр-міністр Індонезії Моді оголосив, що нова угода про вільну торгівлю між Індією та ЄС має збільшити двосторонній обіг товарів удвічі за п’ять років, відкриваючи нові можливості для інвестицій і технологічного обміну.",
+      "source": "ЄС · економіка, торгівля й промислова політика",
+      "publisher": "DD India"
+    },
+    {
+      "title": "Jefferies warns of 2027 Wall Street trap",
+      "original_title": "Greed and Fear: Don't fight the Fed! Jefferies' Chris Wood flags a big Wall Street trap that could hit stocks in 2027 - Livemint",
+      "summary": "Аналітик Jefferies Кріс Вуд зазначив, що до 2027 року може виникнути суттєва пастка для акцій, пов’язана з діями Федеральної резервної системи. За його словами, інвестори мають бути обережними щодо надмірної жадібності та страху.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "Livemint"
+    },
+    {
+      "title": "ECB і BOJ підвищили процентні ставки",
+      "original_title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate - Bloomberg",
+      "summary": "Європейський центральний банк і Банка Японії оголосили про підвищення своїх ключових процентних ставок. Це свідчить про посилення монетарної політики в обох регіонах і може підвищити вартість кредитування, впливаючи на глобальні фінансові ринки.",
+      "source": "Японія · монетарна політика",
+      "publisher": "Bloomberg"
     }
   ]
 }

@@ -9,12 +9,10 @@
     "https://defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units",
     "https://defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components",
     "https://defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners",
-    "https://defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine",
     "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster",
     "https://defensescoop.com/2026/12/18/gao-report-military-operations-southern-border",
     "https://gov.uk/government/speeches/this-resolution-provides-clarity-on-the-timeline-for-unifils-withdrawal-uk-explanation-of-vote-at-the-un-security-council",
     "https://middleeasteye.net/live-blog/live-blog-update/hezbollah-says-un-resolution-ignores-israeli-occupation-south-lebanon",
-    "https://middleeasteye.net/live-blog/live-blog-update/un-vote-lebanon-peacekeeper-proposal-expected-friday-report-says",
     "https://militarnyi.com/uk/news/brazyliia-dovede-chyselnist-gripen-e-do-52-shtuk-do-2036-roku-vze-dozamovyla-16-odynyts",
     "https://militarnyi.com/uk/news/drony-atakuvaly-try-sudna-bilia-rumuniyi-odne-z-nykh-priamuvalo-do-ukrayiny",
     "https://militarnyi.com/uk/news/kolumbiia-zvernulasia-do-ukrayiny-po-dopomohu-dlia-stvorennia-antydronovoho-shchyta",
@@ -22,7 +20,9 @@
     "https://militarnyi.com/uk/news/pershyy-amerykanskyy-viyskovyy-domihsia-zvilnennia-zi-sluzby-z-mirkuvan-sovisti-pislia-pochatku-viyny-z-iranom",
     "https://militarnyi.com/uk/news/rakety-ta-bezpilotnyky-atakuvaly-zaliznychnu-chastynu-krymskogo-mostu-ruh-potyagiv-zupynyly",
     "https://militarnyi.com/uk/news/suputnyky-zafiksuvaly-pozezu-na-rosiyskiy-aviabazi-prymorsk-akhtarsk-na-tli-ataky-bpla",
+    "https://militarnyi.com/uk/news/u-ssha-prezentuvaly-pershyy-f-35-dlia-sinhapuru",
     "https://navalnews.com/naval-news/2026/12/canada-names-second-jss-future-hmcs-preserver",
+    "https://navalnews.com/naval-news/2026/12/fincantieri-leonardo-italian-navy-ags-sigint-ship",
     "https://navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships",
     "https://navalnews.com/naval-news/2026/12/hii-delivers-uss-arkansas-ssn-800-us-navy",
     "https://navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls",
@@ -31,6 +31,7 @@
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRF9XMzFReWR5S2NjcHh4a29nSWlTMHgwVEhIZGx3RVplSElyaXBMUjEwN1NpZGdyTWpJU0pHaFZ2Zjg1R2Y5a2hHb0l0Y0VOelFmVHhWT25JOHpnUFhNUHZ6NG9SVTR6T21BTml4S1lrQjFlTWlZMlAwd1M5WHU2TXk0S29FOG1seE4za3dpdkJ2SUszbXdvVkZFOHplUFE5MEtDTjc2NHc3ZGxXWlF2R0pmejFvaFo4eTloSUUybHhmT0ZLaUdvUVVaOTZmQVpKaWNwZEpqNnNUendDZFZPX0xzWdIB6AFBVV95cUxOY2R4dXhJSTRTaE1UN1g0bW1LNVNRT0pjbWxSY3VoQWlsVFJqMExQSWNrZHVuLVRLQVV5V0RLRTNKdXNTOXp6LVllUnBJcGl2YTJqWjRLS2ZEV21ZUXduRDd3N3UzMEF2UkwwekFnZFpJdnlCTnFYekVmaEZGXzRYMVZoWS1zWWZoVm1IUllZWkJnWWwtZ0xRb2xRVG9jQjZPbmdsOWxmNnRFU2Q1OWlIdnJjdE9yc1JPbndsU3M0NkNmSDVGcnpyNmRRS19TV21PRVBibWxFcnQzY1AwX2djSW1rZm5IRXFw",
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY3kyclNybXJRS1VqOHBCWjZibU1wTEVQNXpDSGU1NXJ6NEY5Rmttc2xTXzNncjRJdW5kb1lfazMxSmFQdXZ0SEdvdzhNb0ltdGk1R1pvNTkzTE5JLUxheHhfYWN0NEtwUlgtcGg1b3piSVFNTlFvYWwzVS11WFVSampQcTBLRUxWT1A4Rl9lcVhqVzJtMU1CWnRGbjlURjMwMEZKTUdZczgyaE9aWXFnY2IteFByN29VZUN5NEJCcEdCdlhXZ3VZbzRGZDRJbmZWdjh6TXJ3UXpLa3Faa3l3eEhJQ2hRZw",
     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPek0wN3FjcmNyY21mRzVGeW1XNFZtSGpBU1QtcW55NWpTNDVlTXBpYnRrdlNNUDB0SVdLWWQwNzdEOGM3S2loZUlnNzNmLUhOVUdmRXJRYXpRZjEtYXVUS3FlY19wOGV2MXdSdjd1WUZGZFF4ZDAwcWdWYWUxVUhYQUNlcWVRWVJJMm40eFdaQjQ4SUJ1RjlPcVFVRGN3cTRHV3NFSlBkQXNRc1Q0NlJrV2I5dFhDZTFyOU40b0dIT1ZOMXJkTk5wdW9jakdHU2szbktlc3pqVGR0STgzaVBFVjNwcXJYTDd2Ync",
+    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZGs1c3VWQnVvc05PWVFKalNFdEVodTktNzhKdl9JSk1yY3lwZGxHc0IzcHZxaUNuUUdQTlk1d3dXTTVmR0JuR29WR2trNDFpQ2w2SzNJdGI4UXhoOGs3c1BuSlpzTHJkSTNaZnBqTzI5TUJFLWtBRmx1UXRWeVRBLU0tcXA3a1dEUDBTa3hESTZoX3Vna2lTRmp6VVBwUWFYU3NjVDJ3SEdkOG15ZVdPYWZkSnNCUXI5bzRfMWtoNTBYb0dIOHBSYVNWZGZsZVo0M3pabzE3bUhMcmt1R2p5Z1dKNlg3YmFxenZtejRVZXk",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5icHltYlNsQUlZV2RvaWVNbkwzSGw0Wm5oYmN2anFueTBVY0Nzd0xzWXFiNHdDaDZhSndlQjJ0RjVMT210T21yX1o1NzdxN0VjbnVzdkpJNno5dVIxR2N1a19JSEtoWlVT",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNakhTU0k3U0JZMUV3UHdqQzVhSTJUaW4xdDRzRzg0QWRaWjVXSnhIaVdGd282ZWMxUmx1NGhLeDBnSGZqd1d2RlJweGVaU2p0R1dJN21rclBCSFVCUVlLSUFsTWxJdExLQmc",
     "https://news.google.com/rss/articles/CBMifEFVX3lxTE40NGx1ZTdzLUhVQ2RGQ1dFd04zeVZPM3dSUE05SURMWUs2MWQ2TkFpU1hpVHI1QmdoRTRsZDJhOXdzcUc0bmNLUS1zT2ExWWo1dldCY3ZwdXR0YUV1dV8xUXdOUDYwOVAzZlktNFlPT3FGbHM5T2V1SWM1VkY",
@@ -47,7 +48,6 @@
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR0E1NkRGbktGYURXdkptaVN6Zk9xVjhyT2YxREtreFczU1JUUUxmVFJJQm1Pd3Z3c3ByUDRiUk1OU0Nua3FnaElYbml6WDlOVGZfQkNDYVMwWWQ5Ymh1dmp2OW1rSV9JY25nb09WZFUwWWZLRHRMNzBONS1iQ1BtV1VMdUg0dXZOTUlXby1CdWhqR0FTXzhFdF9BQ1IwYlpBM1JZU1owVUJLWEIzVVRKZW1FNGo",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2JaMnQzakJkRWR2ZXFwbjFsenI0dmRLS2dSaVJFdzdFTVdtQmxVTGZhT0dQMVZIQzFZSUxrUS05X2hDNkYwMXdmZGtLekFRaFM2N0ptODh5YUI5VnJDd3Q4ekd3c2FJTm5EbjhtUmI3aXFqUVhCMjlfeW9neVVUeDRsODFzSUdwdTRiLWRsRHRLZ2xhLU9LUktNZjdJT1FmcEx0NUtVaWFNcS03RVcydk9HeWcweDTSAbcBQVVfeXFMTWFsTkRuLWFLVEFWQlNQSnZLZVYzZFFiZHV6bG0weVdVTEZpTnFtbHhFNWhwYUY2QzRuYXdUV1pjUnVra3ZtaTZMS19CbW1iYk1SNExWMHpSU3lJTE5OOEJjQUlCa3UxamZsZ3lTNG85T0Z2VG03VjQ4c1pZZ01QNkZRRVRsN1hMQkIwTktUdlVBTzJxRFpjQ2VZbnJFZXZfSmhOWGs4WGhYU19VN2xEWU1ZdmZkbkZR",
-    "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQUJ0d2ptUUhMUkhVUXQ0cG5qZUM1b2E3bGxIbloyTkp1VV92bW55V3V1X0RPVFRPcDY1TnpJcVNZUHdoMUdGRGFhMVNtZldIclRFUzdWRFY0MF8tMVNMZmE0dzdyY2JQU2ZuS0hoMENiVVF1Q2JMTjZoZi1ROXM2NmtuTUVSZV9XRGhsemtnYWpwaUR1Z2hhLUxDM0hrQ3h0czlycExqWlJDTXhxaUFhZDU4V2VvR3p4YXc",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRU9BN3RRWkNQM2hkMkZNbndwNFF5X3czbkVnUTlmbnlleVpXSkZKLWxkTVZ5VUgxQmtiSEhDWjh3NVBSeGZta1JnRjVpOUZvOWRhdkczRFprNDlxUjN1U2djQndyaXRJbXMxNmlkZmZMNWZiTHhpWEVuUnJHSmY1U1EtalU4U2s4alZZREFlQWJoUkNGN19SSFh1cURicVVwSUhoWEFVUTEwcmoxR2RLYUV4b0VpSUF4NGdLMDNoVjQ",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQlUyd2NqZlhmT3JkQ3p3bmh6SDFZTEZtNUZoSTZTa21nRzZlRkFzM2JXb0FzWTdycjEtUDJoWF8tTnFCbGdQZjVielpRbEpHVlJiR0xkbjJlVTFvY2I4OFk4YllDal9aTzRVWC1USl9taGlmdzJ3N2ZEUjlYdWdEeXdzOGJqQkczenZhZ1RpcXlFQWNyaV94M0ViWE42YjdhWEhkNEt2QS12cjN4YWVSdmxwT190UWNZMUxVRXB5S1J4Zw",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnktdUxZODBuS1EwekFtRGZ2MkxfV0NKSHA1YUpLcm5vZHlEQVFJckVFTTVLRGYxc0dZZkN5NG9BeTNQM0ZvbVJITm9PWVhDZ043dTRWR09udkktMk9jTUZpanNSOFFhd1MxWTdPdEl4b2d4MEFCSnl1cVpYVEFrZGdjNkFpYVdZUGNUaS1aLXdJU3R2VXRJSElpcDRFSURZako2eF9XZDZXNjhDV3JvTlJKSDV5a0R4RkNObFRYckZxY2FGV09ITTR3",
@@ -55,39 +55,10 @@
     "https://twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics",
     "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-220",
     "https://twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
+    "https://twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair",
     "https://twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan"
   ],
   "recent_posts": [
-    {
-      "title": "Україна робить ще один крок до членства в ЄС",
-      "original_title": "Wartime Ukraine takes another big step toward future EU membership - Atlantic Council",
-      "summary": "Atlantic Council повідомляє, що під час війни Україна здійснила ще один важливий крок у напрямку майбутнього членства в Європейському Союзі. Це свідчить про продовження реформ та інтеграційних процесів, які підтримуються ЄС.",
-      "source": "ЄС · торгівля, угоди й економічна безпека",
-      "publisher": "Atlantic Council",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQUJ0d2ptUUhMUkhVUXQ0cG5qZUM1b2E3bGxIbloyTkp1VV92bW55V3V1X0RPVFRPcDY1TnpJcVNZUHdoMUdGRGFhMVNtZldIclRFUzdWRFY0MF8tMVNMZmE0dzdyY2JQU2ZuS0hoMENiVVF1Q2JMTjZoZi1ROXM2NmtuTUVSZV9XRGhsemtnYWpwaUR1Z2hhLUxDM0hrQ3h0czlycExqWlJDTXhxaUFhZDU4V2VvR3p4YXc",
-      "published": "2026-12-17T22:43:00+00:00"
-    },
-    {
-      "title": "Сенатор Тілліс критикує Кушнера і Віткофа за відмову визнати російське вторгнення",
-      "original_title": "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
-      "summary": "Сенатор Том Тілліс різко засудив приватних посередників Джареда Кушнера та Стіва Віткофа за те, що вони не назвали російське вторгнення в Україну незаконним. За його словами, залучення недержавних посередників до мирних переговорів підриває контроль Конгресу та послаблює позиції України. Така критика може підвищити тиск на адміністрацію щодо більш відкритого визнання агресії та посилення санкцій проти Росії.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine",
-      "published": "2026-12-17T22:49:09+00:00"
-    },
-    {
-      "title": "Рада Безпеки ООН планує голосування щодо виведення миротворців у Лівані",
-      "original_title": "UN vote on Lebanon peacekeeper proposal expected Friday, report says",
-      "summary": "Рада Безпеки Організації Об'єднаних Націй у п'ятницю має провести голосування щодо французького проєкту резолюції про остаточний вихід та перехідний період для Тимчасових сил ООН у Лівані (Unifil). Згідно з дипломатичними джерелами, документ передбачає поступове скорочення чисельності миротворчих військ, проте дозволяє їм виконувати свої завдання протягом періоду згортання місії.",
-      "source": "Middle East Eye",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "https://middleeasteye.net/live-blog/live-blog-update/un-vote-lebanon-peacekeeper-proposal-expected-friday-report-says",
-      "published": "2026-12-17T23:07:05+00:00"
-    },
     {
       "title": "Пекін заявив про позицію США щодо Тайваню після зустрічі",
       "original_title": "After US-China meeting, Beijing says President Trump does not support Taiwan leader’s views, actions - Asia News Network",
@@ -529,6 +500,16 @@
       "published": "2026-12-19T08:33:16+00:00"
     },
     {
+      "title": "Fincantieri та Leonardo створять новий розвідувальний корабель AGS для ВМС Італії",
+      "original_title": "Fincantieri-Leonardo JV to Build New Italian Navy AGS SIGINT Ship",
+      "summary": "Італійський флот отримає 8 300‑тоновий корабель AGS, призначений для електронної розвідки (SIGINT), управління безпілотними системами та захисту критичної інфраструктури. Проект реалізується спільним підрядником Fincantieri‑Leonardo, що поєднує суднобудівні та технологічні можливості обох компаній. Така платформа підвищить можливості Італії у зборі розвідувальних даних та у забезпеченні інформаційної безпеки у морському просторі.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/fincantieri-leonardo-italian-navy-ags-sigint-ship",
+      "published": "2026-12-19T09:00:22+00:00"
+    },
+    {
       "title": "Hong Kong Arbitration Week 2026: Africa‑Asia Business Dispute Trends",
       "original_title": "Hong Kong Arbitration Week 2026: Anatomy of Africa-Asia Business and Disputes Trends - Wolters Kluwer",
       "summary": "На Hong Kong Arbitration Week 2026, організованому Wolters Kluwer, розглянуто актуальні тенденції у сфері бізнесу та комерційних спорів між Африкою та Азією. За підсумками заходу відзначено зростання транзакцій між цими регіонами та підвищений інтерес до арбітражу в Гонконзі як нейтрального майданчика для вирішення спорів.",
@@ -589,6 +570,16 @@
       "published": "2026-12-19T10:36:33+00:00"
     },
     {
+      "title": "Конічний блок 53Т6 з А‑135 «Амур» може стати основою ОТРК «Камертон»",
+      "original_title": "53Т6 із А-135 \"Амур\" має форму конуса і може бути основою під новий ОТРК \"Камертон\", що відомо по цій зброї - Defense Express",
+      "summary": "У системі протиракетної оборони А‑135 «Амур» використовується ракетний блок 53Т6, який має конічну форму. За даними Defense Express, цей блок розглядають як потенційну основу для нового оперативно‑тактичного ракетного комплексу «Камертон». Переробка 53Т6 може надати ОТРК збільшений радіус дії та підвищену точність, розширюючи можливості наземних підрозділів у вогневій підтримці.",
+      "source": "Defense Express",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZGs1c3VWQnVvc05PWVFKalNFdEVodTktNzhKdl9JSk1yY3lwZGxHc0IzcHZxaUNuUUdQTlk1d3dXTTVmR0JuR29WR2trNDFpQ2w2SzNJdGI4UXhoOGs3c1BuSlpzTHJkSTNaZnBqTzI5TUJFLWtBRmx1UXRWeVRBLU0tcXA3a1dEUDBTa3hESTZoX3Vna2lTRmp6VVBwUWFYU3NjVDJ3SEdkOG15ZVdPYWZkSnNCUXI5bzRfMWtoNTBYb0dIOHBSYVNWZGZsZVo0M3pabzE3bUhMcmt1R2p5Z1dKNlg3YmFxenZtejRVZXk",
+      "published": "2026-12-19T11:06:00+00:00"
+    },
+    {
       "title": "ЄС і Велика Британія уклали угоди про квоти на вилов риби на період до 2027 року",
       "original_title": "EU and UK Secure Fishing Quota Agreements Ahead of 2027 - The Fishing Daily",
       "summary": "Європейський Союз та Велика Британія успішно забезпечили та уклали нові угоди щодо квот на вилов риби на період, що передує 2027 року. Відповідні домовленості спрямовані на регулювання рибальської діяльності між сторонами та визначення обсягів вилову біоресурсів у визначених морських зонах відповідно до двосторонніх домовленостей.",
@@ -617,6 +608,26 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/na-krymskomu-mostu-rozibraly-odnu-iz-zaliznychnykh-koliy-pid-obyiznu-avtodorohu",
       "published": "2026-12-19T14:12:56+00:00"
+    },
+    {
+      "title": "Новий голова Комітету оборони США попереджає про надмірні витрати програми ICBM Sentinel",
+      "original_title": "Sentinel ICBM In The Crosshairs Of Incoming House Armed Services Committee Chair",
+      "summary": "Наступний голова Комітету з озброєнь Палати представників США зауважив, що вартість міжконтинентальної балістичної ракети LGM‑35A Sentinel зросла до $155‑185 млрд, що вдвічі перевищує початкову оцінку. Перенесення введення в експлуатацію з 2029 року на початок‑середину 2030‑х та затримка заміни старих Minuteman III створює ризик скорочення фінансування інших оборонних програм. За словами представника Адама Сміта, такі витрати підривають ефективність стратегічного стримування без потреби у нових ICBM.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair",
+      "published": "2026-12-19T18:04:16+00:00"
+    },
+    {
+      "title": "У США представили перший F-35B для Сінгапуру",
+      "original_title": "У США презентували перший F-35 для Сінгапуру",
+      "summary": "На заводі Lockheed Martin відбулася церемонія передачі першого винищувача F-35B Сінгапурським ВПС, що доповнить їхній парк разом з F-15SG та майбутніми F-35A. F-35B має можливість короткого зльоту та вертикальної посадки, що розширює тактичну гнучкість захисту повітряного простору Сінгапуру. Підготовка пілотів розпочнеться у США, що зміцнить військово‑повітряну співпрацю між країнами.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/u-ssha-prezentuvaly-pershyy-f-35-dlia-sinhapuru",
+      "published": "2026-12-19T18:09:56+00:00"
     }
   ]
 }

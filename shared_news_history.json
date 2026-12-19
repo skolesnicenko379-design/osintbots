@@ -2,10 +2,12 @@
   "links": [
     "http://africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police",
     "http://africanews.com/2026/12/18/mauritius-and-uk-agree-roadmap-on-chagos-islands-future",
+    "https://army-technology.com/news/germany-israel-missile-deal",
     "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns",
     "https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review",
     "https://breakingdefense.com/2026/12/when-high-density-edge-computing-requires-a-different-thermal-management-approach",
     "https://defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls",
+    "https://defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy",
     "https://defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units",
     "https://defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components",
     "https://defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners",
@@ -21,6 +23,7 @@
     "https://militarnyi.com/uk/news/kolumbiia-zvernulasia-do-ukrayiny-po-dopomohu-dlia-stvorennia-antydronovoho-shchyta",
     "https://militarnyi.com/uk/news/na-krymskomu-mostu-rozibraly-odnu-iz-zaliznychnykh-koliy-pid-obyiznu-avtodorohu",
     "https://militarnyi.com/uk/news/pershyy-amerykanskyy-viyskovyy-domihsia-zvilnennia-zi-sluzby-z-mirkuvan-sovisti-pislia-pochatku-viyny-z-iranom",
+    "https://militarnyi.com/uk/news/ponad-400-rosiyskykh-viyskovykh-zahynuly-abo-znykly-bezvisty-pislia-povernennia-z-polonu",
     "https://militarnyi.com/uk/news/rakety-ta-bezpilotnyky-atakuvaly-zaliznychnu-chastynu-krymskogo-mostu-ruh-potyagiv-zupynyly",
     "https://militarnyi.com/uk/news/suputnyky-zafiksuvaly-pozezu-na-rosiyskiy-aviabazi-prymorsk-akhtarsk-na-tli-ataky-bpla",
     "https://militarnyi.com/uk/news/u-ssha-prezentuvaly-pershyy-f-35-dlia-sinhapuru",
@@ -32,6 +35,7 @@
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbG0tTmlxQW1RbEFCYmFFRTJ1aTVYQUZ6WHltdUFMUkxoRjRNZXBDcW1SSzhfeGZUb09EalVXcFhiRE81UzVHOWllUEQyN3U2NENQTVdGYUxyMnZnRnJWWExVdDlpRXVmYkNJZ0hHS2pSbGJwN2JISGVrMUxKdjdXUHRHWHNDektFNVNqbUV3S1M0d2lPVlA3Vi11a19XMkxfUEJrczM5RS1TNWJDZkdySGtDWGJLdDViTnIwcW93TXFVUVBJdGl6ckxxUkZyc0k3X0dSdQ",
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOFpVdWhubkJXVU52R3Foc0R3SlU3LTR1LXZhd3dpbVFzMlRaRF8wYUpySVlCQnJsZUxDRm9GSDhla0J4NDZtOHVybElLc3JaS1ZoMmhka0tQSHlLckExUU1hUkdtNnZyZUxvU2lQV2JqTEU5R3h1R2thanNnUGFTY0Izc1BkN1E2eko4dVNxZnFZc1RhdVQ4OEhNTnNtYWo3TnVLM29fYkpTVS00VllhNjQ4cFlYTnQxbHBsVUh0UkpxeG9UQXZuckdqVXlFdEh4N182MDE4RFJ2SnZXLXROalNR",
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY3kyclNybXJRS1VqOHBCWjZibU1wTEVQNXpDSGU1NXJ6NEY5Rmttc2xTXzNncjRJdW5kb1lfazMxSmFQdXZ0SEdvdzhNb0ltdGk1R1pvNTkzTE5JLUxheHhfYWN0NEtwUlgtcGg1b3piSVFNTlFvYWwzVS11WFVSampQcTBLRUxWT1A4Rl9lcVhqVzJtMU1CWnRGbjlURjMwMEZKTUdZczgyaE9aWXFnY2IteFByN29VZUN5NEJCcEdCdlhXZ3VZbzRGZDRJbmZWdjh6TXJ3UXpLa3Faa3l3eEhJQ2hRZw",
+    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUkZ2cWpyX1pmdW5yaG9yMVRCZGJuampYbmdHOWkzMnlDNm9WZnVYdE1Zem95WGZlRlFUMUE0ZTl3cktMVWJ2RXZweW45ajhlLUlHMWhIV3VuUWx6NE5wNHUxVlhSMVdybWZwQjJ2ZHhQNXlWRl80ck1tOEE5SHB2VlN2UWtLaTEtbnYzY2doRE9UNjc0STN1blRiaElwUU1HeWxTOXJiSGNnZk9WTlZWQzBwM3RYVHpiV29rOXB3YlZyZk1Iam5CeFZObG9oZU5EU1VyUzVITXFEaENmVmhhanM3U0x5WHlr",
     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPek0wN3FjcmNyY21mRzVGeW1XNFZtSGpBU1QtcW55NWpTNDVlTXBpYnRrdlNNUDB0SVdLWWQwNzdEOGM3S2loZUlnNzNmLUhOVUdmRXJRYXpRZjEtYXVUS3FlY19wOGV2MXdSdjd1WUZGZFF4ZDAwcWdWYWUxVUhYQUNlcWVRWVJJMm40eFdaQjQ4SUJ1RjlPcVFVRGN3cTRHV3NFSlBkQXNRc1Q0NlJrV2I5dFhDZTFyOU40b0dIT1ZOMXJkTk5wdW9jakdHU2szbktlc3pqVGR0STgzaVBFVjNwcXJYTDd2Ync",
     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZGs1c3VWQnVvc05PWVFKalNFdEVodTktNzhKdl9JSk1yY3lwZGxHc0IzcHZxaUNuUUdQTlk1d3dXTTVmR0JuR29WR2trNDFpQ2w2SzNJdGI4UXhoOGs3c1BuSlpzTHJkSTNaZnBqTzI5TUJFLWtBRmx1UXRWeVRBLU0tcXA3a1dEUDBTa3hESTZoX3Vna2lTRmp6VVBwUWFYU3NjVDJ3SEdkOG15ZVdPYWZkSnNCUXI5bzRfMWtoNTBYb0dIOHBSYVNWZGZsZVo0M3pabzE3bUhMcmt1R2p5Z1dKNlg3YmFxenZtejRVZXk",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tMHB2NGJWdlRKZlNFSm5ad3JNQ0hJWWNfdS1pWXdJV2VpdFBROGNuTzYtN2ZpT05hYzBxN0NOR3RHTm1IMzM5b0lpamxYSXhELXZ1cU9LektDLVVZbFFmd1F1b9IBaEFVX3lxTE10VmM4QmN0U1gxaC1pR09WUEk0MFFxd3FHN3pyRDEtQWJwMTFoTGpmY1IwZmRiczVQczIzTjBKUFdIeUd5akprYzBGaWtBNXo5eE9BRGJoanhUdC1zc0d2ODVkX0VpZVNB",
@@ -145,6 +149,16 @@
       "published": "2026-12-18T12:46:13+00:00"
     },
     {
+      "title": "Британія не шукає заміну Wildcat AH1, що спише у 2027, чи замінять їх БПЛА",
+      "original_title": "Чому Британія не шукає заміну вертольотам Wildcat AH1, які спише у 2027 році, та чи зможуть їх замінити БПЛА - Defense Express",
+      "summary": "Великобританія оголосила, що не планує закуповувати нові вертольоти Wildcat AH1, які будуть виведені з експлуатації у 2027 році. Замість традиційного підкріплення розглядаються безпілотні літальні апарати, що можуть забезпечити швидку реакцію і зменшити витрати на обслуговування. Це рішення може вплинути на морську авіаційну готовність, але підвищить гнучкість та зменшить експлуатаційні витрати.",
+      "source": "Defense Express",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUkZ2cWpyX1pmdW5yaG9yMVRCZGJuampYbmdHOWkzMnlDNm9WZnVYdE1Zem95WGZlRlFUMUE0ZTl3cktMVWJ2RXZweW45ajhlLUlHMWhIV3VuUWx6NE5wNHUxVlhSMVdybWZwQjJ2ZHhQNXlWRl80ck1tOEE5SHB2VlN2UWtLaTEtbnYzY2doRE9UNjc0STN1blRiaElwUU1HeWxTOXJiSGNnZk9WTlZWQzBwM3RYVHpiV29rOXB3YlZyZk1Iam5CeFZObG9oZU5EU1VyUzVITXFEaENmVmhhanM3U0x5WHlr",
+      "published": "2026-12-18T14:51:00+00:00"
+    },
+    {
       "title": "Маврикій та Велика Британія погодили дорожню карту щодо майбутнього Чагосу",
       "original_title": "Mauritius and UK agree roadmap on Chagos Islands’ future",
       "summary": "Прем'єр-міністр Маврикію Навінчандра Рамгулам повідомив у п'ятницю, що Маврикій погодив дорожню карту з Великою Британією щодо процесу повернення стратегічних островів Чагос в Індійському океані. На цих островах розташована спільна військова база США та Великої Британії, яка розміщена на атолі Дієго-Гарсія. Угоду спрятовано на вирішення майбутнього статусу архіпелагу та врегулювання дипломатичних питань між двома державами щодо цієї території.",
@@ -193,6 +207,26 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/brazyliia-dovede-chyselnist-gripen-e-do-52-shtuk-do-2036-roku-vze-dozamovyla-16-odynyts",
       "published": "2026-12-18T16:11:51+00:00"
+    },
+    {
+      "title": "Fincantieri і Leonardo створять розвідувальні кораблі для Італії та отримають контракт на американські десантники",
+      "original_title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
+      "summary": "Італійський флот отримає до двох нових розвідувальних суден AGS довжиною 121 м, водотоннажністю 8 300 т, оснащених безпілотними підводними, повітряними та поверхневими апаратами, гелікоптером NH90 та системою управління SADOC 5; їх поставка запланована до 2034‑2035 рр. Fincantieri підписала контракт на будівництво чотирьох американських десантних кораблів класу McClung‑LSM з можливістю додати ще три судна, що підвищить можливості ВМС США у швидкій амфібійній доставці та підвищить загальну вартість програми понад 2 млрд $, що зміцнює оборонний потенціал обох країн.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy",
+      "published": "2026-12-18T16:31:25+00:00"
+    },
+    {
+      "title": "Німеччина підписала $5 млрд угоду з Ізраїлем про закупівлю та виробництво ракет",
+      "original_title": "Germany signs $5bn missile procurement, production agreements with Israel",
+      "summary": "Німеччина підписала угоди на близько $5 млрд для придбання точних наземних ракет з Ізраїлю та створення їх виробничих потужностей у країні. Це дозволить Bundeswehr розширити запаси далекобійної вогневої потужності та забезпечити власне виробництво стратегічних боєприпасів. Очікується підвищення бойової готовності та зменшення залежності від зовнішніх постачальників у довгостроковій перспективі.",
+      "source": "Army Technology",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://army-technology.com/news/germany-israel-missile-deal",
+      "published": "2026-12-18T16:36:45+00:00"
     },
     {
       "title": "Вірменія та Марокко погодили безвізовий режим для власників офіційних паспортів",
@@ -633,6 +667,16 @@
       "channel": "diplomacy",
       "link": "https://middleeasteye.net/news/france-moves-normalise-ties-israel-without-demanding-concessions-palestine",
       "published": "2026-12-19T18:49:30+00:00"
+    },
+    {
+      "title": "401 російський військовослужбовець загинув або зник після повернення з полону",
+      "original_title": "Понад 400 російських військових загинули або зникли безвісти після повернення з полону",
+      "summary": "Проєкт «Хочу жить» оприлюднив список з 401 російського військовослужбовця, які загинули або зникли безвісти після повернення з українського полону. За російським законодавством такі військові без важких поранень знову відправляються на фронт, що підвищує ризик додаткових втрат і впливає на бойову готовність підрозділів. Реальна кількість жертв, ймовірно, значно вища, оскільки дані охоплюють лише відомі випадки.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/ponad-400-rosiyskykh-viyskovykh-zahynuly-abo-znykly-bezvisty-pislia-povernennia-z-polonu",
+      "published": "2026-12-19T19:13:44+00:00"
     },
     {
       "title": "Трампа продасть Ізраїлю зброю на майже 7 млрд доларів, обійшовши Конгрес",

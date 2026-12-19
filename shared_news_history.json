@@ -19,6 +19,7 @@
     "https://consilium.europa.eu/en/press/press-releases/2026/12/17/media-advisory-accession-conferences-with-ukraine-republic-of-moldova-and-albania-of-18-december-2026",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers",
     "https://defensenews.com/air/2026/12/17/first-squadron-to-shoot-down-japanese-plane-in-wwii-resurrected-for-f-35-training",
+    "https://defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls",
     "https://defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027",
     "https://defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units",
     "https://defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components",
@@ -40,38 +41,31 @@
     "https://militarnyi.com/uk/news/brazyliia-dovede-chyselnist-gripen-e-do-52-shtuk-do-2036-roku-vze-dozamovyla-16-odynyts",
     "https://militarnyi.com/uk/news/csis-oprylyudnyv-zvit-pro-dyversiyi-rf",
     "https://militarnyi.com/uk/news/drony-atakuvaly-aviabazu-v-lypetsku-vybuhy",
-    "https://militarnyi.com/uk/news/g7-ukrayina-17-mlrd-grn-aktyvy-rf",
     "https://militarnyi.com/uk/news/gur-znyshhylo-rosijsku-systemu-reb-volna-kupol-garant-yaka-mala-glushyty-starlink",
     "https://militarnyi.com/uk/news/kolumbiia-zvernulasia-do-ukrayiny-po-dopomohu-dlia-stvorennia-antydronovoho-shchyta",
     "https://militarnyi.com/uk/news/lytva-peredala-1-j-dyviziyi-partiyu-nrk",
     "https://militarnyi.com/uk/news/pershyy-amerykanskyy-viyskovyy-domihsia-zvilnennia-zi-sluzby-z-mirkuvan-sovisti-pislia-pochatku-viyny-z-iranom",
     "https://militarnyi.com/uk/news/rakety-ta-bezpilotnyky-atakuvaly-zaliznychnu-chastynu-krymskogo-mostu-ruh-potyagiv-zupynyly",
+    "https://militarnyi.com/uk/news/suputnyky-zafiksuvaly-pozezu-na-rosiyskiy-aviabazi-prymorsk-akhtarsk-na-tli-ataky-bpla",
     "https://militarnyi.com/uk/news/systemu-freyja-pochaly-zbyraty-v-kompleks",
     "https://militarnyi.com/uk/news/vms-finlyandiyi-pereozbroyatsya-sau-atmos",
+    "https://navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships",
     "https://navalnews.com/naval-news/2026/12/greece-receives-third-fdi-frigate-hs-formion",
     "https://navalnews.com/naval-news/2026/12/hii-delivers-uss-arkansas-ssn-800-us-navy",
-    "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcThNRjROd0t2dzJCemlLV0dhemlwV2d4dEE3MG1zTk15TExvbkFCcmlEZGw0bmppRnZhaUtxd3RicUd3bFZZWE9HSFBMWVdoWW9KWURYcXVhdDFRNERCeWpXRTZMaHN6YVVyQmllUzBiblJTS240dmtfSUlHeUhPVjhuakN0eHVsV1J1cFZMU0phMVI5SWllOUlaMWFDYjAteUU0STJvRkUtVThhUGs1cC1tQk4zOHFTTThia1RxNkZOOW5kdVBqbmdzemtZbnpMbmE4Mk9JcmRIWnJMMkhzaXktZTk1R0tIV1ZSdTlyVGlzSnhfU2JDeQ",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb3FNLThVQW42V2RXempDX2w2S2p6a0Y0eUxfRXN6VGttS0RCQUhsSnVuQzktNms5T3RWc1ZyRmhjcUp0dDc0YTlxOTdQVzJMNkZDckVYSldrZ2E1OU83LXVZUWNsaDJpbnlTRTM4QjNkdGQ5UndmdDVFb0QycWtMSHVMa0RUbU1ZZ1Zadl9MZ2taSzROM2dZbkhNUDBNUkFpNUN2a1A1Qk4yYk03Zm9ta05LUDhhZmptNU94dmdtQkJZVVRvS3hDT3Bfd2NSZkFvV2c",
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRF9XMzFReWR5S2NjcHh4a29nSWlTMHgwVEhIZGx3RVplSElyaXBMUjEwN1NpZGdyTWpJU0pHaFZ2Zjg1R2Y5a2hHb0l0Y0VOelFmVHhWT25JOHpnUFhNUHZ6NG9SVTR6T21BTml4S1lrQjFlTWlZMlAwd1M5WHU2TXk0S29FOG1seE4za3dpdkJ2SUszbXdvVkZFOHplUFE5MEtDTjc2NHc3ZGxXWlF2R0pmejFvaFo4eTloSUUybHhmT0ZLaUdvUVVaOTZmQVpKaWNwZEpqNnNUendDZFZPX0xzWdIB6AFBVV95cUxOY2R4dXhJSTRTaE1UN1g0bW1LNVNRT0pjbWxSY3VoQWlsVFJqMExQSWNrZHVuLVRLQVV5V0RLRTNKdXNTOXp6LVllUnBJcGl2YTJqWjRLS2ZEV21ZUXduRDd3N3UzMEF2UkwwekFnZFpJdnlCTnFYekVmaEZGXzRYMVZoWS1zWWZoVm1IUllZWkJnWWwtZ0xRb2xRVG9jQjZPbmdsOWxmNnRFU2Q1OWlIdnJjdE9yc1JPbndsU3M0NkNmSDVGcnpyNmRRS19TV21PRVBibWxFcnQzY1AwX2djSW1rZm5IRXFw",
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPY3kyclNybXJRS1VqOHBCWjZibU1wTEVQNXpDSGU1NXJ6NEY5Rmttc2xTXzNncjRJdW5kb1lfazMxSmFQdXZ0SEdvdzhNb0ltdGk1R1pvNTkzTE5JLUxheHhfYWN0NEtwUlgtcGg1b3piSVFNTlFvYWwzVS11WFVSampQcTBLRUxWT1A4Rl9lcVhqVzJtMU1CWnRGbjlURjMwMEZKTUdZczgyaE9aWXFnY2IteFByN29VZUN5NEJCcEdCdlhXZ3VZbzRGZDRJbmZWdjh6TXJ3UXpLa3Faa3l3eEhJQ2hRZw",
     "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNNmNxTTI1VFNycFladm5BQ1VwY1JQMWg4eGxjcVRCcV8wVVZvcWNVZVhJcWhQRy1IcjNuZ0ZpdXEwbndETG1JbkZZX3A2ek00czdqaXY5eHV2ZmloVzl0ckQwQTZhZ2JmMGRTMmZ2X3dzTGNBTG5aT3RZZ3QxTjUzOV9PejhfNFpXSzczaE5iYlVLMUJOOV9Dc2Y1TUlOMTRuQUJScHdYSl80YUpFQk5hbVBreGNQZTNmT0k5ejNkU1NOLXktTmdVSnd1ZUdHR3NTS2pXTC1jbkpyUnNnai1kUEE3R1ZfYTZ5",
     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPek0wN3FjcmNyY21mRzVGeW1XNFZtSGpBU1QtcW55NWpTNDVlTXBpYnRrdlNNUDB0SVdLWWQwNzdEOGM3S2loZUlnNzNmLUhOVUdmRXJRYXpRZjEtYXVUS3FlY19wOGV2MXdSdjd1WUZGZFF4ZDAwcWdWYWUxVUhYQUNlcWVRWVJJMm40eFdaQjQ4SUJ1RjlPcVFVRGN3cTRHV3NFSlBkQXNRc1Q0NlJrV2I5dFhDZTFyOU40b0dIT1ZOMXJkTk5wdW9jakdHU2szbktlc3pqVGR0STgzaVBFVjNwcXJYTDd2Ync",
-    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTHVTNmFaT3I1c1ZMYVJIcjhiYjQ3cVdPQ3JuY1ljajRGOG45NEV6WHBsQV9WdWRrWVVFTHhRaDNtaENyR19QTjlESHp0T0s4NjY2WXY3VV9iSXdkM3Q0b0lzcDFVQ1JnTkFxVUJLbVR2YmJIT0ZydEtqZGlvb1NiNGtfSGxKcGtLemphd09NYjJ1WVpoSlZGQmJUWWRqVzVURXpZbVpyYmI5bFAwdWFDdEREYmxuRUd4Zmw2Vkx3Uld0SGFxT0xkZF9IR0NaakpVMV9kVkFoUVFYMkJNdUdXb1pmeDQtaVkwaFNF",
-    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jTVdCVUczaXpjNUZheW53blZtYV9NZUE0aXQtU2I0bjcxeUxjeV9tQ3ZHUFNXeUZUSU1lNGV6YURGa2tqeWxzSG55TUQ1RjAxU0UwQlBycw",
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pd1VBREF5ZkRjUFRqZldmZTBuWTB6M015WlpoQ3AyZzNhNFA3dGdpb1h0X0dzOXI1aTlzUEJCaDVzY2RvWDhLanNpekxVbmJSbnd6S25qRjA4cEE0bjBwSTRQRjc",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5icHltYlNsQUlZV2RvaWVNbkwzSGw0Wm5oYmN2anFueTBVY0Nzd0xzWXFiNHdDaDZhSndlQjJ0RjVMT210T21yX1o1NzdxN0VjbnVzdkpJNno5dVIxR2N1a19JSEtoWlVT",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNakhTU0k3U0JZMUV3UHdqQzVhSTJUaW4xdDRzRzg0QWRaWjVXSnhIaVdGd282ZWMxUmx1NGhLeDBnSGZqd1d2RlJweGVaU2p0R1dJN21rclBCSFVCUVlLSUFsTWxJdExLQmc",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XbmNXOUxJREJHZmxrVUNKZko4ai1oam5hakxBZlVJTE5KMlFrLXhvRTY3UW91WEdON2lCemJjS0N3SjJXbkJFYklYWWEyR05xRk5FZ0t3ZkI2Z3hudDZWUFdyRU5tMTEyNUFXbDNOV3lWdDg",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OWU02endfdUxyeF9paTRBZUdhd0VEOW8ydVRUc2g0cU96MlBJVTVybHoxT0hscWVqZUU1YWI1Q3dyYm4wUVByY01hM1Q0ZUEzMklIZ2dMT29zT3J0SXlxejl2Q0toY0psaE5BNkxld2NfcFdIUExoVVBiVQ",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcW5DOUdsVE5mZ1dWVFhIT0RPSDVFcGJZWEtxU0UxbExYb3dmUFQ5U01td1E4Z2NuNkRsNWFaRW5hZ2JkMUVmYldtcHJVQ1RXTWJRS3ctcHNIQkRqdWUyX3VCVEUyVGQzVE9MSjJjMHpoZXQwN3p0Y2pwUVE2UmRBbA",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZW41XzhTc0JLRktDMXNXckdsdVpJQlktb2dvNnZQQXRLM1VfeW5DYm5HbDZkT05mLXhZLUhYanZNd2dpRGZBNkhZa0pRVVRHd0hsNUxRUldRMHNuNkNrenhLWl9VcVUxeW4wR1E0MFJxaGhHNlQ0VmVUU1hlQThBNnBTYnk",
     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOVdzWGV4NUZ0X3g4a0JLMXk4bFFxWmdLcnlzYVNvOHEwUUVjVDFWY2FtblFyZlExMXI1cEpmVVdyamtBNzN6YXFiYnBLS3FFMnItMnoxXzhENmJyQUlRNGhkWldZOGlyN2NJaGRyRWF0NjkxMXpreWplRGtTc0tVZ1c3M1VZNDEw",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaExGc2FUTXM0MTNtYncwOFFBUFh4RnY1Y0hnR3lmQlJaVVdZUFJJNmpNU2RKZTA5ZlRVRUNTcm1PSWlVeU5GODVGb2tQNzZhWndZdVJhRDg0cGJiVGlqRHJNT2sxaVBhV1BaaUdPY1ZuTHBKbWZVYV8wT2NZNXozODRBMG0wSndRbUQ5eFhxVQ",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeDdqM0pwczN0NFpTTUlWaXd4UXJFdHRSeno3OGo0V0VFMWZDTk5BRmtaeW5wcmJPNDdEc19fSDVQRmRtc0hmQXhKTDNNcnNNRUFSLUVJNk1KUkJ3bHl6QmVLTm05VW1NZnQwR2t0Zmh2VFVBOTZGX0ZkZFlwN0dGSDNfNlRUSHhndHE1NlA0bC0",
     "https://news.google.com/rss/articles/CBMikAJBVV95cUxPaGlXbmV0SEZfc1pNUE1zcjczcUU1bDRLNDhSYVpRWGpKUUI4TmhIa2hsdHVaT0pUOVNOM3BFWklkY0VTWFM1MWw1SEM1V3M1eXJCM0FpbExybi1mNFV5NkpXTTRJOFpOVUV4VmszOGpSQksyQlEwc3E1ekJac2RoeE9kSFpvUUJMbF9OdWdwU0NYbWFtY0NzZEs3TmZkMlljUUI0dDNVV0xxN2p6MWZzWVpuVmE1clhYRWpMX19wSHJFR0VHUWFybFJmUFV3alpXZ20tUURkNkRrMWdZX2dyV2FwUWp4Y0hJWmJCeW81eXpqY2hzSThSUVV6U0IyRW4xdUpaQ28wWjU4cXNkZTBMaA",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTEd6SHprdGphalNkS1RRdnh0YXVnYllyZ1Y1MjNqNTNNQU1TREs5SjE2RE9LMTlRb29LeE1iWHpjNWZxZmp6X1NJb2xSbjVLZXJETlpRa09WYi1DbnZtaGlmVTFlNDdPeTUxZHdXRVBrYWVqWFZiT05UMmp3NnllX1dja3ktZlB3aV9kWEZBS2t4MXB1R1lLUg",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaTZBNVE1NjdhaV92REhfTWttcWRQamxXN1JQNFNlQXYxbG5JT0NpOXpyVmV3eHNDQmNNOHhydU5hRUJEcUNjN1U1Y25pVjFZeWNxNVRRTEZMYUduR0t5ZzV2WDR0eGFnUkc2UE5lZ1IwY01ab3BUWTFGR29Mek9PZ3RnRER5UWVSR2JZSnpTeW5lQzdnZXoxQkM2bWtkbk0",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTk4T1ctOXRIR3lkOXRYdkxKTVVKRVRKdGowbDRxc3BfMXM1SFZzN3Z6X3o4WEVoTkdzWFBnZmJkWmQ3dzRWZEx2cEFTU2QyQlhaUWc1U0J5dUZpdVdRb3liQnJZcUlTMkJ3ZF85MmFlQXQwcGd1dDdaWUhPMm85TVVHcU1OQXRfN1JIX2FkNkxFU0dlRGM2cjg2V0dLMDQ",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSHFjU3UyZHpqN1B6czQ2VkxhNmY2S0tSZEtudlFub3k0VnhfVURERWtWQ09ueEw0dDh2VDkwd0kwTW53bjNOYUxRblRPRUcyaENGYV9kUGl4ZngxdnRBRG1oeW94VjVPRnFWMWtHSm1hRFFrUHR0aWYzUDk0N01kSXUzUnZtQUlYNm1YYzVTc0NhR3lnUHpsN3owM1FkRW5N",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZHZsSGY1TG9sMFB4Y3BtMUlFMlNOY3JzVFZyNmVhX0F4NHYtT2pVMVI4RG4zdTl0a2djUDgtYnBYcnBHcjBIWHJTYmtySHlyNzdGaEkwdHJBUUpCNWlfLXRvcVczbjE0VE5ZQUlXU2FiVFhqR3ZRMV9lWHRqY09lXy1QVnJYZmhnS2UyMmY0UXVxa0U4RFNEd1VtRXBkc1FN",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQWJNTFpVTGdDR3V3MUdHT0F6UWFmUlJDcHJQMFVrbUVWbGhhWjBLWXpYMndmeldjQ0NRUUcxbG0tdDZhcXhKSHFrVXNheXZabUthdXcwTWFDUDdNRkxINXRCOUhsMWJWUHFaOVJKVWdQSXF0RXdVcWdBUUQ0VEFnRUJqbGtFMjBsVVJzZ0Z0V1hyclJGVHJyUW1oLVZ3YWNkYW91V3FFVGdBbjloeUlOTA",
@@ -85,114 +79,14 @@
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRU9BN3RRWkNQM2hkMkZNbndwNFF5X3czbkVnUTlmbnlleVpXSkZKLWxkTVZ5VUgxQmtiSEhDWjh3NVBSeGZta1JnRjVpOUZvOWRhdkczRFprNDlxUjN1U2djQndyaXRJbXMxNmlkZmZMNWZiTHhpWEVuUnJHSmY1U1EtalU4U2s4alZZREFlQWJoUkNGN19SSFh1cURicVVwSUhoWEFVUTEwcmoxR2RLYUV4b0VpSUF4NGdLMDNoVjQ",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQlUyd2NqZlhmT3JkQ3p3bmh6SDFZTEZtNUZoSTZTa21nRzZlRkFzM2JXb0FzWTdycjEtUDJoWF8tTnFCbGdQZjVielpRbEpHVlJiR0xkbjJlVTFvY2I4OFk4YllDal9aTzRVWC1USl9taGlmdzJ3N2ZEUjlYdWdEeXdzOGJqQkczenZhZ1RpcXlFQWNyaV94M0ViWE42YjdhWEhkNEt2QS12cjN4YWVSdmxwT190UWNZMUxVRXB5S1J4Zw",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnktdUxZODBuS1EwekFtRGZ2MkxfV0NKSHA1YUpLcm5vZHlEQVFJckVFTTVLRGYxc0dZZkN5NG9BeTNQM0ZvbVJITm9PWVhDZ043dTRWR09udkktMk9jTUZpanNSOFFhd1MxWTdPdEl4b2d4MEFCSnl1cVpYVEFrZGdjNkFpYVdZUGNUaS1aLXdJU3R2VXRJSElpcDRFSURZako2eF9XZDZXNjhDV3JvTlJKSDV5a0R4RkNObFRYckZxY2FGV09ITTR3",
+    "https://twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
     "https://twz.com/air/ea-18g-growler-now-armed-with-aim-9x-sidewinder-spotted-wearing-drone-kill-mark",
     "https://twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics",
-    "https://twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners",
     "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-220",
     "https://twz.com/news-features/downed-drones-not-sea-mines-now-black-seas-most-common-unexploded-ordnance-threat",
     "https://twz.com/sponsored-content/lockheed-martin-eyes-larger-more-challenging-targets-for-laser-weapons"
   ],
   "recent_posts": [
-    {
-      "title": "Трамп проведе першу зустріч з Ейзенкотом у Мар-а-Лаго у вівторок",
-      "original_title": "Trump to host Eisenkot at Mar-a-Lago for first meeting on Tuesday - Haaretz",
-      "summary": "Обраний президент США Дональд Трамп проведе зустріч з Гаді Ейзенкотом у своєму маєтку Мар-а-Лаго у вівторок. Це буде їхня перша офіційна зустріч, деталі якої повідомляє видання Haaretz.",
-      "source": "Bilateral Meetings",
-      "publisher": "Haaretz",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQcThNRjROd0t2dzJCemlLV0dhemlwV2d4dEE3MG1zTk15TExvbkFCcmlEZGw0bmppRnZhaUtxd3RicUd3bFZZWE9HSFBMWVdoWW9KWURYcXVhdDFRNERCeWpXRTZMaHN6YVVyQmllUzBiblJTS240dmtfSUlHeUhPVjhuakN0eHVsV1J1cFZMU0phMVI5SWllOUlaMWFDYjAteUU0STJvRkUtVThhUGs1cC1tQk4zOHFTTThia1RxNkZOOW5kdVBqbmdzemtZbnpMbmE4Mk9JcmRIWnJMMkhzaXktZTk1R0tIV1ZSdTlyVGlzSnhfU2JDeQ",
-      "published": "2026-12-17T11:21:00+00:00"
-    },
-    {
-      "title": "WTO panel розпочне розгляд нових тарифів США на Бразилію",
-      "original_title": "WTO panel to examine additional US tariffs on Brazilian goods - Fort Worth Star-Telegram",
-      "summary": "Панель Світової організації торгівлі (WTO) розпочне розгляд додаткових тарифів, запроваджених США щодо бразильських товарів. Це формальний крок у вирішенні торгового спору між країнами, який може вплинути на обсяг двосторонньої торгівлі та умови імпорту.",
-      "source": "США · економіка, торгівля й державна політика",
-      "publisher": "Fort Worth Star-Telegram",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZW41XzhTc0JLRktDMXNXckdsdVpJQlktb2dvNnZQQXRLM1VfeW5DYm5HbDZkT05mLXhZLUhYanZNd2dpRGZBNkhZa0pRVVRHd0hsNUxRUldRMHNuNkNrenhLWl9VcVUxeW4wR1E0MFJxaGhHNlQ0VmVUU1hlQThBNnBTYnk",
-      "published": "2026-12-17T12:07:00+00:00"
-    },
-    {
-      "title": "Папа Римський обговорив ситуацію в Газі з президентом Ізраїлю",
-      "original_title": "Pope expresses ‘concern’ about situation in Gaza and West Bank during phone call with Israel president - Crux: Covering all things Catholic",
-      "summary": "Папа Римський під час телефонної розмови з президентом Ізраїлю висловив занепокоєння щодо поточної ситуації в Газі та Західному березі. Ця дипломатична взаємодія відбулася на рівні глав держав та релігійного лідера, що підкреслює міжнародну увагу до гуманітарного кризису в регіоні. Заголовок джерела прямо вказує на факт дзвінка та предмет обговорення, що відповідає критеріям офіційної міжнародної події.",
-      "source": "Bilateral Meetings",
-      "publisher": "Crux: Covering all things Catholic",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOTHVTNmFaT3I1c1ZMYVJIcjhiYjQ3cVdPQ3JuY1ljajRGOG45NEV6WHBsQV9WdWRrWVVFTHhRaDNtaENyR19QTjlESHp0T0s4NjY2WXY3VV9iSXdkM3Q0b0lzcDFVQ1JnTkFxVUJLbVR2YmJIT0ZydEtqZGlvb1NiNGtfSGxKcGtLemphd09NYjJ1WVpoSlZGQmJUWWRqVzVURXpZbVpyYmI5bFAwdWFDdEREYmxuRUd4Zmw2Vkx3Uld0SGFxT0xkZF9IR0NaakpVMV9kVkFoUVFYMkJNdUdXb1pmeDQtaVkwaFNF",
-      "published": "2026-12-17T12:10:28+00:00"
-    },
-    {
-      "title": "Китай і США планують продовжити торгову перемир'я",
-      "original_title": "China says it and the US will work to extend their trade truce - DNE Africa",
-      "summary": "Китай заявив, що разом зі Сполученими Штатами працюватиме над продовженням їхньої торгової перемир'я. Це свідчить про намір обох країн зберегти стабільність у двосторонніх торгових відносинах у найближчий період.",
-      "source": "Китай · торгівля, угоди й обмеження",
-      "publisher": "DNE Africa",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XbmNXOUxJREJHZmxrVUNKZko4ai1oam5hakxBZlVJTE5KMlFrLXhvRTY3UW91WEdON2lCemJjS0N3SjJXbkJFYklYWWEyR05xRk5FZ0t3ZkI2Z3hudDZWUFdyRU5tMTEyNUFXbDNOV3lWdDg",
-      "published": "2026-12-17T12:16:50+00:00"
-    },
-    {
-      "title": "EU ввела санкції проти банку MBank (Киргизстан)",
-      "original_title": "EU Sanctions Kyrgyzstan’s Largest Bank MBank Over Russia Evasion - Global Banking & Finance Review",
-      "summary": "Європейський Союз включив у санкційний список MBank, найбільший банк Киргизстану, через порушення правил, пов'язаних з Росією. Це обмежує банку доступ до фінансових ринків ЄС і може ускладнити його міжнародні операції.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "Global Banking & Finance Review",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVTk4T1ctOXRIR3lkOXRYdkxKTVVKRVRKdGowbDRxc3BfMXM1SFZzN3Z6X3o4WEVoTkdzWFBnZmJkWmQ3dzRWZEx2cEFTU2QyQlhaUWc1U0J5dUZpdVdRb3liQnJZcUlTMkJ3ZF85MmFlQXQwcGd1dDdaWUhPMm85TVVHcU1OQXRfN1JIX2FkNkxFU0dlRGM2cjg2V0dLMDQ",
-      "published": "2026-12-17T12:16:53+00:00"
-    },
-    {
-      "title": "EU та Індія підписали торгову угоду",
-      "original_title": "EU and India sign a trade deal. Investment is the next test - Decode39",
-      "summary": "Європейський Союз і Індія підписали торгову угоду. За словами джерела, наступним етапом буде забезпечення інвестицій, що стане випробуванням нових економічних зв'язків.",
-      "source": "ЄС · економіка, торгівля й промислова політика",
-      "publisher": "Decode39",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaExGc2FUTXM0MTNtYncwOFFBUFh4RnY1Y0hnR3lmQlJaVVdZUFJJNmpNU2RKZTA5ZlRVRUNTcm1PSWlVeU5GODVGb2tQNzZhWndZdVJhRDg0cGJiVGlqRHJNT2sxaVBhV1BaaUdPY1ZuTHBKbWZVYV8wT2NZNXozODRBMG0wSndRbUQ5eFhxVQ",
-      "published": "2026-12-17T12:39:12+00:00"
-    },
-    {
-      "title": "Індонезія вважає Азербайджан шлюзом до Середнього коридору",
-      "original_title": "Indonesia sees Azerbaijan as strategic gateway to Middle Corridor and European markets [EXCLUSIVE] - AzerNews",
-      "summary": "Індонезія розглядає Азербайджан як стратегічний шлюз до Середнього коридору та європейських ринків. Це підкреслює інтерес країни до використання транзитних можливостей, які надає азербайджанська інфраструктура, для розширення торгівлі та логістики між Азією та Європою.",
-      "source": "Коридори · Середній і Транскаспійський",
-      "publisher": "AzerNews",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1jTVdCVUczaXpjNUZheW53blZtYV9NZUE0aXQtU2I0bjcxeUxjeV9tQ3ZHUFNXeUZUSU1lNGV6YURGa2tqeWxzSG55TUQ1RjAxU0UwQlBycw",
-      "published": "2026-12-17T12:43:00+00:00"
-    },
-    {
-      "title": "Україна отримала 17 млрд грн від G7 за доходи від заморожених російських активів",
-      "original_title": "Україна спрямує 17 млрд грн на зброю за рахунок кредиту G7, забезпеченого доходами від активів РФ",
-      "summary": "Кабмін спрямує 17 млрд грн на закупівлю озброєння, фінансуючи їх за рахунок механізму ERA, який погашає кредити G7 доходами від заморожених російських активів. За цим же механізмом вже було виділено 472 млн євро на українське ракетне озброєння. Таке фінансування розширює можливості оборони, дозволяючи одночасно закуповувати іноземну техніку та підтримувати вітчизняних виробників.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/g7-ukrayina-17-mlrd-grn-aktyvy-rf",
-      "published": "2026-12-17T12:49:43+00:00"
-    },
-    {
-      "title": "Посол Китаю у Швеції зустрівся з представниками торговельної ради",
-      "original_title": "Chinese Ambassador to Sweden Zhou Limin Meets with Board Members of Sweden-China Trade Council - 中华人民共和国外交部",
-      "summary": "Посол Китаю у Швеції Чжоу Лімін провів зустріч із членами правління Шведо-китайської торговельної ради. Подія відбулася в межах офіційних дипломатичних та економічних контактів між представництвом Китайської Народної Республіки та бізнес-колами Швеції. Інших деталей переговорів у джерелі не наведено.",
-      "source": "China Diplomacy",
-      "publisher": "中华人民共和国外交部",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OWU02endfdUxyeF9paTRBZUdhd0VEOW8ydVRUc2g0cU96MlBJVTVybHoxT0hscWVqZUU1YWI1Q3dyYm4wUVByY01hM1Q0ZUEzMklIZ2dMT29zT3J0SXlxejl2Q0toY0psaE5BNkxld2NfcFdIUExoVVBiVQ",
-      "published": "2026-12-17T12:55:00+00:00"
-    },
-    {
-      "title": "Україна представила модульний розумний приціл SPECTATOR за $2 500",
-      "original_title": "Ukraine Unveils $2,500 Smart Gun Sight Allowing Troops To Shoot Around Corners",
-      "summary": "У середу Україна анонсувала нову систему SPECTATOR — модульний приціл, який монтується на автоматичні гвинтівки та ПП, оснащений двома камерами (день/тепловізор) і передає зображення у шоломний монокуляр з AR‑інтерфейсом. Пристрій стабілізує зображення по горизонту, дозволяє стріляти з укриття, важить близько кілограма, працює до 10 годин від однієї батареї. Така технологія може значно підвищити безпеку та точність піхотинців у ближньому бою, зменшуючи потребу виходити з укриття.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/land/ukraine-unveils-2500-smart-gun-sight-allowing-troops-to-shoot-around-corners",
-      "published": "2026-12-17T14:00:44+00:00"
-    },
     {
       "title": "Сомалі засудило призначення еміратського посланника в Сомаліленді",
       "original_title": "Mogadiscio dénonce la nomination d’un émissaire émirati au Somaliland",
@@ -864,6 +758,16 @@
       "published": "2026-12-18T16:56:54+00:00"
     },
     {
+      "title": "Fincantieri отримала контракт на $1,2 млрд для будівництва американських десантних кораблів",
+      "original_title": "Fincantieri Wins $1.2 Billion Contract for U.S. Navy Landing Ships",
+      "summary": "Fincantieri Marine Group, підрозділ компанії в США, обрано головним верфем для програми Landing Ship Medium (LSM) Військово‑морського флоту США. За підписаним договором з TOTE Services буде збудовано чотири десантні кораблі класу McClung, загальною вартістю близько 1,2 млрд доларів. Нові LSM забезпечать підвищену вантажопідйомність і швидкість розгортання морської піхоти, що посилить можливості амфібійних операцій ВМС США.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships",
+      "published": "2026-12-18T17:12:16+00:00"
+    },
+    {
       "title": "Велика Британія підтримала резолюцію РБ ООН щодо виведення UNIFIL з Лівану",
       "original_title": "This resolution provides clarity on the timeline for UNIFIL’s withdrawal: UK Explanation of Vote at the UN Security Council",
       "summary": "Постійна представниця Великої Британії при ООН Сара Макінтош оголосила про голосування Лондона на підтримку резолюції Ради Безпеки ООН щодо виведення тимчасових сил ООН у Лівані (UNIFIL). Документ визначає чіткі часові рамки поетапного виведення місії та завдання щодо підтримки стабільності на півдні Лівану. У британському представництві також привітали рішення Ради Безпеки повернутися на початку 2027 року до обговорення подальшої багатосторонньої підтримки країни.",
@@ -994,6 +898,26 @@
       "published": "2026-12-18T23:20:00+00:00"
     },
     {
+      "title": "Російський генерал звинуватив НАТО у підготовці блокади Калінінграда",
+      "original_title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat?",
+      "summary": "У Росії спостерігається різке збільшення вантажних авіарейсів до ексклаву Калінінград, що вказує на посилення логістичної підтримки регіону. Генерал Валерій Герасимов заявив, що НАТО планує блокаду Калінінграда, підкреслюючи зростаючу напругу між союзом і Росією. Якщо такі дії реалізуються, це може призвести до ескалації військових дій у Балтійському регіоні та змусити Росію підвищити оборонний потенціал ексклаву.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
+      "published": "2026-12-19T02:00:03+00:00"
+    },
+    {
+      "title": "L3Harris розпочала будівництво кампусу ракетних двигунів вартістю $1 млрд",
+      "original_title": "L3Harris breaks ground on $1B rocket motor campus as defense bill stalls",
+      "summary": "Компанія L3Harris офіційно заклала фундамент розширення свого кампусу твердих ракетних двигунів у Вірджинії, інвестиція понад $1 млрд дозволить потроїти виробництво критичних боєприпасів. У рамках проекту відкривається новий завод пропульсивних систем Javelin, який уже в 2027 р. зможе виготовляти мотор для ракети Javelin кожні 14 хвилин. Це підвищить спроможність армії США у швидкому постачанні високоточних протитанкових засобів і створить понад 350 нових робочих місць.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls",
+      "published": "2026-12-19T02:14:00+00:00"
+    },
+    {
       "title": "Тонга підписала угоду зі США щодо глибоководних мінералів",
       "original_title": "Tonga has signed an agreement with the US on deep-sea minerals - UkrMedia News",
       "summary": "Тонга підписала офіційну угоду зі Сполученими Штатами Америки, яка стосується глибоководних мінералів. Документ передбачає двосторонню співпрацю у цій сфері. Інші деталі домовленостей, строки реалізації та обсяги майбутніх робіт у тексті повідомлення не уточнюються.",
@@ -1002,6 +926,16 @@
       "channel": "diplomacy",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5icHltYlNsQUlZV2RvaWVNbkwzSGw0Wm5oYmN2anFueTBVY0Nzd0xzWXFiNHdDaDZhSndlQjJ0RjVMT210T21yX1o1NzdxN0VjbnVzdkpJNno5dVIxR2N1a19JSEtoWlVT",
       "published": "2026-12-19T02:18:55+00:00"
+    },
+    {
+      "title": "Супутники виявили пожежу на російській авіабазі Приморсько‑Ахтарськ",
+      "original_title": "Супутники зафіксували пожежу на російській авіабазі «Приморско-Ахтарск» на тлі атаки БпЛА",
+      "summary": "На авіабазі Приморсько‑Ахтарськ у Краснодарському краї зафіксовано пожежу в зоні зберігання авіаційних засобів ураження, пального та техніки (координати 46.05446, 38.25158). За даними NASA FIRMS та OSINT‑проекту Falcon Insight, займалися зберіганням ударних безпілотників типу «Герань‑2» (Shahed). Пожежа може тимчасово ускладнити підготовку та запуск цих БПЛА, знизивши можливості Росії у проведенні атак по Україні.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/suputnyky-zafiksuvaly-pozezu-na-rosiyskiy-aviabazi-prymorsk-akhtarsk-na-tli-ataky-bpla",
+      "published": "2026-12-19T07:10:58+00:00"
     }
   ]
 }

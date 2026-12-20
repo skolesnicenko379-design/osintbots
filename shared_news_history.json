@@ -7,11 +7,12 @@
     "https://militarnyi.com/uk/news/drony-atakuvaly-try-sudna-bilia-rumuniyi-odne-z-nykh-priamuvalo-do-ukrayiny",
     "https://militarnyi.com/uk/news/krymskyy-mist-pislia-nichnoyi-ataky-deformuvalasia-zaliznychna-arka",
     "https://militarnyi.com/uk/news/na-krymskomu-mostu-rozibraly-odnu-iz-zaliznychnykh-koliy-pid-obyiznu-avtodorohu",
-    "https://militarnyi.com/uk/news/pershyy-amerykanskyy-viyskovyy-domihsia-zvilnennia-zi-sluzby-z-mirkuvan-sovisti-pislia-pochatku-viyny-z-iranom",
+    "https://militarnyi.com/uk/news/odna-z-novitnikh-rosiyskykh-rls-kholm-stoyit-pid-piterom-doslidzennia-militarnoho",
     "https://militarnyi.com/uk/news/ponad-400-rosiyskykh-viyskovykh-zahynuly-abo-znykly-bezvisty-pislia-povernennia-z-polonu",
     "https://militarnyi.com/uk/news/rozvidka-ssha-vvazaye-rosiiu-prychetnoiu-do-vybukhiv-na-zavodi-prva-iskra-v-serbiyi",
     "https://militarnyi.com/uk/news/ssha-shukaiut-instagram-dlia-rozvidky-z-personalizovanoiu-strichkoiu-ta-korotkymy-video",
     "https://militarnyi.com/uk/news/suputnyky-zafiksuvaly-pozezu-na-rosiyskiy-aviabazi-prymorsk-akhtarsk-na-tli-ataky-bpla",
+    "https://militarnyi.com/uk/news/u-kytayi-yomovirno-zafiksuvaly-novyy-nevidomyy-vynyshchuvach",
     "https://militarnyi.com/uk/news/u-ssha-prezentuvaly-pershyy-f-35-dlia-sinhapuru",
     "https://militarnyi.com/uk/news/zaliznychna-chastyna-krymskoho-mostu-stala-neprydatnoiu-dlia-perevezen-hsh",
     "https://navalnews.com/naval-news/2026/12/canada-names-second-jss-future-hmcs-preserver",
@@ -39,56 +40,14 @@
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV3pOZ3RPVWg2VEdyX3FTWlpzdW5aV0RCaEtWX192MUdLbnpsQlpWaWhUY2VWTG8tTnpra3Y2MDRGM09MeE9oOC1ZUWkzcGxJNHVZT2ZfM1RYVWRYcjNMSTZka2pSc2FIUDI2U0NJTk82Q25nNjlCMXhnLUZudEg1a0RGRWdMYW9PN2FnRUdKRGktUGF5bVhibUI1YzJ2ZXFiZWJ4ejYyUVA5SWowNFQ3Tw",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVnpDejJ0RS1FTW8zZ2loMlAzYllaWHdoNkRiS3dhRHhIUG9hdnhvOVdzZEl5OUNDV2lrZXlZX2Z4dVJxZ3RNY3gzaENpaWdKeWZZLXg5LVZrQWMzZzFmWnNpM29Ua0VLVVRaajVZX1RCbXZPRUpXYnFUY3k5Wm1kRFdVd0ZEMG9hSFJjVVpnVWh3dVVRZ1hRUlFzWXRKUjJtdlB6N1BlVUpQRGsyYXhGdHN3",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYThNMHZPVjVrWG93WUdsamZqRG1mOEt5Um83OFpaMFhIaUw0VjhXd3FsSmR6SGpUN2w5U19yRjE0MmJfNWlabkExNlVsRVFYMXhESzhZOGJZSFBka1BPdkxKMzkxRmdYME9sTmR5bmk5Rk9DVC1LS0dKUWZvYWYwM09PYTQ0ZFlQZVRlSmV5ZFNINXlrT2F3T3ExODY3NFFudi1FZml6TXR1U19MTVlpV0tVdW8",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZU9FS1RVejRSOWVoMzVzOW1HdVhCeUFCaHJDYlpSNFJlNkR4MVUzMzA4RXhDY0VBV0dfSnpwYmpBUGVkNzVQR1ZkdFZlQ0NaOVZYV1UwQXlzMWI1cnRtRm5HV3M4SnhaTmlfNDhhVDQwbVhlRXNGcXNVZTdUY3N1MDJwVTZjUkhFM0pKX3pYUk5JWEx5dEVTMkpSN1ZsdjIwWUJ0bWdzNlplWGtWbzNiNjlkaUM",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYnVnNDhsSExsZzIyUFRjRktWMWt1SEZYRGVIZDE5RWVxUHpEU0dSVjNUQURKVThuVmZQejQtNl9HUnJHQTJIYmx5VjRFNERKTUs0ekVaT1oyRjlkQXBTOVY2b0h6Nm1rcXpBRFN1b1pxSjRYMFBUUGpzbTd2eWljU1VhSGpLdXJoeU5IcW9zLTlic2ljaXhDY0h2bWdCSGd5dFhVSFhCYnpLUUpWT0M0WURoblJtQQ",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMG1Ka29PM0N2Y05ZT0ZBX3pDc1RZUWV4YnR4cUFpRXNQWkdtUEU3NUdCMWJwQTE2aXJXLXhNcExoQXdfTmVlMmw3RTZDNDdEeGlvbWZDd1FpMVFab252cVNBODZPYnRucVpROUxrOGFLUWhGcGtGenpzbW5hckpUWWxBQUZYekRGM1d0REF6VzAzSlZtRlhTNEhEVGhtMVBPRXJLR0JELXltVzQzUXk0QkRwTmFRV0p4WGhpZ1lLUjk2M3c",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUElWUmNhS1FuM0F6eUY0VktBdk9MN1VObi1uRi04ZC1hS1ljdU9jTFF2ZnBTMXdudTdlWC1YTFMxWkFmVkN0WnFldnFkS1pyT3lHWnpMbDRpV1UzTHAtd0tWUDZiUVVuZDBQaUlzalBXeVl0TGRnQl83S2tnRVVaOHp3cEQzd0taTWVYYlVyZENqSFV6Q0NWQU1adVh3QzVOTlhYZmpFdTgwZVg5ZVpoSXpZZjlFemw2d25mWXpsNmhvempCM0pEaGVMQTDSAdIBQVVfeXFMUFZCendwaEdFQ280bEJvSk9PSHE2cTdXV0gxNHNBQ3IwVEpGclYwZmJHRTlydV8yU19SMUFUQmd2WktMNndRT1haOVo1N0NMZWZwamxndEdRV1VfdS1OMjBieEdpVXFQdDJMUzkwcmROLTY2bkRtbUp0a19ERnhCTHlvUlJKY1lPaXBLdS1odnZIQUJkcTZfZWNaU3RGSm1nV252Y1dlaTZMcWR3WlluSUtQdUhHZmhGMXZSajZCaDd0MTc3bTNMaDZZYlRTQjBDTmZB",
     "https://twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
-    "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-220",
-    "https://twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
     "https://twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair"
   ],
   "recent_posts": [
-    {
-      "title": "Перу та Південна Корея підписали меморандум про торгівлю",
-      "original_title": "Peru and South Korea sign memorandum on cooperation to promote trade - Agencia Andina",
-      "summary": "Перу та Південна Корея офіційно підписали меморандум про співпрацю, спрямований на сприяння розвитку двосторонньої торгівлі. Ця дипломатична угода зафіксована агентством Agencia Andina та свідчить про намір обох держав поглибити економічні зв'язки. Документ встановлює рамки для подальшої взаємодії у сфері зовнішньоекономічної діяльності, що є конкретним кроком у міжнародних відносинах між країнами Латинської Америки та Азії.",
-      "source": "Treaties & Agreements",
-      "publisher": "Agencia Andina",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZU9FS1RVejRSOWVoMzVzOW1HdVhCeUFCaHJDYlpSNFJlNkR4MVUzMzA4RXhDY0VBV0dfSnpwYmpBUGVkNzVQR1ZkdFZlQ0NaOVZYV1UwQXlzMWI1cnRtRm5HV3M4SnhaTmlfNDhhVDQwbVhlRXNGcXNVZTdUY3N1MDJwVTZjUkhFM0pKX3pYUk5JWEx5dEVTMkpSN1ZsdjIwWUJ0bWdzNlplWGtWbzNiNjlkaUM",
-      "published": "2026-12-18T21:35:37+00:00"
-    },
-    {
-      "title": "Високочастотна мікрохвильова зброя протидії дрон-розмноженню зробить перший розгорток на базі США",
-      "original_title": "Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment",
-      "summary": "Epirus’ HPM‑система Leonidas, що працює на галіємі-нітридових напівпровідниках, буде активна на американській базі до Різдва, знищуючи несанкціоновані дрони. Перший розгорток – Fort Bliss, Техас, і очікується, що система збере дані про ефективність, витрати й експлуатаційні практики, що може підвищити оборонну готовність США.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
-      "published": "2026-12-18T21:39:15+00:00"
-    },
-    {
-      "title": "Перший американський офіцер ПС отримав звільнення за совістю після війни з Іраном",
-      "original_title": "Перший американський військовий домігся звільнення зі служби з міркувань совісті після початку війни з Іраном",
-      "summary": "Офіцер Повітряних сил США Алехандро Муніс, який проходив підготовку пілота на авіабазі Венс, подав заяву про звільнення за совістю після початку конфлікту з Іраном і отримав схвалення через дев'ять місяців. Його рішення підкреслює зростаючу готовність Пентагону розглядати індивідуальні моральні заперечення щодо участі у конкретних війнах, що може вплинути на процеси відбору та підготовки військових кадрів. Це також сигналізує про можливе збільшення кількості подібних заяв у майбутньому, особливо в умовах ескалації регіональних конфліктів.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/pershyy-amerykanskyy-viyskovyy-domihsia-zvilnennia-zi-sluzby-z-mirkuvan-sovisti-pislia-pochatku-viyny-z-iranom",
-      "published": "2026-12-18T22:02:13+00:00"
-    },
-    {
-      "title": "Ліцензійні офіцери 153‑го підрозділу відвідали підземний центр управління надзвичайними ситуаціями в Альбані, Нью‑Йорк",
-      "original_title": "Bunker Talk: Let’s Talk About All The Things We Did And Didn’t Cover This Week",
-      "summary": "18 військових‑офіцерів‑зв'язків 153‑го командування провели візит до підземного бункера державного центру управління надзвичайними ситуаціями в Альбані, штат Нью‑Йорк. Мета візиту — ознайомитися з організацією координації реагування між державними агентствами та армійськими підрозділами. Такий обмін досвідом підвищує готовність до спільних операцій у випадку великих надзвичайних подій та зміцнює цивільно‑військову взаємодію.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-220",
-      "published": "2026-12-18T23:20:00+00:00"
-    },
     {
       "title": "Російський генерал звинуватив НАТО у підготовці блокади Калінінграда",
       "original_title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat?",
@@ -460,6 +419,16 @@
       "published": "2026-12-20T12:09:49+00:00"
     },
     {
+      "title": "Як має виглядати правильна торгівля зброєю для України",
+      "original_title": "\"Правильна\" торгівля зброєю: як це має виглядати для України - Defense Express",
+      "summary": "У статті розглядаються ключові принципи ефективної та прозорої торгівлі озброєнням: дотримання міжнародних норм, координація між урядовими структурами та постачальниками, а також мінімізація корупційних ризиків. Окрему увагу приділено механізмам контролю якості та сумісності нових систем зі вже існуючими військовими платформами України. Такі підходи можуть підвищити оперативну готовність та швидкість інтеграції закуплених технологій у бойові дії.",
+      "source": "Defense Express",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYnVnNDhsSExsZzIyUFRjRktWMWt1SEZYRGVIZDE5RWVxUHpEU0dSVjNUQURKVThuVmZQejQtNl9HUnJHQTJIYmx5VjRFNERKTUs0ekVaT1oyRjlkQXBTOVY2b0h6Nm1rcXpBRFN1b1pxSjRYMFBUUGpzbTd2eWljU1VhSGpLdXJoeU5IcW9zLTlic2ljaXhDY0h2bWdCSGd5dFhVSFhCYnpLUUpWT0M0WURoblJtQQ",
+      "published": "2026-12-20T12:55:00+00:00"
+    },
+    {
       "title": "ВМС Індії ввели в експлуатацію корабель АСВ «INS Amini» та підводно-спортивний корабель",
       "original_title": "Indian Navy Commissions ASW Shallow Water Craft INS Amini and Diving Support Craft",
       "summary": "Корабель АСВ «INS Amini» призначений для боротьби з підводними човнами в прибережних водах, оснащений сонарною системою та мінометами. Підводно-спортивний корабель DSC A22 забезпечує технічну підтримку підводних операцій, включаючи підводне розвідку та ремонт. Ці нові судна підвищують здатність ВМС Індії вести операції в мілководних зонах і підтримувати підводні сили.",
@@ -518,6 +487,26 @@
       "channel": "economy",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYThNMHZPVjVrWG93WUdsamZqRG1mOEt5Um83OFpaMFhIaUw0VjhXd3FsSmR6SGpUN2w5U19yRjE0MmJfNWlabkExNlVsRVFYMXhESzhZOGJZSFBka1BPdkxKMzkxRmdYME9sTmR5bmk5Rk9DVC1LS0dKUWZvYWYwM09PYTQ0ZFlQZVRlSmV5ZFNINXlrT2F3T3ExODY3NFFudi1FZml6TXR1U19MTVlpV0tVdW8",
       "published": "2026-12-20T14:23:34+00:00"
+    },
+    {
+      "title": "У Китаї, ймовірно, зафіксували новий невідомий однопоточний винищувач",
+      "original_title": "У Китаї, ймовірно, зафіксували новий невідомий винищувач",
+      "summary": "У мережі з'явилися непідтверджені фото та відео літака, який може бути прототипом концепції Light Dual Mode Fighter (LDMF) – легкого однопоточного винищувача з можливістю короткого або вертикального зльоту і посадки. За даними експертів, це може бути багатофункціональна платформа, орієнтована на експорт і здатна працювати як пілотований та безпілотний апарат. Якщо проєкт підтвердиться, він може розширити можливості китайської авіації у сегменті легких бойових літаків та підвищити конкурентоспроможність на зовнішньому ринку.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/u-kytayi-yomovirno-zafiksuvaly-novyy-nevidomyy-vynyshchuvach",
+      "published": "2026-12-20T16:25:57+00:00"
+    },
+    {
+      "title": "Радіолокаційна станція «Холм» виявлена під Петербургом: координати та характеристики",
+      "original_title": "Одна з новітніх російських РЛС «Холм» стоїть під Пітером — дослідження Мілітарного",
+      "summary": "«Мілітарний» за допомогою супутникових знімків ідентифікував нову радіолокаційну станцію «Холм» у Ленінградській області (59.53684, 30.65028). Система призначена для виявлення низьковисотних цілей, зокрема БПЛА, і оснащена нерухомою антеною, що забезпечує круговий огляд без механічного обертання. Це підвищує можливості Росії контролювати повітряний простір над північним заходом країни та ускладнює роботу українських безпілотників.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/odna-z-novitnikh-rosiyskykh-rls-kholm-stoyit-pid-piterom-doslidzennia-militarnoho",
+      "published": "2026-12-20T17:21:23+00:00"
     }
   ]
 }

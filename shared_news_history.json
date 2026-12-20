@@ -1,28 +1,17 @@
 {
   "links": [
-    "http://africanews.com/2026/12/18/mauritius-and-uk-agree-roadmap-on-chagos-islands-future",
     "http://africanews.com/2026/12/20/violence-and-insecurity-driving-ebola-outbreak-who-chief-warns",
-    "https://army-technology.com/news/germany-israel-missile-deal",
-    "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns",
     "https://breakingdefense.com/2026/12/from-the-departure-of-two-top-army-leaders-to-a-new-campaign-plan-2026-in-review",
-    "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help",
-    "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines",
     "https://breakingdefense.com/2026/12/when-high-density-edge-computing-requires-a-different-thermal-management-approach",
     "https://defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls",
-    "https://defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy",
     "https://defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units",
-    "https://defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components",
-    "https://defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners",
-    "https://defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator",
-    "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster",
     "https://defensescoop.com/2026/12/18/gao-report-military-operations-southern-border",
-    "https://gov.uk/government/speeches/this-resolution-provides-clarity-on-the-timeline-for-unifils-withdrawal-uk-explanation-of-vote-at-the-un-security-council",
     "https://middleeasteye.net/live-blog/live-blog-update/hezbollah-says-un-resolution-ignores-israeli-occupation-south-lebanon",
     "https://middleeasteye.net/news/france-moves-normalise-ties-israel-without-demanding-concessions-palestine",
     "https://militarnyi.com/uk/news/administratsiia-trampa-v-obkhid-konhresu-prodast-izrayiliu-zbroiu-na-mayze-7-miliardiv",
-    "https://militarnyi.com/uk/news/brazyliia-dovede-chyselnist-gripen-e-do-52-shtuk-do-2036-roku-vze-dozamovyla-16-odynyts",
     "https://militarnyi.com/uk/news/drony-atakuvaly-try-sudna-bilia-rumuniyi-odne-z-nykh-priamuvalo-do-ukrayiny",
     "https://militarnyi.com/uk/news/kolumbiia-zvernulasia-do-ukrayiny-po-dopomohu-dlia-stvorennia-antydronovoho-shchyta",
+    "https://militarnyi.com/uk/news/krymskyy-mist-pislia-nichnoyi-ataky-deformuvalasia-zaliznychna-arka",
     "https://militarnyi.com/uk/news/na-krymskomu-mostu-rozibraly-odnu-iz-zaliznychnykh-koliy-pid-obyiznu-avtodorohu",
     "https://militarnyi.com/uk/news/pershyy-amerykanskyy-viyskovyy-domihsia-zvilnennia-zi-sluzby-z-mirkuvan-sovisti-pislia-pochatku-viyny-z-iranom",
     "https://militarnyi.com/uk/news/ponad-400-rosiyskykh-viyskovykh-zahynuly-abo-znykly-bezvisty-pislia-povernennia-z-polonu",
@@ -32,12 +21,9 @@
     "https://militarnyi.com/uk/news/u-ssha-prezentuvaly-pershyy-f-35-dlia-sinhapuru",
     "https://navalnews.com/naval-news/2026/12/canada-names-second-jss-future-hmcs-preserver",
     "https://navalnews.com/naval-news/2026/12/fincantieri-leonardo-italian-navy-ags-sigint-ship",
-    "https://navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships",
     "https://navalnews.com/naval-news/2026/12/hii-delivers-uss-arkansas-ssn-800-us-navy",
     "https://navalnews.com/naval-news/2026/12/taiwan-kang-ding-class-frigate-hua-yang-vls",
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbG0tTmlxQW1RbEFCYmFFRTJ1aTVYQUZ6WHltdUFMUkxoRjRNZXBDcW1SSzhfeGZUb09EalVXcFhiRE81UzVHOWllUEQyN3U2NENQTVdGYUxyMnZnRnJWWExVdDlpRXVmYkNJZ0hHS2pSbGJwN2JISGVrMUxKdjdXUHRHWHNDektFNVNqbUV3S1M0d2lPVlA3Vi11a19XMkxfUEJrczM5RS1TNWJDZkdySGtDWGJLdDViTnIwcW93TXFVUVBJdGl6ckxxUkZyc0k3X0dSdQ",
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOFpVdWhubkJXVU52R3Foc0R3SlU3LTR1LXZhd3dpbVFzMlRaRF8wYUpySVlCQnJsZUxDRm9GSDhla0J4NDZtOHVybElLc3JaS1ZoMmhka0tQSHlLckExUU1hUkdtNnZyZUxvU2lQV2JqTEU5R3h1R2thanNnUGFTY0Izc1BkN1E2eko4dVNxZnFZc1RhdVQ4OEhNTnNtYWo3TnVLM29fYkpTVS00VllhNjQ4cFlYTnQxbHBsVUh0UkpxeG9UQXZuckdqVXlFdEh4N182MDE4RFJ2SnZXLXROalNR",
-    "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUkZ2cWpyX1pmdW5yaG9yMVRCZGJuampYbmdHOWkzMnlDNm9WZnVYdE1Zem95WGZlRlFUMUE0ZTl3cktMVWJ2RXZweW45ajhlLUlHMWhIV3VuUWx6NE5wNHUxVlhSMVdybWZwQjJ2ZHhQNXlWRl80ck1tOEE5SHB2VlN2UWtLaTEtbnYzY2doRE9UNjc0STN1blRiaElwUU1HeWxTOXJiSGNnZk9WTlZWQzBwM3RYVHpiV29rOXB3YlZyZk1Iam5CeFZObG9oZU5EU1VyUzVITXFEaENmVmhhanM3U0x5WHlr",
     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZGs1c3VWQnVvc05PWVFKalNFdEVodTktNzhKdl9JSk1yY3lwZGxHc0IzcHZxaUNuUUdQTlk1d3dXTTVmR0JuR29WR2trNDFpQ2w2SzNJdGI4UXhoOGs3c1BuSlpzTHJkSTNaZnBqTzI5TUJFLWtBRmx1UXRWeVRBLU0tcXA3a1dEUDBTa3hESTZoX3Vna2lTRmp6VVBwUWFYU3NjVDJ3SEdkOG15ZVdPYWZkSnNCUXI5bzRfMWtoNTBYb0dIOHBSYVNWZGZsZVo0M3pabzE3bUhMcmt1R2p5Z1dKNlg3YmFxenZtejRVZXk",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tMHB2NGJWdlRKZlNFSm5ad3JNQ0hJWWNfdS1pWXdJV2VpdFBROGNuTzYtN2ZpT05hYzBxN0NOR3RHTm1IMzM5b0lpamxYSXhELXZ1cU9LektDLVVZbFFmd1F1b9IBaEFVX3lxTE10VmM4QmN0U1gxaC1pR09WUEk0MFFxd3FHN3pyRDEtQWJwMTFoTGpmY1IwZmRiczVQczIzTjBKUFdIeUd5akprYzBGaWtBNXo5eE9BRGJoanhUdC1zc0d2ODVkX0VpZVNB",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IVXYyaVlCNDd5a2xYaklvaHlzOWo1aGdfQk53Tk5GdW9fVm9aSEpxXzloWnNFM0p4b05pSmY5d2h6WHFEMXFQazJNMy1FV0VQYTRwa1B1OEFMMnEwU2VTbQ",
@@ -55,198 +41,15 @@
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV3pOZ3RPVWg2VEdyX3FTWlpzdW5aV0RCaEtWX192MUdLbnpsQlpWaWhUY2VWTG8tTnpra3Y2MDRGM09MeE9oOC1ZUWkzcGxJNHVZT2ZfM1RYVWRYcjNMSTZka2pSc2FIUDI2U0NJTk82Q25nNjlCMXhnLUZudEg1a0RGRWdMYW9PN2FnRUdKRGktUGF5bVhibUI1YzJ2ZXFiZWJ4ejYyUVA5SWowNFQ3Tw",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZU9FS1RVejRSOWVoMzVzOW1HdVhCeUFCaHJDYlpSNFJlNkR4MVUzMzA4RXhDY0VBV0dfSnpwYmpBUGVkNzVQR1ZkdFZlQ0NaOVZYV1UwQXlzMWI1cnRtRm5HV3M4SnhaTmlfNDhhVDQwbVhlRXNGcXNVZTdUY3N1MDJwVTZjUkhFM0pKX3pYUk5JWEx5dEVTMkpSN1ZsdjIwWUJ0bWdzNlplWGtWbzNiNjlkaUM",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw",
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQlUyd2NqZlhmT3JkQ3p3bmh6SDFZTEZtNUZoSTZTa21nRzZlRkFzM2JXb0FzWTdycjEtUDJoWF8tTnFCbGdQZjVielpRbEpHVlJiR0xkbjJlVTFvY2I4OFk4YllDal9aTzRVWC1USl9taGlmdzJ3N2ZEUjlYdWdEeXdzOGJqQkczenZhZ1RpcXlFQWNyaV94M0ViWE42YjdhWEhkNEt2QS12cjN4YWVSdmxwT190UWNZMUxVRXB5S1J4Zw",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMG1Ka29PM0N2Y05ZT0ZBX3pDc1RZUWV4YnR4cUFpRXNQWkdtUEU3NUdCMWJwQTE2aXJXLXhNcExoQXdfTmVlMmw3RTZDNDdEeGlvbWZDd1FpMVFab252cVNBODZPYnRucVpROUxrOGFLUWhGcGtGenpzbW5hckpUWWxBQUZYekRGM1d0REF6VzAzSlZtRlhTNEhEVGhtMVBPRXJLR0JELXltVzQzUXk0QkRwTmFRV0p4WGhpZ1lLUjk2M3c",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnktdUxZODBuS1EwekFtRGZ2MkxfV0NKSHA1YUpLcm5vZHlEQVFJckVFTTVLRGYxc0dZZkN5NG9BeTNQM0ZvbVJITm9PWVhDZ043dTRWR09udkktMk9jTUZpanNSOFFhd1MxWTdPdEl4b2d4MEFCSnl1cVpYVEFrZGdjNkFpYVdZUGNUaS1aLXdJU3R2VXRJSElpcDRFSURZako2eF9XZDZXNjhDV3JvTlJKSDV5a0R4RkNObFRYckZxY2FGV09ITTR3",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUElWUmNhS1FuM0F6eUY0VktBdk9MN1VObi1uRi04ZC1hS1ljdU9jTFF2ZnBTMXdudTdlWC1YTFMxWkFmVkN0WnFldnFkS1pyT3lHWnpMbDRpV1UzTHAtd0tWUDZiUVVuZDBQaUlzalBXeVl0TGRnQl83S2tnRVVaOHp3cEQzd0taTWVYYlVyZENqSFV6Q0NWQU1adVh3QzVOTlhYZmpFdTgwZVg5ZVpoSXpZZjlFemw2d25mWXpsNmhvempCM0pEaGVMQTDSAdIBQVVfeXFMUFZCendwaEdFQ280bEJvSk9PSHE2cTdXV0gxNHNBQ3IwVEpGclYwZmJHRTlydV8yU19SMUFUQmd2WktMNndRT1haOVo1N0NMZWZwamxndEdRV1VfdS1OMjBieEdpVXFQdDJMUzkwcmROLTY2bkRtbUp0a19ERnhCTHlvUlJKY1lPaXBLdS1odnZIQUJkcTZfZWNaU3RGSm1nV252Y1dlaTZMcWR3WlluSUtQdUhHZmhGMXZSajZCaDd0MTc3bTNMaDZZYlRTQjBDTmZB",
     "https://twz.com/air/are-russian-logistical-movements-into-its-kaliningrad-exclave-a-threat",
     "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-220",
     "https://twz.com/news-features/swarm-zapping-high-power-microwave-weapon-to-make-first-u-s-base-deployment",
-    "https://twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
     "https://twz.com/nuclear/sentinel-icbm-surging-costs-in-the-crosshairs-of-incoming-house-armed-services-committee-chair",
     "https://twz.com/sea/german-bid-to-sell-the-u-s-navy-new-frigates-expands-with-tampa-shipyard-plan"
   ],
   "recent_posts": [
-    {
-      "title": "Британія не шукає заміну Wildcat AH1, що спише у 2027, чи замінять їх БПЛА",
-      "original_title": "Чому Британія не шукає заміну вертольотам Wildcat AH1, які спише у 2027 році, та чи зможуть їх замінити БПЛА - Defense Express",
-      "summary": "Великобританія оголосила, що не планує закуповувати нові вертольоти Wildcat AH1, які будуть виведені з експлуатації у 2027 році. Замість традиційного підкріплення розглядаються безпілотні літальні апарати, що можуть забезпечити швидку реакцію і зменшити витрати на обслуговування. Це рішення може вплинути на морську авіаційну готовність, але підвищить гнучкість та зменшить експлуатаційні витрати.",
-      "source": "Defense Express",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUkZ2cWpyX1pmdW5yaG9yMVRCZGJuampYbmdHOWkzMnlDNm9WZnVYdE1Zem95WGZlRlFUMUE0ZTl3cktMVWJ2RXZweW45ajhlLUlHMWhIV3VuUWx6NE5wNHUxVlhSMVdybWZwQjJ2ZHhQNXlWRl80ck1tOEE5SHB2VlN2UWtLaTEtbnYzY2doRE9UNjc0STN1blRiaElwUU1HeWxTOXJiSGNnZk9WTlZWQzBwM3RYVHpiV29rOXB3YlZyZk1Iam5CeFZObG9oZU5EU1VyUzVITXFEaENmVmhhanM3U0x5WHlr",
-      "published": "2026-12-18T14:51:00+00:00"
-    },
-    {
-      "title": "Перегляд закупівель Пентагону затримується: союзники США можуть допомогти",
-      "original_title": "The Pentagon’s acquisition overhaul is stalling. America’s allies can help.",
-      "summary": "Гос­відповідальність GAO виявила, що реформи закупівель Пентагону залишаються в основному статичними, а нові програми все ще потребують понад 12 років для впровадження. Тільки 0,5 % бюджету на нові системи йде до стартапів, що підкреслює ефективність існуючої бюрократичної структури. Автор пропонує розширити модель AUKUS, створивши ADTF, щоб дозволити союзникам швидко обмінюватися технологіями без складних ліцензій, що може скоротити час розробки та підвищити оперативну готовність США.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/the-pentagons-acquisition-overhaul-is-stalling-americas-allies-can-help",
-      "published": "2026-12-18T15:09:00+00:00"
-    },
-    {
-      "title": "Маврикій та Велика Британія погодили дорожню карту щодо майбутнього Чагосу",
-      "original_title": "Mauritius and UK agree roadmap on Chagos Islands’ future",
-      "summary": "Прем'єр-міністр Маврикію Навінчандра Рамгулам повідомив у п'ятницю, що Маврикій погодив дорожню карту з Великою Британією щодо процесу повернення стратегічних островів Чагос в Індійському океані. На цих островах розташована спільна військова база США та Великої Британії, яка розміщена на атолі Дієго-Гарсія. Угоду спрятовано на вирішення майбутнього статусу архіпелагу та врегулювання дипломатичних питань між двома державами щодо цієї території.",
-      "source": "Africanews",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "http://africanews.com/2026/12/18/mauritius-and-uk-agree-roadmap-on-chagos-islands-future",
-      "published": "2026-12-18T15:31:43+00:00"
-    },
-    {
-      "title": "Щоб будувати дрони для фронту, треба бути на фронті",
-      "original_title": "To build drones for the front lines, you have to go to the front lines",
-      "summary": "Українські підрядники планують виготовляти безпілотники безпосередньо біля лінії фронту, щоб швидко адаптувати їх під вимоги бойових підрозділів. Такий підхід дозволяє мінімізувати час доставки та враховувати специфічні умови, зокрема відсутність GPS‑сигналу, що змушує розробляти автономні навігаційні системи. Це підвищить оперативність розвідки та ударних можливостей у реальному часі.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/to-build-drones-for-the-front-lines-you-have-to-go-to-the-front-lines",
-      "published": "2026-12-18T15:39:00+00:00"
-    },
-    {
-      "title": "Фінський флот обирає ізраїльську артилерію ATMOS замість стаціонарних прибережних гармат",
-      "original_title": "Finland’s Navy picks Israeli ATMOS artillery to replace fixed coastal guns",
-      "summary": "Фінляндія вибрала ізраїльську самохідну артилерію ATMOS для заміни фіксованих прибережних гармат. Система ATMOS — 155‑мм самохідний гаубичний комплекс на гусеничному шасі, що забезпечує високу мобільність, швидку реакцію та можливість інтеграції у мережеве управління. Це підвищить гнучкість і ефективність прибережної оборони Фінської морської сили.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/finlands-navy-picks-israeli-atmos-artillery-to-replace-fixed-coastal-guns",
-      "published": "2026-12-18T15:51:34+00:00"
-    },
-    {
-      "title": "США підписали контракт на $500 млн з DZYNE для розширення арсеналу протидії дронам",
-      "original_title": "U.S. military adding to counter-drone arsenal via $500M contract award to DZYNE",
-      "summary": "Pentagon уклав контракт типу IDIQ на $500 млн з DZYNE Technologies для постачання комерційних систем протидії безпілотникам та малим безпілотникам, включаючи портативні системи Dronebuster. Угода передбачає перший замовлення на понад $860 тис. для західного командування армії, що підвищить мобільність та швидкість реагування на загрози дронів у рамках ініціативи Domestic Shield. Додання технологій до онлайн‑ринку C‑UAS спростить закупівлі та пришвидшить модернізацію протидії безпілотникам у збройних силах США.",
-      "source": "DefenseScoop",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensescoop.com/2026/12/18/army-500m-contract-dzyne-counter-uas-dronebuster",
-      "published": "2026-12-18T16:07:05+00:00"
-    },
-    {
-      "title": "RTX передала підряд GM на виготовлення компонентів ракет Tomahawk",
-      "original_title": "RTX awards subcontract to GM for Tomahawk missile components",
-      "summary": "RTX підписала підряд з підрозділом оборони General Motors на виготовлення деталей для ракет Tomahawk у рамках 7‑річного контракту на $22,9 млрд, виданого Raytheon. Tomahawk — довготривала керована крилата ракета, що використовується США проти наземних і морських цілей. Залучення виробничих потужностей автопрому може прискорити серійне виробництво та підвищити здатність США до довготривалих ударних операцій.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components",
-      "published": "2026-12-18T16:10:00+00:00"
-    },
-    {
-      "title": "Бразилія замовила ще 16 винищувачів Gripen E, загальна кількість – 52 до 2036 року",
-      "original_title": "Бразилія доведе чисельність Gripen E до 52 штук до 2036 року. Вже дозамовила 16 одиниць",
-      "summary": "Saab підписала угоду на постачання 16 додаткових Gripen E (JAS 39) вартістю 2,15 млрд доларів, що підвищить загальну кількість літаків у бразильському флоті до 52 до 2036 р. Окрім 28 одиничних Gripen E, контракт включає і двомісні Gripen F, розширюючи можливості ПВО та підвищуючи локальну виробничу базу в Бразилії. Це зміцнює стратегічне партнерство Saab‑Бразилія та забезпечує країні сучасну надзвукову авіацію для заміни старих F‑5.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/brazyliia-dovede-chyselnist-gripen-e-do-52-shtuk-do-2036-roku-vze-dozamovyla-16-odynyts",
-      "published": "2026-12-18T16:11:51+00:00"
-    },
-    {
-      "title": "Fincantieri і Leonardo створять розвідувальні кораблі для Італії та отримають контракт на американські десантники",
-      "original_title": "Fincantieri tapped to build spy ships for Italy, landing vessels for the US Navy",
-      "summary": "Італійський флот отримає до двох нових розвідувальних суден AGS довжиною 121 м, водотоннажністю 8 300 т, оснащених безпілотними підводними, повітряними та поверхневими апаратами, гелікоптером NH90 та системою управління SADOC 5; їх поставка запланована до 2034‑2035 рр. Fincantieri підписала контракт на будівництво чотирьох американських десантних кораблів класу McClung‑LSM з можливістю додати ще три судна, що підвищить можливості ВМС США у швидкій амфібійній доставці та підвищить загальну вартість програми понад 2 млрд $, що зміцнює оборонний потенціал обох країн.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/global/europe/2026/12/18/fincantieri-tapped-to-build-spy-ships-for-italy-landing-vessels-for-the-us-navy",
-      "published": "2026-12-18T16:31:25+00:00"
-    },
-    {
-      "title": "Німеччина підписала $5 млрд угоду з Ізраїлем про закупівлю та виробництво ракет",
-      "original_title": "Germany signs $5bn missile procurement, production agreements with Israel",
-      "summary": "Німеччина підписала угоди на близько $5 млрд для придбання точних наземних ракет з Ізраїлю та створення їх виробничих потужностей у країні. Це дозволить Bundeswehr розширити запаси далекобійної вогневої потужності та забезпечити власне виробництво стратегічних боєприпасів. Очікується підвищення бойової готовності та зменшення залежності від зовнішніх постачальників у довгостроковій перспективі.",
-      "source": "Army Technology",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://army-technology.com/news/germany-israel-missile-deal",
-      "published": "2026-12-18T16:36:45+00:00"
-    },
-    {
-      "title": "Вірменія та Марокко погодили безвізовий режим для власників офіційних паспортів",
-      "original_title": "Armenia Approves Visa Waiver Agreement With Morocco for Official Passport Holders - Morocco World News",
-      "summary": "Вірменія офіційно схвалила угоду про скасування візових вимог з Марокко для власників офіційних паспортів. Відповідне рішення ухвалено на основі двосторонніх домовленостей між двома державами, що передбачає спрощення дипломатичних та службових поїздок.",
-      "source": "Treaties & Agreements",
-      "publisher": "Morocco World News",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSnktdUxZODBuS1EwekFtRGZ2MkxfV0NKSHA1YUpLcm5vZHlEQVFJckVFTTVLRGYxc0dZZkN5NG9BeTNQM0ZvbVJITm9PWVhDZ043dTRWR09udkktMk9jTUZpanNSOFFhd1MxWTdPdEl4b2d4MEFCSnl1cVpYVEFrZGdjNkFpYVdZUGNUaS1aLXdJU3R2VXRJSElpcDRFSURZako2eF9XZDZXNjhDV3JvTlJKSDV5a0R4RkNObFRYckZxY2FGV09ITTR3",
-      "published": "2026-12-18T16:56:54+00:00"
-    },
-    {
-      "title": "Fincantieri отримала контракт на $1,2 млрд для будівництва американських десантних кораблів",
-      "original_title": "Fincantieri Wins $1.2 Billion Contract for U.S. Navy Landing Ships",
-      "summary": "Fincantieri Marine Group, підрозділ компанії в США, обрано головним верфем для програми Landing Ship Medium (LSM) Військово‑морського флоту США. За підписаним договором з TOTE Services буде збудовано чотири десантні кораблі класу McClung, загальною вартістю близько 1,2 млрд доларів. Нові LSM забезпечать підвищену вантажопідйомність і швидкість розгортання морської піхоти, що посилить можливості амфібійних операцій ВМС США.",
-      "source": "Naval News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships",
-      "published": "2026-12-18T17:12:16+00:00"
-    },
-    {
-      "title": "Україна знову атакувала залізничну частину мосту Керчь",
-      "original_title": "Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span",
-      "summary": "Українські сили вдарили по залізничному розділу мосту Керчь, за даними слідства, пошкоджено понад 100 м треку та частину арки. Залізнична секція важча для знищення, тому ймовірно, що удар не призведе до повного припинення руху потягів, але тимчасово обмежить транспортний потік.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span",
-      "published": "2026-12-18T17:29:09+00:00"
-    },
-    {
-      "title": "Сенатор критикує Трампа за підтримку Путіна у переговорів про Україну",
-      "original_title": "President is ‘dead wrong’ for supporting Putin in Ukraine negotiations: senator",
-      "summary": "Сенатор Тім Тіллс, Р-н КН, критикує Трампа за підтримку Путіна у переговорів про Україну, заявивши, що це суперечить американським інтересам. Його заяви підкреслюють розрив у зовнішній політиці США, що може знизити вплив США у переговорному процесі. Це може вплинути на рішення про військову допомогу Україні, оскільки підтримка Путіна розмножує внутрішній розкол.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/video/2026/12/18/president-is-dead-wrong-for-supporting-putin-in-ukraine-negotiations-senator",
-      "published": "2026-12-18T17:36:40+00:00"
-    },
-    {
-      "title": "Вироблено 500 бронетранспортерів Patria 6x6 для ЗСУ та Європи",
-      "original_title": "Для ЗСУ та Європи вже виготовили 500 БТР Patria 6x6 та як правильно оцінити темпи виробництва - Defense Express",
-      "summary": "У виробництві вже досягнуто 500 одиниць бронетранспортерів Patria 6x6, які призначені як для ЗСУ, так і для країн Європи. Ці БТР оснащені бронею класу STANAG 4569 рівня 3, мають вантажопідйомність до 10 тонн та двигун потужністю 300 к.с., що забезпечує швидкість до 100 км/год на дорозі. Масове постачання підвищить мобільність підрозділів, дозволяючи швидко переміщати особовий склад і техніку в умовах активних бойових дій.",
-      "source": "Defense Express",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOFpVdWhubkJXVU52R3Foc0R3SlU3LTR1LXZhd3dpbVFzMlRaRF8wYUpySVlCQnJsZUxDRm9GSDhla0J4NDZtOHVybElLc3JaS1ZoMmhka0tQSHlLckExUU1hUkdtNnZyZUxvU2lQV2JqTEU5R3h1R2thanNnUGFTY0Izc1BkN1E2eko4dVNxZnFZc1RhdVQ4OEhNTnNtYWo3TnVLM29fYkpTVS00VllhNjQ4cFlYTnQxbHBsVUh0UkpxeG9UQXZuckdqVXlFdEh4N182MDE4RFJ2SnZXLXROalNR",
-      "published": "2026-12-18T17:56:00+00:00"
-    },
-    {
-      "title": "Україна представила приціл, що дозволяє солдатам оглядати кутки",
-      "original_title": "Ukraine unveils rifle sight that lets soldiers see around corners",
-      "summary": "Модульний приціл, що підключається до стандартних автоматів і СМГ, використовує дві камери – денну та термальну, і передає живий відео-стрим на монокуляр, встановлений на шолом. Камера автоматично рівняє зображення, що дозволяє точно влучати з безпечної позиції, а також перемикатися між режимами. Цей інструмент підвищує обізнаність у CQB, зменшує ризик відкриття тіла і може бути розширений AI‑модулем для знищення дронів.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/industry/techwatch/2026/12/18/ukraine-unveils-rifle-sight-that-lets-soldiers-see-around-corners",
-      "published": "2026-12-18T17:57:06+00:00"
-    },
-    {
-      "title": "Велика Британія підтримала резолюцію РБ ООН щодо виведення UNIFIL з Лівану",
-      "original_title": "This resolution provides clarity on the timeline for UNIFIL’s withdrawal: UK Explanation of Vote at the UN Security Council",
-      "summary": "Постійна представниця Великої Британії при ООН Сара Макінтош оголосила про голосування Лондона на підтримку резолюції Ради Безпеки ООН щодо виведення тимчасових сил ООН у Лівані (UNIFIL). Документ визначає чіткі часові рамки поетапного виведення місії та завдання щодо підтримки стабільності на півдні Лівану. У британському представництві також привітали рішення Ради Безпеки повернутися на початку 2027 року до обговорення подальшої багатосторонньої підтримки країни.",
-      "source": "FCDO (Британія)",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "https://gov.uk/government/speeches/this-resolution-provides-clarity-on-the-timeline-for-unifils-withdrawal-uk-explanation-of-vote-at-the-un-security-council",
-      "published": "2026-12-18T18:12:35+00:00"
-    },
-    {
-      "title": "Міністр закордонних справ Саудівської Аравії провів переговори щодо Гази в Берліні",
-      "original_title": "Saudi foreign minister joins regional counterparts in Berlin for talks on Gaza - Arab News",
-      "summary": "Міністр закордонних справ Саудівської Аравії прибув до Берліна, де зустрівся з регіональними колегами для проведення переговорів щодо ситуації в секторі Газа. Подія відбулася за участю представників регіону в столиці Німеччини з метою обговорення поточних питань регіональної безпеки та дипломатичних кроків.",
-      "source": "Bilateral Meetings",
-      "publisher": "Arab News",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQlUyd2NqZlhmT3JkQ3p3bmh6SDFZTEZtNUZoSTZTa21nRzZlRkFzM2JXb0FzWTdycjEtUDJoWF8tTnFCbGdQZjVielpRbEpHVlJiR0xkbjJlVTFvY2I4OFk4YllDal9aTzRVWC1USl9taGlmdzJ3N2ZEUjlYdWdEeXdzOGJqQkczenZhZ1RpcXlFQWNyaV94M0ViWE42YjdhWEhkNEt2QS12cjN4YWVSdmxwT190UWNZMUxVRXB5S1J4Zw",
-      "published": "2026-12-18T18:26:35+00:00"
-    },
     {
       "title": "Rheinmetall планує будівництво нових фрегатів GMF140 у Флориді",
       "original_title": "German Bid To Sell The U.S. Navy New Frigates Expands With Tampa Shipyard Plan",
@@ -716,6 +519,16 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/ssha-shukaiut-instagram-dlia-rozvidky-z-personalizovanoiu-strichkoiu-ta-korotkymy-video",
       "published": "2026-12-20T07:35:46+00:00"
+    },
+    {
+      "title": "Кримський міст: нічна ракетна атака деформувала залізничну арку",
+      "original_title": "«Кримський міст»: після нічної атаки деформувалася залізнична арка",
+      "summary": "У ніч на 20 грудня українські FP‑5 «Фламінго» у керованому варіанті вразили залізничну арку Кримського мосту, деякі ракети влучили у бетонну опору, що призвело до суттєвої деформації арки. На супутникових знімках видно пошкодження арки з боку Керчі та сліди ураження полотна. Пошкодження арки може тимчасово ускладнити залізничне сполучення, що вплине на логістику та постачання в Крим.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/krymskyy-mist-pislia-nichnoyi-ataky-deformuvalasia-zaliznychna-arka",
+      "published": "2026-12-20T12:09:49+00:00"
     }
   ]
 }

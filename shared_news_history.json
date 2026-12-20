@@ -22,6 +22,8 @@
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbG0tTmlxQW1RbEFCYmFFRTJ1aTVYQUZ6WHltdUFMUkxoRjRNZXBDcW1SSzhfeGZUb09EalVXcFhiRE81UzVHOWllUEQyN3U2NENQTVdGYUxyMnZnRnJWWExVdDlpRXVmYkNJZ0hHS2pSbGJwN2JISGVrMUxKdjdXUHRHWHNDektFNVNqbUV3S1M0d2lPVlA3Vi11a19XMkxfUEJrczM5RS1TNWJDZkdySGtDWGJLdDViTnIwcW93TXFVUVBJdGl6ckxxUkZyc0k3X0dSdQ",
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQWhjNVVoTGJZNnU2eDJmMEpHMnNsYmFMWk02Qkk5N3A5ZDdfeTJwNW1jZ3duSG5GWkVmaExJR2dCdXVmYlJ1WjZqSU5DbG5HMHhRTWZpX2wxa2J1Z2l4NkE0OURDMEVSS21aa3k5N1BYWFZ6TTVkcF9XRkJnMzVKYUtMZDBNaTVtTTN0dEJkVkQwOFZTdGZPYjFNbVRBeVVTUGY0Yml5bXBucTh2NldjUmNWVnBia251SHhhWGtXZ0dMNVZnTWNDcXZzSGFCRFBXcFQxRFFJUGNnZWRaWnRIX3dIc1VRNG5VXzRz",
     "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZGs1c3VWQnVvc05PWVFKalNFdEVodTktNzhKdl9JSk1yY3lwZGxHc0IzcHZxaUNuUUdQTlk1d3dXTTVmR0JuR29WR2trNDFpQ2w2SzNJdGI4UXhoOGs3c1BuSlpzTHJkSTNaZnBqTzI5TUJFLWtBRmx1UXRWeVRBLU0tcXA3a1dEUDBTa3hESTZoX3Vna2lTRmp6VVBwUWFYU3NjVDJ3SEdkOG15ZVdPYWZkSnNCUXI5bzRfMWtoNTBYb0dIOHBSYVNWZGZsZVo0M3pabzE3bUhMcmt1R2p5Z1dKNlg3YmFxenZtejRVZXk",
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1aFg4a05XbE0ycXZIMmJWWFAzWUxxTnRDVGVfYksxQ0RMTGtPUWJhY3RUaWt3NFFVMlZ6S01qU0RadzlHbnUxQlNTZw",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrM2dYSXVrdFNIUnNTVXlLWF8yRDBuSExiajVFLTM2eEtGMFpIaE9CX2RPZjZBbEhlZUowbGliNFpvLUM1MFYwelVnaWp4cEpNTFNJd1pNWHM2amRLU3c",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tMHB2NGJWdlRKZlNFSm5ad3JNQ0hJWWNfdS1pWXdJV2VpdFBROGNuTzYtN2ZpT05hYzBxN0NOR3RHTm1IMzM5b0lpamxYSXhELXZ1cU9LektDLVVZbFFmd1F1b9IBaEFVX3lxTE10VmM4QmN0U1gxaC1pR09WUEk0MFFxd3FHN3pyRDEtQWJwMTFoTGpmY1IwZmRiczVQczIzTjBKUFdIeUd5akprYzBGaWtBNXo5eE9BRGJoanhUdC1zc0d2ODVkX0VpZVNB",
     "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IVXYyaVlCNDd5a2xYaklvaHlzOWo1aGdfQk53Tk5GdW9fVm9aSEpxXzloWnNFM0p4b05pSmY5d2h6WHFEMXFQazJNMy1FV0VQYTRwa1B1OEFMMnEwU2VTbQ",
     "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5icHltYlNsQUlZV2RvaWVNbkwzSGw0Wm5oYmN2anFueTBVY0Nzd0xzWXFiNHdDaDZhSndlQjJ0RjVMT210T21yX1o1NzdxN0VjbnVzdkpJNno5dVIxR2N1a19JSEtoWlVT",
@@ -507,6 +509,26 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/odna-z-novitnikh-rosiyskykh-rls-kholm-stoyit-pid-piterom-doslidzennia-militarnoho",
       "published": "2026-12-20T17:21:23+00:00"
+    },
+    {
+      "title": "Ербіль та Багдад продовжують прикордонні переговори без остаточної угоди",
+      "original_title": "Erbil-Baghdad border talks continue without final agreement: KRG Source - The New Region",
+      "summary": "Переговори між Ербілем та Багдадом щодо прикордонних питань тривають, проте сторони ще не досягли остаточної угоди. Про це повідомило джерело в Уряді регіону Курдистан (KRG). Діалог охоплює ключові адміністративні та безпекові аспекти взаємодії між центральною владою Іраку та регіональним урядом Курдистану, але наразі остаточних домовленостей не зафіксовано.",
+      "source": "Treaties & Agreements",
+      "publisher": "The New Region",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1aFg4a05XbE0ycXZIMmJWWFAzWUxxTnRDVGVfYksxQ0RMTGtPUWJhY3RUaWt3NFFVMlZ6S01qU0RadzlHbnUxQlNTZw",
+      "published": "2026-12-20T17:56:16+00:00"
+    },
+    {
+      "title": "МЗС Алжиру та США обговорили ситуацію в Західній Сахарі",
+      "original_title": "Western Sahara issue discussed in talks between Algerian Foreign Minister and US Assistant Secretary of State - وكالة الأنباء الصحراوية",
+      "summary": "Міністр закордонних справ Алжиру провів переговори з помічником державного секретаря США, під час яких сторони обговорили питання Західної Сахари. Ця дипломатична взаємодія зафіксована офіційним джерелом, що підтверджує активний діалог між Алжиром та Сполученими Штатами щодо цього регіонального конфлікту. Деталі домовленостей або конкретні результати зустрічі в наданому тексті не розкриваються.",
+      "source": "Bilateral Meetings",
+      "publisher": "وكالة الأنباء الصحراوية",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrM2dYSXVrdFNIUnNTVXlLWF8yRDBuSExiajVFLTM2eEtGMFpIaE9CX2RPZjZBbEhlZUowbGliNFpvLUM1MFYwelVnaWp4cEpNTFNJd1pNWHM2amRLU3c",
+      "published": "2026-12-20T18:34:57+00:00"
     }
   ]
 }

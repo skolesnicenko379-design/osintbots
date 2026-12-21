@@ -1,11 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZEV4SDVpaE5jVzVtSlNhYWtYbnV4QVZsbXB6VVlwcnlBOC1nSVhSVXdPblRPdENXYk5saGllN2tqTG94NVk1aHZLc0Uwc3ZRa3RZU0o4SXczd05GWWNKX2lmTG1PQ1gtNlZJVVpTWE5FYnZGdmoxdnNObXcwQ1pYNHozb29XeFVOSzNvV1JiM2RtVG9PTFFSelpsWWwtWFBseGtENlY2V1NaQk5ZVGVEMm5WdlF6UGQyX1VRZnZsbw?oc=5",
-    "https://www.consilium.europa.eu/en/press/press-releases/2026/10/16/media-advisory-employment-social-policy-health-and-consumer-affairs-employment-and-social-policy-council-of-19-october-2026/",
-    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTDQ2U3B4Z2RRLUZEbTlmQi1wRVZXVkdpbXNjRU9NR19lb1JvaGwydlpGeXA4YVhNMHVRQ1ZPZk9XRWRSR3Jpd215RG1HM2NhUE1NQ2FkaU1VZ0JzMXB2b3I0bFFwLVZ4ZDJNZVF5U1dmWjJqcVcwb0lpbEpOZ1RGc0g5ZlhhdkNDTi1QLVFyRzUtd2RuZVRFTmZ1ZVFuYkN3TWx6LUc5SlNMTXdPcjlWcm9sSmlkMktMZmJTeDh3LUVkdGhOMmg5eGdIems3NWtnOWJVYnF5bVZpVHVuWjd0bNIB5gFBVV95cUxQVmtyM0VZQmxzbVFuTzBNNTJYVGU3bjhuWDdESDFMTmtDNjkzWkxlMkNMb2JzVXltZ3NncTUxUE1oY2J6RmI4bVp0cjlEcjNXZ05sb3VMbTBReHFsRzNwbWNoZjllaFdBQW81RExUNFdwVmN3VV9xVFkyLUhrTzFGTjlFbDR1ZFFvUzcxcGxUYnl4ekhfakdLZmVjR2FpenFfczhmYS1ZMTQyNlRyRDVDcEdRbURkcXRSMXFwbHRsc2NyRDRxUGJsMk1kc29JS1dmODB4S2xxVDdQM0dIZ0F4a2VnTHpXQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUWt3OFNPeWc4TjlWb1dJZzJZMzF1ZUZ3X0tuYTM2aUx1R2pwV2YteTFRaktFaThkNk10Z3NQWHZudkhNWVZEeWJhVDJWWGNmakVDbjF3TU5HT05YTDBlY09Nb2ktOUtfZUFHOTJ6QWtyQTlZc0VSU21DOWR2d21rcTREaVpwdGVtNTJtTlhoakd3OWZrVlJaUE95alhYZ0JlZzZhZktTbVp3bDJWWjh3dEx2X3U?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEFNRV9lSkdZUnFpMUdmVEVjbzB1X2d2Y2VmeXZ0WVJuLWVnOUo1R2puWWJtRFc3RmNHVUI4YmVxVjhrNWZuQlFuZkl3ZWVpMkdoSndrVWs0WXBMdUZVdE5rTEZ1NHEtTmpTYXFiUTltbUx2WnZxRV9GM3Q2XzVnMVZiMzFiWmptQUxqcmxFaTRnSjR2Z05oRFRyY3NKSE9fMzcwaFBn?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdkFPSkx6UEp5R2NaRkxRRFViX3hhOFQ0ajM3VWxDZGVTajdSUkdoOUwtS1l3Y1ZmeFJBcXh0ME0yRzFZVEVYY1Vjc0RpOTRWbWd6Yk5yRTJqVGVKYl82ZzRxSkZyUWNMTjVTSjR1UUJxanVkX3ZibHhMRW0zd3pKS21vLWdXdjVQM2VzQ3AzeHpSSzFjZWJIaUlfZlBmWHhiN1JMblNSdWJPUzV0SndHT2t4aEQ5Z9IBvgFBVV95cUxQd3N2ek80QTZ3cUg1VlliTGg3SFh0WnZVYUN2aGkyT0luVTF4WGd2SE9leWtOaGNmMGJqby1NZFBCbXAwUmVnV2xuNWxQbWpxUUY4SHd4MlpZSzNyZ1ZfZ1RncFdzZDZhQVVHdUN1SVNHWDFkMm11LV9sWXNkSlloX1Y4ZHlaUzdJQTNxQ01peF93S1N4b2tMal9KOXFDS2Y1VVUyVDZERUZYYjN5b05HVlB6bWw5dnp1SmRYbkRB?oc=5",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOW5LS2JnMk04Z3BqMmlWRi1ia2NxUXJaR21PSnY1d080cXkxMTNjS3N1QmhHXzQwc3B6Y01mc0ZfX1lkRGZ4Sl9rVkVzc3NkTGlzb0FDb2lxRDJDZFgyWmRNdl9jT2pVMnZmRi1QUUlvN1Uybl9salRydEw0U0R1RE52T1RicVBTMTNJSHBzRVc4bG1FaTk0NGJwcmNvSlAtWkYzSnFKaTZOZG44aDdNWVJR?oc=5",
     "https://www.consilium.europa.eu/en/press/press-releases/2026/10/16/weekly-schedule-of-president-antonio-costa/",
     "https://www.consilium.europa.eu/en/press/press-releases/2026/10/16/remarks-by-president-antonio-costa-at-the-press-conference-following-the-european-council-meeting-of-15-16-october-2026/",
@@ -1199,51 +1193,15 @@
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYThNMHZPVjVrWG93WUdsamZqRG1mOEt5Um83OFpaMFhIaUw0VjhXd3FsSmR6SGpUN2w5U19yRjE0MmJfNWlabkExNlVsRVFYMXhESzhZOGJZSFBka1BPdkxKMzkxRmdYME9sTmR5bmk5Rk9DVC1LS0dKUWZvYWYwM09PYTQ0ZFlQZVRlSmV5ZFNINXlrT2F3T3ExODY3NFFudi1FZml6TXR1U19MTVlpV0tVdW8?oc=5",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV0JSSDUzSlczZ0tOUU5ZN0IwVnIzdG9DRnVvUTR3RHV2NDR5YjFONk4yT2Y5d0FDZUhoSWp4TWc0MGdMVmtNUGlhbmIxZHJDYUNJNFdlSEl0dE1MeUpEclV1NFdjYUJYcUpMN1pmeEdxTzFGLTNRWmJPUVY4ZkFRYktKeGFRdTA?oc=5",
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQWhjNVVoTGJZNnU2eDJmMEpHMnNsYmFMWk02Qkk5N3A5ZDdfeTJwNW1jZ3duSG5GWkVmaExJR2dCdXVmYlJ1WjZqSU5DbG5HMHhRTWZpX2wxa2J1Z2l4NkE0OURDMEVSS21aa3k5N1BYWFZ6TTVkcF9XRkJnMzVKYUtMZDBNaTVtTTN0dEJkVkQwOFZTdGZPYjFNbVRBeVVTUGY0Yml5bXBucTh2NldjUmNWVnBia251SHhhWGtXZ0dMNVZnTWNDcXZzSGFCRFBXcFQxRFFJUGNnZWRaWnRIX3dIc1VRNG5VXzRz?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVnpDejJ0RS1FTW8zZ2loMlAzYllaWHdoNkRiS3dhRHhIUG9hdnhvOVdzZEl5OUNDV2lrZXlZX2Z4dVJxZ3RNY3gzaENpaWdKeWZZLXg5LVZrQWMzZzFmWnNpM29Ua0VLVVRaajVZX1RCbXZPRUpXYnFUY3k5Wm1kRFdVd0ZEMG9hSFJjVVpnVWh3dVVRZ1hRUlFzWXRKUjJtdlB6N1BlVUpQRGsyYXhGdHN3?oc=5"
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVnpDejJ0RS1FTW8zZ2loMlAzYllaWHdoNkRiS3dhRHhIUG9hdnhvOVdzZEl5OUNDV2lrZXlZX2Z4dVJxZ3RNY3gzaENpaWdKeWZZLXg5LVZrQWMzZzFmWnNpM29Ua0VLVVRaajVZX1RCbXZPRUpXYnFUY3k5Wm1kRFdVd0ZEMG9hSFJjVVpnVWh3dVVRZ1hRUlFzWXRKUjJtdlB6N1BlVUpQRGsyYXhGdHN3?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVXp1ZUpLbFFzQmo3TTFoMVhxWFgtT3RmU1hIRDNSeF9TZmhYNjdiWVRMeWhEc3Atd3dHLTZPdjlJcEZBYzRuYzhHbkFwa19vWVhYOHVVWXlmenIzSkdPbFQtazNRbjRBUlBOZXVaemVIUlkzd3kxLUZGcEVrcTJpeDM4Qm9Id1ZwRzRxTWRuTkItejJpWlh5RmJGOTFiX2ZYLVJVdGZ1enRIbi16LVp4d2JaclhLSUJLRU5rd2lRRjduN1AtbUZLRXZ4d0I?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0FpdFFJd3Q3UnNpY0dNUVdOYjZPUnpKVFNRNy1jUVZ4NGJudzFHT09rb3d5VXpmLXpROUhTV0xGSjhheEt1ZmFZQW9OUGlTQnp0S3pYMHk3Nk90a0ptdVFHNVJWOGZtQ25ueTdqVEZBc20ybGhzN3BVUU9pWFZMaGdPM2lyNUFsSVcyZ1RBc1J1d2s0TTZDZVdPclY2UQ?oc=5",
+    "https://www.consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act/",
+    "https://news.google.com/rss/articles/CBMihwFBVV95cUxQajZVLXMwT1h6SllXVjJVaWdvY1duRV9xSG9qVlVUNC0yOE03UmNBbWllekNJa0FNVzQ1Qm5iU2p1VmlvWDJ3WTBab0QwSFZ1NER2ZDdWbmdYLXBzTUVRUXBUSHh1V3pmTXBNOHp5SElUNEVCZ2ZzekhLWmo5QXFlU01FcUVwVlXSAY8BQVVfeXFMTldDb2cwc3V3ajVPVlhFOUpBWmdmMHhWdkd6ZHdDeEx1QnUwUHppazZxaUl2SGM1TThQcG12bkNXMHRsaGxnZTBHbmxxemYxOGhwSjhqREZnQndEOFhzQTZnYnZ1azhtZzdaUE83dkdEVWtCOUd5dmlJNmZHYm5iNEh1aDJ5ZkdqbjZjdU91Mzg?oc=5",
+    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1CM3JOb3NuUVdQRnhadDFOZW8xV3dWSkZZQklvc1ZjSXFnMGphT3JlMWlsVGUyOTRidExELWdGdTB5blVDdlE?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZmNkSjg3U2FmNU1RX1p2M3RzOTN1X1JmMWU5THRIS2VMelFWR2c2X3Q5S2hmM0d0S2J5Z2xBaERRblg4LWFPNnNQdXN5eE52R1UyeWQ0UE5DZWNfY0ZsSmhZS1htNWlReE5UeGx0WmpDU2UyVmljZlA4aDdibXpkY0ExaHFEMGJqMG1QQl8tQ3pIWkZmSDlERGFOSnVJS09QcmdwcWhjZGd2WEVEUFgxSXFhc2ZCblkzWFBoVmZOeUszenNNZUE?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "Комісія виплатила майже 3 млрд євро, підписала оборонне партнерство",
-      "original_title": "Commission disburses nearly €3 billion under Ukraine Facility and signs EU-Ukraine Defence Industrial Partnership - The European Sting",
-      "summary": "Європейська Комісія виплатила майже 3 млрд євро за програмою Ukraine Facility та підписала Угоду про оборонне промислове партнерство між ЄС і Україною. Це підтверджує подальше фінансове підкріплення України та розширення співпраці у військовій промисловості.",
-      "source": "ЄС · макроекономіка та промисловість",
-      "publisher": "The European Sting"
-    },
-    {
-      "title": "RBA Cuts First, Fed Doubts Later in 2027 Outlook",
-      "original_title": "AUD/USD 2027 Outlook: RBA Cuts First, Fed Doubts Later - Forex.com",
-      "summary": "RBA is projected to cut rates in 2027, while the Fed is expected to remain uncertain about future tightening. This divergence may support the AUD against the USD as Australian policy becomes more accommodative.",
-      "source": "США · макроекономіка та ФРС",
-      "publisher": "Forex.com"
-    },
-    {
-      "title": "Нафта трохи впала після двох днів різкого зростання",
-      "original_title": "Oil prices edge lower after two days of sharp gains - Anadolu Ajansı",
-      "summary": "Після двох днів різкого підйому цін на нафту, торги сьогодні показали незначне зниження. Це свідчить про короткострокову корекцію ринку після попереднього підйому.",
-      "source": "Глобальні сировинні ринки",
-      "publisher": "Anadolu Ajansı"
-    },
-    {
-      "title": "ЄС наклав штраф €1,91 млрд на TikTok",
-      "original_title": "Commission fines TikTok €1.91 billion for breaching the Digital Services Act - The European Sting",
-      "summary": "Європейська комісія наклала на TikTok штраф у розмірі 1,91 млрд євро за порушення вимог Digital Services Act. Штраф є одним із найбільших у рамках нових правил щодо онлайн‑платформ. Це підкреслює посилення регуляторного тиску на цифрові сервіси в ЄС.",
-      "source": "ЄС · макроекономіка та промисловість",
-      "publisher": "The European Sting"
-    },
-    {
-      "title": "Hong Kong Arbitration Week 2026: Africa‑Asia Business Dispute Trends",
-      "original_title": "Hong Kong Arbitration Week 2026: Anatomy of Africa-Asia Business and Disputes Trends - Wolters Kluwer",
-      "summary": "На Hong Kong Arbitration Week 2026, організованому Wolters Kluwer, розглянуто актуальні тенденції у сфері бізнесу та комерційних спорів між Африкою та Азією. За підсумками заходу відзначено зростання транзакцій між цими регіонами та підвищений інтерес до арбітражу в Гонконзі як нейтрального майданчи",
-      "source": "Китай · торгівля, угоди й обмеження",
-      "publisher": "Wolters Kluwer"
-    },
-    {
-      "title": "Іран: економіка скорочується на 10,8% у першій половині року",
-      "original_title": "Iran’s economy shrinks 10.8% in first half as war and blockade cut oil exports - IntelliNews",
-      "summary": "У першій половині 2023 року економіка Ірану зменшилася на 10,8 %, що пов’язано з війною та блокадою, що обмежили нафтові експортні потоки. Це підкреслює вплив зовнішніх обмежень на внутрішній ринок.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "IntelliNews"
-    },
     {
       "title": "India‑EU FTA to Double Trade in Five Years",
       "original_title": "India-EU FTA Aims to Double Trade in Five Years, Create New Opportunities: PM Modi - DD India",
@@ -1341,6 +1299,48 @@
       "summary": "Банк Японії підняв облікову ставку до найвищого рівня за останні 31 рік. За словами статті, це може викликати занепокоєння на Уолл‑стріт, оскільки підвищення вартості кредиту вплине на глобальні фінансові ринки.",
       "source": "Японія · монетарна політика",
       "publisher": "Seeking Alpha"
+    },
+    {
+      "title": "Трамп планує маршрут через Вірменію, що може підсилити китайську інфраструктуру",
+      "original_title": "Trump’s Armenia route may complement China’s infrastructure — SCMP - UA.NEWS",
+      "summary": "За даними South China Morning Post, запропонований колишнім президентом США Дональдом Трампом транспортний коридор через Вірменію може доповнити проєкти китайської інфраструктури, посилюючи регіональну зв’язність. Це може створити нові можливості для торгівлі та інвестицій у східноєвропейсько‑азійсь",
+      "source": "Китай · економіка, торгівля й промисловість",
+      "publisher": "UA.NEWS"
+    },
+    {
+      "title": "Центральний банк РФ попереджає про підвищення ставок у 2027",
+      "original_title": "Russia’s Central Bank Warns of Rate Rises in 2027 - WSJ",
+      "summary": "Банк Росії заявив, що у 2027 році можливе підвищення облікових процентних ставок. Попередження свідчить про потенційне посилення монетарної політики, що може підвищити вартість кредитування та вплинути на економічну активність у країні.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "WSJ"
+    },
+    {
+      "title": "Кошта прокоментував прийняття США закону MATCH",
+      "original_title": "Statement by President Costa on the adoption by the US Congress of the MATCH Act",
+      "summary": "21 грудня 2026 року Конгрес США ухвалив закон MATCH Act, після чого президент Європейської ради Антоніо Кошта випустив офіційну заяву. У заяві він відзначив подію, проте деталі змісту закону не розкрито.",
+      "source": "Рада ЄС",
+      "publisher": "Рада ЄС"
+    },
+    {
+      "title": "Золото впало на 700 р/толу через падіння світових цін",
+      "original_title": "Gold falls Rs700/tola as global prices slide - The Express Tribune",
+      "summary": "Ціна на золото в Індії знизилася на 700 рупій за толу, що відповідає загальному спаду світових цін на цей метал. Зниження вказує на короткострокову корекцію ринкових очікувань інвесторів.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "The Express Tribune"
+    },
+    {
+      "title": "Egypt opens Sinai trade route between El Arish and Taba",
+      "original_title": "Egypt builds Sinai trade route linking El Arish and Taba ports - Mereja",
+      "summary": "Єгипет розпочав будівництво торгового маршруту через Синай, що з’єднує порти Ель-Араіш і Табу. Маршрут створює новий зв’язок між Європою та Йорданією, Іраком і Сирією, розширюючи можливості для регіональної торгівлі.",
+      "source": "Коридори · Північ–Південь (INSTC)",
+      "publisher": "Mereja"
+    },
+    {
+      "title": "NGF27 gas futures forecast $3.51, target $3.707",
+      "original_title": "Natural Gas Futures Price Forecast — NGF27 ($3.51) $3.707 Upside Target on 219 Bcf Surplus and Record Output - TradingNEWS",
+      "summary": "Ціна ф'ючерсу на природний газ NGF27 прогнозується на рівні $3.51 за MMBtu, з потенційним зростанням до $3.707. Прогноз базується на надлишку 219 млрд куб. футів та рекордному обсязі видобутку, що формує очікування щодо цінового тиску на ринку.",
+      "source": "Енергетика та LNG",
+      "publisher": "TradingNEWS"
     }
   ]
 }

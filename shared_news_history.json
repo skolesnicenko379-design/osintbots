@@ -9,7 +9,9 @@
     "https://militarnyi.com/uk/news/ponad-400-rosiyskykh-viyskovykh-zahynuly-abo-znykly-bezvisty-pislia-povernennia-z-polonu",
     "https://militarnyi.com/uk/news/rozvidka-ssha-vvazaye-rosiiu-prychetnoiu-do-vybukhiv-na-zavodi-prva-iskra-v-serbiyi",
     "https://militarnyi.com/uk/news/ssha-shukaiut-instagram-dlia-rozvidky-z-personalizovanoiu-strichkoiu-ta-korotkymy-video",
+    "https://militarnyi.com/uk/news/syly-oborony-znyshchyly-rosiyskyy-lokomotyv-i-70-vahoniv-ta-zablokuvaly-zaliznytsiu-verkhniy-tokmak-volnovakha",
     "https://militarnyi.com/uk/news/u-kytayi-yomovirno-zafiksuvaly-novyy-nevidomyy-vynyshchuvach",
+    "https://militarnyi.com/uk/news/u-rosiyi-zaiavyly-pro-sprobu-ukrayiny-atakuvaty-moskvu-pereroblenymy-raketamy-s-200",
     "https://militarnyi.com/uk/news/u-ssha-ne-ukhvalyly-oboronnyy-zakonoproyekt-z-viyskovoiu-dopomohoiu-ukrayini",
     "https://militarnyi.com/uk/news/u-ssha-prezentuvaly-pershyy-f-35-dlia-sinhapuru",
     "https://militarnyi.com/uk/news/zaliznychna-chastyna-krymskoho-mostu-stala-neprydatnoiu-dlia-perevezen-hsh",
@@ -328,6 +330,16 @@
       "published": "2026-12-20T14:23:34+00:00"
     },
     {
+      "title": "Росія повідомила про спробу України атакувати Москву переробленими ракетами С‑200",
+      "original_title": "У Росії заявили про спробу України атакувати Москву переробленими ракетами С-200",
+      "summary": "Українські сили, за словами російських військових, використали зенітні ракети С‑200, модифіковані для ураження наземних цілей, у спробі атакувати Москву наприкінці червня 2026 р. За їхніми словами, ракети були перехоплені системою С‑400, кількість і цілі не уточнено. Перетворення С‑200 розширює дальність удару, проте знижує точність, що обмежує їхню ефективність у стратегічних атаках, проте демонструє потенціал використання старих зенітних систем для довготривалих наземних ударів.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/u-rosiyi-zaiavyly-pro-sprobu-ukrayiny-atakuvaty-moskvu-pereroblenymy-raketamy-s-200",
+      "published": "2026-12-20T16:11:02+00:00"
+    },
+    {
       "title": "У Китаї, ймовірно, зафіксували новий невідомий однопоточний винищувач",
       "original_title": "У Китаї, ймовірно, зафіксували новий невідомий винищувач",
       "summary": "У мережі з'явилися непідтверджені фото та відео літака, який може бути прототипом концепції Light Dual Mode Fighter (LDMF) – легкого однопоточного винищувача з можливістю короткого або вертикального зльоту і посадки. За даними експертів, це може бути багатофункціональна платформа, орієнтована на експорт і здатна працювати як пілотований та безпілотний апарат. Якщо проєкт підтвердиться, він може розширити можливості китайської авіації у сегменті легких бойових літаків та підвищити конкурентоспроможність на зовнішньому ринку.",
@@ -386,6 +398,16 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/u-ssha-ne-ukhvalyly-oboronnyy-zakonoproyekt-z-viyskovoiu-dopomohoiu-ukrayini",
       "published": "2026-12-20T20:05:19+00:00"
+    },
+    {
+      "title": "Сили оборони знищили російський локомотив і 70 вагонів, заблокували залізницю Верхній Токмак – Волноваха",
+      "original_title": "Сили оборони знищили російський локомотив і 70 вагонів та заблокували залізницю Верхній Токмак — Волноваха",
+      "summary": "У рамках спільної операції підрозділів Сил оборони України, зокрема 422‑го підрозділу LUFTWAFFE, 1‑го центру безпілотних систем, 131‑го розвідувального батальйону та 411‑ї бригади БПС, було знищено російський локомотив і 70 вагонів, що перевозили військові вантажі та викрадене українське зерно. Ударом було пошкоджено залізничну інфраструктуру, що призвело до тривалої блокади ділянки Верхній Токмак – Волноваха, суттєво ускладнивши логістику російських військ у цьому регіоні.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/syly-oborony-znyshchyly-rosiyskyy-lokomotyv-i-70-vahoniv-ta-zablokuvaly-zaliznytsiu-verkhniy-tokmak-volnovakha",
+      "published": "2026-12-21T05:47:33+00:00"
     }
   ]
 }

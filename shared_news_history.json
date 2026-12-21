@@ -1,8 +1,11 @@
 {
   "links": [
     "http://africanews.com/2026/12/21/israel-and-morocco-deepen-ties-with-historic-exchange-of-first-ambassadors",
+    "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership",
+    "https://defensescoop.com/2026/12/21/cyber-force-study-fails-the-assignment",
     "https://militarnyi.com/uk/news/krymskyy-mist-pislia-nichnoyi-ataky-deformuvalasia-zaliznychna-arka",
     "https://militarnyi.com/uk/news/odna-z-novitnikh-rosiyskykh-rls-kholm-stoyit-pid-piterom-doslidzennia-militarnoho",
+    "https://militarnyi.com/uk/news/polshcha-rozrobliaye-krab-3-nova-sau-matyme-avtomat-zariadzannia",
     "https://militarnyi.com/uk/news/ssha-shukaiut-instagram-dlia-rozvidky-z-personalizovanoiu-strichkoiu-ta-korotkymy-video",
     "https://militarnyi.com/uk/news/syly-oborony-znyshchyly-rosiyskyy-lokomotyv-i-70-vahoniv-ta-zablokuvaly-zaliznytsiu-verkhniy-tokmak-volnovakha",
     "https://militarnyi.com/uk/news/u-kytayi-yomovirno-zafiksuvaly-novyy-nevidomyy-vynyshchuvach",
@@ -10,6 +13,7 @@
     "https://militarnyi.com/uk/news/u-ssha-ne-ukhvalyly-oboronnyy-zakonoproyekt-z-viyskovoiu-dopomohoiu-ukrayini",
     "https://militarnyi.com/uk/news/zaliznychna-chastyna-krymskoho-mostu-stala-neprydatnoiu-dlia-perevezen-hsh",
     "https://navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft",
+    "https://navalnews.com/naval-news/2026/12/marcurius-usvs-28m-ussocom-apfit-award",
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQWhjNVVoTGJZNnU2eDJmMEpHMnNsYmFMWk02Qkk5N3A5ZDdfeTJwNW1jZ3duSG5GWkVmaExJR2dCdXVmYlJ1WjZqSU5DbG5HMHhRTWZpX2wxa2J1Z2l4NkE0OURDMEVSS21aa3k5N1BYWFZ6TTVkcF9XRkJnMzVKYUtMZDBNaTVtTTN0dEJkVkQwOFZTdGZPYjFNbVRBeVVTUGY0Yml5bXBucTh2NldjUmNWVnBia251SHhhWGtXZ0dMNVZnTWNDcXZzSGFCRFBXcFQxRFFJUGNnZWRaWnRIX3dIc1VRNG5VXzRz",
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1aFg4a05XbE0ycXZIMmJWWFAzWUxxTnRDVGVfYksxQ0RMTGtPUWJhY3RUaWt3NFFVMlZ6S01qU0RadzlHbnUxQlNTZw",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrM2dYSXVrdFNIUnNTVXlLWF8yRDBuSExiajVFLTM2eEtGMFpIaE9CX2RPZjZBbEhlZUowbGliNFpvLUM1MFYwelVnaWp4cEpNTFNJd1pNWHM2amRLU3c",
@@ -17,7 +21,6 @@
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcEhuNDJKRjdvcDhIQkExNVFUQkdZWGRRNWozeTkteVlUdGFqVE5nLUVCdXJfMDdtbTk4bjN2eXl1Ym1lVmlnUk8yZ1dsOXNuMkFfdTZlZHVCeDdCYnZFam51X0I3WG9jUEdndGgwbGRrb0tFb1o3cWxYQkRXemhXZ1dsN2lUNU01Q0tOdklfeEpoeG8",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWY3bl9pMmstVkdzbTVJZEhkZ1RGOE5JZGM2MFVTek51SGF3MklkR0dMLU96TDgtWEtkZlNxZDV6UFh6dW83cTZZbGhzZG8yVXNCck9scHlqSFpxNUpmSXV5TDVfd09DWkM2OUdWZGFfSFEzdTNSOThnZ1RSamJwUWV3ZVNOYlE2ODZkS211QWk3ZkdkbEFJY0lB0gGfAUFVX3lxTE9ObTJ1X3RwU013cjFmZ2VmV3BGTFk1UzN1dUVLT0doVjdkdFl0Q3JyR1RTUE5hTVQ0ZFdKRS0xRjU1ZGxTZUx5TVRMSWhuTUJ6ZU1tYjR0NklKV0RHTlpzUmFmcElNS2RldnhRUm8yRjk5RXZfNUljSDFnekc3Y1JMSUFoSFlnMnFicXB0TzJWZ21pbVFqcEw4X0ZqVkk1VQ",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOazNsTngyaERDNi1zNUtRV3JWRzl0a1lRY2p0RHhIZkVidEVhUkhIUWswMXh1QmJxY2dvaGFicW1CWVplUG5QNmNsWHNLMnRpbUZrWjUzVWhEWlpKTGFiTTh6dndPbmgwbU1JZnVUbEFLWWp2VnI3aTZYUU1tZGJVd01mTnNKM0NUUTBrLUFpMEo0TXpaYlJvc09OTQ",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWF9LeXJsRmt0Ni1FRC10ZlRfeHdZOUlDMUV5ZW9YOEhTVkNLNGszWTBlWnNDMkJHd1BJbk9HOEIteEpKR0pUSFBTUmxKRGc3NUJBRU1DQ1hOSV9hb3gtN19aS29IRHdrVVR2VEZyaE9pX0NQRHF5azVOZjdBQ29nUXg1WVc3aFVDdHctS1NWcS1tN0Zqang1c2FPWjY",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcnZKbTcxUkdIR1NZUE9oR2syNzVVUC16dG9DemJnVkhGWTYyQWRycjR5SW11ZngyRXhoWkh2TVFyeEtCNy1VemVicjRwTnhJOW9OdXZwY1IyZ3FtcVdlNUloWk5VdC0yNnVHcy1kY3BFcmI3dEE3ZFNMX2puYm5BWndmeUE2ZEI4aUhLZ012Wkd6QU9oUWI0YjNlLTk",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnY4Rm14SElpNThmTWF2Q2FRQ2wzVkYwcmZ4UC1qNUVSLUlkNkhSUnZjdmprdXJ5U1lLZnpVbnB3R25veTdSdUNpc01lTmt4UUdxSFhHQlZNTk9LMWgySDZYaHpna0lhT1RpdmJmUnRDUDJCSjdqeWNYQ3JBVHRYeVhXQVVxUXRlRDk3cnVLN1FLOFQxR0tfaXdSZzN1ZGh5b3p0Q0xOMA",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVnpDejJ0RS1FTW8zZ2loMlAzYllaWHdoNkRiS3dhRHhIUG9hdnhvOVdzZEl5OUNDV2lrZXlZX2Z4dVJxZ3RNY3gzaENpaWdKeWZZLXg5LVZrQWMzZzFmWnNpM29Ua0VLVVRaajVZX1RCbXZPRUpXYnFUY3k5Wm1kRFdVd0ZEMG9hSFJjVVpnVWh3dVVRZ1hRUlFzWXRKUjJtdlB6N1BlVUpQRGsyYXhGdHN3",
@@ -27,16 +30,6 @@
     "https://twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter"
   ],
   "recent_posts": [
-    {
-      "title": "Президент ОАЕ та прем'єр Ізраїлю обговорили зв'язки під час телефонної розмови",
-      "original_title": "UAE president, Israeli PM discuss ties in phone call - Arab News",
-      "summary": "Президент Об'єднаних Арабських Еміратів та прем'єр-міністр Ізраїлю провели телефонну розмову, під час якої обговорили двосторонні відносини між країнами. Ця дипломатична взаємодія зафіксована виданням Arab News як офіційний контакт на найвищому рівні. Матеріал підтверджує факт проведення дзвінка та його тематичну спрямованість на розвиток зв'язків, що відповідає критеріям міжнародної дипломатії.",
-      "source": "Bilateral Meetings",
-      "publisher": "Arab News",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWF9LeXJsRmt0Ni1FRC10ZlRfeHdZOUlDMUV5ZW9YOEhTVkNLNGszWTBlWnNDMkJHd1BJbk9HOEIteEpKR0pUSFBTUmxKRGc3NUJBRU1DQ1hOSV9hb3gtN19aS29IRHdrVVR2VEZyaE9pX0NQRHF5azVOZjdBQ29nUXg1WVc3aFVDdHctS1NWcS1tN0Zqang1c2FPWjY",
-      "published": "2026-12-19T21:22:54+00:00"
-    },
     {
       "title": "Goldman Sachs підвищує обережність щодо ризику рецесії в США у 2027 році",
       "original_title": "US Recession Risk in 2027: Why Goldman Sachs Is Growing More Cautious - Coinpaper",
@@ -276,6 +269,46 @@
       "channel": "diplomacy",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcEhuNDJKRjdvcDhIQkExNVFUQkdZWGRRNWozeTkteVlUdGFqVE5nLUVCdXJfMDdtbTk4bjN2eXl1Ym1lVmlnUk8yZ1dsOXNuMkFfdTZlZHVCeDdCYnZFam51X0I3WG9jUEdndGgwbGRrb0tFb1o3cWxYQkRXemhXZ1dsN2lUNU01Q0tOdklfeEpoeG8",
       "published": "2026-12-21T13:42:23+00:00"
+    },
+    {
+      "title": "Marcurius отримав контракт на $28 млн для виготовлення виробничих USV для USSOCOM",
+      "original_title": "Marcurius Wins $28M Award to Build Production USVs for USSOCOM",
+      "summary": "Marcurius здобув $28‑млн грант APFIT на розробку та серійне виробництво безпілотних поверхневих суден (USV) для Спеціальних операцій США до 2027 року після успішних морських випробувань першого прототипу. USV призначені для автономних розвідницьких, патрульних та бойових завдань, що підвищить гнучкість та швидкість реагування USSOCOM у морських операціях.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/marcurius-usvs-28m-ussocom-apfit-award",
+      "published": "2026-12-21T15:20:02+00:00"
+    },
+    {
+      "title": "NASEM не виконав завдання Конгресу щодо організації військових кіберсил",
+      "original_title": "Cyber Force study fails the assignment",
+      "summary": "У звіті NASEM, опублікованому 10 днів тому, не відповіли на питання Конгресу про оптимальну структуру військових кіберсил, а замість цього запропонували радикальну реорганізацію всього федерального кіберсектору, включаючи створення нових агентств NSCA або NSCC. Проте нові моделі залишають існуючу роздроблену систему формування кіберсил у п'яти військових родах, що може ускладнити швидке реагування та ефективність у кіберопераціях.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/21/cyber-force-study-fails-the-assignment",
+      "published": "2026-12-21T15:35:47+00:00"
+    },
+    {
+      "title": "American Rheinmetall і Port Tampa Bay створять новий верф у Флориді для фрегатів GMF‑140",
+      "original_title": "American Rheinmetall, Port Tampa Bay unveil frigate shipyard partnership",
+      "summary": "American Rheinmetall і Port Tampa Bay підписали Меморандум про створення верфі у Флориді, яка буде збирати та інтегрувати новий 140‑метровий керований ракетний фрегат GMF‑140. Корабель передбачає встановлення американських радарів, гіперзвукових озброєнь, системи AEGIS та 64 вертикальних пускових установок, що розширює можливості ППО та протипідводної оборони. Проект має підвищити виробничі потужності США, створити робочі місця та пришвидшити постачання фрегатів ВМС США.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership",
+      "published": "2026-12-21T15:38:03+00:00"
+    },
+    {
+      "title": "Польща представить нову 155‑мм САУ Krab 3 з автоматом заряджання у 2027",
+      "original_title": "Польща розробляє Krab 3: нова САУ матиме автомат заряджання",
+      "summary": "Huta Stalowa Wola розробляє нову версію самохідної гаубиці Krab 3, яка матиме повністю автоматизовану систему заряджання, що підвищить скорострільність і знизить фізичне навантаження на екіпаж. Автоматизація дозволить зблизитися за характеристиками з німецькою PzH 2000 та шведською Archer. Презентація планується на міжнародній виставці MSPO 2027 в Кельце.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/polshcha-rozrobliaye-krab-3-nova-sau-matyme-avtomat-zariadzannia",
+      "published": "2026-12-21T15:49:52+00:00"
     }
   ]
 }

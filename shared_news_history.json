@@ -1,11 +1,13 @@
 {
   "links": [
     "http://africanews.com/2026/12/21/israel-and-morocco-deepen-ties-with-historic-exchange-of-first-ambassadors",
+    "https://breakingdefense.com/2026/12/a-troubled-trainer-a-very-near-sighted-jet-and-iran-war-losses-2026-in-review",
     "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership",
     "https://breakingdefense.com/2026/12/cyber-operations-take-a-higher-profile-role-as-pentagon-pursues-bigger-outcomes-2026-in-review",
     "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act",
     "https://defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism",
+    "https://defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units",
     "https://defensescoop.com/2026/12/21/cyber-force-study-fails-the-assignment",
     "https://defensescoop.com/2026/12/21/darpa-military-supply-chain-mapping-ai",
     "https://gov.uk/government/news/tens-of-thousands-of-yemeni-civilians-to-receive-vital-support-from-uk-as-houthi-violence-intensifies",
@@ -15,13 +17,12 @@
     "https://militarnyi.com/uk/news/polshcha-rozrobliaye-krab-3-nova-sau-matyme-avtomat-zariadzannia",
     "https://militarnyi.com/uk/news/rosiyska-bronehrupa-zastriahla-v-boloti-pid-robotynym-i-bula-rozbyta",
     "https://militarnyi.com/uk/news/syly-oborony-znyshchyly-rosiyskyy-lokomotyv-i-70-vahoniv-ta-zablokuvaly-zaliznytsiu-verkhniy-tokmak-volnovakha",
-    "https://militarnyi.com/uk/news/u-ssha-ne-ukhvalyly-oboronnyy-zakonoproyekt-z-viyskovoiu-dopomohoiu-ukrayini",
+    "https://militarnyi.com/uk/news/u-ssha-vyprobuvaly-3d-drukovanu-kazarmu-vona-vytrymala-vybukh",
+    "https://militarnyi.com/uk/news/vynyshchuvachi-eurofighter-dlia-ukrayiny-italiia-hotuye-masshtabnu-dopomohu-bloomberg",
     "https://militarnyi.com/uk/news/yevropeyski-oboronni-kompaniyi-posyliuiut-okhoronu-cherez-zahrozu-rosiyskykh-dyversiy",
     "https://navalnews.com/naval-news/2026/12/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock-to-enhance-support-for-fleet-availability",
     "https://navalnews.com/naval-news/2026/12/marcurius-usvs-28m-ussocom-apfit-award",
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1CM3JOb3NuUVdQRnhadDFOZW8xV3dWSkZZQklvc1ZjSXFnMGphT3JlMWlsVGUyOTRidExELWdGdTB5blVDdlE",
-    "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1aFg4a05XbE0ycXZIMmJWWFAzWUxxTnRDVGVfYksxQ0RMTGtPUWJhY3RUaWt3NFFVMlZ6S01qU0RadzlHbnUxQlNTZw",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrM2dYSXVrdFNIUnNTVXlLWF8yRDBuSExiajVFLTM2eEtGMFpIaE9CX2RPZjZBbEhlZUowbGliNFpvLUM1MFYwelVnaWp4cEpNTFNJd1pNWHM2amRLU3c",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xWXpqTndVbHBTZV9HbFRtTzdyaGV1c2lXVGt5X1p5YzZhZFJDeVg4Q1BJV0VMVlVzeWVUQl9TMGEzZjZOd0IySVJzQjgwTnVaYXI3Q3YwSHRXZlVOZnpnTU5MQTYwaFgxdVVlb29QaEdhdFBjYmNTS2NoYw",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQajZVLXMwT1h6SllXVjJVaWdvY1duRV9xSG9qVlVUNC0yOE03UmNBbWllekNJa0FNVzQ1Qm5iU2p1VmlvWDJ3WTBab0QwSFZ1NER2ZDdWbmdYLXBzTUVRUXBUSHh1V3pmTXBNOHp5SElUNEVCZ2ZzekhLWmo5QXFlU01FcUVwVlXSAY8BQVVfeXFMTldDb2cwc3V3ajVPVlhFOUpBWmdmMHhWdkd6ZHdDeEx1QnUwUHppazZxaUl2SGM1TThQcG12bkNXMHRsaGxnZTBHbmxxemYxOGhwSjhqREZnQndEOFhzQTZnYnZ1azhtZzdaUE83dkdEVWtCOUd5dmlJNmZHYm5iNEh1aDJ5ZkdqbjZjdU91Mzg",
     "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNFc3WWdkQVhWbUpIMmZMV3BEY1ZCUGZkV05tVmhHanhFRjNGNHpZY2VZVFd3MlJuYVc4ZFo1aTJadWRCY1NIQVRDRTlRSGkyQlRSanNGdG5SQW41OU9rY3h2MlhmNUVUekVQVVQyZVo4ZnBmUW1rTXlLTU1BZ1VFR3pWZlc3UHZPOUxWclktOG5TekdQS3l3TTBBZjZ6clJzVzl0NnQ4a1Z0UWpXcG01aGFxQUJ5LVNPTnpHeUhCay1LUkJSVW10ODhnbFVmUHNiaDhJaUhXWkE3M3Z6WDhtQlFncTN0Z2NNWmZfdVdHcFdrYkpzWDJaVVd1T3VqQVB5djh6Ymx4MmZSUlU",
@@ -34,51 +35,10 @@
     "https://theafricareport.com/440230/us-ushers-in-2027-with-14-new-ambassadors-to-africa",
     "https://theafricareport.com/440256/catherine-pollard-tapped-as-caretaker-amid-un-leadership-deadlock",
     "https://twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come",
-    "https://twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter",
     "https://twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge",
     "https://twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended"
   ],
   "recent_posts": [
-    {
-      "title": "Ербіль та Багдад продовжують прикордонні переговори без остаточної угоди",
-      "original_title": "Erbil-Baghdad border talks continue without final agreement: KRG Source - The New Region",
-      "summary": "Переговори між Ербілем та Багдадом щодо прикордонних питань тривають, проте сторони ще не досягли остаточної угоди. Про це повідомило джерело в Уряді регіону Курдистан (KRG). Діалог охоплює ключові адміністративні та безпекові аспекти взаємодії між центральною владою Іраку та регіональним урядом Курдистану, але наразі остаточних домовленостей не зафіксовано.",
-      "source": "Treaties & Agreements",
-      "publisher": "The New Region",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1aFg4a05XbE0ycXZIMmJWWFAzWUxxTnRDVGVfYksxQ0RMTGtPUWJhY3RUaWt3NFFVMlZ6S01qU0RadzlHbnUxQlNTZw",
-      "published": "2026-12-20T17:56:16+00:00"
-    },
-    {
-      "title": "МЗС Алжиру та США обговорили ситуацію в Західній Сахарі",
-      "original_title": "Western Sahara issue discussed in talks between Algerian Foreign Minister and US Assistant Secretary of State - وكالة الأنباء الصحراوية",
-      "summary": "Міністр закордонних справ Алжиру провів переговори з помічником державного секретаря США, під час яких сторони обговорили питання Західної Сахари. Ця дипломатична взаємодія зафіксована офіційним джерелом, що підтверджує активний діалог між Алжиром та Сполученими Штатами щодо цього регіонального конфлікту. Деталі домовленостей або конкретні результати зустрічі в наданому тексті не розкриваються.",
-      "source": "Bilateral Meetings",
-      "publisher": "وكالة الأنباء الصحراوية",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrM2dYSXVrdFNIUnNTVXlLWF8yRDBuSExiajVFLTM2eEtGMFpIaE9CX2RPZjZBbEhlZUowbGliNFpvLUM1MFYwelVnaWp4cEpNTFNJd1pNWHM2amRLU3c",
-      "published": "2026-12-20T18:34:57+00:00"
-    },
-    {
-      "title": "Новий однодвигунний китайський винищувач: перші кадри та технічні деталі",
-      "original_title": "Is This Our First Glimpse Of A New Single-Engine Chinese Fighter? (Updated)",
-      "summary": "У Китаї зафіксовано новий однодвигунний винищувач, який називають «F‑XX» або «J‑XX», у провінції Гуйчжоу. За зображеннями це літак з лямбда‑крилами, подвійними вертикальними стабілізаторами та можливим DSI‑впуском, що може свідчити про STOVL‑конфігурацію для використання на амфібійних авіаносцях. Якщо підтвердиться, це розширить можливості Пекіна у сфері короткозлітних вертикальних бойових літаків.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter",
-      "published": "2026-12-20T18:54:33+00:00"
-    },
-    {
-      "title": "Конгрес США відклали оборонний законопроект з допомогою Україні до 2027 року",
-      "original_title": "У США не ухвалили оборонний законопроєкт з військовою допомогою Україні",
-      "summary": "У Сенаті 56 голосів за і 42 проти, а у Палаті представників 205 проти 216, що не дало необхідних 60 голосів для подолання процедурного бар’єра. Через це фінансування військової допомоги Україні, включаючи збільшення USAI до 750 млн дол., відкладено до 2027 фінансового року, що може затримати постачання озброєння. Така затримка порушує 65‑річну традицію щорічного ухвалення NDAA та створює невизначеність щодо оборонних витрат США.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/u-ssha-ne-ukhvalyly-oboronnyy-zakonoproyekt-z-viyskovoiu-dopomohoiu-ukrayini",
-      "published": "2026-12-20T20:05:19+00:00"
-    },
     {
       "title": "Сили оборони знищили російський локомотив і 70 вагонів, заблокували залізницю Верхній Токмак – Волноваха",
       "original_title": "Сили оборони знищили російський локомотив і 70 вагонів та заблокували залізницю Верхній Токмак — Волноваха",
@@ -408,6 +368,46 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/yevropeyski-oboronni-kompaniyi-posyliuiut-okhoronu-cherez-zahrozu-rosiyskykh-dyversiy",
       "published": "2026-12-22T06:14:34+00:00"
+    },
+    {
+      "title": "Трудний тренер, «надто короткозорий» винищувач і іранські втрати у війні: підсумки 2026",
+      "original_title": "A troubled trainer, a ‘very near-sighted’ jet and Iran war losses: 2026 in review",
+      "summary": "У 2026 р. США зіткнулися з низкою проблем у повітряних силах: новий навчальний винищувач T‑7 Red Hawk виявив серйозні технічні недоліки, а F‑15 EX був збитий над ворожою територією, що вимагало ризиковану рятувальну операцію. Паралельно спостерігалося виснаження Патріот‑перехоплювачів і успішне застосування дрон‑вингмана, який випустив ракету, а також введення в експлуатацію нових озброєнь, таких як ядерний гвинтокрил‑ескорт і довгострокова угода на постачання F‑35.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/a-troubled-trainer-a-very-near-sighted-jet-and-iran-war-losses-2026-in-review",
+      "published": "2026-12-22T14:00:00+00:00"
+    },
+    {
+      "title": "США випробували 3D‑друковану казарму, що витримала вибух",
+      "original_title": "У США випробували 3D-друковану казарму — вона витримала вибух",
+      "summary": "У США на авіабазі Тіндалл протестували залізобетонну споруду BRISQ, зведену за допомогою 3D‑друку X‑Hab 3D за п’ять днів. Споруда розрахована на 12 військових і під час контрольованого вибуху не зазнала пошкоджень, що демонструє стійкість адитивних технологій до вибухових навантажень. Це відкриває можливість швидкого будівництва захищених житлових та командних пунктів у бойових умовах.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/u-ssha-vyprobuvaly-3d-drukovanu-kazarmu-vona-vytrymala-vybukh",
+      "published": "2026-12-22T15:14:43+00:00"
+    },
+    {
+      "title": "Швейцарія купує 8 підрозділів протиповітряної системи Skyranger та ще 2 підрозділи IRIS‑T SLM",
+      "original_title": "Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units",
+      "summary": "Уряд Швейцарії підписав контракт на придбання восьми підрозділів короткодіапазонної ППО Skyranger від Rheinmetall, кожен з яких оснащений чотирма вантажними 35‑мм гарматами та командним пунктом. Додатково підписано угоду про два підрозділи середньодальньої системи IRIS‑T SLM, включаючи ракети та запчастини. Це значно підвищить здатність швейцарських сил захищати критичну інфраструктуру від безпілотників, крилатих ракет і інших низько‑повітряних загроз.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units",
+      "published": "2026-12-22T15:48:32+00:00"
+    },
+    {
+      "title": "Італія готує передати Україні 12 винищувачів Eurofighter у пакеті до 2 млрд євро",
+      "original_title": "Винищувачі Eurofighter для України: Італія готує 12 бортів — Bloomberg",
+      "summary": "У рамках 13‑го пакету військової допомоги Італія планує передати Україні 12 літаків Eurofighter, вартість яких оцінюється до 2 млрд євро, а також боєприпаси для ППО на суму близько 1 млрд євро. Eurofighter – це багатофункціональні винищувачі 4‑го покоління, хоча в даному випадку йдеться про старші модифікації, що наближаються до завершення експлуатації, тому їх передача відбудеться не одразу. Додання цих літаків і ППО‑засобів посилить українську повітряну оборону, хоча їхній оперативний вплив буде обмежений до завершення підготовки та інтеграції в українські структури.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/vynyshchuvachi-eurofighter-dlia-ukrayiny-italiia-hotuye-masshtabnu-dopomohu-bloomberg",
+      "published": "2026-12-22T15:54:21+00:00"
     }
   ]
 }

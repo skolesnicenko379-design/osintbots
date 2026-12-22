@@ -1,6 +1,7 @@
 {
   "links": [
     "http://africanews.com/2026/12/21/israel-and-morocco-deepen-ties-with-historic-exchange-of-first-ambassadors",
+    "http://africanews.com/2026/12/22/tripoli-rejects-saddam-haftars-appointment-as-head-of-east-libya-army",
     "https://breakingdefense.com/2026/12/a-troubled-trainer-a-very-near-sighted-jet-and-iran-war-losses-2026-in-review",
     "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership",
     "https://breakingdefense.com/2026/12/cyber-operations-take-a-higher-profile-role-as-pentagon-pursues-bigger-outcomes-2026-in-review",
@@ -13,6 +14,7 @@
     "https://gov.uk/government/news/tens-of-thousands-of-yemeni-civilians-to-receive-vital-support-from-uk-as-houthi-violence-intensifies",
     "https://gov.uk/government/speeches/drones-have-transformed-the-war-in-sudan-bringing-death-and-destruction-to-civilians-far-beyond-the-conflicts-front-lines-uk-statement-at-the-un-secur",
     "https://middleeasteye.net/live-blog/live-blog-update/baghdad-condemns-killing-iranian-citizens-iraq",
+    "https://middleeasteye.net/live-blog/live-blog-update/yemen-condemns-iranian-attacks-us-air-bases-kuwait",
     "https://militarnyi.com/uk/news/268-vynyshchuvachiv-f-15ex-dlia-zakhystu-ssha-pentahon-rizko-zbilshuye-plany-zakupivli",
     "https://militarnyi.com/uk/news/polshcha-rozrobliaye-krab-3-nova-sau-matyme-avtomat-zariadzannia",
     "https://militarnyi.com/uk/news/rosiyska-bronehrupa-zastriahla-v-boloti-pid-robotynym-i-bula-rozbyta",
@@ -390,6 +392,16 @@
       "published": "2026-12-22T15:14:43+00:00"
     },
     {
+      "title": "Парламент у Триполі відхилив призначення Саддама Хафтара командувачем армії",
+      "original_title": "Tripoli rejects Saddam Haftar's appointment as head of east Libya army",
+      "summary": "Парламент Лівії, що базується в Триполі, у вівторок офіційно оголосив про відхилення призначення Саддама Хафтара командувачем-в-офіціозі армії східної частини країни. Саддам Хафтар мав замінити на цій посаді свого батька Халіфу Хафтара. Це рішення відображає внутрішньополітичне протистояння та розкол у військово-політичному керівництві країни між різними інституціями влади.",
+      "source": "Africanews",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "http://africanews.com/2026/12/22/tripoli-rejects-saddam-haftars-appointment-as-head-of-east-libya-army",
+      "published": "2026-12-22T15:38:58+00:00"
+    },
+    {
       "title": "Швейцарія купує 8 підрозділів протиповітряної системи Skyranger та ще 2 підрозділи IRIS‑T SLM",
       "original_title": "Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units",
       "summary": "Уряд Швейцарії підписав контракт на придбання восьми підрозділів короткодіапазонної ППО Skyranger від Rheinmetall, кожен з яких оснащений чотирма вантажними 35‑мм гарматами та командним пунктом. Додатково підписано угоду про два підрозділи середньодальньої системи IRIS‑T SLM, включаючи ракети та запчастини. Це значно підвищить здатність швейцарських сил захищати критичну інфраструктуру від безпілотників, крилатих ракет і інших низько‑повітряних загроз.",
@@ -408,6 +420,16 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/vynyshchuvachi-eurofighter-dlia-ukrayiny-italiia-hotuye-masshtabnu-dopomohu-bloomberg",
       "published": "2026-12-22T15:54:21+00:00"
+    },
+    {
+      "title": "Ємен засудив іранські атаки на американські бази в Кувейті",
+      "original_title": "Yemen condemns Iranian attacks on US air bases in Kuwait",
+      "summary": "Міністерство закордонних справ Ємену оприлюднило заяву, в якій висловило повну солідарність із Кувейтом та засудило іранські ракетно-дронові атаки на американські повітряні бази в країні, що відбулися вівторком. Уряд Ємену кваліфікував ці дії як порушення міжнародного права та попередив, що продовження атак може спричинити подальшу дестабілізацію регіону.",
+      "source": "Middle East Eye",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://middleeasteye.net/live-blog/live-blog-update/yemen-condemns-iranian-attacks-us-air-bases-kuwait",
+      "published": "2026-12-22T18:52:13+00:00"
     }
   ]
 }

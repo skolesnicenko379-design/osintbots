@@ -3,6 +3,7 @@
     "http://africanews.com/2026/12/21/israel-and-morocco-deepen-ties-with-historic-exchange-of-first-ambassadors",
     "http://africanews.com/2026/12/22/tripoli-rejects-saddam-haftars-appointment-as-head-of-east-libya-army",
     "https://breakingdefense.com/2026/12/a-troubled-trainer-a-very-near-sighted-jet-and-iran-war-losses-2026-in-review",
+    "https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review",
     "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership",
     "https://breakingdefense.com/2026/12/cyber-operations-take-a-higher-profile-role-as-pentagon-pursues-bigger-outcomes-2026-in-review",
     "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review",
@@ -11,6 +12,7 @@
     "https://defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units",
     "https://defensescoop.com/2026/12/21/cyber-force-study-fails-the-assignment",
     "https://defensescoop.com/2026/12/21/darpa-military-supply-chain-mapping-ai",
+    "https://defensescoop.com/2026/12/22/space-force-mulls-data-integration-effort-worth-billions",
     "https://gov.uk/government/news/tens-of-thousands-of-yemeni-civilians-to-receive-vital-support-from-uk-as-houthi-violence-intensifies",
     "https://gov.uk/government/speeches/drones-have-transformed-the-war-in-sudan-bringing-death-and-destruction-to-civilians-far-beyond-the-conflicts-front-lines-uk-statement-at-the-un-secur",
     "https://middleeasteye.net/live-blog/live-blog-update/baghdad-condemns-killing-iranian-citizens-iraq",
@@ -18,6 +20,7 @@
     "https://militarnyi.com/uk/news/268-vynyshchuvachiv-f-15ex-dlia-zakhystu-ssha-pentahon-rizko-zbilshuye-plany-zakupivli",
     "https://militarnyi.com/uk/news/polshcha-rozrobliaye-krab-3-nova-sau-matyme-avtomat-zariadzannia",
     "https://militarnyi.com/uk/news/rosiyska-bronehrupa-zastriahla-v-boloti-pid-robotynym-i-bula-rozbyta",
+    "https://militarnyi.com/uk/news/rosiyskyy-slid-u-vybukhakh-pid-belhradom-zakhidni-rozvidky-pidozriuiut-ataku-droniv",
     "https://militarnyi.com/uk/news/syly-oborony-znyshchyly-rosiyskyy-lokomotyv-i-70-vahoniv-ta-zablokuvaly-zaliznytsiu-verkhniy-tokmak-volnovakha",
     "https://militarnyi.com/uk/news/u-ssha-vyprobuvaly-3d-drukovanu-kazarmu-vona-vytrymala-vybukh",
     "https://militarnyi.com/uk/news/vynyshchuvachi-eurofighter-dlia-ukrayiny-italiia-hotuye-masshtabnu-dopomohu-bloomberg",
@@ -37,6 +40,7 @@
     "https://theafricareport.com/440230/us-ushers-in-2027-with-14-new-ambassadors-to-africa",
     "https://theafricareport.com/440256/catherine-pollard-tapped-as-caretaker-amid-un-leadership-deadlock",
     "https://twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come",
+    "https://twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
     "https://twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge",
     "https://twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended"
   ],
@@ -422,6 +426,26 @@
       "published": "2026-12-22T15:54:21+00:00"
     },
     {
+      "title": "Сили космосу розглядають мільярдний проєкт інтеграції даних",
+      "original_title": "Space Force mulls data integration effort worth billions",
+      "summary": "US Space Force планує створити \"автономичну тактичну тканину\" – федеративну екосистему даних, що об'єднає розрізнені системи різних рівнів класифікації. За запитом інформації (RFI) проєкт може обійтися у мільярди доларів протягом п'яти років, залучаючи комерційних хмарних та мережевих провайдерів, а також оборонних підрядників. Така інтеграція дозволить операторам отримувати доступ до даних з будь‑якої платформи, підвищуючи швидкість прийняття рішень і ефективність командно‑управлінських операцій у тактичному, оперативному та стратегічному вимірах.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/22/space-force-mulls-data-integration-effort-worth-billions",
+      "published": "2026-12-22T18:10:51+00:00"
+    },
+    {
+      "title": "Українська балістична ракета FP-7 вперше успішно вразила російську ціль",
+      "original_title": "Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
+      "summary": "У відео, опублікованому українською владою, показано, як короткобалістична ракета FP-7 (Fire Point) влучила у російський підрозділ безпілотних літальних апаратів у тимчасово окупованому Херсоні. FP-7 має дальність близько 250 км і, за даними компанії, була запущена з території північної Одещини, що відповідає заявленому радіусу дії. Успішний удар демонструє зростаючу автономність української арсенальної бази та може посилити тиск на російські позиції в південному театрі бойових дій.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+      "published": "2026-12-22T18:21:37+00:00"
+    },
+    {
       "title": "Ємен засудив іранські атаки на американські бази в Кувейті",
       "original_title": "Yemen condemns Iranian attacks on US air bases in Kuwait",
       "summary": "Міністерство закордонних справ Ємену оприлюднило заяву, в якій висловило повну солідарність із Кувейтом та засудило іранські ракетно-дронові атаки на американські повітряні бази в країні, що відбулися вівторком. Уряд Ємену кваліфікував ці дії як порушення міжнародного права та попередив, що продовження атак може спричинити подальшу дестабілізацію регіону.",
@@ -430,6 +454,26 @@
       "channel": "diplomacy",
       "link": "https://middleeasteye.net/live-blog/live-blog-update/yemen-condemns-iranian-attacks-us-air-bases-kuwait",
       "published": "2026-12-22T18:52:13+00:00"
+    },
+    {
+      "title": "Штучний інтелект скрізь: від іранських ударів до польових боїв – підсумки 2026 року",
+      "original_title": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review",
+      "summary": "У 2026 році штучний інтелект перейшов від експериментальних проєктів до широкого застосування у реальних бойових діях, зокрема у США. Американські підрозділи використали AI для аналізу розвідувальних даних, автоматизованого наведення безпілотників і підтримки прийняття рішень під час іранських авіаударів і операцій на польових полях. Це підвищило швидкість реакції та точність ударів, проте підняло питання про контроль і етичність автономних систем у військових конфліктах.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review",
+      "published": "2026-12-22T20:00:00+00:00"
+    },
+    {
+      "title": "Західні розвідки підозрюють російські дрони в атаці на сербський завод Prva Iskra",
+      "original_title": "Російський слід у вибухах під Белградом: західні розвідки підозрюють атаку дронів",
+      "summary": "У ніч на 12 грудня на заводі Prva Iskra під Баричем (поблизу Белграда) стався потужний вибух, внаслідок якого загинуло щонайменше 20 осіб і понад 1700 отримали поранення. За даними західних розвідок, атакою керували російські безпілотники, ймовірно, під контролем підрозділу ГУ ГШ ЗС РФ. Якщо підтвердиться, це стане масштабною частиною російської диверсійної кампанії проти європейської оборонної інфраструктури, що підвищить ризик подальших атак на критичні об’єкти.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/rosiyskyy-slid-u-vybukhakh-pid-belhradom-zakhidni-rozvidky-pidozriuiut-ataku-droniv",
+      "published": "2026-12-22T21:00:46+00:00"
     }
   ]
 }

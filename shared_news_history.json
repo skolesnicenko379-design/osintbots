@@ -3,6 +3,7 @@
     "http://africanews.com/2026/12/21/israel-and-morocco-deepen-ties-with-historic-exchange-of-first-ambassadors",
     "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership",
     "https://breakingdefense.com/2026/12/cyber-operations-take-a-higher-profile-role-as-pentagon-pursues-bigger-outcomes-2026-in-review",
+    "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act",
     "https://defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism",
     "https://defensescoop.com/2026/12/21/cyber-force-study-fails-the-assignment",
@@ -11,7 +12,6 @@
     "https://gov.uk/government/speeches/drones-have-transformed-the-war-in-sudan-bringing-death-and-destruction-to-civilians-far-beyond-the-conflicts-front-lines-uk-statement-at-the-un-secur",
     "https://middleeasteye.net/live-blog/live-blog-update/baghdad-condemns-killing-iranian-citizens-iraq",
     "https://militarnyi.com/uk/news/268-vynyshchuvachiv-f-15ex-dlia-zakhystu-ssha-pentahon-rizko-zbilshuye-plany-zakupivli",
-    "https://militarnyi.com/uk/news/krymskyy-mist-pislia-nichnoyi-ataky-deformuvalasia-zaliznychna-arka",
     "https://militarnyi.com/uk/news/odna-z-novitnikh-rosiyskykh-rls-kholm-stoyit-pid-piterom-doslidzennia-militarnoho",
     "https://militarnyi.com/uk/news/polshcha-rozrobliaye-krab-3-nova-sau-matyme-avtomat-zariadzannia",
     "https://militarnyi.com/uk/news/rosiyska-bronehrupa-zastriahla-v-boloti-pid-robotynym-i-bula-rozbyta",
@@ -19,6 +19,7 @@
     "https://militarnyi.com/uk/news/u-kytayi-yomovirno-zafiksuvaly-novyy-nevidomyy-vynyshchuvach",
     "https://militarnyi.com/uk/news/u-rosiyi-zaiavyly-pro-sprobu-ukrayiny-atakuvaty-moskvu-pereroblenymy-raketamy-s-200",
     "https://militarnyi.com/uk/news/u-ssha-ne-ukhvalyly-oboronnyy-zakonoproyekt-z-viyskovoiu-dopomohoiu-ukrayini",
+    "https://militarnyi.com/uk/news/yevropeyski-oboronni-kompaniyi-posyliuiut-okhoronu-cherez-zahrozu-rosiyskykh-dyversiy",
     "https://militarnyi.com/uk/news/zaliznychna-chastyna-krymskoho-mostu-stala-neprydatnoiu-dlia-perevezen-hsh",
     "https://navalnews.com/naval-news/2026/12/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock-to-enhance-support-for-fleet-availability",
     "https://navalnews.com/naval-news/2026/12/indian-navy-commissions-asw-shallow-water-craft-ins-amini-and-diving-support-craft",
@@ -28,11 +29,10 @@
     "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1aFg4a05XbE0ycXZIMmJWWFAzWUxxTnRDVGVfYksxQ0RMTGtPUWJhY3RUaWt3NFFVMlZ6S01qU0RadzlHbnUxQlNTZw",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrM2dYSXVrdFNIUnNTVXlLWF8yRDBuSExiajVFLTM2eEtGMFpIaE9CX2RPZjZBbEhlZUowbGliNFpvLUM1MFYwelVnaWp4cEpNTFNJd1pNWHM2amRLU3c",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xWXpqTndVbHBTZV9HbFRtTzdyaGV1c2lXVGt5X1p5YzZhZFJDeVg4Q1BJV0VMVlVzeWVUQl9TMGEzZjZOd0IySVJzQjgwTnVaYXI3Q3YwSHRXZlVOZnpnTU5MQTYwaFgxdVVlb29QaEdhdFBjYmNTS2NoYw",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV0JSSDUzSlczZ0tOUU5ZN0IwVnIzdG9DRnVvUTR3RHV2NDR5YjFONk4yT2Y5d0FDZUhoSWp4TWc0MGdMVmtNUGlhbmIxZHJDYUNJNFdlSEl0dE1MeUpEclV1NFdjYUJYcUpMN1pmeEdxTzFGLTNRWmJPUVY4ZkFRYktKeGFRdTA",
     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQajZVLXMwT1h6SllXVjJVaWdvY1duRV9xSG9qVlVUNC0yOE03UmNBbWllekNJa0FNVzQ1Qm5iU2p1VmlvWDJ3WTBab0QwSFZ1NER2ZDdWbmdYLXBzTUVRUXBUSHh1V3pmTXBNOHp5SElUNEVCZ2ZzekhLWmo5QXFlU01FcUVwVlXSAY8BQVVfeXFMTldDb2cwc3V3ajVPVlhFOUpBWmdmMHhWdkd6ZHdDeEx1QnUwUHppazZxaUl2SGM1TThQcG12bkNXMHRsaGxnZTBHbmxxemYxOGhwSjhqREZnQndEOFhzQTZnYnZ1azhtZzdaUE83dkdEVWtCOUd5dmlJNmZHYm5iNEh1aDJ5ZkdqbjZjdU91Mzg",
+    "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNFc3WWdkQVhWbUpIMmZMV3BEY1ZCUGZkV05tVmhHanhFRjNGNHpZY2VZVFd3MlJuYVc4ZFo1aTJadWRCY1NIQVRDRTlRSGkyQlRSanNGdG5SQW41OU9rY3h2MlhmNUVUekVQVVQyZVo4ZnBmUW1rTXlLTU1BZ1VFR3pWZlc3UHZPOUxWclktOG5TekdQS3l3TTBBZjZ6clJzVzl0NnQ4a1Z0UWpXcG01aGFxQUJ5LVNPTnpHeUhCay1LUkJSVW10ODhnbFVmUHNiaDhJaUhXWkE3M3Z6WDhtQlFncTN0Z2NNWmZfdVdHcFdrYkpzWDJaVVd1T3VqQVB5djh6Ymx4MmZSUlU",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcEhuNDJKRjdvcDhIQkExNVFUQkdZWGRRNWozeTkteVlUdGFqVE5nLUVCdXJfMDdtbTk4bjN2eXl1Ym1lVmlnUk8yZ1dsOXNuMkFfdTZlZHVCeDdCYnZFam51X0I3WG9jUEdndGgwbGRrb0tFb1o3cWxYQkRXemhXZ1dsN2lUNU01Q0tOdklfeEpoeG8",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWWY3bl9pMmstVkdzbTVJZEhkZ1RGOE5JZGM2MFVTek51SGF3MklkR0dMLU96TDgtWEtkZlNxZDV6UFh6dW83cTZZbGhzZG8yVXNCck9scHlqSFpxNUpmSXV5TDVfd09DWkM2OUdWZGFfSFEzdTNSOThnZ1RSamJwUWV3ZVNOYlE2ODZkS211QWk3ZkdkbEFJY0lB0gGfAUFVX3lxTE9ObTJ1X3RwU013cjFmZ2VmV3BGTFk1UzN1dUVLT0doVjdkdFl0Q3JyR1RTUE5hTVQ0ZFdKRS0xRjU1ZGxTZUx5TVRMSWhuTUJ6ZU1tYjR0NklKV0RHTlpzUmFmcElNS2RldnhRUm8yRjk5RXZfNUljSDFnekc3Y1JMSUFoSFlnMnFicXB0TzJWZ21pbVFqcEw4X0ZqVkk1VQ",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOazNsTngyaERDNi1zNUtRV3JWRzl0a1lRY2p0RHhIZkVidEVhUkhIUWswMXh1QmJxY2dvaGFicW1CWVplUG5QNmNsWHNLMnRpbUZrWjUzVWhEWlpKTGFiTTh6dndPbmgwbU1JZnVUbEFLWWp2VnI3aTZYUU1tZGJVd01mTnNKM0NUUTBrLUFpMEo0TXpaYlJvc09OTQ",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxQM0FpdFFJd3Q3UnNpY0dNUVdOYjZPUnpKVFNRNy1jUVZ4NGJudzFHT09rb3d5VXpmLXpROUhTV0xGSjhheEt1ZmFZQW9OUGlTQnp0S3pYMHk3Nk90a0ptdVFHNVJWOGZtQ25ueTdqVEZBc20ybGhzN3BVUU9pWFZMaGdPM2lyNUFsSVcyZ1RBc1J1d2s0TTZDZVdPclY2UQ",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUnY4Rm14SElpNThmTWF2Q2FRQ2wzVkYwcmZ4UC1qNUVSLUlkNkhSUnZjdmprdXJ5U1lLZnpVbnB3R25veTdSdUNpc01lTmt4UUdxSFhHQlZNTk9LMWgySDZYaHpna0lhT1RpdmJmUnRDUDJCSjdqeWNYQ3JBVHRYeVhXQVVxUXRlRDk3cnVLN1FLOFQxR0tfaXdSZzN1ZGh5b3p0Q0xOMA",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVnpDejJ0RS1FTW8zZ2loMlAzYllaWHdoNkRiS3dhRHhIUG9hdnhvOVdzZEl5OUNDV2lrZXlZX2Z4dVJxZ3RNY3gzaENpaWdKeWZZLXg5LVZrQWMzZzFmWnNpM29Ua0VLVVRaajVZX1RCbXZPRUpXYnFUY3k5Wm1kRFdVd0ZEMG9hSFJjVVpnVWh3dVVRZ1hRUlFzWXRKUjJtdlB6N1BlVUpQRGsyYXhGdHN3",
@@ -43,41 +43,12 @@
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVXp1ZUpLbFFzQmo3TTFoMVhxWFgtT3RmU1hIRDNSeF9TZmhYNjdiWVRMeWhEc3Atd3dHLTZPdjlJcEZBYzRuYzhHbkFwa19vWVhYOHVVWXlmenIzSkdPbFQtazNRbjRBUlBOZXVaemVIUlkzd3kxLUZGcEVrcTJpeDM4Qm9Id1ZwRzRxTWRuTkItejJpWlh5RmJGOTFiX2ZYLVJVdGZ1enRIbi16LVp4d2JaclhLSUJLRU5rd2lRRjduN1AtbUZLRXZ4d0I",
     "https://theafricareport.com/440230/us-ushers-in-2027-with-14-new-ambassadors-to-africa",
     "https://theafricareport.com/440256/catherine-pollard-tapped-as-caretaker-amid-un-leadership-deadlock",
+    "https://twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come",
     "https://twz.com/news-features/is-this-our-first-glimpse-of-a-new-single-engine-chinese-fighter",
     "https://twz.com/news-features/ukraine-has-kamikaze-drones-with-warheads-designed-specifically-to-sever-the-kerch-bridge",
     "https://twz.com/sea/carrier-tracker-december-21-2026-uss-george-h-w-bushs-middle-east-combat-deployment-extended"
   ],
   "recent_posts": [
-    {
-      "title": "Міноборони РФ скорочує закупівлі озброєння через дефіцит бюджету",
-      "original_title": "The Russian Ministry of Defense Is Cutting Back on Weapons Purchases Due to a Budget Shortfall: What Is Known About the Kremlin's Plans - www.unian.info",
-      "summary": "Міністерство оборони Росії оголосило про скорочення планових закупівлі озброєння, посилаючись на недостачу фінансування в державному бюджеті. Це свідчить про зменшення оборонних витрат у поточному фінансовому році та може уповільнити оновлення армійської техніки.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "www.unian.info",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOazNsTngyaERDNi1zNUtRV3JWRzl0a1lRY2p0RHhIZkVidEVhUkhIUWswMXh1QmJxY2dvaGFicW1CWVplUG5QNmNsWHNLMnRpbUZrWjUzVWhEWlpKTGFiTTh6dndPbmgwbU1JZnVUbEFLWWp2VnI3aTZYUU1tZGJVd01mTnNKM0NUUTBrLUFpMEo0TXpaYlJvc09OTQ",
-      "published": "2026-12-20T11:40:00+00:00"
-    },
-    {
-      "title": "Єгипет створює новий торговий коридор через Синай",
-      "original_title": "Egypt builds new trade route across Sinai to link Europe with Jordan, Iraq and Syria - Yahoo Finance UK",
-      "summary": "Єгипет розпочав будівництво нового торгового маршруту через Синай, який має з’єднати Європу з Йорданією, Іраком і Сирією, розширюючи регіональні транспортно‑логістичні зв’язки.",
-      "source": "Коридори · Середній і Транскаспійський",
-      "publisher": "Yahoo Finance UK",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV0JSSDUzSlczZ0tOUU5ZN0IwVnIzdG9DRnVvUTR3RHV2NDR5YjFONk4yT2Y5d0FDZUhoSWp4TWc0MGdMVmtNUGlhbmIxZHJDYUNJNFdlSEl0dE1MeUpEclV1NFdjYUJYcUpMN1pmeEdxTzFGLTNRWmJPUVY4ZkFRYktKeGFRdTA",
-      "published": "2026-12-20T11:51:03+00:00"
-    },
-    {
-      "title": "Кримський міст: нічна ракетна атака деформувала залізничну арку",
-      "original_title": "«Кримський міст»: після нічної атаки деформувалася залізнична арка",
-      "summary": "У ніч на 20 грудня українські FP‑5 «Фламінго» у керованому варіанті вразили залізничну арку Кримського мосту, деякі ракети влучили у бетонну опору, що призвело до суттєвої деформації арки. На супутникових знімках видно пошкодження арки з боку Керчі та сліди ураження полотна. Пошкодження арки може тимчасово ускладнити залізничне сполучення, що вплине на логістику та постачання в Крим.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/krymskyy-mist-pislia-nichnoyi-ataky-deformuvalasia-zaliznychna-arka",
-      "published": "2026-12-20T12:09:49+00:00"
-    },
     {
       "title": "Як має виглядати правильна торгівля зброєю для України",
       "original_title": "\"Правильна\" торгівля зброєю: як це має виглядати для України - Defense Express",
@@ -329,6 +300,26 @@
       "published": "2026-12-21T15:49:52+00:00"
     },
     {
+      "title": "Саботаж, дрони та зміна оборонної позиції Європи: підсумки 2026 року",
+      "original_title": "Sabotage, drones and Europe’s changing defense posture: 2026 in review",
+      "summary": "У 2026 році пісня Beastie Boys «Sabotage» стала одним із символічних мотивів у європейській оборонній дискусії, підкреслюючи роль інформаційних та культурних факторів у війні. Поєднання цього культурного елементу з темою дронів вказує на зростаючу важливість безпілотних систем у стратегії Європи. Така символіка може підвищити мораль та підтримку населення, а також посилити сприйняття технологічних інновацій у військових колах.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review",
+      "published": "2026-12-21T17:00:00+00:00"
+    },
+    {
+      "title": "Швеція передасть 16 винищувачів Gripen C/D Україні, решта підлягає модернізації",
+      "original_title": "16 Gripen C/D підуть ЗСУ, а решту на модернізацію: Швеція продовжує покращення своїх винищувачів із замовленням на 97,8 млн євро - Defense Express",
+      "summary": "Швеція оголосила про передачу 16 багатофункціональних винищувачів Gripen C/D українським силам та замовлення модернізації решти літаків на суму 97,8 млн євро. Gripen C/D оснащений сучасними радарними системами, електронною боротьбою та здатний нести озброєння НАТО, що підвищить повітряну оборону України. Оновлення залишкових літаків дозволить Швеції підтримувати власний авіапарк у передовому технічному стані.",
+      "source": "Defense Express",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPNFc3WWdkQVhWbUpIMmZMV3BEY1ZCUGZkV05tVmhHanhFRjNGNHpZY2VZVFd3MlJuYVc4ZFo1aTJadWRCY1NIQVRDRTlRSGkyQlRSanNGdG5SQW41OU9rY3h2MlhmNUVUekVQVVQyZVo4ZnBmUW1rTXlLTU1BZ1VFR3pWZlc3UHZPOUxWclktOG5TekdQS3l3TTBBZjZ6clJzVzl0NnQ4a1Z0UWpXcG01aGFxQUJ5LVNPTnpHeUhCay1LUkJSVW10ODhnbFVmUHNiaDhJaUhXWkE3M3Z6WDhtQlFncTN0Z2NNWmZfdVdHcFdrYkpzWDJaVVd1T3VqQVB5djh6Ymx4MmZSUlU",
+      "published": "2026-12-21T17:05:00+00:00"
+    },
+    {
       "title": "Велика Британія на Раді Безпеки ООН закликала зупинити удари дронів у Судані",
       "original_title": "Drones have transformed the war in Sudan, bringing death and destruction to civilians far beyond the conflict’s front lines: UK statement at the UN Security Council",
       "summary": "Постійна представниця Великої Британії при ООН Сара Макінтош виступила на засіданні Ради Безпеки ООН щодо ситуації в Судані. Вона наголосила, що дрони трансформували війну та призвели до загибелі понад 1630 цивільних цього року за даними Управління Верховного комісара ООН з прав людини, а також спричинили руйнування інфраструктури та перешкоджають гуманітарній допомозі. Британський представник закликала сторони конфлікту дотримуватися міжнародного гуманітарного права, припинити атаки на цивільних і гуманітарних працівників, а також наголосила на необхідності повної реалізації санкційного режим",
@@ -507,6 +498,26 @@
       "channel": "economy",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVXp1ZUpLbFFzQmo3TTFoMVhxWFgtT3RmU1hIRDNSeF9TZmhYNjdiWVRMeWhEc3Atd3dHLTZPdjlJcEZBYzRuYzhHbkFwa19vWVhYOHVVWXlmenIzSkdPbFQtazNRbjRBUlBOZXVaemVIUlkzd3kxLUZGcEVrcTJpeDM4Qm9Id1ZwRzRxTWRuTkItejJpWlh5RmJGOTFiX2ZYLVJVdGZ1enRIbi16LVp4d2JaclhLSUJLRU5rd2lRRjduN1AtbUZLRXZ4d0I",
       "published": "2026-12-21T22:21:37+00:00"
+    },
+    {
+      "title": "MQ-25 Stingray здійснив 875‑мильний безперервний переліт до Патаксент‑Рівер",
+      "original_title": "MQ-25 Stingray’s 875 Mile Non-Stop Ferry Flight Is Just A Peek At What’s To Come",
+      "summary": "У США вперше здійснено ferry‑політ безпілотного танкера MQ‑25 Stingray: 875 миль за 3 години 10 хв, на висоті 19 000 фут і швидкості до 358 миль/год. Пілоти керували апаратом через BLOS‑зв'язок, демонструючи інтеграцію наземних станцій і безпілотника. Такий радіус дії відкриває можливості міжконтинентального заправлення та нових місій, розширюючи стратегічний потенціал ВМС США.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/air/mq-25-stingrays-875-mile-non-stop-ferry-flight-is-just-a-peek-at-whats-to-come",
+      "published": "2026-12-22T00:20:15+00:00"
+    },
+    {
+      "title": "Європейські оборонники посилюють безпеку через зростаючу загрозу російських диверсій",
+      "original_title": "Європейські оборонні компанії посилюють охорону через загрозу російських диверсій",
+      "summary": "Через підвищений ризик російських диверсій та шпигунства компанії Європи посилюють фізичний і кіберзахист: наймають охоронців, вводять правила безпеки під час поїздок, обмежують публікації в соцмережах і використовують одноразові телефони. Норвезька Kongsberg Gruppen збільшує витрати на захист після кібератак, а кількість інцидентів у Європі за рік до вересня 2026 р. зросла на 16 %, особливо в Німеччині та Польщі. Це підвищує витрати виробників, але підвищує стійкість постачань озброєння Україні.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/yevropeyski-oboronni-kompaniyi-posyliuiut-okhoronu-cherez-zahrozu-rosiyskykh-dyversiy",
+      "published": "2026-12-22T06:14:34+00:00"
     }
   ]
 }

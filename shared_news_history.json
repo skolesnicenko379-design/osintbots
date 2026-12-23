@@ -7,11 +7,14 @@
     "https://breakingdefense.com/2026/12/american-rheinmetall-port-tampa-bay-unveil-frigate-shipyard-partnership",
     "https://breakingdefense.com/2026/12/cyber-operations-take-a-higher-profile-role-as-pentagon-pursues-bigger-outcomes-2026-in-review",
     "https://breakingdefense.com/2026/12/sabotage-drones-and-europes-changing-defense-posture-2026-in-review",
+    "https://breakingdefense.com/2026/12/the-changing-landscape-of-military-space",
     "https://consilium.europa.eu/en/press/press-releases/2026/12/21/statement-by-president-costa-on-the-adoption-by-the-us-congress-of-the-match-act",
     "https://defensenews.com/congress/2026/12/21/us-house-adopts-ban-on-prediction-markets-for-war-and-terrorism",
+    "https://defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup",
     "https://defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units",
     "https://defensescoop.com/2026/12/21/cyber-force-study-fails-the-assignment",
     "https://defensescoop.com/2026/12/21/darpa-military-supply-chain-mapping-ai",
+    "https://defensescoop.com/2026/12/22/army-autonomous-drone-tactical-resupply",
     "https://defensescoop.com/2026/12/22/space-force-mulls-data-integration-effort-worth-billions",
     "https://gov.uk/government/news/tens-of-thousands-of-yemeni-civilians-to-receive-vital-support-from-uk-as-houthi-violence-intensifies",
     "https://gov.uk/government/speeches/drones-have-transformed-the-war-in-sudan-bringing-death-and-destruction-to-civilians-far-beyond-the-conflicts-front-lines-uk-statement-at-the-un-secur",
@@ -20,6 +23,7 @@
     "https://middleeasteye.net/live-blog/live-blog-update/un-reports-clear-progress-hormuz-mechanism-after-tehran-talks",
     "https://middleeasteye.net/live-blog/live-blog-update/yemen-condemns-iranian-attacks-us-air-bases-kuwait",
     "https://militarnyi.com/uk/news/268-vynyshchuvachiv-f-15ex-dlia-zakhystu-ssha-pentahon-rizko-zbilshuye-plany-zakupivli",
+    "https://militarnyi.com/uk/news/pivdenna-koreia-otrymala-novitniy-esminets-dasan-jeong-yak-yong-dlia-protydiyi-balistychnym-raketam-kndr",
     "https://militarnyi.com/uk/news/polshcha-rozrobliaye-krab-3-nova-sau-matyme-avtomat-zariadzannia",
     "https://militarnyi.com/uk/news/rosiyska-bronehrupa-zastriahla-v-boloti-pid-robotynym-i-bula-rozbyta",
     "https://militarnyi.com/uk/news/rosiyskyy-slid-u-vybukhakh-pid-belhradom-zakhidni-rozvidky-pidozriuiut-ataku-droniv",
@@ -438,6 +442,26 @@
       "published": "2026-12-22T15:54:21+00:00"
     },
     {
+      "title": "Гренландія прагне отримати економічну вигоду від розширення військових баз США та Данії",
+      "original_title": "Greenland wants prosperity payoff from US and Danish military buildup",
+      "summary": "Угода США‑Данія передбачає будівництво двох нових американських баз і розширення існуючої Пітуфік Space Base на $250‑500 млн, а також $6 млрд данських інвестицій у арктичну оборону. За домовленістю США мають надавати військові контракти гринландським компаніям, що може стати новим економічним стовпом, хоча місцеві фірми стикаються з браком кадрів, житла та інфраструктури. Така концентрація військових витрат може підвищити стратегічну роль Гренландії в арктичному регіоні та стимулювати її прагнення до економічної самостійності.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup",
+      "published": "2026-12-22T18:00:00+00:00"
+    },
+    {
+      "title": "Армія шукає нові автономні дрони без потреби у злітно‑посадковій смузі для тактичного постачання",
+      "original_title": "Army eyeing new autonomous, runway-independent drones for tactical resupply missions",
+      "summary": "Армія розмістила запит на пропозиції щодо безпілотних систем, здатних самостійно виконувати логістичні польоти без використання злітно‑посадкових смуг, з мінімальним корисним навантаженням 300 фунтів і цільовим 800 фунтів. Вимоги охоплюють повністю інтегровані платформи групи 3‑4, включаючи авіаційну частину, даталінки, системи управління та навчальні симулятори. Такі дрони можуть суттєво підвищити спроможність бригадних бойових груп у тактичному постачанні та евакуації, зменшуючи ризики для особового складу.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/22/army-autonomous-drone-tactical-resupply",
+      "published": "2026-12-22T18:01:21+00:00"
+    },
+    {
       "title": "Сили космосу розглядають мільярдний проєкт інтеграції даних",
       "original_title": "Space Force mulls data integration effort worth billions",
       "summary": "US Space Force планує створити \"автономичну тактичну тканину\" – федеративну екосистему даних, що об'єднає розрізнені системи різних рівнів класифікації. За запитом інформації (RFI) проєкт може обійтися у мільярди доларів протягом п'яти років, залучаючи комерційних хмарних та мережевих провайдерів, а також оборонних підрядників. Така інтеграція дозволить операторам отримувати доступ до даних з будь‑якої платформи, підвищуючи швидкість прийняття рішень і ефективність командно‑управлінських операцій у тактичному, оперативному та стратегічному вимірах.",
@@ -468,6 +492,16 @@
       "published": "2026-12-22T18:52:13+00:00"
     },
     {
+      "title": "Змінюється ландшафт військового космосу: нові пріоритети Space Force до 2027 року",
+      "original_title": "The changing landscape of military space",
+      "summary": "На конференції Spacepower у Орландо старші представники Space Force та US Space Command представили план дій до 2027 року, зокрема розробку орбітальних бойових систем, перехоплювачів у космосі, підвищену маневреність супутників та розширення логістики запуску. Ці ініціативи спрямовані на протидію зростаючій конкуренції в орбіті та забезпечення стійкості військових космічних операцій у майбутньому.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/the-changing-landscape-of-military-space",
+      "published": "2026-12-22T19:24:18+00:00"
+    },
+    {
       "title": "Штучний інтелект скрізь: від іранських ударів до польових боїв – підсумки 2026 року",
       "original_title": "AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review",
       "summary": "У 2026 році штучний інтелект перейшов від експериментальних проєктів до широкого застосування у реальних бойових діях, зокрема у США. Американські підрозділи використали AI для аналізу розвідувальних даних, автоматизованого наведення безпілотників і підтримки прийняття рішень під час іранських авіаударів і операцій на польових полях. Це підвищило швидкість реакції та точність ударів, проте підняло питання про контроль і етичність автономних систем у військових конфліктах.",
@@ -476,6 +510,16 @@
       "channel": "miltech",
       "link": "https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review",
       "published": "2026-12-22T20:00:00+00:00"
+    },
+    {
+      "title": "Південна Корея отримала новий есмінець Dasan Jeong Yak‑yong з системою Aegis",
+      "original_title": "Південна Корея отримала новітній есмінець Dasan Jeong Yak-yong для протидії балістичним ракетам КНДР",
+      "summary": "На суднобудівному заводі HD Hyundai передали ВМС Республіки Корея новітній есмінець Dasan Jeong Yak‑yong (DDG‑996) – другий корабель проєкту KDX‑III Batch II, обладнаний американською бойовою інформаційно‑керувальною системою Aegis, корейським гідроакустичним комплексом і вертикальними пусковими установками K‑VLS. Це посилює трирівневу систему протидії ядерним і ракетним загрозам Південної Кореї, дозволяючи одночасно вести боротьбу проти балистичних ракет та підводних цілей.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/pivdenna-koreia-otrymala-novitniy-esminets-dasan-jeong-yak-yong-dlia-protydiyi-balistychnym-raketam-kndr",
+      "published": "2026-12-22T20:04:09+00:00"
     },
     {
       "title": "Західні розвідки підозрюють російські дрони в атаці на сербський завод Prva Iskra",

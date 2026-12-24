@@ -14,8 +14,10 @@
     "https://defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights",
     "https://defensescoop.com/2026/12/22/army-autonomous-drone-tactical-resupply",
     "https://defensescoop.com/2026/12/22/space-force-mulls-data-integration-effort-worth-billions",
+    "https://defensescoop.com/2026/12/23/autonomous-warfare-command-project-agincourt-industry-day",
     "https://defensescoop.com/2026/12/23/csis-report-defense-industrial-base-trends",
     "https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work",
+    "https://gov.uk/government/news/fcdo-statement-on-craig-and-lindsay-foreman",
     "https://gov.uk/government/speeches/the-international-residual-mechanism-for-criminal-tribunals-must-transition-towards-a-substantially-smaller-more-efficient-framework-uk-explanation-of",
     "https://gov.uk/government/speeches/this-resolution-ensures-aussom-can-continue-its-vital-role-supporting-the-somali-security-forces-to-counter-al-shabaab-uk-explanation-of-vote-at-the-u",
     "https://middleeasteye.net/live-blog/live-blog-update/palestinian-foreign-ministry-condemns-attack-qatari-lng-tanker",
@@ -23,6 +25,7 @@
     "https://middleeasteye.net/live-blog/live-blog-update/yemen-condemns-iranian-attacks-us-air-bases-kuwait",
     "https://militarnyi.com/uk/news/drony-atakuvaly-obyekty-v-rostovi-u-misti-problemy-zi-svitlom",
     "https://militarnyi.com/uk/news/pivdenna-koreia-otrymala-novitniy-esminets-dasan-jeong-yak-yong-dlia-protydiyi-balistychnym-raketam-kndr",
+    "https://militarnyi.com/uk/news/polska-nitro-chem-ne-moze-kompensuvaty-vtratu-obsiahiv-vyrobnytstva-trotylu-v-serbiyi",
     "https://militarnyi.com/uk/news/rosiyskyy-slid-u-vybukhakh-pid-belhradom-zakhidni-rozvidky-pidozriuiut-ataku-droniv",
     "https://militarnyi.com/uk/news/spacex-obmezyla-shvydkist-starlink-v-ukrayini-cherez-nesanktsionovane-vykorystannia-terminaliv-na-dronakh",
     "https://militarnyi.com/uk/news/syly-oborony-urazyly-mist-u-byelhorodskiy-oblasti-iakym-rf-zabezpechuvala-svoyi-viyska-na-kupianskomu-napriamku",
@@ -32,19 +35,29 @@
     "https://navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract",
     "https://navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbzRlVHRKdGpEVXczV2lwNnlYZGNJdEQ2aEdpOUJxNk9JeEtSNU9tcXI0TmNxVHZMY1I1TGUwUjFrQUpZdFdXamNJUVJtUVE2V3lQZGtibjlIdTlBNER6dVZTY3k1eG5XbkdLRVZNQ0tJdUU5bEhBWllVYVhDQmFYRTFYVzlfRnF4anRnMS01ZWoxajFWdUdEZTlrMDJNNGpBWUx0emlyX2I3VjZQU2FQd09IR3p5d2diWVo1QV94aUNickIzOVM5ZHE4WURFV3Zt",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMlVuX0xDYTU5RklPclhtSF92MEM4ejR3djhsb1laU3M1N2Ywa3N4bVdGa0tnMzF4Q2lkRW9pU3JVSTdrNTNSNzdJdlFNbzFudW16ZUJtdVdnWFJwVVFBZ0lpMVBkUmpWckdrVWpDamxlMHFrem5OVnFTVUhsUk41MS1BRDVqZl9lc09yXzVhZHI4M0pHc1hnb2RtalZkVVBFTktQS0JKSlRUUXQzU0hmQ01UM3JQX3VRTkV2UGkzbTlTZHVBTHdMclJqVDUtRnAtSUxlUDRDSG0zUdIB3wFBVV95cUxPRE40WWRyVFVmLXItRWRWcXRNcUZEbTR3UEtQZW92U2pwT3BEbEF0WXpwbkZlMVU3ZkgtWmViVzNlRDVzc0lfQXBlc0V6dXhDMGFJeFZqbUZyb1VHQmhUa2xYbkRneTRNQXhTUmZVR1pqR3Jtc1pkdDNxWGVmbmd2WUdLdHBHU0VZcmNEYUU1WG5UUmt3NTdxZUhnRUNuMFpRdXN2c1U4M0M0UVZMZUxIUmJ6MW9FWkNaTC0zTWdtUlhZMmpsbTJkeThZb05YR01sYlNxbnhHaTZJMG1SYmdZ",
     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVzdZZVRaZVE5eVd0LVplaGo3OXZsdVRab1Y5TlJqQS1LVlNxdkRLV2dac1lxMVhGWmJwa0N6RFFYYUN4el91T1VCMnZiT3hnNWRINU1iVXRULUlrTmhEYjRRcXJOQVpwQXlkRE9lYTA1ZmlmVHFITkZBdG5tNlpSdjVITXEtRllMSWowVzFfNnEyallpS1JtQy00SHU3UDFTTk9KTVQyOVdDeXZENXByVHBXeVpFbFdVam5nTDZHYU1ZaTZZTDRCQ3M1ZmdJbTYtaTBBT1BLZUZGMmc",
     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONUN6Q3pBSmxwajkwcjFseFIyMWY1UjB0N003dXJrN2VsR0E4Z0p1am00eTVzQ2hPbW5GcGFoa19qMjEzQ3Q4Tm9KWmxMQ3NLUHJBNjVGa1BvT0FLbXhBVTBFVldVdWN4ODItaXFPcjJ5WF9Lb1ZhaExzNDFjbXVsbzB5RTFmNVl6REpDZ09GRVExa3pJQi1XOUlRangxM2NvRmNUVHlqOE9oWFpEU1o3WHhjM25LR0ZLanllQ05PUUkyVjY4V2RHeVdGVVU5SU1mRUZwMlBPX0k0NlJHMGxHSmNpSDRNLVFFekHSAeoBQVVfeXFMTjVDekN6QUpscGo5MHIxbHhSMjFmNVIwdDdNN3VyazdlbEdBOGdKdWptNHk1c0NoT21uRnBhaGtfajIxM0N0OE5vSlpsTENzS1ByQTY1RmtQb09BS214QVUwRVZXVXVjeDgyLWlxT3IyeVhfS29WYWhMczQxY211bG8weUUxZjVZekRKQ2dPRkVRMWt6SUItVzlJUWp4MTNjb0ZjVFR5ajhPaFhaRFNaN1h4YzNuS0dGS2p5ZUNOT1FJMlY2OFdkR3lXRlVVOUlNZkVGcDJQT19JNDZSRzBsR0pjaUg0TS1RRXpB",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE0tdXVBYXVESF9udDlHS0NfdkVXLVloS0ExeVlkbm5HQk4yTlVVRFZETG0zTU0wamk2S3FWMHVrSS02Z1ZPWWNKTnV3",
     "https://news.google.com/rss/articles/CBMiSkFVX3lxTE12RGxTUFY2VkkzNGpQbTVTS1g5UkxtblRmamR1STBjbnpFZGhqeFdzUTVqWndBOWFhY3gyaWRMdWxvZWg5M25fYUF3",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WUU9sem13eHlrX25lVFA1dl9WVjVOS0tENTFBT1J0NWlXTDVYcnJyMjFSY1loTDBCdkJiQWZiTDA2OVFLT3hKQWJvYU00MlVqNUFZekYxRlU5clBXY1A0",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RMk9FNjVnYnhjbHYwdXpPUEZhOTNEZDJyb3BtQXZqTFBRUmc0WTJ5XzNoQjAyQm8zdWpqbThqTm4wbGJkWDVMbG5lVHNiN1lHMUFrR2ZJTV9DN0tYc2lITkowSE9vT05GY1Z0cnJIQllaNTV0RUE",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tRTBwNFh0RnFEbHhqQnhlYTF2WWJnLTZmbnNlOFZqcHdXRmFEdThMMXdlU0NrZHI4Y2VSQ0V6RVVCNjlxY2tJd2FiRUxpeDBnUGdCZDFGQ1d5U1lZSFBpanNpcjd4N0UzSVdIZ1UtYlVOV3dUdmc",
+    "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdG1ZSkpkRDZNcDdmczQ2Y1N3SkUzR1lCZlNNZjFSYlZrd0ZPbFJQbU02ZkhnZkw2V0JMWHdoY1ZMMkQ1NjI5WGVaRHllZ08tWlFFeDRBSExIMmpJc1hOSTFXcGpzMDIyM1o3UDI1RlgzbHdkLTZ5N2tzb0plcVBxSU5EQUQ2T3ZYU2lORDh5bEFIaXFZUnBqY3A5Ml9SZE5Ha1pqVXB3XzlkTXl1cTBzUjJjVVhEdnlOcFZDSTRwZmlmVDcxaFBHcWtoV3N0Zjc5MG01eVFiU3BQVlBsMWZFblE4cllIaWhIYzBGei1ySlJXUVhZQTJFemhSR2Jrd1hnQnhF",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnBvcE11Q2R5RjV4UkVPd21UTkZmakFaSUJDZDhrQV9qdlowWWhuU0c5M1ZnSmFkYktGcXFSYnVWMVlJTmF6S05kN3huYlo0RmhESkYzWk5MUkxrS21tdUpkUnZGLW5KRTg1dTd5bld4cEpoN0phZjlIekpyOTByNFZ2OUN5bG5TbGJJMWQ4TzJvamM",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXFGb0xISFpfdDBTdExnTzZaSnFjYVdhNkZvRld1bGpXeGJJUWUxZi1JOUludDAxSG81MjN0Vl8yVWZBS1hwYy1pMDdWWHhhYXFBd3pwd3lBV3lGUlhTWEFzbkUyaFZORWVDUEMwVkt3UE04WEdIQnZ1cF81S0xjVTdBeVEzMnRGYnJSeDBCQUNVVVVSX1lBRF9hMHJxYkZNSTVUN2tB",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeG5nUmtfVWc0bFhPa25VLWhBZDN3cjNYd2xGQjBuQUZ4aGhKZGhYdXFyWE9JYlgyWXh0QTliSk1QY2NkakRYZUJaWVZZQzRQdlJKVDNOT25TRnIyRm1uaGQtSTE3UXpJQ3VJcnVSODY0WTFON1dQUXZGVHhnQVJYUXUzUGREZEREaHNJZlBXMWE4b2E2aXoyQ25oeDVualZ5bnZWV1JLY1I",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR0NqbzFZdzY2b2wzLTV2emVwQjJzT05rLWdwVVNzYXJWYzdBejJtVjNtTjdRcGg1dFhfVVVUWlQxRGFFNGZoNWp0YzJRVWlPV1dXYU8zSEdtUVV4WkxUY0VReDBUbDU0NFl4X3RmM3ByVWltVXliay12STItUDI1aW5sbk10ZU9UcUdjX3hTWm4ya2FrdTdjbE5Rb3VPMmVjdFVWX1NvejZfMFE",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYTFQRHQ0d0hJMTRST0cteG1CX2V0ZUlRV0wtaDFIN3JBY3BMTnpnR2tPbTBfajU1T2dSQUhYemRaNVhNWWZVTGpqQVpJWGJtWHRuT0ZxY2pEWFI2QWktOEo5bjZuSmk2dFFDOERSR0MyZVFXN0UxRDVnTUI2R29WVjdOckVVbm1Sb1htWk52NjBPcUEycHJ2LWJZZEhvb3U1RWdpclM4N1VXX2tMMjk0dDBR",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGVVblNkOTI0ME9GcFdSV0JQRGZCbm0zYVc1c3VCZlJxZ0hwakdZZHpHX1VkQV9oc3NJTVZ2Y3JURkZ1M2pBOEV5bU41Z1ZCajRvZTNSeFEyLWMyWDdtT3FmNlR0Z1plZWhtNjJEcVRETWx3T2VzcGJyOFRCM1I0QnNkOVQxQVhWN2hWMTFrNm40bGtsYlRIX0pWdXo2WDJ3c0JMd0NPOGFHNHZWU1hYMnJBVXJnbV9R",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWlpjNE5WWV90QzNHTHI2dlMyejhoUmV0d1JQd1Rld1VoLWxuY1N6ZGpMa2VMbkZWQXNMajJnNXIyZ0lLTVBseWtMbER3eWRyM0NJX1RiQWdBc2JVMlJIWVpBSm5zR3ZfVUp1S0Z3X3FhdldvYi1XdXIyQVJMaEF1Z1prZk8xeE1yczVydTV0VjZVNmZEREREZXBvQklDNmZVV1BkbS00SDJMdFBSTVB3bW1sQW5yZ05Yamxqcg",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT1hvd1NlaWRvWEFIRmJ6OVhfV0xOSlVEM2luaFMyQ1d5aDNKZXVSZ1RyVXNNRHpJMVpNYTFTZHY3alRsckZYWjYwNFVVLTV1LUtzZ2FscDRTRTFLWE4xNDVRcnJDZTJxVHgtT016dUdYQ0dfYm11QXdSWG9lVkNkSzdxbno5eFBURU5kRDV3cUNyanc0S3JRRFBYSTZ2VHhtMllsWkpyOS1RbG9XM3dHSF9nRXp2UjhvdHh0MENiUkhxVW93WGh1ZXBoSWw",
     "https://theafricareport.com/440418/can-the-sahel-juntas-deliver-5-questions-as-tiani-prepares-to-take-charge",
     "https://twz.com/air/sr-71-revival-evidence-mounts-with-nasas-museum-parts-request",
     "https://twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force",
-    "https://twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence"
+    "https://twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
+    "https://twz.com/sea/marines-getting-autonomous-narco-sub-capable-of-hauling-nine-tons"
   ],
   "recent_posts": [
     {
@@ -238,6 +251,16 @@
       "published": "2026-12-23T03:10:00+00:00"
     },
     {
+      "title": "Лі Цян візьме участь у п'ятій зустрічі лідерів співробітництва Ланцан-Меконг",
+      "original_title": "Li Qiang to Attend the Fifth Lancang-Mekong Cooperation Leaders’ Meeting - 中华人民共和国外交部",
+      "summary": "Прем'єр Держради КНР Лі Цян візьме участь у п'ятій зустрічі лідерів співробітництва Ланцан-Меконг. Подія є офіційним міжнародним заходом за участю глави уряду Китаю та спрямована на розвиток регіонального діалогу та співпраці в басейні річки Меконг.",
+      "source": "China Diplomacy",
+      "publisher": "中华人民共和国外交部",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RMk9FNjVnYnhjbHYwdXpPUEZhOTNEZDJyb3BtQXZqTFBRUmc0WTJ5XzNoQjAyQm8zdWpqbThqTm4wbGJkWDVMbG5lVHNiN1lHMUFrR2ZJTV9DN0tYc2lITkowSE9vT05GY1Z0cnJIQllaNTV0RUE",
+      "published": "2026-12-23T07:03:00+00:00"
+    },
+    {
       "title": "Турецька DESAN і американська ECR підписали Меморандум про контракт на фрегати ВМС США",
       "original_title": "Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract",
       "summary": "Компанії DESAN (Туреччина) та ECR (США) підписали Меморандум про намір спільно працювати над контрактом на постачання фрегатів для ВМС США. За планом, два перші кораблі будуть збудовані в Туреччині, після чого виробництво перейде до США, що дозволить використати турецькі суднобудівні потужності та прискорити постачання. Така співпраця може зміцнити оборонний зв'язок між країнами та вплинути на структуру постачання нових морських платформ для американського флоту.",
@@ -256,6 +279,16 @@
       "channel": "miltech",
       "link": "https://army-technology.com/?p=329251",
       "published": "2026-12-23T10:19:10+00:00"
+    },
+    {
+      "title": "Британія визнала затримання Іраном Крейга та Ліндсі Форман довільним",
+      "original_title": "FCDO Statement on Craig and Lindsay Foreman",
+      "summary": "МЗС Великої Британії офіційно заявило, що затримання Крейга та Ліндсі Форман в Ірані є довільним після ретельного розгляду обставин та консультацій із родиною і Спеціальним посланцем з питань складних консульських затримань. Міністр закордонних справ наголосив на необхідності знайти резолюцію справи з іранською стороною для безпечного повернення подружжя додому. Наразі спеціальна команда Форин-офісу підтримує постійний зв'язок із родичами, надаючи необхідні консультації та допомогу.",
+      "source": "FCDO (Британія)",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://gov.uk/government/news/fcdo-statement-on-craig-and-lindsay-foreman",
+      "published": "2026-12-23T11:17:47+00:00"
     },
     {
       "title": "Українські сили уразили автомобільний міст через Оскіл у Белгородській області",
@@ -338,6 +371,16 @@
       "published": "2026-12-23T17:43:52+00:00"
     },
     {
+      "title": "Австралійська EOS купує ATS – розробника ШІ‑рішень проти БПЛА",
+      "original_title": "Навіщо австралійська EOS купує компанію ATS, що створює ШІ-рішення для протидії БПЛА, та як від цього може виграти Європа - Defense Express",
+      "summary": "EOS, австралійський постачальник оборонних технологій, придбав компанію ATS, що спеціалізується на штучному інтелекті для виявлення та знищення безпілотних літальних апаратів. Інтеграція ATS‑технологій дозволить EOS розширити портфель систем протидії дронам, включаючи радіолокаційні та електронні засоби з автоматичним цілевизначенням. Це може підвищити обороноздатність країн Європи, які шукають ефективні рішення проти масових атак БПЛА.",
+      "source": "Defense Express",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdG1ZSkpkRDZNcDdmczQ2Y1N3SkUzR1lCZlNNZjFSYlZrd0ZPbFJQbU02ZkhnZkw2V0JMWHdoY1ZMMkQ1NjI5WGVaRHllZ08tWlFFeDRBSExIMmpJc1hOSTFXcGpzMDIyM1o3UDI1RlgzbHdkLTZ5N2tzb0plcVBxSU5EQUQ2T3ZYU2lORDh5bEFIaXFZUnBqY3A5Ml9SZE5Ha1pqVXB3XzlkTXl1cTBzUjJjVVhEdnlOcFZDSTRwZmlmVDcxaFBHcWtoV3N0Zjc5MG01eVFiU3BQVlBsMWZFblE4cllIaWhIYzBGei1ySlJXUVhZQTJFemhSR2Jrd1hnQnhF",
+      "published": "2026-12-23T17:57:00+00:00"
+    },
+    {
       "title": "Спадковий принц Саудівської Аравії провів переговори з главою адміністрації президента Узбекистану",
       "original_title": "Saudi Crown Prince Holds Talks with Head of Uzbekistan President's Administration - ASHARQ AL-AWSAT English",
       "summary": "Спадковий принц Саудівської Аравії провів офіційні переговори з головою адміністрації президента Узбекистану. Зустріч відбулася в межах двосторонніх контактів між державами для обговорення актуальних питань та подальшої співпраці. Учасники переговорів зосередилися на зміцненні взаємодії між двома країнами на офіційному рівні.",
@@ -356,6 +399,26 @@
       "channel": "economy",
       "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVzdZZVRaZVE5eVd0LVplaGo3OXZsdVRab1Y5TlJqQS1LVlNxdkRLV2dac1lxMVhGWmJwa0N6RFFYYUN4el91T1VCMnZiT3hnNWRINU1iVXRULUlrTmhEYjRRcXJOQVpwQXlkRE9lYTA1ZmlmVHFITkZBdG5tNlpSdjVITXEtRllMSWowVzFfNnEyallpS1JtQy00SHU3UDFTTk9KTVQyOVdDeXZENXByVHBXeVpFbFdVam5nTDZHYU1ZaTZZTDRCQ3M1ZmdJbTYtaTBBT1BLZUZGMmc",
       "published": "2026-12-23T18:39:00+00:00"
+    },
+    {
+      "title": "Марино отримують автономний «нарко-убранний» субмарин, що перевозить дев'ять тонн",
+      "original_title": "Marines Getting Autonomous ‘Narco-Sub’ Capable Of Hauling Nine-Tons",
+      "summary": "У США розроблено автономний напівпідводний субмарин, здатний перевозити до дев'яти тонн вантажу, що базується на технології нарко-убранних суден. Концепція, підтримана DIU, дозволяє логістичним підрозділам марінів пересуватися в зоні бойових дій з мінімальною видимістю, забезпечуючи швидке постачання у Південному Тихому океані.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/sea/marines-getting-autonomous-narco-sub-capable-of-hauling-nine-tons",
+      "published": "2026-12-23T19:41:01+00:00"
+    },
+    {
+      "title": "Офіційні представники оборони та військові розкривають складнощі створення нового командування автономної війни",
+      "original_title": "Defense and military officials spotlight complexities of new Autowarcom standup",
+      "summary": "Пентгон планує створити нове чотиризіркове командування Autowarcom, яке об’єднає розрізнені проекти безпілотників і робототехніки, і має бути готовим до операцій до жовтня 2027 р. Ключовою проблемою є узгодження вимог спільних сил з процесами бюджету та закупівель, що наразі роз’єднані. Успішна інтеграція дозволить ефективніше використовувати автономні системи в різних театрах дій, зокрема в Південному командуванні для протидії нарко‑терористам.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/23/autonomous-warfare-command-project-agincourt-industry-day",
+      "published": "2026-12-23T19:52:01+00:00"
     },
     {
       "title": "Дрони атакували об’єкти в Ростові, спричинивши проблеми зі світлом",
@@ -468,6 +531,16 @@
       "published": "2026-12-23T22:08:16+00:00"
     },
     {
+      "title": "US gas surplus stuck as Asia, Europe seek supplies",
+      "original_title": "While Asia and Europe Scramble for Natural Gas, the US Glut Has Nowhere to Go - EnergyNow.com",
+      "summary": "Asia and Europe are actively seeking natural gas supplies, while the United States faces a domestic surplus that lacks export outlets. The situation highlights a mismatch between foreign demand and the ability of the US to channel its excess gas abroad.",
+      "source": "США · економіка, торгівля й державна політика",
+      "publisher": "EnergyNow.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR0NqbzFZdzY2b2wzLTV2emVwQjJzT05rLWdwVVNzYXJWYzdBejJtVjNtTjdRcGg1dFhfVVVUWlQxRGFFNGZoNWp0YzJRVWlPV1dXYU8zSEdtUVV4WkxUY0VReDBUbDU0NFl4X3RmM3ByVWltVXliay12STItUDI1aW5sbk10ZU9UcUdjX3hTWm4ya2FrdTdjbE5Rb3VPMmVjdFVWX1NvejZfMFE",
+      "published": "2026-12-23T22:16:22+00:00"
+    },
+    {
       "title": "Міністр закордонних справ Росії Сергій Лавров зустрівся з оманським колегою Бадром бін Хамадом Аль Бусаїді",
       "original_title": "Press release on Foreign Minister Sergey Lavrov’s meeting with Foreign Minister of the Sultanate of Oman Sayyid Badr bin Hamad Al Busaidi - The Ministry of Foreign Affairs of the Russian Federation - Министерства иностранных дел России",
       "summary": "Міністр закордонних справ Російської Федерації Сергій Лавров провів офіційну зустріч з міністром закордонних справ Султанату Оман Сайїдом Бадром бін Хамадом Аль Бусаїді. Переговори відбулися в рамках двосторонніх дипломатичних контактів між двома державними відомствами. Сторони обговорили актуальні питання міжнародного порядку денного та подальший розвиток двосторонньої співпраці між Росією та Оманом у різних сферах, спираючись на поточні дипломатичні протоколи та раніше досягнуті домовленості.",
@@ -496,6 +569,76 @@
       "channel": "diplomacy",
       "link": "https://middleeasteye.net/live-blog/live-blog-update/palestinian-foreign-ministry-condemns-attack-qatari-lng-tanker",
       "published": "2026-12-23T23:45:19+00:00"
+    },
+    {
+      "title": "AUD/USD під впливом RBA, Fed та US CPI",
+      "original_title": "Australian Dollar Outlook: RBA, Fed and US CPI Raise the Stakes for AUD/USD - Forex.com",
+      "summary": "RBA, Федеральна резервна система США та дані про інфляцію в США (CPI) стали ключовими факторами, що впливають на курс австралійського долара щодо долара. Ці події підвищують важливість парі AUD/USD для трейдерів, які стежать за монетарною політикою та макроекономічними показниками.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "Forex.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWlpjNE5WWV90QzNHTHI2dlMyejhoUmV0d1JQd1Rld1VoLWxuY1N6ZGpMa2VMbkZWQXNMajJnNXIyZ0lLTVBseWtMbER3eWRyM0NJX1RiQWdBc2JVMlJIWVpBSm5zR3ZfVUp1S0Z3X3FhdldvYi1XdXIyQVJMaEF1Z1prZk8xeE1yczVydTV0VjZVNmZEREREZXBvQklDNmZVV1BkbS00SDJMdFBSTVB3bW1sQW5yZ05Yamxqcg",
+      "published": "2026-12-24T00:04:50+00:00"
+    },
+    {
+      "title": "Міністр закордонних справ Італії планує відвідати Газу для доставки допомоги",
+      "original_title": "Italian foreign minister says he intends to visit Gaza to deliver aid - Anadolu Ajansı",
+      "summary": "Міністр закордонних справ Італії оголосив про свій намір здійснити візит до сектора Газа з метою особистої доставки гуманітарної допомоги. Цей дипломатичний крок спрямований на підтримку цивільного населення в регіоні, який постраждав від бойових дій. Офіційний Рим продовжує долучатися до міжнародних зусиль із надання допомоги постраждалим територіям на Близькому Сході.",
+      "source": "Bilateral Meetings",
+      "publisher": "Anadolu Ajansı",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeG5nUmtfVWc0bFhPa25VLWhBZDN3cjNYd2xGQjBuQUZ4aGhKZGhYdXFyWE9JYlgyWXh0QTliSk1QY2NkakRYZUJaWVZZQzRQdlJKVDNOT25TRnIyRm1uaGQtSTE3UXpJQ3VJcnVSODY0WTFON1dQUXZGVHhnQVJYUXUzUGREZEREaHNJZlBXMWE4b2E2aXoyQ25oeDVualZ5bnZWV1JLY1I",
+      "published": "2026-12-24T01:28:40+00:00"
+    },
+    {
+      "title": "India invests $120M in Chabahar Port for Central Asia",
+      "original_title": "India’s $120 million investment in Chabahar Port strengthens connectivity ambitions with Central Asia - Maritime Gateway",
+      "summary": "India's $120 million investment in Iran's Chabahar Port aims to enhance maritime connectivity with Central Asia. The funding supports infrastructure upgrades that will improve trade routes between India, Iran, and Central Asian markets, reinforcing India's strategic presence in the region.",
+      "source": "Коридори · Північ–Південь (INSTC)",
+      "publisher": "Maritime Gateway",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT1hvd1NlaWRvWEFIRmJ6OVhfV0xOSlVEM2luaFMyQ1d5aDNKZXVSZ1RyVXNNRHpJMVpNYTFTZHY3alRsckZYWjYwNFVVLTV1LUtzZ2FscDRTRTFLWE4xNDVRcnJDZTJxVHgtT016dUdYQ0dfYm11QXdSWG9lVkNkSzdxbno5eFBURU5kRDV3cUNyanc0S3JRRFBYSTZ2VHhtMllsWkpyOS1RbG9XM3dHSF9nRXp2UjhvdHh0MENiUkhxVW93WGh1ZXBoSWw",
+      "published": "2026-12-24T03:27:02+00:00"
+    },
+    {
+      "title": "Ліван: стабільна валюта, але різке зростання цін",
+      "original_title": "Stable Currency, Soaring Prices: Inside Lebanon’s Deepening Economic and Cost-of-Living Crisis - Devdiscourse",
+      "summary": "У Лівані спостерігається глибока економічна та інфляційна криза: курс національної валюти залишається стабільним, проте ціни різко зростають, що ускладнює рівень життя населення. Зростання вартості товарів і послуг підкреслює погіршення макроекономічної ситуації в країні.",
+      "source": "МВФ, ОЕСР і глобальні макроекономічні прогнози",
+      "publisher": "Devdiscourse",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMlVuX0xDYTU5RklPclhtSF92MEM4ejR3djhsb1laU3M1N2Ywa3N4bVdGa0tnMzF4Q2lkRW9pU3JVSTdrNTNSNzdJdlFNbzFudW16ZUJtdVdnWFJwVVFBZ0lpMVBkUmpWckdrVWpDamxlMHFrem5OVnFTVUhsUk41MS1BRDVqZl9lc09yXzVhZHI4M0pHc1hnb2RtalZkVVBFTktQS0JKSlRUUXQzU0hmQ01UM3JQX3VRTkV2UGkzbTlTZHVBTHdMclJqVDUtRnAtSUxlUDRDSG0zUdIB3wFBVV95cUxPRE40WWRyVFVmLXItRWRWcXRNcUZEbTR3UEtQZW92U2pwT3BEbEF0WXpwbkZlMVU3ZkgtWmViVzNlRDVzc0lfQXBlc0V6dXhDMGFJeFZqbUZyb1VHQmhUa2xYbkRneTRNQXhTUmZVR1pqR3Jtc1pkdDNxWGVmbmd2WUdLdHBHU0VZcmNEYUU1WG5UUmt3NTdxZUhnRUNuMFpRdXN2c1U4M0M0UVZMZUxIUmJ6MW9FWkNaTC0zTWdtUlhZMmpsbTJkeThZb05YR01sYlNxbnhHaTZJMG1SYmdZ",
+      "published": "2026-12-24T03:36:03+00:00"
+    },
+    {
+      "title": "Губернатор BOJ вважає ШІ ключовим у політиці",
+      "original_title": "BOJ Governor Sees AI as Key Factor in Policymaking - WSJ",
+      "summary": "Губернатор Банку Японії заявив, що штучний інтелект стане важливим фактором у процесі формування монетарної політики. Це вказує на можливе використання AI‑технологій для аналізу економічних даних та прийняття рішень щодо процентних ставок та інших інструментів регулювання.",
+      "source": "Японія · монетарна політика",
+      "publisher": "WSJ",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXFGb0xISFpfdDBTdExnTzZaSnFjYVdhNkZvRld1bGpXeGJJUWUxZi1JOUludDAxSG81MjN0Vl8yVWZBS1hwYy1pMDdWWHhhYXFBd3pwd3lBV3lGUlhTWEFzbkUyaFZORWVDUEMwVkt3UE04WEdIQnZ1cF81S0xjVTdBeVEzMnRGYnJSeDBCQUNVVVVSX1lBRF9hMHJxYkZNSTVUN2tB",
+      "published": "2026-12-24T04:54:00+00:00"
+    },
+    {
+      "title": "США і Китай продовжили торгову перемир'я на 6 місяців",
+      "original_title": "US and China extend trade truce for six months amid chip export tensions - Nation Thailand",
+      "summary": "США та Китай погодилися продовжити дію торгового перемир'я ще на шість місяців. Угода була укладена на фоні напруженості щодо експорту чіпів. Продовження перемир'я зберігає поточний рівень торгівлі між країнами та запобігає негайному ескалації торгових обмежень.",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "Nation Thailand",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WUU9sem13eHlrX25lVFA1dl9WVjVOS0tENTFBT1J0NWlXTDVYcnJyMjFSY1loTDBCdkJiQWZiTDA2OVFLT3hKQWJvYU00MlVqNUFZekYxRlU5clBXY1A0",
+      "published": "2026-12-24T05:28:00+00:00"
+    },
+    {
+      "title": "Польська Nitro-Chem не збільшить виробництво тротилу через безпеку",
+      "original_title": "Польська Nitro-Chem не може компенсувати втрату обсягів виробництва тротилу в Сербії",
+      "summary": "Польська компанія Nitro‑Chem не може підвищити випуск тротилу після втрати одного з європейських виробників у Сербії, оскільки вже досягає максимальної безпечної потужності. Планується будівництво другої лінії до 2030 року, з запуском у 2031‑му, що дозволить подвоїти річну продукцію до 20 т. тонн і розширити виробництво RDX та HMX, що підвищить постачання вибухових речовин НАТО та США.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/polska-nitro-chem-ne-moze-kompensuvaty-vtratu-obsiahiv-vyrobnytstva-trotylu-v-serbiyi",
+      "published": "2026-12-24T06:08:08+00:00"
     }
   ]
 }

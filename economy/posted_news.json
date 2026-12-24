@@ -1,13 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMVF0Si1XZGVBR2M2eDZtaWYxMUotMXJvczBKenVyYUNCRkNRTEVqWWNLSjdkWVUyaUNQNngwSGJHZjJtWmxmbnlPSFRDa2d2NzVmS3ZpdmFmV2hHckVmSng3bG9qLXlUVHlmZjJ6clNmRlp5a3RpWHlmUFdzU2hDYndGcVJWZ1dsU0kxSFFmQUZqTHltNVVBa19PV2pVOG1MdEFFNDljM25UazZuRGkyZw?oc=5",
-    "https://www.consilium.europa.eu/en/press/press-releases/2026/10/16/european-council-conclusions-15-and-16-october-2026/",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS2lUcVp6UEdvcTFfWENJeTFhTkk4VmtiWDdLSDNDT0tRMmVGbVdRWTY5ck5zT1p5aG4zYURBV2t4Z2w4c1BJY3ViamV5SS1vbjhBWTJHNm5HS3dVUzFKNWJ1a0VJclpQd3RsUDZVYVU1RWpTSGpUVV96T1RTLVh3cUNQNkhqMWsyeFJueDROUnNlSHRiM0FuZzRHMWhRQnc1MURF?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVlJpWlExZDNpZk1SczU2U0Zkc2lLMDVhb3UteHVNQldUQmNTdVI4Yi1nM0JpeU1ENWsxR19VcXIyTUFGQnVQSnZEVXpPNEk4Q1FmTE53RjdFa2dGdlZBTXI5TjhBbXpvczg5V09TWFQ1T0RmS3JPc1JtUXpBWmt0TnJYUUhuVWJLdllWZmZEUk5KZ0Z5aGkwTlM4UTI0ZW9JS3FNSA?oc=5",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQekVUUzhsbmh2ZEhBX3B4czNVd05qZ1NRWExLS0FhejU1SjVWTjVpZzlxSFllRVVxeEU2TGhUbXRxWFo3SW5rUzdsTEFObUVXbE11M2pfbzl5ekowQ3ZIblRQSkJ0N1Jpdmh0bUNyV1hWTXVaOU9ESlRaMnJHbU1XVVN5clpVZ0dDZkFDaHlJLXlBZUU5LXVUYTNrMEdTaUE1SEl1RHNLWXZFSTBVT0FYNDlnT1AySFdQaHdHVGlrY0ZyWkZra0xNVzl4TEY?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcF8tQVRSQWxHeXFNVWU0NzAxYUJLcDZ0MTVKaWs0MkN4QkVwWEZsMU9pc1A2TmJ5WG9rXzNxUGtWRE9HbFlqVzlGU3l6OEtqRjNfTmprd1QtSGI3SHJoTHROOWxnMkNac085bUd0YmZ1eEZqTTZETTcwQzNYemJXdDJoZ25abnFyU2U4?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYy0zd2lrMnN1TUlTQ01oVjZ0a2puT2hIa2szMzRJUFJFQW1ib05rblh4SVdKS0RyRzhrX3BqTzFqblcxMXRFYTRiQU0xb1F6dzJ3NFlKcW1WV1B5eUxsallLME9DQWZSUkxPN1ZFSGY1QV82bVF1ZkRvT3pxSkk4NS1MZ0Rta3B3UUlwUUh5WndpWDNJQVk0YThVTHp3V2ZzQVNjQjlySVJyNXfSAbMBQVVfeXFMT0F2blZ0MkZZMkg5eldMSkYtbnpTUE1PXzJqd1l3SmlSaVc2SVdZekdseV9KU3JNU0ZSU1RwUnF5VWRaMW9NeFhCdzNjVGpTMHZtZzlqVngtbE1NVVZqQzU3bFBFWjEycm1scVRsTHMxb3hNZXg1YlE3VXFmZ3hvZExOTl85a3JIV0o2bnpraWxhb2lSQUtlcnpJNklxYjdDeEI1MXFLOEJleGk3WG1UajJvQVU?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2EzT2V0SWZFdVQ5QlZsMWtnNjhxMjF5RTFJNmNmZkZ5d2VFcFBjX21mQ1lDRG5XYk5XUHVTZWo1RlhYcThmOWZjU2k4WXZNVXBNTFoxeGdWRVQ2YndtS2tqdHNJcGlzdjIwMjctdG0tMGFBQkpVQkxXQ3pJUWVOV29qaUdMLXNGZGctOU0zNDB6bkliTGI3dHNoUGJwaEFvRGxV?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM1EwcGhrY1EwWUY3SFg0bVJtTkJQVFNFNHAwM18yOFVwMzJvV3ZPUFBKZGZ6bkhya2YwT0hvSEZwVE1yZGVhZVlDMV9FZmFYNmRsNUxEVFdhN3hBdy1TSnJtM1VTWi02eEk0bGxfZmttbU5pVkxBTlhhVktKRC0tMEItNWJZZVdJamlROUZxTExSYlhJNXU2c1N6cXlVS0J2?oc=5",
     "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2VHp4YUE3Y1BzT1FsWHM4ZU12a0pwTlNOT2haRGVPSzlzZXB6Y0lqT1YyNHRlNWV5dEZ6RGhZa0t4eVpSQW96NlR2TkMwSXlvMkZ2X2xLYUhPSVdoNjZrNTBqa2NMUnQzSUo2TzU2azh3VFhRUzMtZVdWUjY1Tk0?oc=5",
     "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdWk2WE45aV9qSWJzc0wzcWVfSkRFQkVnTmFhSTVVUnVCN2xSSVdxX0hkVjR4bV9qdXdUOUtEVEJOZVNOTjhjS0Q2WW1pSEFnUDE5ZU00NGxVa0pfNzE5aC03UUZtYjR6bXJ3MTYtS0xuQUFyZmxzYmlMMVJNdHN5VnNEU0RhblhDVkFpdHpyTHdmWUkx?oc=5",
@@ -1199,51 +1191,17 @@
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnBvcE11Q2R5RjV4UkVPd21UTkZmakFaSUJDZDhrQV9qdlowWWhuU0c5M1ZnSmFkYktGcXFSYnVWMVlJTmF6S05kN3huYlo0RmhESkYzWk5MUkxrS21tdUpkUnZGLW5KRTg1dTd5bld4cEpoN0phZjlIekpyOTByNFZ2OUN5bG5TbGJJMWQ4TzJvamM?oc=5",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNkJwQ3R6SUgtZ3llcFlreFJIQVo3ODFRRHdFa3VkTzI4bW1laGdqbGlxdzJpaTJGSTFkZEtnRjBIV05jczFiNVk4aXh5NnhUMUVWbmIxMjVoSWtWc0hTT2Fnc0dBMjhPdmRjREUtQmhWbjMtUUdBOWFkS1hHWjR3Mkc1ZlZ0N2ZrV3Q2VUtsOWY?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tRTBwNFh0RnFEbHhqQnhlYTF2WWJnLTZmbnNlOFZqcHdXRmFEdThMMXdlU0NrZHI4Y2VSQ0V6RVVCNjlxY2tJd2FiRUxpeDBnUGdCZDFGQ1d5U1lZSFBpanNpcjd4N0UzSVdIZ1UtYlVOV3dUdmc?oc=5",
-    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVzdZZVRaZVE5eVd0LVplaGo3OXZsdVRab1Y5TlJqQS1LVlNxdkRLV2dac1lxMVhGWmJwa0N6RFFYYUN4el91T1VCMnZiT3hnNWRINU1iVXRULUlrTmhEYjRRcXJOQVpwQXlkRE9lYTA1ZmlmVHFITkZBdG5tNlpSdjVITXEtRllMSWowVzFfNnEyallpS1JtQy00SHU3UDFTTk9KTVQyOVdDeXZENXByVHBXeVpFbFdVam5nTDZHYU1ZaTZZTDRCQ3M1ZmdJbTYtaTBBT1BLZUZGMmc?oc=5"
+    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVzdZZVRaZVE5eVd0LVplaGo3OXZsdVRab1Y5TlJqQS1LVlNxdkRLV2dac1lxMVhGWmJwa0N6RFFYYUN4el91T1VCMnZiT3hnNWRINU1iVXRULUlrTmhEYjRRcXJOQVpwQXlkRE9lYTA1ZmlmVHFITkZBdG5tNlpSdjVITXEtRllMSWowVzFfNnEyallpS1JtQy00SHU3UDFTTk9KTVQyOVdDeXZENXByVHBXeVpFbFdVam5nTDZHYU1ZaTZZTDRCQ3M1ZmdJbTYtaTBBT1BLZUZGMmc?oc=5",
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WUU9sem13eHlrX25lVFA1dl9WVjVOS0tENTFBT1J0NWlXTDVYcnJyMjFSY1loTDBCdkJiQWZiTDA2OVFLT3hKQWJvYU00MlVqNUFZekYxRlU5clBXY1A0?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TTUl1cVhSRzIzRjhjcUlfcTJBNi1fcXdVYkcxN05vV3VtbDFHWkdxVVlEMi1LNXgtWTR2UlBMT2ZEa3BKeV9hdnJ2bldzMjFQbGNkRldocDJWbmpfcW1zRE1ucEVCN2pSeTVvOXNxd0gwbGZqcXJIaw?oc=5",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc1Rkc05UcEVYeXV3WUgxUEhPb0lGVVpMM1ZDeUo2Q2ZpT3UyakNYWXlDcWNFdmpUeVFOR1J1R3RFYUdBX3JXYWdDOVlGSC00RHJnVEd1Ync0REJRZjJQbEFQM1RrTTMyYmhGTUdfTWZWdVlpc3lIU25YYUZTbmtYZ050eHR3TEt3Z3pwV0NyNHBSR2gxQTk3MjllLXJuVy1rMEtTdVpvZjVqZ29PdFd1M1QwOHU1ejNFWFc4OWU2b3BsWDlNbVZQVU5OMnFfUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWlpjNE5WWV90QzNHTHI2dlMyejhoUmV0d1JQd1Rld1VoLWxuY1N6ZGpMa2VMbkZWQXNMajJnNXIyZ0lLTVBseWtMbER3eWRyM0NJX1RiQWdBc2JVMlJIWVpBSm5zR3ZfVUp1S0Z3X3FhdldvYi1XdXIyQVJMaEF1Z1prZk8xeE1yczVydTV0VjZVNmZEREREZXBvQklDNmZVV1BkbS00SDJMdFBSTVB3bW1sQW5yZ05Yamxqcg?oc=5",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT1hvd1NlaWRvWEFIRmJ6OVhfV0xOSlVEM2luaFMyQ1d5aDNKZXVSZ1RyVXNNRHpJMVpNYTFTZHY3alRsckZYWjYwNFVVLTV1LUtzZ2FscDRTRTFLWE4xNDVRcnJDZTJxVHgtT016dUdYQ0dfYm11QXdSWG9lVkNkSzdxbno5eFBURU5kRDV3cUNyanc0S3JRRFBYSTZ2VHhtMllsWkpyOS1RbG9XM3dHSF9nRXp2UjhvdHh0MENiUkhxVW93WGh1ZXBoSWw?oc=5",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMlVuX0xDYTU5RklPclhtSF92MEM4ejR3djhsb1laU3M1N2Ywa3N4bVdGa0tnMzF4Q2lkRW9pU3JVSTdrNTNSNzdJdlFNbzFudW16ZUJtdVdnWFJwVVFBZ0lpMVBkUmpWckdrVWpDamxlMHFrem5OVnFTVUhsUk41MS1BRDVqZl9lc09yXzVhZHI4M0pHc1hnb2RtalZkVVBFTktQS0JKSlRUUXQzU0hmQ01UM3JQX3VRTkV2UGkzbTlTZHVBTHdMclJqVDUtRnAtSUxlUDRDSG0zUdIB3wFBVV95cUxPRE40WWRyVFVmLXItRWRWcXRNcUZEbTR3UEtQZW92U2pwT3BEbEF0WXpwbkZlMVU3ZkgtWmViVzNlRDVzc0lfQXBlc0V6dXhDMGFJeFZqbUZyb1VHQmhUa2xYbkRneTRNQXhTUmZVR1pqR3Jtc1pkdDNxWGVmbmd2WUdLdHBHU0VZcmNEYUU1WG5UUmt3NTdxZUhnRUNuMFpRdXN2c1U4M0M0UVZMZUxIUmJ6MW9FWkNaTC0zTWdtUlhZMmpsbTJkeThZb05YR01sYlNxbnhHaTZJMG1SYmdZ?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXFGb0xISFpfdDBTdExnTzZaSnFjYVdhNkZvRld1bGpXeGJJUWUxZi1JOUludDAxSG81MjN0Vl8yVWZBS1hwYy1pMDdWWHhhYXFBd3pwd3lBV3lGUlhTWEFzbkUyaFZORWVDUEMwVkt3UE04WEdIQnZ1cF81S0xjVTdBeVEzMnRGYnJSeDBCQUNVVVVSX1lBRF9hMHJxYkZNSTVUN2tB?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR0NqbzFZdzY2b2wzLTV2emVwQjJzT05rLWdwVVNzYXJWYzdBejJtVjNtTjdRcGg1dFhfVVVUWlQxRGFFNGZoNWp0YzJRVWlPV1dXYU8zSEdtUVV4WkxUY0VReDBUbDU0NFl4X3RmM3ByVWltVXliay12STItUDI1aW5sbk10ZU9UcUdjX3hTWm4ya2FrdTdjbE5Rb3VPMmVjdFVWX1NvejZfMFE?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "Хорватія отримала €7 млрд іноземних інвестицій – максимум у ЄС",
-      "original_title": "Croatia receives €7 billion from abroad, the highest share of GDP in the EU - Croatia Week",
-      "summary": "Хорватія отримала іноземних інвестицій на суму €7 млрд, що становить найвищу частку від ВВП серед країн ЄС. Це свідчить про значний притік зовнішнього капіталу до країни.",
-      "source": "ЄС · макроекономіка та промисловість",
-      "publisher": "Croatia Week"
-    },
-    {
-      "title": "Goldman Sachs підвищує обережність щодо ризику рецесії в США у 2027 році",
-      "original_title": "US Recession Risk in 2027: Why Goldman Sachs Is Growing More Cautious - Coinpaper",
-      "summary": "Goldman Sachs заявив про зростаючий ризик рецесії в США до 2027 року, підкреслюючи підвищену обережність у своїх економічних прогнозах. Це сигналізує про можливу зміну інвестиційних стратегій та очікувань щодо майбутньої макроекономічної динаміки.",
-      "source": "США · макроекономіка та ФРС",
-      "publisher": "Coinpaper"
-    },
-    {
-      "title": "Українські фармацевтики готуються до ЄС: нові правила та інвестиції",
-      "original_title": "Ukrainian pharmaceuticals on the path to the EU: new market rules, investment and manufacturing development prospects - Interfax-Ukraine",
-      "summary": "Українські фармацевтичні компанії планують інтеграцію в європейський ринок, орієнтуючись на нові правила ЄС. У статті зазначено перспективи залучення інвестицій та розвитку виробничих потужностей у цьому секторі.",
-      "source": "ЄС · макроекономіка та промисловість",
-      "publisher": "Interfax-Ukraine"
-    },
-    {
-      "title": "Russia introduces trading curbs to curb US banks' share sales",
-      "original_title": "Russia says trading curbs will limit impact of US banks' share sales - Business Standard",
-      "summary": "Russia заявила про запровадження торгових обмежень, які, за її словами, мають зменшити вплив продажу акцій американськими банками. За словами російської влади, ці заходи обмежать негативні наслідки для ринку. Деталі обсягів та умов обмежень не розкрито.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "Business Standard"
-    },
-    {
-      "title": "Міноборони РФ скорочує закупівлі озброєння через дефіцит бюджету",
-      "original_title": "The Russian Ministry of Defense Is Cutting Back on Weapons Purchases Due to a Budget Shortfall: What Is Known About the Kremlin's Plans - www.unian.info",
-      "summary": "Міністерство оборони Росії оголосило про скорочення планових закупівлі озброєння, посилаючись на недостачу фінансування в державному бюджеті. Це свідчить про зменшення оборонних витрат у поточному фінансовому році та може уповільнити оновлення армійської техніки.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "www.unian.info"
-    },
-    {
-      "title": "EU комісар заявив, що FTA з Індією підсилить ланцюги постачань",
-      "original_title": "India-EU FTA to boost supply chains, says EU trade commissioner - The Siasat Daily",
-      "summary": "Європейський комісар з торгівлі заявив, що угода про вільну торгівлю між Індією та ЄС сприятиме зміцненню ланцюгів постачань. Це підтверджує намір ЄС використати FTA для підвищення економічної взаємодії з Індією.",
-      "source": "ЄС · економіка, торгівля й промислова політика",
-      "publisher": "The Siasat Daily"
-    },
     {
       "title": "US Congress passes Eastern Mediterranean Gateway Act",
       "original_title": "US Congress passes Eastern Mediterranean Gateway Act - eKathimerini.com",
@@ -1341,6 +1299,48 @@
       "summary": "Atlantic Council зазначає, що у наступному багаторічному бюджеті ЄС має бути передбачено поступову інтеграцію країн Західних Балкан. Це передбачає включення фінансових інструментів і політичних кроків, спрямованих на наближення регіону до членства в ЄС.",
       "source": "ЄС · торгівля, угоди й економічна безпека",
       "publisher": "Atlantic Council"
+    },
+    {
+      "title": "США і Китай продовжили торгову перемир'я на 6 місяців",
+      "original_title": "US and China extend trade truce for six months amid chip export tensions - Nation Thailand",
+      "summary": "США та Китай погодилися продовжити дію торгового перемир'я ще на шість місяців. Угода була укладена на фоні напруженості щодо експорту чіпів. Продовження перемир'я зберігає поточний рівень торгівлі між країнами та запобігає негайному ескалації торгових обмежень.",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "Nation Thailand"
+    },
+    {
+      "title": "AUD/USD під впливом RBA, Fed та US CPI",
+      "original_title": "Australian Dollar Outlook: RBA, Fed and US CPI Raise the Stakes for AUD/USD - Forex.com",
+      "summary": "RBA, Федеральна резервна система США та дані про інфляцію в США (CPI) стали ключовими факторами, що впливають на курс австралійського долара щодо долара. Ці події підвищують важливість парі AUD/USD для трейдерів, які стежать за монетарною політикою та макроекономічними показниками.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "Forex.com"
+    },
+    {
+      "title": "India invests $120M in Chabahar Port for Central Asia",
+      "original_title": "India’s $120 million investment in Chabahar Port strengthens connectivity ambitions with Central Asia - Maritime Gateway",
+      "summary": "India's $120 million investment in Iran's Chabahar Port aims to enhance maritime connectivity with Central Asia. The funding supports infrastructure upgrades that will improve trade routes between India, Iran, and Central Asian markets, reinforcing India's strategic presence in the region.",
+      "source": "Коридори · Північ–Південь (INSTC)",
+      "publisher": "Maritime Gateway"
+    },
+    {
+      "title": "Ліван: стабільна валюта, але різке зростання цін",
+      "original_title": "Stable Currency, Soaring Prices: Inside Lebanon’s Deepening Economic and Cost-of-Living Crisis - Devdiscourse",
+      "summary": "У Лівані спостерігається глибока економічна та інфляційна криза: курс національної валюти залишається стабільним, проте ціни різко зростають, що ускладнює рівень життя населення. Зростання вартості товарів і послуг підкреслює погіршення макроекономічної ситуації в країні.",
+      "source": "МВФ, ОЕСР і глобальні макроекономічні прогнози",
+      "publisher": "Devdiscourse"
+    },
+    {
+      "title": "Губернатор BOJ вважає ШІ ключовим у політиці",
+      "original_title": "BOJ Governor Sees AI as Key Factor in Policymaking - WSJ",
+      "summary": "Губернатор Банку Японії заявив, що штучний інтелект стане важливим фактором у процесі формування монетарної політики. Це вказує на можливе використання AI‑технологій для аналізу економічних даних та прийняття рішень щодо процентних ставок та інших інструментів регулювання.",
+      "source": "Японія · монетарна політика",
+      "publisher": "WSJ"
+    },
+    {
+      "title": "US gas surplus stuck as Asia, Europe seek supplies",
+      "original_title": "While Asia and Europe Scramble for Natural Gas, the US Glut Has Nowhere to Go - EnergyNow.com",
+      "summary": "Asia and Europe are actively seeking natural gas supplies, while the United States faces a domestic surplus that lacks export outlets. The situation highlights a mismatch between foreign demand and the ability of the US to channel its excess gas abroad.",
+      "source": "США · економіка, торгівля й державна політика",
+      "publisher": "EnergyNow.com"
     }
   ]
 }

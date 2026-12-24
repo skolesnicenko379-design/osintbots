@@ -2,6 +2,8 @@
   "links": [
     "http://africanews.com/2026/12/22/tripoli-rejects-saddam-haftars-appointment-as-head-of-east-libya-army",
     "https://army-technology.com/?p=329251",
+    "https://army-technology.com/news/lithuania-cavs-programmepatria",
+    "https://breakingdefense.com/2026/12/a-major-weapons-buildup-and-a-blue-wave-2026-in-review",
     "https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review",
     "https://breakingdefense.com/2026/12/a-troubled-trainer-a-very-near-sighted-jet-and-iran-war-losses-2026-in-review",
     "https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review",
@@ -12,12 +14,14 @@
     "https://defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights",
     "https://defensescoop.com/2026/12/22/army-autonomous-drone-tactical-resupply",
     "https://defensescoop.com/2026/12/22/space-force-mulls-data-integration-effort-worth-billions",
+    "https://defensescoop.com/2026/12/23/csis-report-defense-industrial-base-trends",
     "https://defensescoop.com/2026/12/23/new-air-force-org-aims-to-unify-service-wide-drone-robotics-work",
     "https://gov.uk/government/speeches/the-international-residual-mechanism-for-criminal-tribunals-must-transition-towards-a-substantially-smaller-more-efficient-framework-uk-explanation-of",
     "https://gov.uk/government/speeches/this-resolution-ensures-aussom-can-continue-its-vital-role-supporting-the-somali-security-forces-to-counter-al-shabaab-uk-explanation-of-vote-at-the-u",
     "https://middleeasteye.net/live-blog/live-blog-update/palestinian-foreign-ministry-condemns-attack-qatari-lng-tanker",
     "https://middleeasteye.net/live-blog/live-blog-update/un-reports-clear-progress-hormuz-mechanism-after-tehran-talks",
     "https://middleeasteye.net/live-blog/live-blog-update/yemen-condemns-iranian-attacks-us-air-bases-kuwait",
+    "https://militarnyi.com/uk/news/drony-atakuvaly-obyekty-v-rostovi-u-misti-problemy-zi-svitlom",
     "https://militarnyi.com/uk/news/pivdenna-koreia-otrymala-novitniy-esminets-dasan-jeong-yak-yong-dlia-protydiyi-balistychnym-raketam-kndr",
     "https://militarnyi.com/uk/news/rosiyskyy-slid-u-vybukhakh-pid-belhradom-zakhidni-rozvidky-pidozriuiut-ataku-droniv",
     "https://militarnyi.com/uk/news/spacex-obmezyla-shvydkist-starlink-v-ukrayini-cherez-nesanktsionovane-vykorystannia-terminaliv-na-dronakh",
@@ -354,6 +358,36 @@
       "published": "2026-12-23T18:39:00+00:00"
     },
     {
+      "title": "Дрони атакували об’єкти в Ростові, спричинивши проблеми зі світлом",
+      "original_title": "Дрони атакували обʼєкти в Ростові — у місті проблеми зі світлом",
+      "summary": "У російському місті Ростов ударні безпілотники вразили невстановлені цілі, частина з них пройшла протиповітряну оборону, яку супроводжували постріли зі стрілецької зброї та зенітних ракет. За даними свідків, атака призвела до перебоїв у електропостачанні. Це свідчить про ефективність використання тактичних дронів проти міської інфраструктури та вказує на труднощі російської ППО у протидії масованим безпілотним атакам.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/drony-atakuvaly-obyekty-v-rostovi-u-misti-problemy-zi-svitlom",
+      "published": "2026-12-23T19:57:19+00:00"
+    },
+    {
+      "title": "Огляд головних оборонних подій 2026 року: нарощування озброєнь та «блакитна хвиля»",
+      "original_title": "A major weapons buildup and a blue wave: 2026 in review",
+      "summary": "Стаття підсумовує найважливіші події 2026 року у військово‑промисловому секторі, зокрема масштабне нарощування озброєнь, запуск нових платформ і активізацію законодавчих ініціатив у Конгресі. Висвітлюються як модернізація наземних систем, так і розширення морської потужності, що створює «блакитну хвилю» нових кораблів і підводних човнів. Така динаміка підвищує бойову готовність і змінює баланс сил у регіональному та глобальному контексті.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/a-major-weapons-buildup-and-a-blue-wave-2026-in-review",
+      "published": "2026-12-23T20:00:00+00:00"
+    },
+    {
+      "title": "Литва приєдналася до програми CAVS, планує локальне виробництво Patria 6×6",
+      "original_title": "Lithuania joins CAVS programme with plans for local Patria 6×6 production",
+      "summary": "Литва стала дев'ятим учасником фінсько‑лідерської програми Common Armoured Vehicle System (CAVS), що базується на 6×6 бронетранспортері Patria. У рамках угоди передбачається створення локального виробництва цих машин у країні, що підвищить її обороноздатність і забезпечить власні потреби у важкій бронетехніці. Це розширює багатонаціональну мережу постачальників та посилює інтеграцію спільних стандартів захисту в регіоні.",
+      "source": "Army Technology",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://army-technology.com/news/lithuania-cavs-programmepatria",
+      "published": "2026-12-23T20:18:35+00:00"
+    },
+    {
       "title": "SpaceX визнає, що уповільнює швидкість української Starshield через порушення контракту",
       "original_title": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
       "summary": "У жовтні SpaceX офіційно підтвердив, що обмежує швидкість передачі даних української супутникової системи Starshield, посилаючись на порушення умов контракту. Це може знизити ефективність розвідки та зв'язку, які забезпечуються цими супутниками, і ускладнити оперативне управління безпілотними системами на полі бою. Подальші кроки щодо відновлення повної функціональності залишаються невизначеними.",
@@ -362,6 +396,16 @@
       "channel": "miltech",
       "link": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations",
       "published": "2026-12-23T20:42:43+00:00"
+    },
+    {
+      "title": "Дослідження: після різкого спаду кількість нових учасників оборонного ринку США зростає",
+      "original_title": "Study finds uptick in new entrants to the defense industrial base after major decline",
+      "summary": "За даними CSIS, за останнє десятиліття кількість нових компаній у оборонному індустріальному базисі США впала з 8 000 у 2015 році до близько 4 800 у 2025 році, проте з 2022 року спостерігається помірне відновлення – у 2022 році нових учасників було лише близько 4 000. Пентегон намагається полегшити входження нових гравців, зокрема через спрощення закупівель, використання OTA та перехід до GAAP, проте складні вимоги та довгі строки залишають суттєвими бар’єрами. Повернення нових постачальників може підвищити конкуренцію та прискорити впровадження комерційних технологій у військову сферу.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/23/csis-report-defense-industrial-base-trends",
+      "published": "2026-12-23T20:55:35+00:00"
     },
     {
       "title": "Сергій Лавров зустрівся з міністром закордонних справ Іраку Фуадом Хусейном",

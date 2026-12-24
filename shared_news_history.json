@@ -14,6 +14,8 @@
     "https://gov.uk/government/news/fcdo-statement-on-craig-and-lindsay-foreman",
     "https://gov.uk/government/speeches/this-resolution-ensures-aussom-can-continue-its-vital-role-supporting-the-somali-security-forces-to-counter-al-shabaab-uk-explanation-of-vote-at-the-u",
     "https://middleeasteye.net/live-blog/live-blog-update/palestinian-foreign-ministry-condemns-attack-qatari-lng-tanker",
+    "https://middleeasteye.net/live-blog/live-blog-update/saudi-arabia-condemns-deadly-explosion-damascus",
+    "https://middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report",
     "https://militarnyi.com/uk/news/drony-atakuvaly-obyekty-v-rostovi-u-misti-problemy-zi-svitlom",
     "https://militarnyi.com/uk/news/polshcha-rozhorne-systemu-vyiavlennia-droniv-uzdovz-kordoniv-iz-rosiyeiu-bilorussiu-ta-ukrayinoiu",
     "https://militarnyi.com/uk/news/polska-nitro-chem-ne-moze-kompensuvaty-vtratu-obsiahiv-vyrobnytstva-trotylu-v-serbiyi",
@@ -34,6 +36,7 @@
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NYk1EdTRmRU0tNXB5QXd6bkpHVFFydi1pR2Zkb2xvVXRIeVBNYUxXUU8zNkRYenhtaHBNdW1aSlJILXpEWlJqVm1iLU05NzI1WjhidDhmNXRNa3ZqTlQ3LXJFZ0RjcEt5WU5KejhzV1d3UDJNZ2pv",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RMk9FNjVnYnhjbHYwdXpPUEZhOTNEZDJyb3BtQXZqTFBRUmc0WTJ5XzNoQjAyQm8zdWpqbThqTm4wbGJkWDVMbG5lVHNiN1lHMUFrR2ZJTV9DN0tYc2lITkowSE9vT05GY1Z0cnJIQllaNTV0RUE",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tRTBwNFh0RnFEbHhqQnhlYTF2WWJnLTZmbnNlOFZqcHdXRmFEdThMMXdlU0NrZHI4Y2VSQ0V6RVVCNjlxY2tJd2FiRUxpeDBnUGdCZDFGQ1d5U1lZSFBpanNpcjd4N0UzSVdIZ1UtYlVOV3dUdmc",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SRFRBY1pHVU1KUkloQTl4Z2JzejR4YWUySHlQa3ZBNDNSYnpRcVZMMlZ0Z3l3R0dCM3dRMHBEWl85MlFUdkZMRGhiVDN1Q3pLYUtmR1VDcVBEN2NCS3h6dnRwRVo5ejNqRXZEQ3NHVmt2aUhHUk96WktENA",
     "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdG1ZSkpkRDZNcDdmczQ2Y1N3SkUzR1lCZlNNZjFSYlZrd0ZPbFJQbU02ZkhnZkw2V0JMWHdoY1ZMMkQ1NjI5WGVaRHllZ08tWlFFeDRBSExIMmpJc1hOSTFXcGpzMDIyM1o3UDI1RlgzbHdkLTZ5N2tzb0plcVBxSU5EQUQ2T3ZYU2lORDh5bEFIaXFZUnBqY3A5Ml9SZE5Ha1pqVXB3XzlkTXl1cTBzUjJjVVhEdnlOcFZDSTRwZmlmVDcxaFBHcWtoV3N0Zjc5MG01eVFiU3BQVlBsMWZFblE4cllIaWhIYzBGei1ySlJXUVhZQTJFemhSR2Jrd1hnQnhF",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZWVTV25uV1ZvOEpZYmZ1ZHRhRW55NDdIdjhuWHBXRjdQN20yZ3p5OHQxT29qZFJBM0xSU3dzd3dIaHkxS2NpSzI3b1pTUURxRGZsM0FZbnFfMW4yN1A5bkU4Z0ZOSUg3dy12V2NNU19FLUZSZkRySGc3M1psZURIR2RpOW1JQmFFSkZ0UjFpXzVmcFU",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMnBvcE11Q2R5RjV4UkVPd21UTkZmakFaSUJDZDhrQV9qdlowWWhuU0c5M1ZnSmFkYktGcXFSYnVWMVlJTmF6S05kN3huYlo0RmhESkYzWk5MUkxrS21tdUpkUnZGLW5KRTg1dTd5bld4cEpoN0phZjlIekpyOTByNFZ2OUN5bG5TbGJJMWQ4TzJvamM",
@@ -551,6 +554,36 @@
       "channel": "miltech",
       "link": "https://twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system",
       "published": "2026-12-24T17:10:56+00:00"
+    },
+    {
+      "title": "Прем'єр-міністр Гаді Айсенкот відвідав штаб-квартиру Моссаду",
+      "original_title": "'We can still win,' Eisenkot tells Mossad on first visit to spy agency as prime minister - The Jerusalem Post",
+      "summary": "Прем'єр-міністр Ізраїлю Гаді Айсенкот здійснив свій перший офіційний візит до розвідувального агентства Моссад на посаді глави уряду. Під час відвідин шпигунської агенції він зробив офіційну заяву про те, що країна все ще може здобути перемогу. Інших деталей щодо зустрічі, точної дати чи складу учасників у короткому тексті джерела не наведено.",
+      "source": "Bilateral Meetings",
+      "publisher": "The Jerusalem Post",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SRFRBY1pHVU1KUkloQTl4Z2JzejR4YWUySHlQa3ZBNDNSYnpRcVZMMlZ0Z3l3R0dCM3dRMHBEWl85MlFUdkZMRGhiVDN1Q3pLYUtmR1VDcVBEN2NCS3h6dnRwRVo5ejNqRXZEQ3NHVmt2aUhHUk96WktENA",
+      "published": "2026-12-24T18:45:25+00:00"
+    },
+    {
+      "title": "Сенатори США вимагають від Айсенкота відкрити медичні евакуації з Гази",
+      "original_title": "US senators urge Eisenkot to open medical evacuations for Gaza: Report",
+      "summary": "Понад 20 сенаторів США на чолі з Пітером Велчем направили лист новому прем'єр-міністру Ізраїлю Гаді Айсенкоту, вимагаючи терміново відкрити коридори для медичної евакуації понад 21 000 палестинців із Гази. У документі зазначається, що 100% лікарень у секторі зруйновані або пошкоджені, а в Східному Єрусалимі та Західному березі є вільні ліжка для критичних випадків. За даними ВООЗ, з липня 2024 по листопад 2025 року щонайменше 1 000 людей померли, чекаючи на евакуацію, тоді як загальна кількість поранених перевищує 176 000 осіб.",
+      "source": "Middle East Eye",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report",
+      "published": "2026-12-24T19:05:57+00:00"
+    },
+    {
+      "title": "Саудівська Аравія засудила вибух таксі в Дамаску",
+      "original_title": "Saudi Arabia condemns deadly explosion in Damascus",
+      "summary": "Міністерство закордонних справ Саудівської Аравії офіційно засудило вибух таксі, який стався цього вечора в районі Маззах у Дамаску. За даними джерела, внаслідок інциденту загинули три особи, ще сім отримали поранення. У заяві міністерство засудило всі форми насильства, висловило співчуття та солідарність із Сирією, а також побажало пораненим швидкого одужання.",
+      "source": "Middle East Eye",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://middleeasteye.net/live-blog/live-blog-update/saudi-arabia-condemns-deadly-explosion-damascus",
+      "published": "2026-12-24T19:10:36+00:00"
     }
   ]
 }

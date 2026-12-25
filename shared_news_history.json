@@ -6,7 +6,9 @@
     "https://defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations",
     "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth",
     "https://gov.uk/government/news/statement-in-support-of-finland",
+    "https://middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations",
     "https://middleeasteye.net/live-blog/live-blog-update/saudi-arabia-condemns-deadly-explosion-damascus",
+    "https://middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait",
     "https://middleeasteye.net/news/ethiopia-acknowledges-rsf-presence-sudan-border-warns-attacks-soil",
     "https://middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report",
     "https://militarnyi.com/uk/news/brytaniia-oplatyla-dva-vynyshchuvachi-gripen-dlia-ukrayiny",
@@ -19,66 +21,22 @@
     "https://militarnyi.com/uk/news/zakonodavtsi-ssha-vymahaiut-vid-spacex-poiasnen-shchodo-obmezen-starlink-v-ukrayini",
     "https://navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships",
     "https://navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine",
-    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMlVuX0xDYTU5RklPclhtSF92MEM4ejR3djhsb1laU3M1N2Ywa3N4bVdGa0tnMzF4Q2lkRW9pU3JVSTdrNTNSNzdJdlFNbzFudW16ZUJtdVdnWFJwVVFBZ0lpMVBkUmpWckdrVWpDamxlMHFrem5OVnFTVUhsUk41MS1BRDVqZl9lc09yXzVhZHI4M0pHc1hnb2RtalZkVVBFTktQS0JKSlRUUXQzU0hmQ01UM3JQX3VRTkV2UGkzbTlTZHVBTHdMclJqVDUtRnAtSUxlUDRDSG0zUdIB3wFBVV95cUxPRE40WWRyVFVmLXItRWRWcXRNcUZEbTR3UEtQZW92U2pwT3BEbEF0WXpwbkZlMVU3ZkgtWmViVzNlRDVzc0lfQXBlc0V6dXhDMGFJeFZqbUZyb1VHQmhUa2xYbkRneTRNQXhTUmZVR1pqR3Jtc1pkdDNxWGVmbmd2WUdLdHBHU0VZcmNEYUU1WG5UUmt3NTdxZUhnRUNuMFpRdXN2c1U4M0M0UVZMZUxIUmJ6MW9FWkNaTC0zTWdtUlhZMmpsbTJkeThZb05YR01sYlNxbnhHaTZJMG1SYmdZ",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ29QVGZkbkh4Y3h3Szk5ek5PZFpob3JtbWc4VkF4OC1kMzEwazdIVDJPbGt2aEFVU1ZZZzFVZkZBd0RReUpIT0dwYTBsck0ySEFJcFBWN3hhb0s0dGIxeVZGZ3ZvbFlDYkp3Y0RobHRxcEgxTVZNS3RubHU5U0djNFUxWXJYdXdac19pQ19JMDRFSW8zT2k3Vy1WandFVkowNXJLd2pHbmZUMlJscFVXRHBoY3JpdzI0cjJ5ZTVqN1c2dUl4NzdKQWkySjQyZ1FxbXNWeEp3cVkyZw",
     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMGxEUTVmWk9OdlY4ZUV2ZHNRZE5yUkptUl9VV3VQR0ZHUnpURjc4SWlmeXRZa09obFpNX21lVmJ1THFKa0RUcEFOSTc3cFlqbFdFQVNrcDVkdm1BeTloTzFMa0I0eWlmWTFrXzZHejRxNWFLZENhbHNlbGVFNlBISl81OEJNdEFqZkRnMDVFVVlnSGhfcnBRSUhGUklHVVc4dlpiR2NzczNQRE9sVFhqbzFLS2FJMmJqNlpTTHphYjFQQTFFVjZqdmxaN1JvZGpwdFNfSWFQNW9FYVhqb0ln",
     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYWp0bjROeVFNdlRtRENpZ2Zqbmp0bjJTb043amFnY2J0aVVlVVJsVHNBbkZXdDdYR0Yweks4NENGTEtnZFFFZlNRRGpMeHBTMmhKekhraWNJTzhrb2pSa2RMb05aVWdrM0FJNnVEb1Nla0tYYzZnTnlBX2pJN09FRnVlXzBvWkgyV3JxbnY0Z1Jhbnpqc2duQWpjZHBNZVh0OWJlUWhWeVM5U3U3WGlyRTd3b0gtemk4NWowb2g2M0dIUWZMLWw4YlZvNVFkenA3V1VPVlRudGhWTmVrdkFrTlFXLTlzWXZSSzN4eURSemRwZw",
     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdFYzcFlESm1XUF9LNWNDYVRxUklDbXF3WjNPWDYtMFhGUDNVM25rd3pjRnFKTmljY3VjUGtmWE9FOVhqQkw4cUFNMHJna2pSdDdRdXZ1WWJfd1haNzg4ZERKU2w1UVlGbmVnZDJ0dmViRE15Y1pWVU1xODl5V01jNV9XY0JpcFBTOEdMSnQzMnFER2hEYXlNWG9aWHFYWDg5MTB2TEhxeXpYSlJRM1BIMTl4aThSSlp0d2tPUVRkN1hZOFlvQWVNWUpLQXFVQWdrc3JBcVRXRFFrRURmaThwNEt5ZzNvSktkZWdCWWFSS2ZEZw",
-    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WUU9sem13eHlrX25lVFA1dl9WVjVOS0tENTFBT1J0NWlXTDVYcnJyMjFSY1loTDBCdkJiQWZiTDA2OVFLT3hKQWJvYU00MlVqNUFZekYxRlU5clBXY1A0",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DelJBbTJ5WVRGcUlBWGZRVmtWd2t0YnE4WE5uR041Vmd2VldSVkQ3ZVVZa29QMUZLeUhUT2FnbG4ybFZta0lSbEdrOTRybmQ4VUJoaWNzMjZVTGhS",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SRFRBY1pHVU1KUkloQTl4Z2JzejR4YWUySHlQa3ZBNDNSYnpRcVZMMlZ0Z3l3R0dCM3dRMHBEWl85MlFUdkZMRGhiVDN1Q3pLYUtmR1VDcVBEN2NCS3h6dnRwRVo5ejNqRXZEQ3NHVmt2aUhHUk96WktENA",
     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWFpXeERtb2ZkZXVBc1BwX0twUkdNaG5yanVwcnF5OTAtVElSUzhhOGhjQVEwQ2JTLTlNYlJjd0NMSElaLV9mbzVhckcydWF0VkhPdE5fWjJwR0psbnVYT09uS05TRlBpRUZ5MzRjNVhVd2JRTlFPR1RxN0JyU0VKN0F0YTdQamZxWW5IVTdsZVo1V1duRnh3eXZ1WjVGRVFQTk9aRnJTdHFJZFd6eGVlZzJGd1ltZ0EyQy1WellvcUpxU25VQ3RfS2ROQmg0SVRudHdvQVUxRE5xM1lCeTUzN2xmSzZKOHQxc2tVdHFFZ3BRT2lIOUltTHRuZm1ONlFkT0JSOEgxUUU",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZWVTV25uV1ZvOEpZYmZ1ZHRhRW55NDdIdjhuWHBXRjdQN20yZ3p5OHQxT29qZFJBM0xSU3dzd3dIaHkxS2NpSzI3b1pTUURxRGZsM0FZbnFfMW4yN1A5bkU4Z0ZOSUg3dy12V2NNU19FLUZSZkRySGc3M1psZURIR2RpOW1JQmFFSkZ0UjFpXzVmcFU",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXFGb0xISFpfdDBTdExnTzZaSnFjYVdhNkZvRld1bGpXeGJJUWUxZi1JOUludDAxSG81MjN0Vl8yVWZBS1hwYy1pMDdWWHhhYXFBd3pwd3lBV3lGUlhTWEFzbkUyaFZORWVDUEMwVkt3UE04WEdIQnZ1cF81S0xjVTdBeVEzMnRGYnJSeDBCQUNVVVVSX1lBRF9hMHJxYkZNSTVUN2tB",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeHZiajVMSzF0Qmp0NFJIZmFxdFNwUkFCMG4zZk82X2pZY09VcGVaSDNFRkVidlJodU9TcWV5cjRoOGJ5c2xuUlpQT09oUldsSXhlVmtiSGlxaVVNMmZ0Vm0wVlpITV9EMG9ENkZoYVhBVGlOaFYxVDV5SXN5NWhsMXlhTDR5NXJxVTZPYWUtZWNod0M1WExkVjJ5YlZCY1p2S0xfbjFLYkZkY0hUakFsYTZhNmE2RVp6YXJULUNrTDc0ZHM",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxONnZQeHJzQkI3eWRoTEtfMlZtU0tvU3VWMVUwNjVIZjFVUDRLazh6dGFkbm5veGxMa1JyeklzUVRaZ2ZiRDF0VzBMNi1hcjZGQlhUSUJtTkpyMGRxYlZHSGYyVXpfMjhYY3JWMUVmSEU0QlhDdl93T1A3T05zcm9RYXFtMWRZTGVuWmFuMWFPNW9mZmxYUEJKcmlBRGZOMEZXUzZKTFJHbDhQZFBlZnhyTFpVQjBpMXRPZks1MDVmdXlTdHJw",
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcVYycFRrVUtrTjFseDBqWnJ1VEtNU3BSV2Vld1pzaktUZEl2WTZjR3lnNEFVU2ZNd1lzVjZZSWc4dGxnM0plTXU3WXdHaFMwclRnT3JhRTR4U2QwZTlxMEV4aFpiczBFRk1sMllRdml5S2ZlUkMzRDNFd0ZkTGZNZTdkNmlmeC16UVk2Um12SDFpQWE0ZHhNN3dOQzl0bW1YcHRWUUN6ZWpPTkdVRUpUeGF5cGdYby1IeVRvNWlJcndZbl93ZGgyNDdscw",
-    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT1hvd1NlaWRvWEFIRmJ6OVhfV0xOSlVEM2luaFMyQ1d5aDNKZXVSZ1RyVXNNRHpJMVpNYTFTZHY3alRsckZYWjYwNFVVLTV1LUtzZ2FscDRTRTFLWE4xNDVRcnJDZTJxVHgtT016dUdYQ0dfYm11QXdSWG9lVkNkSzdxbno5eFBURU5kRDV3cUNyanc0S3JRRFBYSTZ2VHhtMllsWkpyOS1RbG9XM3dHSF9nRXp2UjhvdHh0MENiUkhxVW93WGh1ZXBoSWw",
     "https://twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report",
     "https://twz.com/news-features/bunker-talk-keep-an-eye-on-the-chimney-edition",
     "https://twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system"
   ],
   "recent_posts": [
-    {
-      "title": "India invests $120M in Chabahar Port for Central Asia",
-      "original_title": "India’s $120 million investment in Chabahar Port strengthens connectivity ambitions with Central Asia - Maritime Gateway",
-      "summary": "India's $120 million investment in Iran's Chabahar Port aims to enhance maritime connectivity with Central Asia. The funding supports infrastructure upgrades that will improve trade routes between India, Iran, and Central Asian markets, reinforcing India's strategic presence in the region.",
-      "source": "Коридори · Північ–Південь (INSTC)",
-      "publisher": "Maritime Gateway",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT1hvd1NlaWRvWEFIRmJ6OVhfV0xOSlVEM2luaFMyQ1d5aDNKZXVSZ1RyVXNNRHpJMVpNYTFTZHY3alRsckZYWjYwNFVVLTV1LUtzZ2FscDRTRTFLWE4xNDVRcnJDZTJxVHgtT016dUdYQ0dfYm11QXdSWG9lVkNkSzdxbno5eFBURU5kRDV3cUNyanc0S3JRRFBYSTZ2VHhtMllsWkpyOS1RbG9XM3dHSF9nRXp2UjhvdHh0MENiUkhxVW93WGh1ZXBoSWw",
-      "published": "2026-12-24T03:27:02+00:00"
-    },
-    {
-      "title": "Ліван: стабільна валюта, але різке зростання цін",
-      "original_title": "Stable Currency, Soaring Prices: Inside Lebanon’s Deepening Economic and Cost-of-Living Crisis - Devdiscourse",
-      "summary": "У Лівані спостерігається глибока економічна та інфляційна криза: курс національної валюти залишається стабільним, проте ціни різко зростають, що ускладнює рівень життя населення. Зростання вартості товарів і послуг підкреслює погіршення макроекономічної ситуації в країні.",
-      "source": "МВФ, ОЕСР і глобальні макроекономічні прогнози",
-      "publisher": "Devdiscourse",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMlVuX0xDYTU5RklPclhtSF92MEM4ejR3djhsb1laU3M1N2Ywa3N4bVdGa0tnMzF4Q2lkRW9pU3JVSTdrNTNSNzdJdlFNbzFudW16ZUJtdVdnWFJwVVFBZ0lpMVBkUmpWckdrVWpDamxlMHFrem5OVnFTVUhsUk41MS1BRDVqZl9lc09yXzVhZHI4M0pHc1hnb2RtalZkVVBFTktQS0JKSlRUUXQzU0hmQ01UM3JQX3VRTkV2UGkzbTlTZHVBTHdMclJqVDUtRnAtSUxlUDRDSG0zUdIB3wFBVV95cUxPRE40WWRyVFVmLXItRWRWcXRNcUZEbTR3UEtQZW92U2pwT3BEbEF0WXpwbkZlMVU3ZkgtWmViVzNlRDVzc0lfQXBlc0V6dXhDMGFJeFZqbUZyb1VHQmhUa2xYbkRneTRNQXhTUmZVR1pqR3Jtc1pkdDNxWGVmbmd2WUdLdHBHU0VZcmNEYUU1WG5UUmt3NTdxZUhnRUNuMFpRdXN2c1U4M0M0UVZMZUxIUmJ6MW9FWkNaTC0zTWdtUlhZMmpsbTJkeThZb05YR01sYlNxbnhHaTZJMG1SYmdZ",
-      "published": "2026-12-24T03:36:03+00:00"
-    },
-    {
-      "title": "Губернатор BOJ вважає ШІ ключовим у політиці",
-      "original_title": "BOJ Governor Sees AI as Key Factor in Policymaking - WSJ",
-      "summary": "Губернатор Банку Японії заявив, що штучний інтелект стане важливим фактором у процесі формування монетарної політики. Це вказує на можливе використання AI‑технологій для аналізу економічних даних та прийняття рішень щодо процентних ставок та інших інструментів регулювання.",
-      "source": "Японія · монетарна політика",
-      "publisher": "WSJ",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXFGb0xISFpfdDBTdExnTzZaSnFjYVdhNkZvRld1bGpXeGJJUWUxZi1JOUludDAxSG81MjN0Vl8yVWZBS1hwYy1pMDdWWHhhYXFBd3pwd3lBV3lGUlhTWEFzbkUyaFZORWVDUEMwVkt3UE04WEdIQnZ1cF81S0xjVTdBeVEzMnRGYnJSeDBCQUNVVVVSX1lBRF9hMHJxYkZNSTVUN2tB",
-      "published": "2026-12-24T04:54:00+00:00"
-    },
-    {
-      "title": "США і Китай продовжили торгову перемир'я на 6 місяців",
-      "original_title": "US and China extend trade truce for six months amid chip export tensions - Nation Thailand",
-      "summary": "США та Китай погодилися продовжити дію торгового перемир'я ще на шість місяців. Угода була укладена на фоні напруженості щодо експорту чіпів. Продовження перемир'я зберігає поточний рівень торгівлі між країнами та запобігає негайному ескалації торгових обмежень.",
-      "source": "Китай · торгівля, угоди й обмеження",
-      "publisher": "Nation Thailand",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WUU9sem13eHlrX25lVFA1dl9WVjVOS0tENTFBT1J0NWlXTDVYcnJyMjFSY1loTDBCdkJiQWZiTDA2OVFLT3hKQWJvYU00MlVqNUFZekYxRlU5clBXY1A0",
-      "published": "2026-12-24T05:28:00+00:00"
-    },
     {
       "title": "Польська Nitro-Chem не збільшить виробництво тротилу через безпеку",
       "original_title": "Польська Nitro-Chem не може компенсувати втрату обсягів виробництва тротилу в Сербії",
@@ -408,6 +366,26 @@
       "channel": "miltech",
       "link": "https://twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report",
       "published": "2026-12-25T20:19:31+00:00"
+    },
+    {
+      "title": "Айзенкот провів телефонні розмови з лідерами демократів США",
+      "original_title": "Eisenkot holds call with top US Democrats in bid to mend strained relations",
+      "summary": "Прем'єр-міністр Ізраїлю Гаді Айзенкот у четвер провів телефонні розмови з майбутнім спікером Палати представників США Хакімом Джеффрісом та майбутнім лідером більшості в Сенаті Чак Шумером. За заявою офісу прем'єра, Айзенкот висловив вдячність за підтримку Ізраїлю та наголосив на намірі забезпечити широку американську підтримку. Він також підтвердив зобов'язання щодо ліквідації управлінських та військових можливостей ХАМАСу та розвитку двосторонніх відносин. Ці контакти відбуваються на тлі того, що Демократична партія отримає контроль над Конгресом 3 січня після провалу республіканців на промі",
+      "source": "Middle East Eye",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations",
+      "published": "2026-12-25T22:31:46+00:00"
+    },
+    {
+      "title": "Саудівська Аравія та сусіди засудили дрон-атаки на Кувейт",
+      "original_title": "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait",
+      "summary": "Саудівська Аравія, ОАЕ, Єгипет та Йорданія 23 січня офіційно засудили дрон-атаки на територію Кувейту, які відбулися 22 січня. Саудівська Аравія назвала дії «жорстокими», тоді як ОАЕ та Йорданія кваліфікували їх як грубе порушення суверенітету Кувейту. Єгипет заявив, що атаки становлять пряму загрозу безпеці та стабільності країни. Іракська збройна група Kataeb Hezbollah взяла на себе відповідальність за удар по базі США в Кувейті, назвавши його відповіддю на «американську агресію».",
+      "source": "Middle East Eye",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait",
+      "published": "2026-12-25T23:21:11+00:00"
     }
   ]
 }

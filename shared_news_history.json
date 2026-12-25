@@ -6,7 +6,9 @@
     "https://breakingdefense.com/2026/12/a-nato-victory-blueprint-and-the-death-of-fcas-2026-in-review",
     "https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review",
     "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review",
+    "https://breakingdefense.com/2026/12/in-space-riding-the-solar-storm-2026-in-review",
     "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations",
+    "https://defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars",
     "https://defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma",
     "https://defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights",
     "https://defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations",
@@ -20,6 +22,7 @@
     "https://middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report",
     "https://militarnyi.com/uk/news/brytaniia-oplatyla-dva-vynyshchuvachi-gripen-dlia-ukrayiny",
     "https://militarnyi.com/uk/news/drony-atakuvaly-obyekty-v-rostovi-u-misti-problemy-zi-svitlom",
+    "https://militarnyi.com/uk/news/heneral-chereshnia-potrapyla-do-finalu-amerykanskoyi-prohramy-z-protydiyi-dronam",
     "https://militarnyi.com/uk/news/polshcha-rozhorne-systemu-vyiavlennia-droniv-uzdovz-kordoniv-iz-rosiyeiu-bilorussiu-ta-ukrayinoiu",
     "https://militarnyi.com/uk/news/polska-nitro-chem-ne-moze-kompensuvaty-vtratu-obsiahiv-vyrobnytstva-trotylu-v-serbiyi",
     "https://militarnyi.com/uk/news/rosiia-ponad-100-raziv-porushyla-rizdviane-peremyria-henshtab",
@@ -27,6 +30,7 @@
     "https://militarnyi.com/uk/news/tanky-ta-desiatky-shturmovykiv-rosiiany-sprobuvaly-nastupaty-na-zaporizzi-pered-peremyriam",
     "https://militarnyi.com/uk/news/zakonodavtsi-ssha-vymahaiut-vid-spacex-poiasnen-shchodo-obmezen-starlink-v-ukrayini",
     "https://navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships",
+    "https://navalnews.com/naval-news/2026/12/fincantieri-eib-digital-transformation-financing",
     "https://navalnews.com/naval-news/2026/12/fincantieri-lays-keel-second-italian-navy-fremm-evo-frigate",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbzRlVHRKdGpEVXczV2lwNnlYZGNJdEQ2aEdpOUJxNk9JeEtSNU9tcXI0TmNxVHZMY1I1TGUwUjFrQUpZdFdXamNJUVJtUVE2V3lQZGtibjlIdTlBNER6dVZTY3k1eG5XbkdLRVZNQ0tJdUU5bEhBWllVYVhDQmFYRTFYVzlfRnF4anRnMS01ZWoxajFWdUdEZTlrMDJNNGpBWUx0emlyX2I3VjZQU2FQd09IR3p5d2diWVo1QV94aUNickIzOVM5ZHE4WURFV3Zt",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMlVuX0xDYTU5RklPclhtSF92MEM4ejR3djhsb1laU3M1N2Ywa3N4bVdGa0tnMzF4Q2lkRW9pU3JVSTdrNTNSNzdJdlFNbzFudW16ZUJtdVdnWFJwVVFBZ0lpMVBkUmpWckdrVWpDamxlMHFrem5OVnFTVUhsUk41MS1BRDVqZl9lc09yXzVhZHI4M0pHc1hnb2RtalZkVVBFTktQS0JKSlRUUXQzU0hmQ01UM3JQX3VRTkV2UGkzbTlTZHVBTHdMclJqVDUtRnAtSUxlUDRDSG0zUdIB3wFBVV95cUxPRE40WWRyVFVmLXItRWRWcXRNcUZEbTR3UEtQZW92U2pwT3BEbEF0WXpwbkZlMVU3ZkgtWmViVzNlRDVzc0lfQXBlc0V6dXhDMGFJeFZqbUZyb1VHQmhUa2xYbkRneTRNQXhTUmZVR1pqR3Jtc1pkdDNxWGVmbmd2WUdLdHBHU0VZcmNEYUU1WG5UUmt3NTdxZUhnRUNuMFpRdXN2c1U4M0M0UVZMZUxIUmJ6MW9FWkNaTC0zTWdtUlhZMmpsbTJkeThZb05YR01sYlNxbnhHaTZJMG1SYmdZ",
@@ -82,6 +86,26 @@
       "published": "2026-12-23T13:21:00+00:00"
     },
     {
+      "title": "У космосі, під час сонячної бурі: підсумки 2026 року",
+      "original_title": "In space, riding the (solar) storm: 2026 in review",
+      "summary": "У 2026 році спостерігалося кілька потужних сонячних штормів, які суттєво вплинули на орбітальні системи. Підвищений рівень радіації призвів до тимчасових перебоїв у роботі супутників зв’язку та навігації, а також вимкнення деяких електронних підсистем ракетних комплексів. Це підкреслює необхідність удосконалення захисних технологій та резервних каналів зв’язку для забезпечення стійкості військових операцій у космосі.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/in-space-riding-the-solar-storm-2026-in-review",
+      "published": "2026-12-23T14:00:00+00:00"
+    },
+    {
+      "title": "Fincantieri отримала кредит ЄБ у 40 млн євро для цифровізації суднобудування",
+      "original_title": "Fincantieri Secures €40M EIB Loan for Shipbuilding Digitalisation",
+      "summary": "Європейський інвестиційний банк надав Fincantieri 40 млн євро для прискорення цифрової трансформації у суднобудуванні. За коштом планується розробка нових цифрових рішень, які підвищать розумність, безпеку та ефективність кораблів. Це дозволить скоротити час проектування та експлуатації військових і цивільних суден, підвищуючи їх бойову готовність та зниження експлуатаційних витрат.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/fincantieri-eib-digital-transformation-financing",
+      "published": "2026-12-23T14:41:41+00:00"
+    },
+    {
       "title": "Fincantieri заклала киль другої італійської фрегати FREMM EVO",
       "original_title": "Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate",
       "summary": "У верфі Riva Trigoso компанія Fincantieri заклала киль другої італійської фрегати класу FREMM EVO, планована поставка – червень 2030 року. FREMM EVO – це модернізована версія багатофункціонального фрегата з покращеними радіолокаційними системами, підвищеною стелс‑підписом та збільшеною потужністю електронних підсистем. Поява ще одного такого корабля посилить морську спроможність ВМС Італії та підвищить їхню роль у середземноморському регіоні.",
@@ -100,6 +124,16 @@
       "channel": "diplomacy",
       "link": "https://gov.uk/government/speeches/this-resolution-ensures-aussom-can-continue-its-vital-role-supporting-the-somali-security-forces-to-counter-al-shabaab-uk-explanation-of-vote-at-the-u",
       "published": "2026-12-23T16:10:23+00:00"
+    },
+    {
+      "title": "Аналіз: 2027 — рік незавершених воєн?",
+      "original_title": "Analysis: 2027, the year of unfinished wars?",
+      "summary": "У 2027 році війни залишаються незавершеними: мирні угоди крихкі, а протистояння між США, Ізраїлем, Росією та Іраном продовжуються. Іран, переживши масштабні удари США та Ізраїлю, шукає шлях до послаблення санкцій, одночасно відновлюючи ядерний та військовий потенціал. Це створює ризик нових ескалацій і ускладнює дипломатичні зусилля щодо стабілізації регіону.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/global/europe/2026/12/23/analysis-2027-the-year-of-unfinished-wars",
+      "published": "2026-12-23T16:47:15+00:00"
     },
     {
       "title": "НАТО‑проект «перемоги» та кінець FCAS: підсумки 2026 року",
@@ -510,6 +544,16 @@
       "channel": "miltech",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZWVTV25uV1ZvOEpZYmZ1ZHRhRW55NDdIdjhuWHBXRjdQN20yZ3p5OHQxT29qZFJBM0xSU3dzd3dIaHkxS2NpSzI3b1pTUURxRGZsM0FZbnFfMW4yN1A5bkU4Z0ZOSUg3dy12V2NNU19FLUZSZkRySGc3M1psZURIR2RpOW1JQmFFSkZ0UjFpXzVmcFU",
       "published": "2026-12-24T15:08:00+00:00"
+    },
+    {
+      "title": "«Генерал Черешня» — єдина українська компанія‑фіналіст програми США з протидії дронам",
+      "original_title": "«Генерал Черешня» потрапила до фіналу американської програми з протидії дронам",
+      "summary": "Українська оборонна компанія «Генерал Черешня» увійшла до 15 фіналістів американської програми G‑TEAD SETAF‑AF ACE 27‑01, спрямованої на пошук мобільних систем C‑UAS Fly Away Kit. Учасники отримають фінансову підтримку та можливість продемонструвати рішення у практичних випробуваннях у Марокко, що відкриває шлях до співпраці з армією США та потенційних контрактів. Це підвищить технологічний рівень українських протидійних засобів і сприятиме їх інтеграції у міжнародні військові навчання.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/heneral-chereshnia-potrapyla-do-finalu-amerykanskoyi-prohramy-z-protydiyi-dronam",
+      "published": "2026-12-24T16:11:35+00:00"
     },
     {
       "title": "Велика Британія фінансує два винищувачі Gripen для України",

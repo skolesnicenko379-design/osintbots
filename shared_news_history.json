@@ -14,11 +14,11 @@
     "https://militarnyi.com/uk/news/brytaniia-oplatyla-dva-vynyshchuvachi-gripen-dlia-ukrayiny",
     "https://militarnyi.com/uk/news/heneral-chereshnia-potrapyla-do-finalu-amerykanskoyi-prohramy-z-protydiyi-dronam",
     "https://militarnyi.com/uk/news/polshcha-rozhorne-systemu-vyiavlennia-droniv-uzdovz-kordoniv-iz-rosiyeiu-bilorussiu-ta-ukrayinoiu",
-    "https://militarnyi.com/uk/news/polska-nitro-chem-ne-moze-kompensuvaty-vtratu-obsiahiv-vyrobnytstva-trotylu-v-serbiyi",
     "https://militarnyi.com/uk/news/rosiia-ponad-100-raziv-porushyla-rizdviane-peremyria-henshtab",
     "https://militarnyi.com/uk/news/sbu-zatrymala-pratsivnyka-servisnoyi-ustanovy-iakyy-reyestruvaty-starlink-dlia-rosiian",
     "https://militarnyi.com/uk/news/u-shvetsiyi-zatrymaly-pidozriuvanoho-v-pidhotovtsi-dyversiyi-proty-vyrobnyka-sau-archer",
-    "https://militarnyi.com/uk/news/zakonodavtsi-ssha-vymahaiut-vid-spacex-poiasnen-shchodo-obmezen-starlink-v-ukrayini",
+    "https://militarnyi.com/uk/news/ukrayinska-u-force-predstavyla-symuliator-dlia-pidhotovky-pilotiv-droniv-perekhopliuvachiv",
+    "https://militarnyi.com/uk/news/zbyta-nad-finliandiyeiu-rosiyska-kh-101-letila-v-napriamku-skladiv-boyeprypasiv",
     "https://navalnews.com/features/2026/12/raytheon-spy-6-japan-aegis-non-aegis-warships",
     "https://navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ29QVGZkbkh4Y3h3Szk5ek5PZFpob3JtbWc4VkF4OC1kMzEwazdIVDJPbGt2aEFVU1ZZZzFVZkZBd0RReUpIT0dwYTBsck0ySEFJcFBWN3hhb0s0dGIxeVZGZ3ZvbFlDYkp3Y0RobHRxcEgxTVZNS3RubHU5U0djNFUxWXJYdXdac19pQ19JMDRFSW8zT2k3Vy1WandFVkowNXJLd2pHbmZUMlJscFVXRHBoY3JpdzI0cjJ5ZTVqN1c2dUl4NzdKQWkySjQyZ1FxbXNWeEp3cVkyZw",
@@ -37,26 +37,6 @@
     "https://twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system"
   ],
   "recent_posts": [
-    {
-      "title": "Польська Nitro-Chem не збільшить виробництво тротилу через безпеку",
-      "original_title": "Польська Nitro-Chem не може компенсувати втрату обсягів виробництва тротилу в Сербії",
-      "summary": "Польська компанія Nitro‑Chem не може підвищити випуск тротилу після втрати одного з європейських виробників у Сербії, оскільки вже досягає максимальної безпечної потужності. Планується будівництво другої лінії до 2030 року, з запуском у 2031‑му, що дозволить подвоїти річну продукцію до 20 т. тонн і розширити виробництво RDX та HMX, що підвищить постачання вибухових речовин НАТО та США.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/polska-nitro-chem-ne-moze-kompensuvaty-vtratu-obsiahiv-vyrobnytstva-trotylu-v-serbiyi",
-      "published": "2026-12-24T06:08:08+00:00"
-    },
-    {
-      "title": "Конгрес США вимагає пояснень у SpaceX щодо обмеження Starlink в Україні",
-      "original_title": "Законодавці США вимагають від SpaceX пояснень щодо обмежень Starlink в Україні",
-      "summary": "Законодавці США поставили під сумнів повноваження SpaceX обмежувати швидкість Starlink, який є ключовим каналом зв'язку для української армії. Вони вимагають роз'яснень, хто приймав рішення про скорочення пропускної здатності та які юридичні підстави мають такі дії. Обмеження може знизити ефективність командування, розвідки та управління безпілотниками, що вплине на бойові можливості України.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/zakonodavtsi-ssha-vymahaiut-vid-spacex-poiasnen-shchodo-obmezen-starlink-v-ukrayini",
-      "published": "2026-12-24T08:04:04+00:00"
-    },
     {
       "title": "Польща інвестує 200 млн злотих у систему виявлення дронів на кордонах",
       "original_title": "Польща розгорне систему виявлення дронів уздовж кордонів із Росією, Білоруссю та Україною",
@@ -328,6 +308,16 @@
       "published": "2026-12-25T13:26:45+00:00"
     },
     {
+      "title": "U‑FORCE представила симулятор DEFSTRIKE для підготовки операторів дрон‑перехоплювачів",
+      "original_title": "Українська U-FORCE представила симулятор для підготовки пілотів дронів-перехоплювачів",
+      "summary": "Симулятор DEFSTRIKE відтворює політ безпілотника, роботу бортової камери та різні погодні умови, використовуючи 3‑D модель реальної місцевості площею близько 400 км². Тренування проводяться у віртуальному середовищі через FPV‑окуляри або монітор, а результати зберігаються в індивідуальних профілях, що дозволяє відстежувати прогрес пілотів. Така система скорочує залежність від реальних дронів і полегшує підготовку персоналу для протидії БПЛА.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/ukrayinska-u-force-predstavyla-symuliator-dlia-pidhotovky-pilotiv-droniv-perekhopliuvachiv",
+      "published": "2026-12-25T14:25:48+00:00"
+    },
+    {
       "title": "У Швеції затримали 62‑річного підозрюваного у підготовці диверсії проти BAE Systems Bofors",
       "original_title": "У Швеції затримали підозрюваного в підготовці диверсії проти виробника САУ Archer",
       "summary": "У Швеції 22 грудня затримали 62‑річного іноземця, підозрюваного у підготовці диверсії проти заводу BAE Systems Bofors у Карлскугi, який виготовляє самохідні артилерійські установки Archer, що перебувають на озброєнні ЗСУ. Якщо атака вдасться, це може порушити постачання Archer та інше оборонне обладнання, підвищуючи ризики для української армії. Втручання підкреслює зростаючу загрозу російських спецслужб щодо західних оборонних підприємств.",
@@ -336,6 +326,16 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/u-shvetsiyi-zatrymaly-pidozriuvanoho-v-pidhotovtsi-dyversiyi-proty-vyrobnyka-sau-archer",
       "published": "2026-12-25T15:12:54+00:00"
+    },
+    {
+      "title": "Фінські винищувачі збили російську крилату ракету Х‑101 над Ладозьким озером",
+      "original_title": "Збита над Фінляндією російська Х-101 летіла в напрямку складів боєприпасів",
+      "summary": "Ракета Х‑101, довгодальна крилата ракета з бойовою вагою до 500 кг, була виявлена фінськими F‑18 Hornet і збита на висоті близько 30 км від складів боєприпасів у районі Гаапаярві. За даними OSINT, її курс вів від озера Ладозького у напрямку військового об’єкта, що свідчить про можливу спробу уразити амуніційний склад. Перехоплення запобігло потенційному значному матеріальному збитку та ускладненню логістики російської армії.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/zbyta-nad-finliandiyeiu-rosiyska-kh-101-letila-v-napriamku-skladiv-boyeprypasiv",
+      "published": "2026-12-25T16:06:39+00:00"
     },
     {
       "title": "Велика Британія висловила солідарність з Фінляндією через порушення повітряного простору",

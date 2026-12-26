@@ -1,8 +1,6 @@
 {
   "links": [
-    "https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review",
     "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review",
-    "https://defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma",
     "https://defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations",
     "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth",
     "https://gov.uk/government/news/statement-in-support-of-finland",
@@ -11,9 +9,8 @@
     "https://middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait",
     "https://middleeasteye.net/news/ethiopia-acknowledges-rsf-presence-sudan-border-warns-attacks-soil",
     "https://middleeasteye.net/news/us-senators-urge-eisenkot-open-medical-evacuations-palestinians-gaza-report",
-    "https://militarnyi.com/uk/news/brytaniia-oplatyla-dva-vynyshchuvachi-gripen-dlia-ukrayiny",
-    "https://militarnyi.com/uk/news/heneral-chereshnia-potrapyla-do-finalu-amerykanskoyi-prohramy-z-protydiyi-dronam",
-    "https://militarnyi.com/uk/news/rosiia-ponad-100-raziv-porushyla-rizdviane-peremyria-henshtab",
+    "https://militarnyi.com/uk/news/drony-liutyy-masovano-atakuvaly-rosiysku-perm",
+    "https://militarnyi.com/uk/news/finliandiia-rozpochala-rozsliduvannia-mozlyvoho-porushennia-kordonu-rosiyskym-litakom",
     "https://militarnyi.com/uk/news/sbu-zatrymala-pratsivnyka-servisnoyi-ustanovy-iakyy-reyestruvaty-starlink-dlia-rosiian",
     "https://militarnyi.com/uk/news/u-shvetsiyi-zatrymaly-pidozriuvanoho-v-pidhotovtsi-dyversiyi-proty-vyrobnyka-sau-archer",
     "https://militarnyi.com/uk/news/ukrayinska-u-force-predstavyla-symuliator-dlia-pidhotovky-pilotiv-droniv-perekhopliuvachiv",
@@ -25,95 +22,12 @@
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DelJBbTJ5WVRGcUlBWGZRVmtWd2t0YnE4WE5uR041Vmd2VldSVkQ3ZVVZa29QMUZLeUhUT2FnbG4ybFZta0lSbEdrOTRybmQ4VUJoaWNzMjZVTGhS",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SRFRBY1pHVU1KUkloQTl4Z2JzejR4YWUySHlQa3ZBNDNSYnpRcVZMMlZ0Z3l3R0dCM3dRMHBEWl85MlFUdkZMRGhiVDN1Q3pLYUtmR1VDcVBEN2NCS3h6dnRwRVo5ejNqRXZEQ3NHVmt2aUhHUk96WktENA",
     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWFpXeERtb2ZkZXVBc1BwX0twUkdNaG5yanVwcnF5OTAtVElSUzhhOGhjQVEwQ2JTLTlNYlJjd0NMSElaLV9mbzVhckcydWF0VkhPdE5fWjJwR0psbnVYT09uS05TRlBpRUZ5MzRjNVhVd2JRTlFPR1RxN0JyU0VKN0F0YTdQamZxWW5IVTdsZVo1V1duRnh3eXZ1WjVGRVFQTk9aRnJTdHFJZFd6eGVlZzJGd1ltZ0EyQy1WellvcUpxU25VQ3RfS2ROQmg0SVRudHdvQVUxRE5xM1lCeTUzN2xmSzZKOHQxc2tVdHFFZ3BRT2lIOUltTHRuZm1ONlFkT0JSOEgxUUU",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZWVTV25uV1ZvOEpZYmZ1ZHRhRW55NDdIdjhuWHBXRjdQN20yZ3p5OHQxT29qZFJBM0xSU3dzd3dIaHkxS2NpSzI3b1pTUURxRGZsM0FZbnFfMW4yN1A5bkU4Z0ZOSUg3dy12V2NNU19FLUZSZkRySGc3M1psZURIR2RpOW1JQmFFSkZ0UjFpXzVmcFU",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxONnZQeHJzQkI3eWRoTEtfMlZtU0tvU3VWMVUwNjVIZjFVUDRLazh6dGFkbm5veGxMa1JyeklzUVRaZ2ZiRDF0VzBMNi1hcjZGQlhUSUJtTkpyMGRxYlZHSGYyVXpfMjhYY3JWMUVmSEU0QlhDdl93T1A3T05zcm9RYXFtMWRZTGVuWmFuMWFPNW9mZmxYUEJKcmlBRGZOMEZXUzZKTFJHbDhQZFBlZnhyTFpVQjBpMXRPZks1MDVmdXlTdHJw",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcVYycFRrVUtrTjFseDBqWnJ1VEtNU3BSV2Vld1pzaktUZEl2WTZjR3lnNEFVU2ZNd1lzVjZZSWc4dGxnM0plTXU3WXdHaFMwclRnT3JhRTR4U2QwZTlxMEV4aFpiczBFRk1sMllRdml5S2ZlUkMzRDNFd0ZkTGZNZTdkNmlmeC16UVk2Um12SDFpQWE0ZHhNN3dOQzl0bW1YcHRWUUN6ZWpPTkdVRUpUeGF5cGdYby1IeVRvNWlJcndZbl93ZGgyNDdscw",
     "https://twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report",
     "https://twz.com/news-features/bunker-talk-keep-an-eye-on-the-chimney-edition",
     "https://twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system"
   ],
   "recent_posts": [
-    {
-      "title": "Італія посилює регуляторні сили, щоб контролювати місцеві оборонні компанії, що підлягають злиттям",
-      "original_title": "Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
-      "summary": "У 2026 році італійський уряд застосував закон «золотої сили» 12 разів, що на 71 % більше, ніж у 2025 р. Це дозволяє блокувати або умовно схвалювати придбання місцевих оборонних компаній, зокрема у випадку спільного підприємства Leonardo та турецької Baykar. Така активність підвищує державний контроль над стратегічними технологіями та може уповільнити іноземні інвестиції в оборонну галузь.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma",
-      "published": "2026-12-24T11:53:30+00:00"
-    },
-    {
-      "title": "МЗС Азербайджану: наступна зустріч «3+3» відбудеться в Баку на початку 2027 року",
-      "original_title": "Foreign Minister: Agreement reached to hold next “3+3” platform meeting in Azerbaijan in early 2027 - Azərtac",
-      "summary": "Міністр закордонних справ Азербайджану повідомив про досягнення домовленості щодо проведення наступного засідання платформи «3+3» на території Азербайджану. За заявою посадовця, зустріч запланована на початок 2027 року. Ця платформа об'єднує Азербайджан, Грузію та Туреччину для координації з питань регіональної безпеки та транспорту. Рішення про місце та час проведення засідання було офіційно підтверджено представником азербайджанського МЗС.",
-      "source": "Treaties & Agreements",
-      "publisher": "Azərtac",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcVYycFRrVUtrTjFseDBqWnJ1VEtNU3BSV2Vld1pzaktUZEl2WTZjR3lnNEFVU2ZNd1lzVjZZSWc4dGxnM0plTXU3WXdHaFMwclRnT3JhRTR4U2QwZTlxMEV4aFpiczBFRk1sMllRdml5S2ZlUkMzRDNFd0ZkTGZNZTdkNmlmeC16UVk2Um12SDFpQWE0ZHhNN3dOQzl0bW1YcHRWUUN6ZWpPTkdVRUpUeGF5cGdYby1IeVRvNWlJcndZbl93ZGgyNDdscw",
-      "published": "2026-12-24T13:42:00+00:00"
-    },
-    {
-      "title": "EU ухвалив 22‑й пакет санкцій та продовжив їх дію до 2029 року",
-      "original_title": "EU Adopts Broad 22nd Sanctions Package and Extends Validity of Sanctions Through 2029 - Morgan Lewis",
-      "summary": "Європейський Союз ухвалив широкий 22‑й пакет санкцій і продовжив термін їх дії до 2029 року. Це забезпечує продовження обмежувальних заходів проти зазначених суб’єктів і зберігає поточний рівень економічного тиску в рамках зовнішньої політики ЄС.",
-      "source": "ЄС · економіка, торгівля й промислова політика",
-      "publisher": "Morgan Lewis",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONnZQeHJzQkI3eWRoTEtfMlZtU0tvU3VWMVUwNjVIZjFVUDRLazh6dGFkbm5veGxMa1JyeklzUVRaZ2ZiRDF0VzBMNi1hcjZGQlhUSUJtTkpyMGRxYlZHSGYyVXpfMjhYY3JWMUVmSEU0QlhDdl93T1A3T05zcm9RYXFtMWRZTGVuWmFuMWFPNW9mZmxYUEJKcmlBRGZOMEZXUzZKTFJHbDhQZFBlZnhyTFpVQjBpMXRPZks1MDVmdXlTdHJw",
-      "published": "2026-12-24T14:12:12+00:00"
-    },
-    {
-      "title": "Проблеми в системі експорту зброї з України: недоліки та затримки",
-      "original_title": "Експорт зброї з України: що не так із системою - Defense Express",
-      "summary": "У статті розглядаються системні недоліки української платформи експорту озброєння: складна бюрократія, відсутність єдиного реєстру замовлень і затримки у видачі ліцензій. Через це постачання зброї партнерам уповільнюється, що знижує оперативність підтримки фронту та ускладнює координацію з міжнародними покупцями. Виправлення цих проблем може підвищити ефективність зовнішньої військової допомоги та збільшити доходи державного бюджету.",
-      "source": "Defense Express",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZWVTV25uV1ZvOEpZYmZ1ZHRhRW55NDdIdjhuWHBXRjdQN20yZ3p5OHQxT29qZFJBM0xSU3dzd3dIaHkxS2NpSzI3b1pTUURxRGZsM0FZbnFfMW4yN1A5bkU4Z0ZOSUg3dy12V2NNU19FLUZSZkRySGc3M1psZURIR2RpOW1JQmFFSkZ0UjFpXzVmcFU",
-      "published": "2026-12-24T15:08:00+00:00"
-    },
-    {
-      "title": "«Генерал Черешня» — єдина українська компанія‑фіналіст програми США з протидії дронам",
-      "original_title": "«Генерал Черешня» потрапила до фіналу американської програми з протидії дронам",
-      "summary": "Українська оборонна компанія «Генерал Черешня» увійшла до 15 фіналістів американської програми G‑TEAD SETAF‑AF ACE 27‑01, спрямованої на пошук мобільних систем C‑UAS Fly Away Kit. Учасники отримають фінансову підтримку та можливість продемонструвати рішення у практичних випробуваннях у Марокко, що відкриває шлях до співпраці з армією США та потенційних контрактів. Це підвищить технологічний рівень українських протидійних засобів і сприятиме їх інтеграції у міжнародні військові навчання.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/heneral-chereshnia-potrapyla-do-finalu-amerykanskoyi-prohramy-z-protydiyi-dronam",
-      "published": "2026-12-24T16:11:35+00:00"
-    },
-    {
-      "title": "Велика Британія фінансує два винищувачі Gripen для України",
-      "original_title": "Британія оплатила два винищувачі Gripen для України",
-      "summary": "Велика Британія оплатила два нових винищувачі Gripen JAS‑39, що виробляє шведська компанія Saab. Ці одномоторні багатофункціональні літаки здатні працювати з розсіяних баз, оснащені ракетами Meteor великої дальності та IRIS‑T. Підсилення української авіації збільшує можливості протидії ворогу та розширює стратегічний ударний потенціал.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/brytaniia-oplatyla-dva-vynyshchuvachi-gripen-dlia-ukrayiny",
-      "published": "2026-12-24T16:48:09+00:00"
-    },
-    {
-      "title": "5 найпопулярніших історій у Європі за 2026 рік",
-      "original_title": "Breaking Defense Europe’s 5 most-clicked stories: 2026 in review",
-      "summary": "У статті підсумовано п'ять найчастіше читаних матеріалів європейської аудиторії за 2026 рік, що охоплюють ключові події у військово‑промисловій сфері. Це дозволяє виявити актуальні теми, такі як розвиток нових технологій, стратегічні ініціативи та геополітичні тенденції, які формують оборонний ландшафт регіону.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review",
-      "published": "2026-12-24T17:00:00+00:00"
-    },
-    {
-      "title": "Росія понад 100 разів порушила різдвяне перемир’я в шести областях",
-      "original_title": "Росія понад 100 разів порушила різдвяне перемир’я — Генштаб",
-      "summary": "За даними Генштабу, російські війська здійснили понад 100 порушень режиму припинення вогню, переважно артилерійськими обстрілами, а також застосували міномети, FPV‑дрони, боєприпаси з безпілотників та вогонь зі стрілецької зброї. Більшість інцидентів зафіксовано в Донецькій, Запорізькій, Дніпропетровській, Сумській, Харківській та Луганській областях, що ускладнює дотримання перемир’я та змушує українські підрозділи підтримувати бойову готовність. Такі систематичні порушення підривають довіру до домовленостей і створюють ризик ескалації конфлікту.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/rosiia-ponad-100-raziv-porushyla-rizdviane-peremyria-henshtab",
-      "published": "2026-12-24T17:00:39+00:00"
-    },
     {
       "title": "USS Pinckney отримує радар SPY‑6 у рамках модернізації електронної війни",
       "original_title": "USS Pickney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System",
@@ -353,6 +267,26 @@
       "channel": "diplomacy",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg",
       "published": "2026-12-26T02:04:58+00:00"
+    },
+    {
+      "title": "Фінляндія розпочала розслідування порушення повітряного простору російським літаком біля Порвоо",
+      "original_title": "Фінляндія розпочала розслідування можливого порушення кордону російським літаком",
+      "summary": "Увечері 25 грудня російський військовий літак, ймовірно, увійшов у повітряний простір Фінляндії над Фінською затокою біля Порвоо. Міністр оборони Фінляндії Антті Гяккянен підтвердив, що розслідування інциденту передано Прикордонній службі, яка повідомлятиме про результати. Порушення повітряного простору підвищує ризик ескалації та вимагає посилення спостереження і готовності ППО в регіоні.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/finliandiia-rozpochala-rozsliduvannia-mozlyvoho-porushennia-kordonu-rosiyskym-litakom",
+      "published": "2026-12-26T09:33:30+00:00"
+    },
+    {
+      "title": "Українські дрони «Лютий» здійснили масовану атаку на місто Перм",
+      "original_title": "Дрони «Лютий» масовано атакували російську Перм",
+      "summary": "Під час атаки над Пермом були зафіксовані кілька безпілотників «Лютий», які, за повідомленнями, є ударними лоу‑тендентними БПЛА з можливістю точкових ударів. Російська ППО, за даними, збила частину апаратів, проте точна кількість і наслідки влучань не встановлені. Масована атака підкреслює здатність української армії здійснювати далекі удари в глибокі райони Росії, що може мати як тактичний, так і психологічний ефект.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/drony-liutyy-masovano-atakuvaly-rosiysku-perm",
+      "published": "2026-12-26T10:23:38+00:00"
     }
   ]
 }

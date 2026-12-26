@@ -1,8 +1,7 @@
 {
   "links": [
+    "http://africanews.com/2026/12/26/mali-morocco-look-to-deepen-cooperation-on-military-infrastructure",
     "https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review",
-    "https://defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations",
-    "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth",
     "https://gov.uk/government/news/statement-in-support-of-finland",
     "https://middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations",
     "https://middleeasteye.net/live-blog/live-blog-update/saudi-arabia-condemns-deadly-explosion-damascus",
@@ -14,70 +13,23 @@
     "https://militarnyi.com/uk/news/sbu-zatrymala-pratsivnyka-servisnoyi-ustanovy-iakyy-reyestruvaty-starlink-dlia-rosiian",
     "https://militarnyi.com/uk/news/u-shvetsiyi-zatrymaly-pidozriuvanoho-v-pidhotovtsi-dyversiyi-proty-vyrobnyka-sau-archer",
     "https://militarnyi.com/uk/news/ukrayinska-u-force-predstavyla-symuliator-dlia-pidhotovky-pilotiv-droniv-perekhopliuvachiv",
+    "https://militarnyi.com/uk/news/z-kuby-tikaiut-dyplomaty-ssha-stiahuiut-korabli-nepodalik-vid-ostrova",
     "https://militarnyi.com/uk/news/zbyta-nad-finliandiyeiu-rosiyska-kh-101-letila-v-napriamku-skladiv-boyeprypasiv",
     "https://navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ29QVGZkbkh4Y3h3Szk5ek5PZFpob3JtbWc4VkF4OC1kMzEwazdIVDJPbGt2aEFVU1ZZZzFVZkZBd0RReUpIT0dwYTBsck0ySEFJcFBWN3hhb0s0dGIxeVZGZ3ZvbFlDYkp3Y0RobHRxcEgxTVZNS3RubHU5U0djNFUxWXJYdXdac19pQ19JMDRFSW8zT2k3Vy1WandFVkowNXJLd2pHbmZUMlJscFVXRHBoY3JpdzI0cjJ5ZTVqN1c2dUl4NzdKQWkySjQyZ1FxbXNWeEp3cVkyZw",
     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMGxEUTVmWk9OdlY4ZUV2ZHNRZE5yUkptUl9VV3VQR0ZHUnpURjc4SWlmeXRZa09obFpNX21lVmJ1THFKa0RUcEFOSTc3cFlqbFdFQVNrcDVkdm1BeTloTzFMa0I0eWlmWTFrXzZHejRxNWFLZENhbHNlbGVFNlBISl81OEJNdEFqZkRnMDVFVVlnSGhfcnBRSUhGUklHVVc4dlpiR2NzczNQRE9sVFhqbzFLS2FJMmJqNlpTTHphYjFQQTFFVjZqdmxaN1JvZGpwdFNfSWFQNW9FYVhqb0ln",
     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYWp0bjROeVFNdlRtRENpZ2Zqbmp0bjJTb043amFnY2J0aVVlVVJsVHNBbkZXdDdYR0Yweks4NENGTEtnZFFFZlNRRGpMeHBTMmhKekhraWNJTzhrb2pSa2RMb05aVWdrM0FJNnVEb1Nla0tYYzZnTnlBX2pJN09FRnVlXzBvWkgyV3JxbnY0Z1Jhbnpqc2duQWpjZHBNZVh0OWJlUWhWeVM5U3U3WGlyRTd3b0gtemk4NWowb2g2M0dIUWZMLWw4YlZvNVFkenA3V1VPVlRudGhWTmVrdkFrTlFXLTlzWXZSSzN4eURSemRwZw",
     "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DelJBbTJ5WVRGcUlBWGZRVmtWd2t0YnE4WE5uR041Vmd2VldSVkQ3ZVVZa29QMUZLeUhUT2FnbG4ybFZta0lSbEdrOTRybmQ4VUJoaWNzMjZVTGhS",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SRFRBY1pHVU1KUkloQTl4Z2JzejR4YWUySHlQa3ZBNDNSYnpRcVZMMlZ0Z3l3R0dCM3dRMHBEWl85MlFUdkZMRGhiVDN1Q3pLYUtmR1VDcVBEN2NCS3h6dnRwRVo5ejNqRXZEQ3NHVmt2aUhHUk96WktENA",
     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWFpXeERtb2ZkZXVBc1BwX0twUkdNaG5yanVwcnF5OTAtVElSUzhhOGhjQVEwQ2JTLTlNYlJjd0NMSElaLV9mbzVhckcydWF0VkhPdE5fWjJwR0psbnVYT09uS05TRlBpRUZ5MzRjNVhVd2JRTlFPR1RxN0JyU0VKN0F0YTdQamZxWW5IVTdsZVo1V1duRnh3eXZ1WjVGRVFQTk9aRnJTdHFJZFd6eGVlZzJGd1ltZ0EyQy1WellvcUpxU25VQ3RfS2ROQmg0SVRudHdvQVUxRE5xM1lCeTUzN2xmSzZKOHQxc2tVdHFFZ3BRT2lIOUltTHRuZm1ONlFkT0JSOEgxUUU",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc2NiR1FqSUQxek1icEplVnlnZC00QzVqRUZYTEZxdzVreGRMMFFrODRkOWdaQkJicnZPTHBNWU55WDQ0MnVSNEhyYXp0eWZNODJWMjhpbTRhamRTYXBTemxSdzNxQXk1aE8td0VwS2RORjhlTlhoTEtpdU5vY1BDbG50U0RnMTcyTlYyTFlpVmt2MFByLUE",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM1FaYVd6YU1oRFZjVFNEUGdPYlZxWEVYTXV0Z1Nwb2tIUWlRa0VudEdNN0dTYkJvaVlNSlVyQlBPaUdwcDlhd0ZNVzlzS3V3VVdYZHUwQVFBTVBNdlBVUERxQ2hGamtTWnNRemJiVHl4YXhNRzl0Z3I2MXM3amVodFNkVndkS3VDLWtZLU1xWmZqbGRndllRQkxEaVBJalk",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkdpeUQyQXp6ZHZPam5KejRFdWN3aTdaSG94VXJ5Z1hkb0dZVHp5LWhCS1FYclFWMHJDSnRXc181WkRBa2tpMmIxZjZxMnIteUVFMFN5Mnl5bFY0bkZSaGk2eHRsN1U3NGkwN0lQdzlVQmRDWTFBMVdhZGVEd1Y4czRtdHNCY0o1ZEFxRkdULVk5aHMyQm8yR2NmRzNqRVHSAacBQVVfeXFMTU1LZl90M2hDbkRMWng0NzVVSnZRbnpodXJwRGhfUVM0MDBLRmZidE5mQUd4a0xGb2dzX0p1LVV4Yy0wWGxKZmJ3SUpnVXhUbW5UTW9lcjEzLXhJTDhDOFZ0SE1NUDFBN0F1QVJpOVNPMGtFQnBPT0prTE56LWdiM3hEbnpFTXpKVmJET1p3YXhTYjhVSjk5RDh0Y09uOHVQNTY5d2RjQ1k",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUtFbW9DS3FPRkhzR29ZdDNsU0NGcUxGR0NIdXgxQkZNZEtiUUctY2REcktUUC1VMUxnb3pHcVVjZXNaWU83MUVxYzh6cmZXZ3VQWEVDODBxaVpHeUFvaFNpaEh6Um1NSlF1VTRNN3p2aUJ2TlBlbklmODRyRjJBTHF5MlRrMl9uMjkxYVRHdHA5NENEeXpxd09NSy1LTzFUaUd1SQ",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg",
-    "https://twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report",
-    "https://twz.com/news-features/bunker-talk-keep-an-eye-on-the-chimney-edition",
-    "https://twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system"
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGtFdDQ2c2tNczVhM193NkpZTEZIY3kyTDRCQm9IWG1xLXAzRmJQTGpzSjA2NmhoQlJxZzNVanNoWEo4ZUNOdC1CQjBmRjZWbVpPTWYtUXFJd1hqTUxsZzRRWkUxYWVBd05OM3NNSDU1RjhaYVdaaGRVYTQweEoxbDNvM2xWbWhMMWdhLTVoOGMxUk9feUNOOWp1Tm5SeXROdlUxd3ZCbVZfX3d5ZmpPSjA5X1hubDA",
+    "https://twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report"
   ],
   "recent_posts": [
-    {
-      "title": "USS Pinckney отримує радар SPY‑6 у рамках модернізації електронної війни",
-      "original_title": "USS Pickney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System",
-      "summary": "На кораблі USS Pinckney розпочато демонтаж чотирьох антен AN/SPY-1D та їх заміну на новий радар AN/SPY-6(V)4, який складається з чотирьох масивів по 24 модульних радіоелементи (RMA). Це частина пакету модернізації DDG MOD 2.0, що включає також електронний комплекс SEWIP Block III AN/SLQ-32(V)7 та нові системи HESC для підвищення енергоефективності, що значно підвищить можливості корабля у протиракетній та протиповітряній обороні.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/sea/uss-pickney-getting-spy-6-radar-to-go-with-its-super-electronic-warfare-system",
-      "published": "2026-12-24T17:10:56+00:00"
-    },
-    {
-      "title": "Пентагон представив нову кіберстратегію, що підкреслює загрози та можливості ШІ",
-      "original_title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
-      "summary": "У документі Пентагону оголошено про посилення захисту від кібератак, що використовують штучний інтелект, та про активне впровадження AI і машинного навчання у власні кібероперації. Стратегія передбачає автоматизацію оборони, «полювання» на загрози зі швидкістю машин та захист критичних моделей ШІ, що має підвищити стійкість військових систем і забезпечити технологічну перевагу над противниками.",
-      "source": "DefenseScoop",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth",
-      "published": "2026-12-24T17:30:05+00:00"
-    },
-    {
-      "title": "Санта Клаус і ельф прилетіли на F‑16 до бази Едвардс на різдвяну вечірку",
-      "original_title": "Bunker Talk: Keep An Eye On The Chimney Edition",
-      "summary": "На різдвяну вечірку 416‑го польотного випробувального ескадріону бази Едвардс прибув Санта Клаус та його ельф у кабіні F‑16 Fighting Falcon. Використання бойового літака F‑16 підкреслює технічну готовність та підвищує мораль персоналу, демонструючи швидке переміщення і маневреність літака. Хоча це суто PR‑заход, він показує активне залучення сучасної авіації до взаємодії з громадськістю.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/news-features/bunker-talk-keep-an-eye-on-the-chimney-edition",
-      "published": "2026-12-24T18:02:23+00:00"
-    },
-    {
-      "title": "Hegseth схвалив до 800 годин військових рейсів для депортації ICE",
-      "original_title": "Hegseth authorizes more military flights for ICE deportations",
-      "summary": "У меморандумі Пентагону зазначено, що Міністр оборони Хегсет схвалив до 800 годин військових польотів у 2027 фінансовому році, включаючи до шести рейсів на тиждень всередині континентальної частини США та до трьох міжнародних рейсів щотижня між Техасом і Гондурасом. Перельоти мають здійснюватися без відшкодування, за умови заповнення щонайменше 80% пасажирських місць, без перевезення вантажу, дітей, вагітних та осіб з психічними розладами. Використання військових літаків для імміграційних операцій може вплинути на авіаційну готовність армії та створити додаткове навантаження на логістику та пл",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations",
-      "published": "2026-12-24T18:20:26+00:00"
-    },
-    {
-      "title": "Прем'єр-міністр Гаді Айсенкот відвідав штаб-квартиру Моссаду",
-      "original_title": "'We can still win,' Eisenkot tells Mossad on first visit to spy agency as prime minister - The Jerusalem Post",
-      "summary": "Прем'єр-міністр Ізраїлю Гаді Айсенкот здійснив свій перший офіційний візит до розвідувального агентства Моссад на посаді глави уряду. Під час відвідин шпигунської агенції він зробив офіційну заяву про те, що країна все ще може здобути перемогу. Інших деталей щодо зустрічі, точної дати чи складу учасників у короткому тексті джерела не наведено.",
-      "source": "Bilateral Meetings",
-      "publisher": "The Jerusalem Post",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SRFRBY1pHVU1KUkloQTl4Z2JzejR4YWUySHlQa3ZBNDNSYnpRcVZMMlZ0Z3l3R0dCM3dRMHBEWl85MlFUdkZMRGhiVDN1Q3pLYUtmR1VDcVBEN2NCS3h6dnRwRVo5ejNqRXZEQ3NHVmt2aUhHUk96WktENA",
-      "published": "2026-12-24T18:45:25+00:00"
-    },
     {
       "title": "Сенатори США вимагають від Айсенкота відкрити медичні евакуації з Гази",
       "original_title": "US senators urge Eisenkot to open medical evacuations for Gaza: Report",
@@ -269,6 +221,16 @@
       "published": "2026-12-26T02:04:58+00:00"
     },
     {
+      "title": "Делегація Малі відвідала Марокко для обговорення військової інфраструктури",
+      "original_title": "Mali, Morocco look to deepen cooperation on military infrastructure",
+      "summary": "Цього тижня п'ятиденну візит до Марокко здійснила делегація з Малі. Основною метою поїздки було поглиблення двосторонньої співпраці у сфері військової інфраструктури. Сторони обговорили шляхи зміцнення взаємодії в оборонному секторі, що свідчить про активізацію дипломатичного діалогу між двома африканськими державами. Конкретні деталі угод чи підписаних документів у тексті не зазначено, проте факт офіційного візиту та його тематика підтверджено.",
+      "source": "Africanews",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "http://africanews.com/2026/12/26/mali-morocco-look-to-deepen-cooperation-on-military-infrastructure",
+      "published": "2026-12-26T05:10:32+00:00"
+    },
+    {
       "title": "Фінляндія розпочала розслідування порушення повітряного простору російським літаком біля Порвоо",
       "original_title": "Фінляндія розпочала розслідування можливого порушення кордону російським літаком",
       "summary": "Увечері 25 грудня російський військовий літак, ймовірно, увійшов у повітряний простір Фінляндії над Фінською затокою біля Порвоо. Міністр оборони Фінляндії Антті Гяккянен підтвердив, що розслідування інциденту передано Прикордонній службі, яка повідомлятиме про результати. Порушення повітряного простору підвищує ризик ескалації та вимагає посилення спостереження і готовності ППО в регіоні.",
@@ -287,6 +249,66 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/drony-liutyy-masovano-atakuvaly-rosiysku-perm",
       "published": "2026-12-26T10:23:38+00:00"
+    },
+    {
+      "title": "Казахстан збудував новий дорожній коридор для торгівлі Китай‑Європа",
+      "original_title": "Kazakhstan builds a new road link to strengthen China-Europe trade - Euronews.com",
+      "summary": "Казахстан завершив будівництво нового дорожнього зв’язку, спрямованого на посилення торгівлі між Китаєм і Європою. Інфраструктурний проєкт має на меті поліпшити транспортну доступність та скоротити час доставки товарів між цими регіонами.",
+      "source": "Китай · економіка, торгівля й промисловість",
+      "publisher": "Euronews.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUtFbW9DS3FPRkhzR29ZdDNsU0NGcUxGR0NIdXgxQkZNZEtiUUctY2REcktUUC1VMUxnb3pHcVVjZXNaWU83MUVxYzh6cmZXZ3VQWEVDODBxaVpHeUFvaFNpaEh6Um1NSlF1VTRNN3p2aUJ2TlBlbklmODRyRjJBTHF5MlRrMl9uMjkxYVRHdHA5NENEeXpxd09NSy1LTzFUaUd1SQ",
+      "published": "2026-12-26T11:03:03+00:00"
+    },
+    {
+      "title": "Ціни на спот‑ринку електроенергії 27 грудня",
+      "original_title": "Spot market electricity prices for Sunday, Dec. 27 - Anadolu Ajansı",
+      "summary": "Anadolu Ajansı повідомила про рівень цін на спот‑ринку електроенергії за неділю, 27 грудня. Інформація стосується поточних торгів електроенергією в Україні/регіоні, що важливо для учасників ринку та споживачів.",
+      "source": "Енергетика та LNG",
+      "publisher": "Anadolu Ajansı",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkdpeUQyQXp6ZHZPam5KejRFdWN3aTdaSG94VXJ5Z1hkb0dZVHp5LWhCS1FYclFWMHJDSnRXc181WkRBa2tpMmIxZjZxMnIteUVFMFN5Mnl5bFY0bkZSaGk2eHRsN1U3NGkwN0lQdzlVQmRDWTFBMVdhZGVEd1Y4czRtdHNCY0o1ZEFxRkdULVk5aHMyQm8yR2NmRzNqRVHSAacBQVVfeXFMTU1LZl90M2hDbkRMWng0NzVVSnZRbnpodXJwRGhfUVM0MDBLRmZidE5mQUd4a0xGb2dzX0p1LVV4Yy0wWGxKZmJ3SUpnVXhUbW5UTW9lcjEzLXhJTDhDOFZ0SE1NUDFBN0F1QVJpOVNPMGtFQnBPT0prTE56LWdiM3hEbnpFTXpKVmJET1p3YXhTYjhVSjk5RDh0Y09uOHVQNTY5d2RjQ1k",
+      "published": "2026-12-26T11:28:13+00:00"
+    },
+    {
+      "title": "Ціни на спот‑ринку природного газу 24 грудня",
+      "original_title": "Spot market natural gas prices for Friday, Dec. 24 - Anadolu Ajansı",
+      "summary": "Anadolu Ajansı повідомила про ціни на спот‑ринку природного газу за п’ятницю, 24 грудня. Дані відображають поточний рівень вартості газу на міжнародному ринку, що важливо для учасників енергетичного сектора та споживачів.",
+      "source": "Енергетика та LNG",
+      "publisher": "Anadolu Ajansı",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM1FaYVd6YU1oRFZjVFNEUGdPYlZxWEVYTXV0Z1Nwb2tIUWlRa0VudEdNN0dTYkJvaVlNSlVyQlBPaUdwcDlhd0ZNVzlzS3V3VVdYZHUwQVFBTVBNdlBVUERxQ2hGamtTWnNRemJiVHl4YXhNRzl0Z3I2MXM3amVodFNkVndkS3VDLWtZLU1xWmZqbGRndllRQkxEaVBJalk",
+      "published": "2026-12-26T11:38:43+00:00"
+    },
+    {
+      "title": "США стягують військові кораблі біля Куби у відповідь на напруженість",
+      "original_title": "З Куби тікають дипломати: США стягують кораблі неподалік від острова",
+      "summary": "У 24 грудня американський корабель USS Hershel Woodrow Williams перебував приблизно за 12 км від берега Куби, а 19 літаків-заправників KC‑135R та KC‑46A, E‑3B Sentry і госпітальне судно USNS Comfort розгорталися в Карибському басейні. Ці дії підкреслюють підвищену військову готовність США та можуть посилити напруженість у регіоні, створюючи ризик ескалації конфлікту. Під час цього розгортання Кубинська влада активізувала військову підготовку, що підвищує ймовірність протистояння між двома країнами.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/z-kuby-tikaiut-dyplomaty-ssha-stiahuiut-korabli-nepodalik-vid-ostrova",
+      "published": "2026-12-26T11:47:49+00:00"
+    },
+    {
+      "title": "Китай погрожує рішучими контрзаходами у випадку підписання Трампом закону про експорт чипів",
+      "original_title": "What will China do if Trump signs the chip export bill? Beijing threatens 'resolute countermeasures' - Nacionale",
+      "summary": "Пекін заявив про готовність вжити \"рішучих контрзаходів\" у відповідь на можливе підписання Дональдом Трампом законопроекту США, що обмежує експорт напівпровідникових технологій. Це сигналізує про потенційне загострення торговельних відносин між Китаєм і США у сфері високих технологій.",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "Nacionale",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGtFdDQ2c2tNczVhM193NkpZTEZIY3kyTDRCQm9IWG1xLXAzRmJQTGpzSjA2NmhoQlJxZzNVanNoWEo4ZUNOdC1CQjBmRjZWbVpPTWYtUXFJd1hqTUxsZzRRWkUxYWVBd05OM3NNSDU1RjhaYVdaaGRVYTQweEoxbDNvM2xWbWhMMWdhLTVoOGMxUk9feUNOOWp1Tm5SeXROdlUxd3ZCbVZfX3d5ZmpPSjA5X1hubDA",
+      "published": "2026-12-26T12:29:17+00:00"
+    },
+    {
+      "title": "Росія: готівка збільшується на 4 трлн рублів у 2026",
+      "original_title": "Russia’s cash in circulation set for record RUB4tn rise in 2026 - IntelliNews",
+      "summary": "У 2026 році обсяг готівки в обігу Росії збільшиться на 4 трлн рублів, що очікується як рекорд. Це може вплинути на інфляційні процеси та ліквідність у фінансовій системі.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "IntelliNews",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc2NiR1FqSUQxek1icEplVnlnZC00QzVqRUZYTEZxdzVreGRMMFFrODRkOWdaQkJicnZPTHBNWU55WDQ0MnVSNEhyYXp0eWZNODJWMjhpbTRhamRTYXBTemxSdzNxQXk1aE8td0VwS2RORjhlTlhoTEtpdU5vY1BDbG50U0RnMTcyTlYyTFlpVmt2MFByLUE",
+      "published": "2026-12-26T12:33:32+00:00"
     }
   ]
 }

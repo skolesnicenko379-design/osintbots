@@ -1,6 +1,8 @@
 {
   "links": [
     "http://africanews.com/2026/12/26/mali-morocco-look-to-deepen-cooperation-on-military-infrastructure",
+    "https://army-technology.com/news/rfcore-3d-aesa-radar-south-korea",
+    "https://defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount",
     "https://gov.uk/government/news/statement-in-support-of-finland",
     "https://middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations",
     "https://middleeasteye.net/live-blog/live-blog-update/iran-urges-dialogue-end-deadlock-between-iraqi-government-and-kataeb",
@@ -9,8 +11,10 @@
     "https://militarnyi.com/uk/news/drony-liutyy-masovano-atakuvaly-rosiysku-perm",
     "https://militarnyi.com/uk/news/finliandiia-rozpochala-rozsliduvannia-mozlyvoho-porushennia-kordonu-rosiyskym-litakom",
     "https://militarnyi.com/uk/news/rosiia-vdaryla-balistychnymy-raketamy-kndr-po-enerhoobyektakh-ukrayiny",
+    "https://militarnyi.com/uk/news/rozvidka-7-korpusu-dshv-rosiiany-mozut-pereymaty-ukrayinski-rishennia-za-dva-try-tyzni",
     "https://militarnyi.com/uk/news/sbu-zatrymala-pratsivnyka-servisnoyi-ustanovy-iakyy-reyestruvaty-starlink-dlia-rosiian",
     "https://militarnyi.com/uk/news/u-shvetsiyi-zatrymaly-pidozriuvanoho-v-pidhotovtsi-dyversiyi-proty-vyrobnyka-sau-archer",
+    "https://militarnyi.com/uk/news/ukrayina-proponuye-obminiaty-989-viyskovykh-iz-siroho-polonu-rosiyi",
     "https://militarnyi.com/uk/news/ukrayinska-skiftech-i-amerykanska-green-ammo-stvoryly-systemu-pidhotovky-do-protydiyi-dronam",
     "https://militarnyi.com/uk/news/ukrayinska-u-force-predstavyla-symuliator-dlia-pidhotovky-pilotiv-droniv-perekhopliuvachiv",
     "https://militarnyi.com/uk/news/ukrayinski-f-16-zastriahly-na-remonti-v-belhiyi-cherez-defitsyt-dvyhuniv",
@@ -184,6 +188,16 @@
       "published": "2026-12-26T07:54:30+00:00"
     },
     {
+      "title": "Росіяни можуть копіювати українські дронові рішення за 2‑3 тижні",
+      "original_title": "Розвідка 7 корпусу ДШВ: росіяни можуть переймати українські рішення за два-три тижні",
+      "summary": "На мілітарному форумі 7‑го корпусу ДШВ представники розвідки повідомили, що російські підрозділи за два‑три тижні здатні перейняти українські тактики та технології безпілотників, включаючи нові дрони на оптоволокні, носії «Молнія» та реактивні «Герані» з оптичною системою «Сусанин». Окрім цього ворог змінює наземну тактику, рідше застосовуючи штурми техніки і більше використовуючи малі підрозділи для проникнення в оборону. 7‑й корпус закликав до пріоритетного ураження ворожих БПЛА, захисту зв’язку та комплексної розвідки, а також до тіснішої співпраці між військовими та виробниками.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/rozvidka-7-korpusu-dshv-rosiiany-mozut-pereymaty-ukrayinski-rishennia-za-dva-try-tyzni",
+      "published": "2026-12-26T09:22:57+00:00"
+    },
+    {
       "title": "Фінляндія розпочала розслідування порушення повітряного простору російським літаком біля Порвоо",
       "original_title": "Фінляндія розпочала розслідування можливого порушення кордону російським літаком",
       "summary": "Увечері 25 грудня російський військовий літак, ймовірно, увійшов у повітряний простір Фінляндії над Фінською затокою біля Порвоо. Міністр оборони Фінляндії Антті Гяккянен підтвердив, що розслідування інциденту передано Прикордонній службі, яка повідомлятиме про результати. Порушення повітряного простору підвищує ризик ескалації та вимагає посилення спостереження і готовності ППО в регіоні.",
@@ -264,6 +278,16 @@
       "published": "2026-12-26T12:33:32+00:00"
     },
     {
+      "title": "Україна готова обміняти 989 «сірих» військових з Росією",
+      "original_title": "Україна пропонує обміняти 989 військових із «сірого» полону Росії",
+      "summary": "Україна офіційно заявила про готовність організувати обмін 989 військових, які перебувають у «тіньовому» полоні без підтвердження МКЧХ. За словами Координаційного штабу, обмінний фонд достатній для принципу «всіх на всіх», що дозволить одночасно повернути підтверджених ПВК та отримати список російських комбатантів. Така угода може прискорити повернення українських захисників і підвищити тиск на Росію щодо прозорості утримання полонених.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/ukrayina-proponuye-obminiaty-989-viyskovykh-iz-siroho-polonu-rosiyi",
+      "published": "2026-12-26T13:01:04+00:00"
+    },
+    {
       "title": "Росія застосувала 11 північнокорейських балістичних ракет проти енергетики України",
       "original_title": "Росія вдарила балістичними ракетами КНДР по енергооб’єктах України",
       "summary": "У рамках масованої атаки 26 грудня російські війська використали 11 балістичних ракет, серед яких північнокорейські, зокрема типи, схожі на Hwasong‑12/15. Ці ракети вразили електростанції, лінії передачі електроенергії та одну насосну станцію, що призвело до перебоїв у постачанні електроенергії та води. Така збірка озброєння підкреслює зростаючу залежність російської армії від поставок Північної Кореї та посилює ризики для критичної інфраструктури України.",
@@ -314,6 +338,16 @@
       "published": "2026-12-26T18:26:00+00:00"
     },
     {
+      "title": "Американський військовий корабель виявлений біля узбережжя Куби під час різкого зростання напруги",
+      "original_title": "US Navy ship spotted off Cuba as fears of military strike mount",
+      "summary": "На різдвяні свята у районі Плайя Коваррубіас (12 км від берега) був помічений експедиційний мобільний базовий корабель ВМС США USS Hershel “Woody” Williams, який пройшов поруч із круїзним лайнером MS Volendam. На судні зафіксовано гелікоптери та типову для такої платформи озброєння, що підсилює можливість швидкого розгортання морської та амфібійної сили у Карибському регіоні.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount",
+      "published": "2026-12-26T18:58:15+00:00"
+    },
+    {
       "title": "Ізраїль розглядає можливість виведення військ з гори Гермон",
       "original_title": "Israel weighs Mount Hermon withdrawal in potential security agreement with Syria - The Jerusalem Post",
       "summary": "Ізраїль розглядає можливість виведення військ з гори Гермон у межах потенційної безпекової угоди із Сирією, про що повідомило видання The Jerusalem Post. Подія стосується дипломатичних та безпекових переговорів між країнами щодо можливого врегулювання та підписання майбутніх домовленостей. Матеріал містить конкретні дані про розгляд виведення сил з окремого стратегічного об'єкта та не є дублікатом попередніх новин.",
@@ -342,6 +376,16 @@
       "channel": "diplomacy",
       "link": "https://middleeasteye.net/live-blog/live-blog-update/iran-urges-dialogue-end-deadlock-between-iraqi-government-and-kataeb",
       "published": "2026-12-26T20:26:30+00:00"
+    },
+    {
+      "title": "RFCORE постачатиме 3D‑радар AESA для південнокорейської прикордонної оборони",
+      "original_title": "RFCORE to supply 3D AESA radar for South Korean",
+      "summary": "Компанія RFCORE підписала контракт на постачання власного 3D‑радару з активною електронною фазовою решіткою (AESA) для програми національної прикордонної оборони, яку координує Hanwha Systems. Радіолокаційна система забезпечує тривимірне виявлення безпілотних апаратів, високу швидкість оновлення даних та здатність одночасно відстежувати багато цілей на великій відстані. Це підвищить можливості Південної Кореї у ранньому виявленні та протидії дроновим загрозам на кордоні, посилюючи оборонний потенціал країни.",
+      "source": "Army Technology",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://army-technology.com/news/rfcore-3d-aesa-radar-south-korea",
+      "published": "2026-12-26T21:03:19+00:00"
     }
   ]
 }

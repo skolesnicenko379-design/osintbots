@@ -7,6 +7,7 @@
     "https://middleeasteye.net/news/ethiopia-acknowledges-rsf-presence-sudan-border-warns-attacks-soil",
     "https://militarnyi.com/uk/news/drony-liutyy-masovano-atakuvaly-rosiysku-perm",
     "https://militarnyi.com/uk/news/finliandiia-rozpochala-rozsliduvannia-mozlyvoho-porushennia-kordonu-rosiyskym-litakom",
+    "https://militarnyi.com/uk/news/rosiia-vdaryla-balistychnymy-raketamy-kndr-po-enerhoobyektakh-ukrayiny",
     "https://militarnyi.com/uk/news/sbu-zatrymala-pratsivnyka-servisnoyi-ustanovy-iakyy-reyestruvaty-starlink-dlia-rosiian",
     "https://militarnyi.com/uk/news/u-shvetsiyi-zatrymaly-pidozriuvanoho-v-pidhotovtsi-dyversiyi-proty-vyrobnyka-sau-archer",
     "https://militarnyi.com/uk/news/ukrayinska-skiftech-i-amerykanska-green-ammo-stvoryly-systemu-pidhotovky-do-protydiyi-dronam",
@@ -18,7 +19,9 @@
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ29QVGZkbkh4Y3h3Szk5ek5PZFpob3JtbWc4VkF4OC1kMzEwazdIVDJPbGt2aEFVU1ZZZzFVZkZBd0RReUpIT0dwYTBsck0ySEFJcFBWN3hhb0s0dGIxeVZGZ3ZvbFlDYkp3Y0RobHRxcEgxTVZNS3RubHU5U0djNFUxWXJYdXdac19pQ19JMDRFSW8zT2k3Vy1WandFVkowNXJLd2pHbmZUMlJscFVXRHBoY3JpdzI0cjJ5ZTVqN1c2dUl4NzdKQWkySjQyZ1FxbXNWeEp3cVkyZw",
     "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYWp0bjROeVFNdlRtRENpZ2Zqbmp0bjJTb043amFnY2J0aVVlVVJsVHNBbkZXdDdYR0Yweks4NENGTEtnZFFFZlNRRGpMeHBTMmhKekhraWNJTzhrb2pSa2RMb05aVWdrM0FJNnVEb1Nla0tYYzZnTnlBX2pJN09FRnVlXzBvWkgyV3JxbnY0Z1Jhbnpqc2duQWpjZHBNZVh0OWJlUWhWeVM5U3U3WGlyRTd3b0gtemk4NWowb2g2M0dIUWZMLWw4YlZvNVFkenA3V1VPVlRudGhWTmVrdkFrTlFXLTlzWXZSSzN4eURSemRwZw",
     "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWFpXeERtb2ZkZXVBc1BwX0twUkdNaG5yanVwcnF5OTAtVElSUzhhOGhjQVEwQ2JTLTlNYlJjd0NMSElaLV9mbzVhckcydWF0VkhPdE5fWjJwR0psbnVYT09uS05TRlBpRUZ5MzRjNVhVd2JRTlFPR1RxN0JyU0VKN0F0YTdQamZxWW5IVTdsZVo1V1duRnh3eXZ1WjVGRVFQTk9aRnJTdHFJZFd6eGVlZzJGd1ltZ0EyQy1WellvcUpxU25VQ3RfS2ROQmg0SVRudHdvQVUxRE5xM1lCeTUzN2xmSzZKOHQxc2tVdHFFZ3BRT2lIOUltTHRuZm1ONlFkT0JSOEgxUUU",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXpHblg5VW5MTlAxMVVkZXdOV2pLZW9ySHVnbTRDRjkwdUczVi0wUl9tS3NnZEZvU0UtbGlqV0FhX0F4R21mcE5JazVyMDhyQzQ5aWxBLU1FMHRoeFhXbHluTFB6N2RYU3NyZFl1YlBUTTBIQWFaRWpZdVBmT2pBdnhvVFlEc09GR211VFU2bzZPdXJXWWc",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc2NiR1FqSUQxek1icEplVnlnZC00QzVqRUZYTEZxdzVreGRMMFFrODRkOWdaQkJicnZPTHBNWU55WDQ0MnVSNEhyYXp0eWZNODJWMjhpbTRhamRTYXBTemxSdzNxQXk1aE8td0VwS2RORjhlTlhoTEtpdU5vY1BDbG50U0RnMTcyTlYyTFlpVmt2MFByLUE",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnhOSWsxbDN1Y1RHMW1jVktGQ3NnbW9vTko2MjMxbl9TWWJmUmZ4NEVWZkZsRmE1cUJjdTRqMmpZal9HT3g2UThJLThURlNOdFhOTmdBM2NFcHM3WEZSdjFvWUFTdlZaTmtCRnpuN3lGNjdoWFhwLTNOcWQ1UVE4X2d0WjZWUHhvME1sWVoxV0RCZjMwa2tNVEtZcw",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM1FaYVd6YU1oRFZjVFNEUGdPYlZxWEVYTXV0Z1Nwb2tIUWlRa0VudEdNN0dTYkJvaVlNSlVyQlBPaUdwcDlhd0ZNVzlzS3V3VVdYZHUwQVFBTVBNdlBVUERxQ2hGamtTWnNRemJiVHl4YXhNRzl0Z3I2MXM3amVodFNkVndkS3VDLWtZLU1xWmZqbGRndllRQkxEaVBJalk",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkdpeUQyQXp6ZHZPam5KejRFdWN3aTdaSG94VXJ5Z1hkb0dZVHp5LWhCS1FYclFWMHJDSnRXc181WkRBa2tpMmIxZjZxMnIteUVFMFN5Mnl5bFY0bkZSaGk2eHRsN1U3NGkwN0lQdzlVQmRDWTFBMVdhZGVEd1Y4czRtdHNCY0o1ZEFxRkdULVk5aHMyQm8yR2NmRzNqRVHSAacBQVVfeXFMTU1LZl90M2hDbkRMWng0NzVVSnZRbnpodXJwRGhfUVM0MDBLRmZidE5mQUd4a0xGb2dzX0p1LVV4Yy0wWGxKZmJ3SUpnVXhUbW5UTW9lcjEzLXhJTDhDOFZ0SE1NUDFBN0F1QVJpOVNPMGtFQnBPT0prTE56LWdiM3hEbnpFTXpKVmJET1p3YXhTYjhVSjk5RDh0Y09uOHVQNTY5d2RjQ1k",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUtFbW9DS3FPRkhzR29ZdDNsU0NGcUxGR0NIdXgxQkZNZEtiUUctY2REcktUUC1VMUxnb3pHcVVjZXNaWU83MUVxYzh6cmZXZ3VQWEVDODBxaVpHeUFvaFNpaEh6Um1NSlF1VTRNN3p2aUJ2TlBlbklmODRyRjJBTHF5MlRrMl9uMjkxYVRHdHA5NENEeXpxd09NSy1LTzFUaUd1SQ",
@@ -178,6 +181,16 @@
       "published": "2026-12-26T05:10:32+00:00"
     },
     {
+      "title": "Five maritime events reshaped global shipping in 2026",
+      "original_title": "Five Maritime Events That Redefined Global Shipping in 2026 - Global Trade Magazine",
+      "summary": "Global Trade Magazine highlighted five key maritime events that significantly altered global shipping dynamics in 2026.",
+      "source": "ЄС · торгівля, угоди й економічна безпека",
+      "publisher": "Global Trade Magazine",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXpHblg5VW5MTlAxMVVkZXdOV2pLZW9ySHVnbTRDRjkwdUczVi0wUl9tS3NnZEZvU0UtbGlqV0FhX0F4R21mcE5JazVyMDhyQzQ5aWxBLU1FMHRoeFhXbHluTFB6N2RYU3NyZFl1YlBUTTBIQWFaRWpZdVBmT2pBdnhvVFlEc09GR211VFU2bzZPdXJXWWc",
+      "published": "2026-12-26T07:54:30+00:00"
+    },
+    {
       "title": "Фінляндія розпочала розслідування порушення повітряного простору російським літаком біля Порвоо",
       "original_title": "Фінляндія розпочала розслідування можливого порушення кордону російським літаком",
       "summary": "Увечері 25 грудня російський військовий літак, ймовірно, увійшов у повітряний простір Фінляндії над Фінською затокою біля Порвоо. Міністр оборони Фінляндії Антті Гяккянен підтвердив, що розслідування інциденту передано Прикордонній службі, яка повідомлятиме про результати. Порушення повітряного простору підвищує ризик ескалації та вимагає посилення спостереження і готовності ППО в регіоні.",
@@ -258,6 +271,16 @@
       "published": "2026-12-26T12:33:32+00:00"
     },
     {
+      "title": "Росія застосувала 11 північнокорейських балістичних ракет проти енергетики України",
+      "original_title": "Росія вдарила балістичними ракетами КНДР по енергооб’єктах України",
+      "summary": "У рамках масованої атаки 26 грудня російські війська використали 11 балістичних ракет, серед яких північнокорейські, зокрема типи, схожі на Hwasong‑12/15. Ці ракети вразили електростанції, лінії передачі електроенергії та одну насосну станцію, що призвело до перебоїв у постачанні електроенергії та води. Така збірка озброєння підкреслює зростаючу залежність російської армії від поставок Північної Кореї та посилює ризики для критичної інфраструктури України.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/rosiia-vdaryla-balistychnymy-raketamy-kndr-po-enerhoobyektakh-ukrayiny",
+      "published": "2026-12-26T13:56:47+00:00"
+    },
+    {
       "title": "Бельгійська Sabena затримує ремонт українських F‑16 через нестачу двигунів",
       "original_title": "Українські F-16 застрягли на ремонті в Бельгії через дефіцит двигунів",
       "summary": "Sabena повідомила, що частина українських F‑16 готова до експлуатації, проте повернути їх у стрій унеможливлює дефіцит авіаційних двигунів, оскільки для старих модифікацій їх більше не виготовляють. Компанія змушена шукати альтернативні джерела, використовуючи запчастини з інших літаків, і навіть знімати двигуни з бельгійських і нідерландських F‑16, що не беруть участі у бойових діях. Це уповільнює відновлення бойової спроможності українських ВПС, зменшуючи темпи повернення літаків у бойове чергування.",
@@ -276,6 +299,16 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/ukrayinska-skiftech-i-amerykanska-green-ammo-stvoryly-systemu-pidhotovky-do-protydiyi-dronam",
       "published": "2026-12-26T16:47:38+00:00"
+    },
+    {
+      "title": "US Q3 ВВП зростає на 4,3%; споживчі витрати скориговано вниз",
+      "original_title": "US Third-Quarter GDP Growth Confirmed at 4.3% as Consumer Spending Is Revised Down - immigration-analytics.com",
+      "summary": "У США підтверджено, що зростання ВВП за третій квартал склало 4,3% в річному вимірі. При цьому дані про споживчі витрати були переглянуті вниз, що свідчить про уповільнення попиту споживачів.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "immigration-analytics.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnhOSWsxbDN1Y1RHMW1jVktGQ3NnbW9vTko2MjMxbl9TWWJmUmZ4NEVWZkZsRmE1cUJjdTRqMmpZal9HT3g2UThJLThURlNOdFhOTmdBM2NFcHM3WEZSdjFvWUFTdlZaTmtCRnpuN3lGNjdoWFhwLTNOcWQ1UVE4X2d0WjZWUHhvME1sWVoxV0RCZjMwa2tNVEtZcw",
+      "published": "2026-12-26T16:55:47+00:00"
     }
   ]
 }

@@ -3,13 +3,13 @@
     "http://africanews.com/2026/12/26/mali-morocco-look-to-deepen-cooperation-on-military-infrastructure",
     "https://army-technology.com/news/rfcore-3d-aesa-radar-south-korea",
     "https://defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount",
-    "https://middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations",
     "https://middleeasteye.net/live-blog/live-blog-update/iran-urges-dialogue-end-deadlock-between-iraqi-government-and-kataeb",
     "https://middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait",
     "https://militarnyi.com/uk/news/350-ubytykh-i-poranenykh-ta-desiatky-odynyts-tekhniky-syly-oborony-vidbyly-shturm-na-pokrovskomu-napriamku",
     "https://militarnyi.com/uk/news/balistychna-raketa-sapsan-vpershe-urazyla-tsil-na-terytoriyi-rf-zavod-elektrodetal-na-brianshchyni",
     "https://militarnyi.com/uk/news/drony-liutyy-masovano-atakuvaly-rosiysku-perm",
     "https://militarnyi.com/uk/news/finliandiia-rozpochala-rozsliduvannia-mozlyvoho-porushennia-kordonu-rosiyskym-litakom",
+    "https://militarnyi.com/uk/news/heran-5-zaletila-do-polshchi-viyskovi-krayiny-vkazuiut-na-vplyv-ukrayinskoho-reb",
     "https://militarnyi.com/uk/news/rosiia-vdaryla-balistychnymy-raketamy-kndr-po-enerhoobyektakh-ukrayiny",
     "https://militarnyi.com/uk/news/rozvidka-7-korpusu-dshv-rosiiany-mozut-pereymaty-ukrayinski-rishennia-za-dva-try-tyzni",
     "https://militarnyi.com/uk/news/s-400-i-pantsyr-u-moskvi-karty-iandeksa-rozkryly-novi-pozytsiyi",
@@ -18,7 +18,10 @@
     "https://militarnyi.com/uk/news/ukrayina-proponuye-obminiaty-989-viyskovykh-iz-siroho-polonu-rosiyi",
     "https://militarnyi.com/uk/news/ukrayinska-skiftech-i-amerykanska-green-ammo-stvoryly-systemu-pidhotovky-do-protydiyi-dronam",
     "https://militarnyi.com/uk/news/ukrayinski-f-16-zastriahly-na-remonti-v-belhiyi-cherez-defitsyt-dvyhuniv",
+    "https://militarnyi.com/uk/news/ukrayinski-krylati-ta-balistychni-rakety-urazyly-zavod-komplektuiuchykh-dlia-yskander-k-su-34-i-su-35",
+    "https://militarnyi.com/uk/news/v-lytvi-vyprobuvaly-vlasnyy-analoh-shahed-136",
     "https://militarnyi.com/uk/news/z-kuby-tikaiut-dyplomaty-ssha-stiahuiut-korabli-nepodalik-vid-ostrova",
+    "https://navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial",
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbVVpeGRFTlRUZU1ES29NNmxLTXpDT3FfMm5nXzFGaFU5QV9ZUjVUM04xdERodFhJbUxyem5sZWhISEszYVYwU1hHWjRwYzhfUnhfTjZuVVJBaFZnMExXNFRsT0w2V19QcDRnVEpGV1cxdGc2aTdyXzhsRDdYaVMtamRnRU1Gb1RjS2FRdldZQVZhMjVsSzlZbmZQMFBiaUktWTlRR2lWYzBITnM4N0laUnhJN3NGdjB1MU12bkR2Z2ozN0w0eEZMWUJrS1ZDZVhYUGRkN1dIQllpOE5vdjBCWW9KYjYzR0F4V0I00gHwAUFVX3lxTFBZck1Odk95aTU1RXBDdVc1Q1h1M0V3UUJmVmhuOTVDX2w3RFVEOFpPZG9Nanh5SzBBTVpEbS03bkFTQ2dZcmFYWk8wVXZmcWhQb21WT3ZWWHNDSVRzc2ZaUlJlMC00d3NYRWREZzBrWHJaTkQtb2FnTkc1NUxWQWJXeGRGNTBNTjNPVE5iOVJTUkY2SmpZRktqVHVQOXhFU3RuM0taQkdhTFdCQ18tZFd5TmdjampoaDV3M1R1Q0pDTlg3NHpsUHB2WnBOLUdNend0VE53U1hSOFVFVHFVN0NGOVQ5RUxPMWY1ZFpISHFFWg",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9US1VPUHc2ZkZFZThPUWJJOV9kanU4SjJCS2N5Z0VpYTcwTVlEdmROelBTREdzTmQ4ZTByMHFaeGZKa0gyZ3Q1YmVMTzFTbGgt",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAya1IxWVV2azRWRFFLSDZ4ZUVRV0tRV1U0Q3Yya294ZEh3ZXNybmNfYUZqODVkYUtEUXRPclpWOTBKLWFRbzFLaVpVaVdHRTZEbzhQUzgyNGc",
@@ -46,16 +49,6 @@
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFRRQUtJSDMwemp3Z180ZWxTeGlpcUpFSl9HNDJUOHRWZnNPMUFBTndvSFVFSmxSSENTRE5GZXIzWndEV2k5dVNkeHY3TFl1U2sycmYzMnJWeXpHUXoxY3RxOHpTNmV1SDdRSWlFVWh2NU5XaW9uSWh6bElFc3dTbS1ZTkwyeERIMERfTGJ1aTExNkJQMWlsWU00cWtVVVVtcEN3OF9ITmhMXzExdjFMOVhjMGhBdFpqMHNYZ0p1R1d4RVpkMENCQQ"
   ],
   "recent_posts": [
-    {
-      "title": "Айзенкот провів телефонні розмови з лідерами демократів США",
-      "original_title": "Eisenkot holds call with top US Democrats in bid to mend strained relations",
-      "summary": "Прем'єр-міністр Ізраїлю Гаді Айзенкот у четвер провів телефонні розмови з майбутнім спікером Палати представників США Хакімом Джеффрісом та майбутнім лідером більшості в Сенаті Чак Шумером. За заявою офісу прем'єра, Айзенкот висловив вдячність за підтримку Ізраїлю та наголосив на намірі забезпечити широку американську підтримку. Він також підтвердив зобов'язання щодо ліквідації управлінських та військових можливостей ХАМАСу та розвитку двосторонніх відносин. Ці контакти відбуваються на тлі того, що Демократична партія отримає контроль над Конгресом 3 січня після провалу республіканців на промі",
-      "source": "Middle East Eye",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "https://middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations",
-      "published": "2026-12-25T22:31:46+00:00"
-    },
     {
       "title": "Саудівська Аравія та сусіди засудили дрон-атаки на Кувейт",
       "original_title": "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait",
@@ -387,6 +380,36 @@
       "published": "2026-12-27T08:44:53+00:00"
     },
     {
+      "title": "Українські ракети FP‑5 «Фламінго», «Нептун» та FP‑7 вразили завод «Електродеталь» у Брянщині",
+      "original_title": "«Нептун», «Фламінго» та FP-7 уразили завод комплектуючих для «Искандер-К», Су-34 і Су-35",
+      "summary": "Удар здійснили крилатими ракетами FP‑5 «Фламінго» і «Нептун» та балістичною ракетою FP‑7, які мають дальність понад 300 км та здатність уражати високоточними бойовими цілями. Завод «Електродеталь», що постачає електричні з’єднувачі для ракет «Іскандер‑К», а також для літаків Су‑34/Су‑35, зазнав пошкоджень, що може тимчасово знизити виробничі потужності російського оборонно‑промислового комплексу. Подальші атаки можуть ускладнити постачання комплектуючих для крилатих ракет і бойових літаків, послаблюючи їхню оперативну готовність.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/ukrayinski-krylati-ta-balistychni-rakety-urazyly-zavod-komplektuiuchykh-dlia-yskander-k-su-34-i-su-35",
+      "published": "2026-12-27T09:13:46+00:00"
+    },
+    {
+      "title": "Тайванський підводний човен Hai Kun провів перший глибоководний випробувальний політ",
+      "original_title": "Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
+      "summary": "24 грудня 2026 року підводний човен Hai Kun (SS‑711) успішно завершив перший глибоководний випробувальний політ після серії випробувань у мілководді. Це підтверджує готовність новітньої тайванської підводної платформи до операцій у відкритих океанах, демонструючи її здатність до занурення на значні глибини. Успішний запуск підвищує стратегічний потенціал Тайваню у підводному протистоянні, розширюючи діапазон виявлення та ураження ворога.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial",
+      "published": "2026-12-27T09:29:28+00:00"
+    },
+    {
+      "title": "Крилата ракета «Герань‑5» впала в Польщі, ймовірно під дією українського РЕБ",
+      "original_title": "«Герань-5» залетіла до Польщі: військові країни вказують на вплив українського РЕБ",
+      "summary": "Крилата ракета «Герань‑5», мала вага і дальність близько 20 км, перебувала в польському повітряному просторі приблизно 2,5 хв. За даними польської армії, її політ був змінений дією українських засобів радіоелектронної боротьби, що змусило її впасти за кордоном. Це підтверджує ефективність українського РЕБ у протидії російським ракетним атакам, хоча інцидент не спричинив жертв і не завдав матеріальних збитків.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/heran-5-zaletila-do-polshchi-viyskovi-krayiny-vkazuiut-na-vplyv-ukrayinskoho-reb",
+      "published": "2026-12-27T11:05:49+00:00"
+    },
+    {
       "title": "Азійські інвестори планують знизити концентраційний ризик",
       "original_title": "The Asian equity investor's New Year's resolution? Cut concentration risk - Awani International",
       "summary": "Азійські інвестори в акції ставлять собі за новорічне рішення скоротити концентраційний ризик, тобто зменшити вагу окремих компаній у портфелях. Це передбачає більш широку диверсифікацію інвестицій, що може вплинути на перерозподіл капіталу між різними секторами та знизити волатильність окремих акцій.",
@@ -485,6 +508,16 @@
       "channel": "economy",
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9US1VPUHc2ZkZFZThPUWJJOV9kanU4SjJCS2N5Z0VpYTcwTVlEdmROelBTREdzTmQ4ZTByMHFaeGZKa0gyZ3Q1YmVMTzFTbGgt",
       "published": "2026-12-27T16:00:00+00:00"
+    },
+    {
+      "title": "Литовська AForce випробувала власний аналог Shahed‑136 Nocturn NO‑02",
+      "original_title": "В Литві випробували власний аналог Shahed-136",
+      "summary": "Компанія AForce провела випробування безпілотника‑камікадзе Nocturn NO‑02, заявивши про дальність до 1500 км та корисне навантаження 50 кг. Довжина апарату 3,5 м, розмах крила 2,5 м, швидкість 190‑275 км/год, запуск здійснюється з автомобільної платформи або ракетного прискорювача. Така система може надати Литві та її союзникам довготривалу можливість уразити цілі на великій відстані, розширюючи спектр безпілотних ударних засобів у регіоні.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/v-lytvi-vyprobuvaly-vlasnyy-analoh-shahed-136",
+      "published": "2026-12-27T16:53:03+00:00"
     }
   ]
 }

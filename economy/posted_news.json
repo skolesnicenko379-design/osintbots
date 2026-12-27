@@ -1,10 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdWdXNFVpZFpPVGFROEVHcjFiWGdDU1BQdDlMaTJOLWllcnNNazRiSEx4M0RjZUthU09iQzQ1YTNxckczM0dWYVR0LTJwSFpEU1pzV0EzM0x5X3AzaDJVLTM2VmU1cVZnLUQ1Y1FITGE0aXNZa0N0R2ppMGt3TWUybG15QUZlY2dteFFUemdEbU51M0pIMC05MDQ0X253QXp4bEFOZjJfcW1JaUVkb05KbE1PczdQUTNlcVZR?oc=5",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWEdBa3hoQ1NvRWxKblhiUXNYNm1zNVA1RlBZNUN4UWpFc3lwSXdsbHhmVWJFN3QyMUFaRDF6dnVtc1kzOS16VWtRdGp1RTgyRlh2a2ZmRmRuSU9oQWFKOXJFS1NJR1VFblFSendUTE9lZ3A2UERRZkdpWGhCSGV6SVFmLS0zVG52NnpOOEtvbGlETUZmdHU0T1JFZG9JczU5MTZCa3pBRWdOU3BfZlJZNlJEdXBjaXlzOEp4TDVmYmRWYWR5SktkbjZR?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZdGprMmZrUEJJVXY2dE1JYkpwQkxzUzVlN3dWNGxZQS1tS2p0OEFpLU9LRmhYT3VXRXRpcGVRdUtQZGdTckNaeldfQmZwajdLSlBEb2ZPMVg1aUtZcG1FaXptb1Bza1VxSlF3?oc=5",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWGg5MGxqdFdDR2MyTGRfcXdUNE1ULUxxZTk2bFZDX2dLZmdXTnNKY3VHdTU0T1g3TVUwSWYyUjZGUHBiQ1ZVS1h6SHhmSFVpbFVtQ0EzYTZfMEFEU1RqVXlRcmVHZ1k1d1c5b3ZEYV9qbkh6Y2loaTFpUWVES2dsbXpuNnNUNER0cWhhWUN2LXJrY21UdkstY3RObjFzQ3RpS0l6bGFLRXpQbllpY0cyM0lVTUVSVTBBMy1qQ1BGeERIUkJOVzFqYWprWXBhTmE10gHQAUFVX3lxTE1YaDkwbGp0V0NHYzJMZF9xd1Q0TVQtTHFlOTZsVkNfZ0tmZ1dOc0pjdUd1NTRPWDdNVTBJZjJSNkZQcGJDVlVLWHpIeGZIVWlsVW1DQTNhNl8wQURTVGpVeVFyZUdnWTV3VzlvdkRhX2puSHpjaWhpMWlRZURLZ2xtem42c1Q0RHRxaGFZQ3YtcmtjbVR2Sy1jdE5uMXNDdGlLSXpsYUtFelBuWWljRzIzSVVNRVJVMEEzLWpDUEZ4REhSQk5XMWphamtZcGFOYTU?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMFNRLWRsdTVYVnFGRHlLa3dxVUh6MklPUl9SdWJpWFhfNjgyTk9HUnFsYS1oc0VXY0FqOVhGOGpSU1pTOGhyUll3WExSZWtpa3FmbWtOSlZIU1FzRjZOSTBOY3UwWnF0WEk2Ukh1OW1NRk93Mk9URmRwNG55V0QtRmRtUjh5RXdubUhrU2hLeThKeTNEX0N1MFZxaVFFdUhOcHBNSExISnVIWXVTY3RtSnVMMXN1OWlF?oc=5",
     "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNVG5TWTZrUGY2ZEZOYVlOMDRmZmlCbTg0V09aT2RRNGZUOFppbnJ3TXZOb1pBZ3RQVFBqeFB6VE42Wl84c1FQdHhoNnEzbEtpNmkxWWhEVDEweFduRW12dEFBaXl1ZjRrUkNNRzVUX21jTmc?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjT1N4YlRtbkFRWXhMR1Z2a3ZTVUJHaW83amtfbENBc3NEUHZGTDdZV0ZGcFEwV215bTdnVE9QVU5yalFlQ19EOC1OdlVaSTlKaFFSQXdiM3l2Mk1rMDN1TUxGckk2UQ?oc=5",
     "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRXlIWjV0U2lxcTNKQ2d1UWRXbEt1WmlFN3R6bnVHOHpXeldkQUczQ1FUNGc1cXlNZHRCUVZPdFlxMWlSNEk0anVmNUtZQS01OTg2bVBnTHRUVG8zeE9QOTgyM1NvZkJLYURBQWhCMGg1a05xdVhycktkR1hfUnpFZVhtWHhEeU9tQ2J3RmZ1N3hOU3d5c1E5aUJLWHVoWmQtMkE5dFVTNnJlR1BDaUxScGM2TFZDdDVQRUZnOHZJQWsxeWR3TnpsWG1Wd0llUjdEbU9HOVNxVE5GcXNOV2tJcFgzalFxVVpGX3c0TzVNQXh4QUZFdnZyRGhoUEMwdFFPVW5TUzZXNjVuUEp3a1VRWlM0Rk52NjI2WVE?oc=5",
@@ -1199,37 +1194,14 @@
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9US1VPUHc2ZkZFZThPUWJJOV9kanU4SjJCS2N5Z0VpYTcwTVlEdmROelBTREdzTmQ4ZTByMHFaeGZKa0gyZ3Q1YmVMTzFTbGgt?oc=5",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaUw0dHIwNXJGY1NCZ0g5ZW11ck5ObXJfSmdaZ3YyN2htakJQVnp0Z040X1d5d0RHa2NIRnNaTGdZODF1b09ONWhxdU9PQnplQjdoQkgwdUhOdDFJbnhEeDlTOU9vaHhEM2FWYWJUZEFBcjVvaHpuc24wQ25KZTY4a2xzZU1ORTlNYmhzV3djamVqbzNzbmZ3NW5QMHRIam9IUHdyNUxWd0hKTWpzMjBfR3NuTUJsSjd6?oc=5",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFRRQUtJSDMwemp3Z180ZWxTeGlpcUpFSl9HNDJUOHRWZnNPMUFBTndvSFVFSmxSSENTRE5GZXIzWndEV2k5dVNkeHY3TFl1U2sycmYzMnJWeXpHUXoxY3RxOHpTNmV1SDdRSWlFVWh2NU5XaW9uSWh6bElFc3dTbS1ZTkwyeERIMERfTGJ1aTExNkJQMWlsWU00cWtVVVVtcEN3OF9ITmhMXzExdjFMOVhjMGhBdFpqMHNYZ0p1R1d4RVpkMENCQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnFTdHRwSlprVjJJeDVXd0RoVVltRGdUdThIYUNIZ1ZrcExWTTZxa3E5SEdhelZlczVuRHdNbm85Z1dJNU1feVZtYmNXNUV1b2dsWFR3MDRWeGsxbENPTlhxNEp5QkZHZmR0THZLbEJwd0ZwV2haeUtOTEk4S0ZPMlRtQVpnUzZfNTBESjgtYWpYYVpCa2xzWEt2b2Y0ZWliNV83QmhSSDc5RHRlbmRpLUEwemZSb3RpOGNjcmxEZ1Q?oc=5"
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnFTdHRwSlprVjJJeDVXd0RoVVltRGdUdThIYUNIZ1ZrcExWTTZxa3E5SEdhelZlczVuRHdNbm85Z1dJNU1feVZtYmNXNUV1b2dsWFR3MDRWeGsxbENPTlhxNEp5QkZHZmR0THZLbEJwd0ZwV2haeUtOTEk4S0ZPMlRtQVpnUzZfNTBESjgtYWpYYVpCa2xzWEt2b2Y0ZWliNV83QmhSSDc5RHRlbmRpLUEwemZSb3RpOGNjcmxEZ1Q?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLXc1dndUNVVDTEFVYXAxMzZDOUlrYjE2OE9FTWFIUFJ2bjE0MDV1ZjlRc2kyeWNVQTRlN0hNZ0tXZzE1ellpZ1lRQy13OGVxTDUtY2xyT1BYR2xxQW0zd2JmbjBxOExpTllWQk8yYVFUSlNKYzZDaTJfWXJ6aXB4aFRBZy1oZnM4VmNORExzZXhuMTlX?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNE8xOE1TdXlHakZfWFRieUZaR3pBRlRKM2RqOE1CWFZrNjZQYk4xNXRjV0hpYk56NExKUzZiaGVoUFNGMmExRkdaN2pzZVloQlRwUGVTZDFqcmhReUN0UDM5QVNURUlQMENpSXd2R19EaWdNZ2VhYW1oaVdMWkVDeV8yWFJMSkJSemhJR2VmaU9KNzdhZmxDN0c1MnVqYVdT?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPblc5R1RSRk9jRndtU2dEVm1qRmxKQmxwQ3BZWHhzZ2c3YjBHWUFaTEp3VmJ0bTN6M3g4OG9nQ243OUxIRGxESEppa09mYTR1eEd5Uzl5Q015VlNBckNST2wzbzh3enpjX1NvbFdtOFRFRzFsS0RKOWJBWkoybnM0T1NTQVUxRDk1R2FHNEpyeGotSUVwYTNfdlJVUVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRjhzS2hHUEpSXzBJNmZFNmxxNFlzS2w4U2tmWTBLRVBfNmE1dHBiSExTTEVCczF2Qy1wTU1nV2x1aXd6MTlnd2UtOUdKRXJmbl9PMkhTYVdvM0l6Wi1zTEQ3T3RzV0tXWHB6ZW1QTDl4OXNsSGM0dWhWY3JSOHhrSnhNc3A5WkFhSGZtOS0xX1pwbVRUN2VGOFZrZ0pLbGptdUxkVVFIZ9IBrgFBVV95cUxQRlluQ1N0cUxSNmtIS0wxc3JxR1VydDN4bWxONktMeVgxaFdOck1NSWhaWlV3NW9Vck45czZ6NVM1YXd5M2R6Zm9LQlVpR1FtR01YZ0FQa0NFVjFZOFFUM0tUVFEzM2cxX2VkeVVRYUNXcUpmRk93UFBtc0RYQnctODA5RmFVbUtKMVNvRjZrWmJpRlJpbjVqUzN6M05wVkR2TDJlSGNRbkViQWNsekE?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVTNfMkxObGJVTElYZC02SVNuVnZUU1VrZzYwR0ZmeFgzVW5wVGN2dUF2ZEZpeWV0d0xuTnBGbExSUmZidjJ5MVVsVXA4OThRM1BmWU1lcDg2Wk9Scm1LWU1FQ2ppSF8yNTZQSmY1d3FTWk5hOV8wVzFPWFl3N2tHQUtQNF8wT3h0bEQzY3ViN0FKcjdfcWNhdXJmQ2FhWkp3bFY3UFZ6eVc3SDZWUVRuSUFMdERCZWdWdnFvOFFvT012WE5oQ0dwdjl2ZmtybUUtWWc?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "EU ухвалив 22‑й пакет санкцій та продовжив їх дію до 2029 року",
-      "original_title": "EU Adopts Broad 22nd Sanctions Package and Extends Validity of Sanctions Through 2029 - Morgan Lewis",
-      "summary": "Європейський Союз ухвалив широкий 22‑й пакет санкцій і продовжив термін їх дії до 2029 року. Це забезпечує продовження обмежувальних заходів проти зазначених суб’єктів і зберігає поточний рівень економічного тиску в рамках зовнішньої політики ЄС.",
-      "source": "ЄС · економіка, торгівля й промислова політика",
-      "publisher": "Morgan Lewis"
-    },
-    {
-      "title": "Китай погрожує рішучими контрзаходами у випадку підписання Трампом закону про експорт чипів",
-      "original_title": "What will China do if Trump signs the chip export bill? Beijing threatens 'resolute countermeasures' - Nacionale",
-      "summary": "Пекін заявив про готовність вжити \"рішучих контрзаходів\" у відповідь на можливе підписання Дональдом Трампом законопроекту США, що обмежує експорт напівпровідникових технологій. Це сигналізує про потенційне загострення торговельних відносин між Китаєм і США у сфері високих технологій.",
-      "source": "Китай · торгівля, угоди й обмеження",
-      "publisher": "Nacionale"
-    },
-    {
-      "title": "Росія: готівка збільшується на 4 трлн рублів у 2026",
-      "original_title": "Russia’s cash in circulation set for record RUB4tn rise in 2026 - IntelliNews",
-      "summary": "У 2026 році обсяг готівки в обігу Росії збільшиться на 4 трлн рублів, що очікується як рекорд. Це може вплинути на інфляційні процеси та ліквідність у фінансовій системі.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "IntelliNews"
-    },
-    {
-      "title": "Ціни на спот‑ринку природного газу 24 грудня",
-      "original_title": "Spot market natural gas prices for Friday, Dec. 24 - Anadolu Ajansı",
-      "summary": "Anadolu Ajansı повідомила про ціни на спот‑ринку природного газу за п’ятницю, 24 грудня. Дані відображають поточний рівень вартості газу на міжнародному ринку, що важливо для учасників енергетичного сектора та споживачів.",
-      "source": "Енергетика та LNG",
-      "publisher": "Anadolu Ajansı"
-    },
     {
       "title": "Казахстан збудував новий дорожній коридор для торгівлі Китай‑Європа",
       "original_title": "Kazakhstan builds a new road link to strengthen China-Europe trade - Euronews.com",
@@ -1341,6 +1313,34 @@
       "summary": "США та Китай офіційно продовжили дію торгової паузи ще на шість місяців, зберігаючи існуючі обмеження у взаємних торгівельних відносинах. Це рішення підтримує поточний рівень торгівельних бар’єрів і впливає на обсяги двосторонньої торгівлі, залишаючи її без змін до кінця періоду.",
       "source": "Китай · торгівля, угоди й обмеження",
       "publisher": "WSJ"
+    },
+    {
+      "title": "Китай планує контроль виробництва сонячних панелей та батарей у 2027",
+      "original_title": "China plans controls for solar, battery output capacity in 2027 - Mining.com",
+      "summary": "У 2027 році Китай запровадить контроль за обсягами виробництва сонячкових панелей та акумуляторних батарей. Це спрямовано на регулювання швидкості розширення галузей та запобігання надвиробництву, що може вплинути на внутрішній ринок та експорт енергетичного обладнання.",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "Mining.com"
+    },
+    {
+      "title": "Росія отримує обладнання для виготовлення мікросхем 1990‑х років",
+      "original_title": "Russia begins receiving 1990s-era chipmaking equipment: what is known - www.unian.info",
+      "summary": "Росія розпочала отримання обладнання для виробництва мікросхем, яке було виготовлене у 1990‑х роках. Це свідчить про спроби відновити власні виробничі потужності у галузі напівпровідників у умовах обмежень на імпорт новітніх технологій.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "www.unian.info"
+    },
+    {
+      "title": "ECB: Єврозональні боргові витрати найвищі з 2012",
+      "original_title": "ECB warns eurozone debt costs hit highest levels since 2012 - Daily Beirut",
+      "summary": "Європейський центральний банк попередив, що вартість позик державних боргових інструментів у єврозоні досягла найвищого рівня з 2012 року. Це свідчить про зростання ставок за державними облігаціями, що підвищує витрати на обслуговування боргу країн‑учасниць.",
+      "source": "ЄС · економіка, торгівля й промислова політика",
+      "publisher": "Daily Beirut"
+    },
+    {
+      "title": "EU і США виключили Туреччину з оборонних ініціатив",
+      "original_title": "EU and US security initiatives exclude Turkey from defense funding and regional corridors - ssbulten.com.tr",
+      "summary": "EU і США оголосили, що їхні нові безпекові програми не передбачають фінансування оборони Туреччини та не включають її у створювані регіональні коридори. Це означає, що Туреччина не отримає підтримки у цих проектах, що може вплинути на її роль у європейсько‑атлантичній безпеці.",
+      "source": "ЄС · економіка, торгівля й промислова політика",
+      "publisher": "ssbulten.com.tr"
     }
   ]
 }

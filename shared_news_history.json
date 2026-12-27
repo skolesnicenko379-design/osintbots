@@ -3,8 +3,8 @@
     "http://africanews.com/2026/12/26/mali-morocco-look-to-deepen-cooperation-on-military-infrastructure",
     "https://army-technology.com/news/rfcore-3d-aesa-radar-south-korea",
     "https://defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount",
+    "https://middleeasteye.net/live-blog/live-blog-update/iran-condemns-israels-terrorist-killing-hezbollah-commander",
     "https://middleeasteye.net/live-blog/live-blog-update/iran-urges-dialogue-end-deadlock-between-iraqi-government-and-kataeb",
-    "https://middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait",
     "https://militarnyi.com/uk/news/350-ubytykh-i-poranenykh-ta-desiatky-odynyts-tekhniky-syly-oborony-vidbyly-shturm-na-pokrovskomu-napriamku",
     "https://militarnyi.com/uk/news/balistychna-raketa-sapsan-vpershe-urazyla-tsil-na-terytoriyi-rf-zavod-elektrodetal-na-brianshchyni",
     "https://militarnyi.com/uk/news/drony-liutyy-masovano-atakuvaly-rosiysku-perm",
@@ -22,53 +22,37 @@
     "https://militarnyi.com/uk/news/v-lytvi-vyprobuvaly-vlasnyy-analoh-shahed-136",
     "https://militarnyi.com/uk/news/z-kuby-tikaiut-dyplomaty-ssha-stiahuiut-korabli-nepodalik-vid-ostrova",
     "https://navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVTNfMkxObGJVTElYZC02SVNuVnZUU1VrZzYwR0ZmeFgzVW5wVGN2dUF2ZEZpeWV0d0xuTnBGbExSUmZidjJ5MVVsVXA4OThRM1BmWU1lcDg2Wk9Scm1LWU1FQ2ppSF8yNTZQSmY1d3FTWk5hOV8wVzFPWFl3N2tHQUtQNF8wT3h0bEQzY3ViN0FKcjdfcWNhdXJmQ2FhWkp3bFY3UFZ6eVc3SDZWUVRuSUFMdERCZWdWdnFvOFFvT012WE5oQ0dwdjl2ZmtybUUtWWc",
     "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbVVpeGRFTlRUZU1ES29NNmxLTXpDT3FfMm5nXzFGaFU5QV9ZUjVUM04xdERodFhJbUxyem5sZWhISEszYVYwU1hHWjRwYzhfUnhfTjZuVVJBaFZnMExXNFRsT0w2V19QcDRnVEpGV1cxdGc2aTdyXzhsRDdYaVMtamRnRU1Gb1RjS2FRdldZQVZhMjVsSzlZbmZQMFBiaUktWTlRR2lWYzBITnM4N0laUnhJN3NGdjB1MU12bkR2Z2ozN0w0eEZMWUJrS1ZDZVhYUGRkN1dIQllpOE5vdjBCWW9KYjYzR0F4V0I00gHwAUFVX3lxTFBZck1Odk95aTU1RXBDdVc1Q1h1M0V3UUJmVmhuOTVDX2w3RFVEOFpPZG9Nanh5SzBBTVpEbS03bkFTQ2dZcmFYWk8wVXZmcWhQb21WT3ZWWHNDSVRzc2ZaUlJlMC00d3NYRWREZzBrWHJaTkQtb2FnTkc1NUxWQWJXeGRGNTBNTjNPVE5iOVJTUkY2SmpZRktqVHVQOXhFU3RuM0taQkdhTFdCQ18tZFd5TmdjampoaDV3M1R1Q0pDTlg3NHpsUHB2WnBOLUdNend0VE53U1hSOFVFVHFVN0NGOVQ5RUxPMWY1ZFpISHFFWg",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9US1VPUHc2ZkZFZThPUWJJOV9kanU4SjJCS2N5Z0VpYTcwTVlEdmROelBTREdzTmQ4ZTByMHFaeGZKa0gyZ3Q1YmVMTzFTbGgt",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAya1IxWVV2azRWRFFLSDZ4ZUVRV0tRV1U0Q3Yya294ZEh3ZXNybmNfYUZqODVkYUtEUXRPclpWOTBKLWFRbzFLaVpVaVdHRTZEbzhQUzgyNGc",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJb3VQcHl3SGhiUFlJTHFmR0tvRmhrcXVVallWYjNwWG1WTGdPWV9vZnBOXzluZEZ5LUI2QkFSOUd2aEFpelliSmhuTXJpTmlhRlRQODFkMGNpcnFHYXNWX1A0UHI2Nld6ZVNOUFhn",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYWRsQThZSEo3VkVIQmFqcHlSQnFCZVFzUTNsbkQ0V1R4ZG00WlZDaGlwRXJZWUJQYy1jVWxxSDZKNnpfcWJNM3pJa19YbkVSaDR4bHZmd0tpMXFXWXBFZEh5aGpZeS05Tkp0SXdVT2lTdGotZjctY2Z2d0xHZWtDSC1WM2NtNTBic2o0",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUDFwdTRiQ0VxcVkxRXNsSXhxdnUtYzNOYWNYeUw3YUR0Z1N0Y3VxMHpzMlBPZUJKU1A3WURnQWhUaTVxU01qaGV5SWVjRXhtemNTUm5HeGdtaG9ZdGY3aDFaZHo5VnlsY093ajlnM0g4bzlxUU1iQXh2WTAzLU03WHExak1EVEd2WkxtRFNrbGpvZw",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLXc1dndUNVVDTEFVYXAxMzZDOUlrYjE2OE9FTWFIUFJ2bjE0MDV1ZjlRc2kyeWNVQTRlN0hNZ0tXZzE1ellpZ1lRQy13OGVxTDUtY2xyT1BYR2xxQW0zd2JmbjBxOExpTllWQk8yYVFUSlNKYzZDaTJfWXJ6aXB4aFRBZy1oZnM4VmNORExzZXhuMTlX",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXpHblg5VW5MTlAxMVVkZXdOV2pLZW9ySHVnbTRDRjkwdUczVi0wUl9tS3NnZEZvU0UtbGlqV0FhX0F4R21mcE5JazVyMDhyQzQ5aWxBLU1FMHRoeFhXbHluTFB6N2RYU3NyZFl1YlBUTTBIQWFaRWpZdVBmT2pBdnhvVFlEc09GR211VFU2bzZPdXJXWWc",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc2NiR1FqSUQxek1icEplVnlnZC00QzVqRUZYTEZxdzVreGRMMFFrODRkOWdaQkJicnZPTHBNWU55WDQ0MnVSNEhyYXp0eWZNODJWMjhpbTRhamRTYXBTemxSdzNxQXk1aE8td0VwS2RORjhlTlhoTEtpdU5vY1BDbG50U0RnMTcyTlYyTFlpVmt2MFByLUE",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnhOSWsxbDN1Y1RHMW1jVktGQ3NnbW9vTko2MjMxbl9TWWJmUmZ4NEVWZkZsRmE1cUJjdTRqMmpZal9HT3g2UThJLThURlNOdFhOTmdBM2NFcHM3WEZSdjFvWUFTdlZaTmtCRnpuN3lGNjdoWFhwLTNOcWQ1UVE4X2d0WjZWUHhvME1sWVoxV0RCZjMwa2tNVEtZcw",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPblc5R1RSRk9jRndtU2dEVm1qRmxKQmxwQ3BZWHhzZ2c3YjBHWUFaTEp3VmJ0bTN6M3g4OG9nQ243OUxIRGxESEppa09mYTR1eEd5Uzl5Q015VlNBckNST2wzbzh3enpjX1NvbFdtOFRFRzFsS0RKOWJBWkoybnM0T1NTQVUxRDk1R2FHNEpyeGotSUVwYTNfdlJVUVQ",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM1FaYVd6YU1oRFZjVFNEUGdPYlZxWEVYTXV0Z1Nwb2tIUWlRa0VudEdNN0dTYkJvaVlNSlVyQlBPaUdwcDlhd0ZNVzlzS3V3VVdYZHUwQVFBTVBNdlBVUERxQ2hGamtTWnNRemJiVHl4YXhNRzl0Z3I2MXM3amVodFNkVndkS3VDLWtZLU1xWmZqbGRndllRQkxEaVBJalk",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkdpeUQyQXp6ZHZPam5KejRFdWN3aTdaSG94VXJ5Z1hkb0dZVHp5LWhCS1FYclFWMHJDSnRXc181WkRBa2tpMmIxZjZxMnIteUVFMFN5Mnl5bFY0bkZSaGk2eHRsN1U3NGkwN0lQdzlVQmRDWTFBMVdhZGVEd1Y4czRtdHNCY0o1ZEFxRkdULVk5aHMyQm8yR2NmRzNqRVHSAacBQVVfeXFMTU1LZl90M2hDbkRMWng0NzVVSnZRbnpodXJwRGhfUVM0MDBLRmZidE5mQUd4a0xGb2dzX0p1LVV4Yy0wWGxKZmJ3SUpnVXhUbW5UTW9lcjEzLXhJTDhDOFZ0SE1NUDFBN0F1QVJpOVNPMGtFQnBPT0prTE56LWdiM3hEbnpFTXpKVmJET1p3YXhTYjhVSjk5RDh0Y09uOHVQNTY5d2RjQ1k",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNE8xOE1TdXlHakZfWFRieUZaR3pBRlRKM2RqOE1CWFZrNjZQYk4xNXRjV0hpYk56NExKUzZiaGVoUFNGMmExRkdaN2pzZVloQlRwUGVTZDFqcmhReUN0UDM5QVNURUlQMENpSXd2R19EaWdNZ2VhYW1oaVdMWkVDeV8yWFJMSkJSemhJR2VmaU9KNzdhZmxDN0c1MnVqYVdT",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUtFbW9DS3FPRkhzR29ZdDNsU0NGcUxGR0NIdXgxQkZNZEtiUUctY2REcktUUC1VMUxnb3pHcVVjZXNaWU83MUVxYzh6cmZXZ3VQWEVDODBxaVpHeUFvaFNpaEh6Um1NSlF1VTRNN3p2aUJ2TlBlbklmODRyRjJBTHF5MlRrMl9uMjkxYVRHdHA5NENEeXpxd09NSy1LTzFUaUd1SQ",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHRIa3Zsb0dBbm5wTkFLRXo2UWtDb1FPa3ZENHJxbFN3NnpreVpJc1dpOS02bVhId09WajRIcm1DTHBRV3ZZUEVOSVlLc0owU3FCaGVyU21aQlJFdS1oZjAzbTdCYW8xOVJ0QjA3QS14VDR5VEs5RUdRUW1sOEhlY25leXZsSml6YWc3R1JqNVBHUlhOaE4zQ3BkS0NSUXJvLXBRRHl3",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlNncDNZeDVMX0x2dXVFZTlaZjROVWdfTlp0ZWxtcG54Y3NSX05KanVaZUxiN2FDU0ZGQldsazZ4bHNudlA4SmtlRThrVHpVQjBnQVJaVHRWWXVHQUk0ckxaZmhOVGEwMW44aXFtbzJtcWN1Z0FkOWFPZmNpeWtwZ3pnWGxfblBsZ05hTU5KX2xVbTEzeTNtaU11REk1Y0VzOTJoT2g1NVc",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOGpWc2xiaFFoMkREeHVhOVd6WFlQXzJYTFpIR2dmQTFQSTN3Um9kUGtqNkZUdC1CSWhlLUVLSjVJdlZ3SWI5aEhrblREX3hoOVdUX2pkSGpNRlhsZjU0SWp5U0twRS13dnpMTVZ1ellPWWFBU0pOTTZuTEF0OW5SV3FQX3JDRWNoTlo4TnlZR0hWNE5GUVhuZU5kMlhsenJobTlnSE8xYmd5eC1q",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmxyLUZUOVV6MGxsYjFYUHhuR0Z0OUtLSGRCT0g3QUI1QXotaDF0cUJ0RmJiTXFLSFNrSmlSa0psaU1VdWJOZDhNQ3ZyZzBWUzUzaDZ3b1ZBZUdGOC1Bc0VJZTFxZ1Bvb2JiZmZfVjBjOXdaVjBIcm5LSFoxR3FKSTdOUWpPTldqS1dzWDF4QzBjVm1jcFcwZFl4WjZlQjZpV0hHLVJTRFZrS2Nfb1E",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxONmZ1dE1Td0pqZFhRV1BsOTFGdmZJZkNfUHlac09QdGdkb1ktendjRl8xVkJ1QldHV3VVNmNiV2hwb0VCQzVzemFLRGVhT0gtaEwtLUhLaFlHUFFrME55elEzbG4xWkhyX2E5elVWamVpQmxxVjZXX3haZ0ZaQWhDWEhna1ljd0FwLWowWWx4Z1FobXZKNTlLVFYwdTYzalhWYzAtNGVndXo4ZDBUTXQ1T2FUbU42QQ",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzBVSWNiN1NQd0s2M2I4QjFZTXU1dGd4MVA2TmMwRl91X0RBeG5PVy13YURDbmc1bExWejg0VldsM01iR2Q2MVBTWFkyVlNTb1AtLVB0bXRLZV9GNEVXbE5Sb2xCWFRjTE5hcG5SbTZVdmRYVXlZMUp1Skt5Q3Zja0w3VVR0X1NKRnVMU3FVNHhlcGhEakxrWFJ0aG5CNXhhUmFaWmVFU2xGdTRfRlBud3I0YWQyRzQ",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGtFdDQ2c2tNczVhM193NkpZTEZIY3kyTDRCQm9IWG1xLXAzRmJQTGpzSjA2NmhoQlJxZzNVanNoWEo4ZUNOdC1CQjBmRjZWbVpPTWYtUXFJd1hqTUxsZzRRWkUxYWVBd05OM3NNSDU1RjhaYVdaaGRVYTQweEoxbDNvM2xWbWhMMWdhLTVoOGMxUk9feUNOOWp1Tm5SeXROdlUxd3ZCbVZfX3d5ZmpPSjA5X1hubDA",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaUw0dHIwNXJGY1NCZ0g5ZW11ck5ObXJfSmdaZ3YyN2htakJQVnp0Z040X1d5d0RHa2NIRnNaTGdZODF1b09ONWhxdU9PQnplQjdoQkgwdUhOdDFJbnhEeDlTOU9vaHhEM2FWYWJUZEFBcjVvaHpuc24wQ25KZTY4a2xzZU1ORTlNYmhzV3djamVqbzNzbmZ3NW5QMHRIam9IUHdyNUxWd0hKTWpzMjBfR3NuTUJsSjd6",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVjdMTHZCdkRzdVhpZ2duc0FacmpzamtBb2J6b0I3VG9SUDY2QXpsd19UeW5XT0VCaXdsY1c4d08tbnFoNDVnU2pxM0QwUnh5UTdpYlJhS2ZxZGk5MkxnVk5rNFludUFXeFgxSmh6Qnhza2lkRk1zSVprNnhqeHhvRmJlQ2pjcHVUUEloeXhyVFB2NmktLVVOVkpSV0VTX3d0a1NoYWdCeldCdDMxZTFZYzNFYzlxTUtGT2pz",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnFTdHRwSlprVjJJeDVXd0RoVVltRGdUdThIYUNIZ1ZrcExWTTZxa3E5SEdhelZlczVuRHdNbm85Z1dJNU1feVZtYmNXNUV1b2dsWFR3MDRWeGsxbENPTlhxNEp5QkZHZmR0THZLbEJwd0ZwV2haeUtOTEk4S0ZPMlRtQVpnUzZfNTBESjgtYWpYYVpCa2xzWEt2b2Y0ZWliNV83QmhSSDc5RHRlbmRpLUEwemZSb3RpOGNjcmxEZ1Q",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS2x3VlM0TlU3eWRQR09nbXhFa2M0emJZM3djSFdtc3Z4Qm5hVjd0NFpSX00xT2tyQkh6UGVUenBEVWRCXzd6ejdoX0JEYlNqZ1cyZUhNN1k3V3YzM3NOakFZdFg3bTM2UVhVMFZQaDYyWUNRMHJuT1Zial9xZUtpalh6NG9KVjVFV2ZCNmhTQnBNVlVpN2hhZVo4TXVaYW9mMUUxSEdsb0ZkMHF6STFQczhOei1RMjFyeldwbjhsUzVDcjhjTWc",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaUlNcjhUeGZSNzd3RFhRWHhKQ25qeU5WWTlpYm55Njg2NGM2RVVKZFZCOVhnTjZlRXAyM1JiQTAtTWhLU0lMTzRVWjRObEtEMTVCY3Z4eDJQcGtvd05fd1dOUHlIalRxRExpMmRkQ0w5bURrX04ydXFKNDNYZXNVbmNlN3J4SFBaVTRUYkZwT0kxMzYtWm1ValZYZHhkbEFCcGdKODBMN1k1U0FLZ0s0N0JBRU1GZmFuand0dHVXb0RPSWN3c2c",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFRRQUtJSDMwemp3Z180ZWxTeGlpcUpFSl9HNDJUOHRWZnNPMUFBTndvSFVFSmxSSENTRE5GZXIzWndEV2k5dVNkeHY3TFl1U2sycmYzMnJWeXpHUXoxY3RxOHpTNmV1SDdRSWlFVWh2NU5XaW9uSWh6bElFc3dTbS1ZTkwyeERIMERfTGJ1aTExNkJQMWlsWU00cWtVVVVtcEN3OF9ITmhMXzExdjFMOVhjMGhBdFpqMHNYZ0p1R1d4RVpkMENCQQ"
   ],
   "recent_posts": [
-    {
-      "title": "Саудівська Аравія та сусіди засудили дрон-атаки на Кувейт",
-      "original_title": "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait",
-      "summary": "Саудівська Аравія, ОАЕ, Єгипет та Йорданія 23 січня офіційно засудили дрон-атаки на територію Кувейту, які відбулися 22 січня. Саудівська Аравія назвала дії «жорстокими», тоді як ОАЕ та Йорданія кваліфікували їх як грубе порушення суверенітету Кувейту. Єгипет заявив, що атаки становлять пряму загрозу безпеці та стабільності країни. Іракська збройна група Kataeb Hezbollah взяла на себе відповідальність за удар по базі США в Кувейті, назвавши його відповіддю на «американську агресію».",
-      "source": "Middle East Eye",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "https://middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait",
-      "published": "2026-12-25T23:21:11+00:00"
-    },
-    {
-      "title": "Лідер М'янми відвідає Китай напередодні мирної конференції",
-      "original_title": "Myanmar's military-backed leader to visit China ahead of peace conference - Reuters",
-      "summary": "Лідер М'янми, чий уряд підтримується військовими, планує здійснити візит до Китайської Народної Республіки. Ця поїздка відбудеться напередодні проведення мирної конференції. Подія стосується міжнародних дипломатичних відносин та офіційних візитів лідерів держав, що відповідає тематиці міжнародної дипломатії.",
-      "source": "Bilateral Meetings",
-      "publisher": "Reuters",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg",
-      "published": "2026-12-26T02:04:58+00:00"
-    },
     {
       "title": "Делегація Малі відвідала Марокко для обговорення військової інфраструктури",
       "original_title": "Mali, Morocco look to deepen cooperation on military infrastructure",
@@ -460,6 +444,16 @@
       "published": "2026-12-27T13:46:00+00:00"
     },
     {
+      "title": "EU і США виключили Туреччину з оборонних ініціатив",
+      "original_title": "EU and US security initiatives exclude Turkey from defense funding and regional corridors - ssbulten.com.tr",
+      "summary": "EU і США оголосили, що їхні нові безпекові програми не передбачають фінансування оборони Туреччини та не включають її у створювані регіональні коридори. Це означає, що Туреччина не отримає підтримки у цих проектах, що може вплинути на її роль у європейсько‑атлантичній безпеці.",
+      "source": "ЄС · економіка, торгівля й промислова політика",
+      "publisher": "ssbulten.com.tr",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVTNfMkxObGJVTElYZC02SVNuVnZUU1VrZzYwR0ZmeFgzVW5wVGN2dUF2ZEZpeWV0d0xuTnBGbExSUmZidjJ5MVVsVXA4OThRM1BmWU1lcDg2Wk9Scm1LWU1FQ2ppSF8yNTZQSmY1d3FTWk5hOV8wVzFPWFl3N2tHQUtQNF8wT3h0bEQzY3ViN0FKcjdfcWNhdXJmQ2FhWkp3bFY3UFZ6eVc3SDZWUVRuSUFMdERCZWdWdnFvOFFvT012WE5oQ0dwdjl2ZmtybUUtWWc",
+      "published": "2026-12-27T14:22:19+00:00"
+    },
+    {
       "title": "Нова позиція С-400 і «Панцирь» в Москві, розкриті знімками Яндекса",
       "original_title": "С-400 і «Панцирь» у Москві: карти «Яндекса» розкрили нові позиції",
       "summary": "Система ППО С-400 розміщена на новому майданчику в районі Кур’яново, що підвищує здатність Москви протидіяти надрадійним ракетам. Позиції «Панцирь» розташовані на дахах будівель і вежах, що забезпечує ширший радіус дії і зменшує вразливість до ударів. Це розширює мережу ППО столиці, що може ускладнити авіаційні операції ворога.",
@@ -518,6 +512,56 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/v-lytvi-vyprobuvaly-vlasnyy-analoh-shahed-136",
       "published": "2026-12-27T16:53:03+00:00"
+    },
+    {
+      "title": "Росія отримує обладнання для виготовлення мікросхем 1990‑х років",
+      "original_title": "Russia begins receiving 1990s-era chipmaking equipment: what is known - www.unian.info",
+      "summary": "Росія розпочала отримання обладнання для виробництва мікросхем, яке було виготовлене у 1990‑х роках. Це свідчить про спроби відновити власні виробничі потужності у галузі напівпровідників у умовах обмежень на імпорт новітніх технологій.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "www.unian.info",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNE8xOE1TdXlHakZfWFRieUZaR3pBRlRKM2RqOE1CWFZrNjZQYk4xNXRjV0hpYk56NExKUzZiaGVoUFNGMmExRkdaN2pzZVloQlRwUGVTZDFqcmhReUN0UDM5QVNURUlQMENpSXd2R19EaWdNZ2VhYW1oaVdMWkVDeV8yWFJMSkJSemhJR2VmaU9KNzdhZmxDN0c1MnVqYVdT",
+      "published": "2026-12-27T17:36:00+00:00"
+    },
+    {
+      "title": "Прем'єр-міністр Таїланду вирушив до Китаю для участі в саміті Меконг–Ланканг",
+      "original_title": "Thai Prime Minister travels to China for landmark Mekong–Lancang summit - Pattaya Mail",
+      "summary": "Прем'єр-міністр Таїланду здійснив поїздку до Китайської Народної Республіки задля участі в саміті співробітництва в басейні річок Меконг та Ланканг (Мекконг–Ланканг). Захід має на меті обговорення регіональної співпраці та економічного розвитку між країнами-учасницями басейну. Подія є офіційним дипломатичним візитом глави тайського уряду до КНР.",
+      "source": "Bilateral Meetings",
+      "publisher": "Pattaya Mail",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVjdMTHZCdkRzdVhpZ2duc0FacmpzamtBb2J6b0I3VG9SUDY2QXpsd19UeW5XT0VCaXdsY1c4d08tbnFoNDVnU2pxM0QwUnh5UTdpYlJhS2ZxZGk5MkxnVk5rNFludUFXeFgxSmh6Qnhza2lkRk1zSVprNnhqeHhvRmJlQ2pjcHVUUEloeXhyVFB2NmktLVVOVkpSV0VTX3d0a1NoYWdCeldCdDMxZTFZYzNFYzlxTUtGT2pz",
+      "published": "2026-12-27T18:30:54+00:00"
+    },
+    {
+      "title": "ECB: Єврозональні боргові витрати найвищі з 2012",
+      "original_title": "ECB warns eurozone debt costs hit highest levels since 2012 - Daily Beirut",
+      "summary": "Європейський центральний банк попередив, що вартість позик державних боргових інструментів у єврозоні досягла найвищого рівня з 2012 року. Це свідчить про зростання ставок за державними облігаціями, що підвищує витрати на обслуговування боргу країн‑учасниць.",
+      "source": "ЄС · економіка, торгівля й промислова політика",
+      "publisher": "Daily Beirut",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPblc5R1RSRk9jRndtU2dEVm1qRmxKQmxwQ3BZWHhzZ2c3YjBHWUFaTEp3VmJ0bTN6M3g4OG9nQ243OUxIRGxESEppa09mYTR1eEd5Uzl5Q015VlNBckNST2wzbzh3enpjX1NvbFdtOFRFRzFsS0RKOWJBWkoybnM0T1NTQVUxRDk1R2FHNEpyeGotSUVwYTNfdlJVUVQ",
+      "published": "2026-12-27T19:45:09+00:00"
+    },
+    {
+      "title": "Китай планує контроль виробництва сонячних панелей та батарей у 2027",
+      "original_title": "China plans controls for solar, battery output capacity in 2027 - Mining.com",
+      "summary": "У 2027 році Китай запровадить контроль за обсягами виробництва сонячкових панелей та акумуляторних батарей. Це спрямовано на регулювання швидкості розширення галузей та запобігання надвиробництву, що може вплинути на внутрішній ринок та експорт енергетичного обладнання.",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "Mining.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLXc1dndUNVVDTEFVYXAxMzZDOUlrYjE2OE9FTWFIUFJ2bjE0MDV1ZjlRc2kyeWNVQTRlN0hNZ0tXZzE1ellpZ1lRQy13OGVxTDUtY2xyT1BYR2xxQW0zd2JmbjBxOExpTllWQk8yYVFUSlNKYzZDaTJfWXJ6aXB4aFRBZy1oZnM4VmNORExzZXhuMTlX",
+      "published": "2026-12-27T20:24:49+00:00"
+    },
+    {
+      "title": "Іран засудив ізраїльський удар, внаслідок якого загинув командир Хезболли",
+      "original_title": "Iran condemns Israel's 'terrorist' killing of Hezbollah commander",
+      "summary": "У неділю Іран через МЗС засудив ізраїльський авіаудар у Лівані, під час якого загинув військовий командир Хезболли. Тегеран назвав цей інцидент «терористичним актом», підкресливши, що він відбувся на фоні триваючих злочинів окупаційного режиму в Газі та на Західному березі, і характеризував його як прояв «божевілля» з боку зїоністського режиму.",
+      "source": "Middle East Eye",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://middleeasteye.net/live-blog/live-blog-update/iran-condemns-israels-terrorist-killing-hezbollah-commander",
+      "published": "2026-12-27T20:28:09+00:00"
     }
   ]
 }

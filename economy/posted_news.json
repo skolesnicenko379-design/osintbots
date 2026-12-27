@@ -1,12 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYklZelZTR0R1MFFVUjVrWlNCVDVYSjVZQnlXVk94QV9udFBpT1Zac2hHUENUMUlMUHRUWUdsX3FZMzAyRVI3bm1OQmswRlUwM1RjMHVHbHI2VF9vOFRnYktJUEx3MHBheUVKZ2tfaXNTTVdWSE1aaVZORFF3YndEenhYTEFkMmVuZF9DTHZWN056SmhzS1pVazBoaHA4WWlZSTZvZUFUWUpWZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtNExtRjE5Z2Fjc1I5ZTVmZzd4VFFveG1sLWhJSHlObV9BWkJYRElrZUZRVFp1Ui15ZjFpRGN2QWxxTG9OZWhSQmUwX0laWDNpTmhlTUpn?oc=5",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQalEwdTJjVldIMm82OF8yV2IxVXRqaFU2NnBvd3NNSTZveTVGNFVFNFhyckxwVjZUTWpCOUVkYWtiZ0Z5OWV4NEE4aG90NmxmWUdKUFZ5aWJZSTNhdHRQNTVqeDRiQWtPeXRRTGw3dDhWaXd3VHdYejN2STZMbGtvYjFHNWN5MEU3R2ZOU1l3VWNrUGt5VFVKSXJZRXhtMnJRaFNCbFpuaVZTZFpjal96WWNYeFlkcmI1RF9FZ3Y4dlRqTGhTeElPdEVR?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlN1QnFPS1lvMENub2MxODkzYmJRS2poRFc0MF92SlpUMGZNUjJyVEJ0Q0hiMWJpODRZekV5dmtUQ3FiS0JfLTFXRHZlNWYybTBGd1RLMUhfbjFOa0ZHT0RZckdXZTM5X21ZR1BXeENYVmx4dExxS3BIZDFvUS0xOXhHb2FrdUhvcjBfaA?oc=5",
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMXNqb2RHYXJlNmE2SjF5MmJVRF9HRzVrdnVzZV9GZHFBN05lN1JPdWktZjJJQU9KdEVDeE9BZm1yS1VHOGxGOXdUUWowVGZLaDBnZG9ZeldLX2R3WnB2VnV1U3dUVEJkTHVibzZKLXU4WEtKRzRKRWxLa3VKVEIwc2hkUlNiMS11SGJiVGtWQV90NHVGdG1GeGUtVXQ0MF9wSnl5UXdYaUdRSGFHNC1ONWlB?oc=5",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV2szazhaQlZ2UFR0TEh1b25xa1ZvRExXUlZpNTkxbXNGZnhxZE9MREdKeGFuMEVTdVVOWTB4Zkh1c2lxUnJQdHlMVk82TzdzUkxPMTBFUDhJQmEzdnl6WE1OZG5ZVkp1TUlscUR5b3ZBWWZZaV8tZ2IwM0ZIVEZnRmxXU1BzN3Q5SWJpc2lWdGItWnU5ZHN0YlVNM3hzcVU2aUxOeGtBVVpvQ2hrU01hSWtxWTNERlpSdkhuaU9WUS1TbEZJZ2dQVzRVeWZab2h4dHFVaQ?oc=5",
-    "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261017~7015ea3099.en.html",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdWdXNFVpZFpPVGFROEVHcjFiWGdDU1BQdDlMaTJOLWllcnNNazRiSEx4M0RjZUthU09iQzQ1YTNxckczM0dWYVR0LTJwSFpEU1pzV0EzM0x5X3AzaDJVLTM2VmU1cVZnLUQ1Y1FITGE0aXNZa0N0R2ppMGt3TWUybG15QUZlY2dteFFUemdEbU51M0pIMC05MDQ0X253QXp4bEFOZjJfcW1JaUVkb05KbE1PczdQUTNlcVZR?oc=5",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWEdBa3hoQ1NvRWxKblhiUXNYNm1zNVA1RlBZNUN4UWpFc3lwSXdsbHhmVWJFN3QyMUFaRDF6dnVtc1kzOS16VWtRdGp1RTgyRlh2a2ZmRmRuSU9oQWFKOXJFS1NJR1VFblFSendUTE9lZ3A2UERRZkdpWGhCSGV6SVFmLS0zVG52NnpOOEtvbGlETUZmdHU0T1JFZG9JczU5MTZCa3pBRWdOU3BfZlJZNlJEdXBjaXlzOEp4TDVmYmRWYWR5SktkbjZR?oc=5",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZdGprMmZrUEJJVXY2dE1JYkpwQkxzUzVlN3dWNGxZQS1tS2p0OEFpLU9LRmhYT3VXRXRpcGVRdUtQZGdTckNaeldfQmZwajdLSlBEb2ZPMVg1aUtZcG1FaXptb1Bza1VxSlF3?oc=5",
@@ -1199,51 +1192,16 @@
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlNncDNZeDVMX0x2dXVFZTlaZjROVWdfTlp0ZWxtcG54Y3NSX05KanVaZUxiN2FDU0ZGQldsazZ4bHNudlA4SmtlRThrVHpVQjBnQVJaVHRWWXVHQUk0ckxaZmhOVGEwMW44aXFtbzJtcWN1Z0FkOWFPZmNpeWtwZ3pnWGxfblBsZ05hTU5KX2xVbTEzeTNtaU11REk1Y0VzOTJoT2g1NVc?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYWRsQThZSEo3VkVIQmFqcHlSQnFCZVFzUTNsbkQ0V1R4ZG00WlZDaGlwRXJZWUJQYy1jVWxxSDZKNnpfcWJNM3pJa19YbkVSaDR4bHZmd0tpMXFXWXBFZEh5aGpZeS05Tkp0SXdVT2lTdGotZjctY2Z2d0xHZWtDSC1WM2NtNTBic2o0?oc=5",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUDFwdTRiQ0VxcVkxRXNsSXhxdnUtYzNOYWNYeUw3YUR0Z1N0Y3VxMHpzMlBPZUJKU1A3WURnQWhUaTVxU01qaGV5SWVjRXhtemNTUm5HeGdtaG9ZdGY3aDFaZHo5VnlsY093ajlnM0g4bzlxUU1iQXh2WTAzLU03WHExak1EVEd2WkxtRFNrbGpvZw?oc=5",
-    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbVVpeGRFTlRUZU1ES29NNmxLTXpDT3FfMm5nXzFGaFU5QV9ZUjVUM04xdERodFhJbUxyem5sZWhISEszYVYwU1hHWjRwYzhfUnhfTjZuVVJBaFZnMExXNFRsT0w2V19QcDRnVEpGV1cxdGc2aTdyXzhsRDdYaVMtamRnRU1Gb1RjS2FRdldZQVZhMjVsSzlZbmZQMFBiaUktWTlRR2lWYzBITnM4N0laUnhJN3NGdjB1MU12bkR2Z2ozN0w0eEZMWUJrS1ZDZVhYUGRkN1dIQllpOE5vdjBCWW9KYjYzR0F4V0I00gHwAUFVX3lxTFBZck1Odk95aTU1RXBDdVc1Q1h1M0V3UUJmVmhuOTVDX2w3RFVEOFpPZG9Nanh5SzBBTVpEbS03bkFTQ2dZcmFYWk8wVXZmcWhQb21WT3ZWWHNDSVRzc2ZaUlJlMC00d3NYRWREZzBrWHJaTkQtb2FnTkc1NUxWQWJXeGRGNTBNTjNPVE5iOVJTUkY2SmpZRktqVHVQOXhFU3RuM0taQkdhTFdCQ18tZFd5TmdjampoaDV3M1R1Q0pDTlg3NHpsUHB2WnBOLUdNend0VE53U1hSOFVFVHFVN0NGOVQ5RUxPMWY1ZFpISHFFWg?oc=5"
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbVVpeGRFTlRUZU1ES29NNmxLTXpDT3FfMm5nXzFGaFU5QV9ZUjVUM04xdERodFhJbUxyem5sZWhISEszYVYwU1hHWjRwYzhfUnhfTjZuVVJBaFZnMExXNFRsT0w2V19QcDRnVEpGV1cxdGc2aTdyXzhsRDdYaVMtamRnRU1Gb1RjS2FRdldZQVZhMjVsSzlZbmZQMFBiaUktWTlRR2lWYzBITnM4N0laUnhJN3NGdjB1MU12bkR2Z2ozN0w0eEZMWUJrS1ZDZVhYUGRkN1dIQllpOE5vdjBCWW9KYjYzR0F4V0I00gHwAUFVX3lxTFBZck1Odk95aTU1RXBDdVc1Q1h1M0V3UUJmVmhuOTVDX2w3RFVEOFpPZG9Nanh5SzBBTVpEbS03bkFTQ2dZcmFYWk8wVXZmcWhQb21WT3ZWWHNDSVRzc2ZaUlJlMC00d3NYRWREZzBrWHJaTkQtb2FnTkc1NUxWQWJXeGRGNTBNTjNPVE5iOVJTUkY2SmpZRktqVHVQOXhFU3RuM0taQkdhTFdCQ18tZFd5TmdjampoaDV3M1R1Q0pDTlg3NHpsUHB2WnBOLUdNend0VE53U1hSOFVFVHFVN0NGOVQ5RUxPMWY1ZFpISHFFWg?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5MNWQ3VWxnTkhnT0tzRGdaeG14QWJnWTlYVmpUVkhQN0tBajBMd3lSWEVVSnFGcVVPYnA2NXZwR0NjMjMwWnMyWWVTV3FpTkpBOWQ4VXI4dzdwbkhUS3BfSjViVVRXWXV6QTdFWnZMYnI4THY4T2c?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYzBVSWNiN1NQd0s2M2I4QjFZTXU1dGd4MVA2TmMwRl91X0RBeG5PVy13YURDbmc1bExWejg0VldsM01iR2Q2MVBTWFkyVlNTb1AtLVB0bXRLZV9GNEVXbE5Sb2xCWFRjTE5hcG5SbTZVdmRYVXlZMUp1Skt5Q3Zja0w3VVR0X1NKRnVMU3FVNHhlcGhEakxrWFJ0aG5CNXhhUmFaWmVFU2xGdTRfRlBud3I0YWQyRzQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOGpWc2xiaFFoMkREeHVhOVd6WFlQXzJYTFpIR2dmQTFQSTN3Um9kUGtqNkZUdC1CSWhlLUVLSjVJdlZ3SWI5aEhrblREX3hoOVdUX2pkSGpNRlhsZjU0SWp5U0twRS13dnpMTVZ1ellPWWFBU0pOTTZuTEF0OW5SV3FQX3JDRWNoTlo4TnlZR0hWNE5GUVhuZU5kMlhsenJobTlnSE8xYmd5eC1q?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9US1VPUHc2ZkZFZThPUWJJOV9kanU4SjJCS2N5Z0VpYTcwTVlEdmROelBTREdzTmQ4ZTByMHFaeGZKa0gyZ3Q1YmVMTzFTbGgt?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaUw0dHIwNXJGY1NCZ0g5ZW11ck5ObXJfSmdaZ3YyN2htakJQVnp0Z040X1d5d0RHa2NIRnNaTGdZODF1b09ONWhxdU9PQnplQjdoQkgwdUhOdDFJbnhEeDlTOU9vaHhEM2FWYWJUZEFBcjVvaHpuc24wQ25KZTY4a2xzZU1ORTlNYmhzV3djamVqbzNzbmZ3NW5QMHRIam9IUHdyNUxWd0hKTWpzMjBfR3NuTUJsSjd6?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFRRQUtJSDMwemp3Z180ZWxTeGlpcUpFSl9HNDJUOHRWZnNPMUFBTndvSFVFSmxSSENTRE5GZXIzWndEV2k5dVNkeHY3TFl1U2sycmYzMnJWeXpHUXoxY3RxOHpTNmV1SDdRSWlFVWh2NU5XaW9uSWh6bElFc3dTbS1ZTkwyeERIMERfTGJ1aTExNkJQMWlsWU00cWtVVVVtcEN3OF9ITmhMXzExdjFMOVhjMGhBdFpqMHNYZ0p1R1d4RVpkMENCQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnFTdHRwSlprVjJJeDVXd0RoVVltRGdUdThIYUNIZ1ZrcExWTTZxa3E5SEdhelZlczVuRHdNbm85Z1dJNU1feVZtYmNXNUV1b2dsWFR3MDRWeGsxbENPTlhxNEp5QkZHZmR0THZLbEJwd0ZwV2haeUtOTEk4S0ZPMlRtQVpnUzZfNTBESjgtYWpYYVpCa2xzWEt2b2Y0ZWliNV83QmhSSDc5RHRlbmRpLUEwemZSb3RpOGNjcmxEZ1Q?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "AUD/USD під впливом RBA, Fed та US CPI",
-      "original_title": "Australian Dollar Outlook: RBA, Fed and US CPI Raise the Stakes for AUD/USD - Forex.com",
-      "summary": "RBA, Федеральна резервна система США та дані про інфляцію в США (CPI) стали ключовими факторами, що впливають на курс австралійського долара щодо долара. Ці події підвищують важливість парі AUD/USD для трейдерів, які стежать за монетарною політикою та макроекономічними показниками.",
-      "source": "США · макроекономіка та ФРС",
-      "publisher": "Forex.com"
-    },
-    {
-      "title": "India invests $120M in Chabahar Port for Central Asia",
-      "original_title": "India’s $120 million investment in Chabahar Port strengthens connectivity ambitions with Central Asia - Maritime Gateway",
-      "summary": "India's $120 million investment in Iran's Chabahar Port aims to enhance maritime connectivity with Central Asia. The funding supports infrastructure upgrades that will improve trade routes between India, Iran, and Central Asian markets, reinforcing India's strategic presence in the region.",
-      "source": "Коридори · Північ–Південь (INSTC)",
-      "publisher": "Maritime Gateway"
-    },
-    {
-      "title": "Ліван: стабільна валюта, але різке зростання цін",
-      "original_title": "Stable Currency, Soaring Prices: Inside Lebanon’s Deepening Economic and Cost-of-Living Crisis - Devdiscourse",
-      "summary": "У Лівані спостерігається глибока економічна та інфляційна криза: курс національної валюти залишається стабільним, проте ціни різко зростають, що ускладнює рівень життя населення. Зростання вартості товарів і послуг підкреслює погіршення макроекономічної ситуації в країні.",
-      "source": "МВФ, ОЕСР і глобальні макроекономічні прогнози",
-      "publisher": "Devdiscourse"
-    },
-    {
-      "title": "Губернатор BOJ вважає ШІ ключовим у політиці",
-      "original_title": "BOJ Governor Sees AI as Key Factor in Policymaking - WSJ",
-      "summary": "Губернатор Банку Японії заявив, що штучний інтелект стане важливим фактором у процесі формування монетарної політики. Це вказує на можливе використання AI‑технологій для аналізу економічних даних та прийняття рішень щодо процентних ставок та інших інструментів регулювання.",
-      "source": "Японія · монетарна політика",
-      "publisher": "WSJ"
-    },
-    {
-      "title": "US gas surplus stuck as Asia, Europe seek supplies",
-      "original_title": "While Asia and Europe Scramble for Natural Gas, the US Glut Has Nowhere to Go - EnergyNow.com",
-      "summary": "Asia and Europe are actively seeking natural gas supplies, while the United States faces a domestic surplus that lacks export outlets. The situation highlights a mismatch between foreign demand and the ability of the US to channel its excess gas abroad.",
-      "source": "США · економіка, торгівля й державна політика",
-      "publisher": "EnergyNow.com"
-    },
-    {
-      "title": "Evergrande’s collapse and HSBC growth top 2026 business reads",
-      "original_title": "Evergrande’s downfall to HSBC expansion: our most read business stories in 2026 - South China Morning Post",
-      "summary": "South China Morning Post повідомив, що падіння Evergrande та розширення HSBC увійшли до числа найчастіше читаних бізнес‑історій 2026 року. Це свідчить про високий інтерес до китайської нерухомості та банківського сектору серед читачів видання.",
-      "source": "Китай · макроекономіка та монетарна політика",
-      "publisher": "South China Morning Post"
-    },
     {
       "title": "EU ухвалив 22‑й пакет санкцій та продовжив їх дію до 2029 року",
       "original_title": "EU Adopts Broad 22nd Sanctions Package and Extends Validity of Sanctions Through 2029 - Morgan Lewis",
@@ -1341,6 +1299,48 @@
       "summary": "Центр уряду Індії розпочне з 5 січня всеукраїнську інформаційну кампанію щодо вільних торгових угод (FTA) з метою підвищення експорту. За планом, ініціатива охопить різні регіони та галузі, інформуючи учасників про існуючі та майбутні FTA, що має сприяти збільшенню зовнішньоекономічної активності.",
       "source": "Глобальна торгівля, СОТ і торговельні угоди",
       "publisher": "The Economic Times"
+    },
+    {
+      "title": "Бюджет Ірану 2027: оборона 12,9% через війну",
+      "original_title": "Iran Budget 2027: Defense Spending Hits 12.9% as War Strains Finances - ClashReport",
+      "summary": "У бюджеті Ірану на 2027 рік виділено 12,9 % коштів на оборону, що свідчить про зростання витрат у зв’язку з війною, яка ускладнює державні фінанси.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "ClashReport"
+    },
+    {
+      "title": "India trade deals could add $6.6bn to exports by FY31",
+      "original_title": "India-EU, US And Canada Trade Deals May Boost Exports By USD 6.6 Bn By FY31: ICRA - Mena FN",
+      "summary": "ICRA прогнозує, що угоди Індії з ЄС, США та Канадою підвищать експорт на 6,6 млрд доларів до фінансового року 2031. Це збільшить дохід експортерів і покращить зовнішньоекономічний баланс країни.",
+      "source": "ЄС · торгівля, угоди й економічна безпека",
+      "publisher": "Mena FN"
+    },
+    {
+      "title": "ESCAP outlines commission measures to cut trade costs",
+      "original_title": "ESCAP details how commissions can reduce trade costs (Exclusive) - Trend News Agency",
+      "summary": "ESCAP has outlined commission mechanisms that could lower trade costs for member economies, potentially enhancing regional trade efficiency.",
+      "source": "Коридори · Global Gateway і TRACECA",
+      "publisher": "Trend News Agency"
+    },
+    {
+      "title": "Азійські інвестори планують знизити концентраційний ризик",
+      "original_title": "The Asian equity investor's New Year's resolution? Cut concentration risk - Awani International",
+      "summary": "Азійські інвестори в акції ставлять собі за новорічне рішення скоротити концентраційний ризик, тобто зменшити вагу окремих компаній у портфелях. Це передбачає більш широку диверсифікацію інвестицій, що може вплинути на перерозподіл капіталу між різними секторами та знизити волатильність окремих акці",
+      "source": "МВФ, ОЕСР і глобальні макроекономічні прогнози",
+      "publisher": "Awani International"
+    },
+    {
+      "title": "Історичне падіння єна ставить уряд Такайчі у геополітичну пастку",
+      "original_title": "With the Yen's historic slide: Takaichi administration faces a geopolitical trap: Report - アラブニュース",
+      "summary": "Згідно з повідомленням Arab News, курс єна різко впав до історичного мінімуму, що створює серйозні виклики для уряду під керівництвом Такайчі. Уряд змушений шукати шляхи подолання геополітичних ризиків, пов'язаних із різким ослабленням національної валюти.",
+      "source": "Японія · монетарна політика",
+      "publisher": "アラブニュース"
+    },
+    {
+      "title": "США і Китай продовжили торгову паузу на шість місяців",
+      "original_title": "The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months - WSJ",
+      "summary": "США та Китай офіційно продовжили дію торгової паузи ще на шість місяців, зберігаючи існуючі обмеження у взаємних торгівельних відносинах. Це рішення підтримує поточний рівень торгівельних бар’єрів і впливає на обсяги двосторонньої торгівлі, залишаючи її без змін до кінця періоду.",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "WSJ"
     }
   ]
 }

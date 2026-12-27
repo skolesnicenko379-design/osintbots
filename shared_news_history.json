@@ -7,7 +7,6 @@
     "https://middleeasteye.net/live-blog/live-blog-update/eisenkot-holds-call-top-us-democrats-bid-mend-strained-relations",
     "https://middleeasteye.net/live-blog/live-blog-update/iran-urges-dialogue-end-deadlock-between-iraqi-government-and-kataeb",
     "https://middleeasteye.net/live-blog/live-blog-update/saudi-arabia-egypt-jordan-uae-condemn-drone-attacks-kuwait",
-    "https://middleeasteye.net/news/ethiopia-acknowledges-rsf-presence-sudan-border-warns-attacks-soil",
     "https://militarnyi.com/uk/news/350-ubytykh-i-poranenykh-ta-desiatky-odynyts-tekhniky-syly-oborony-vidbyly-shturm-na-pokrovskomu-napriamku",
     "https://militarnyi.com/uk/news/drony-liutyy-masovano-atakuvaly-rosiysku-perm",
     "https://militarnyi.com/uk/news/finliandiia-rozpochala-rozsliduvannia-mozlyvoho-porushennia-kordonu-rosiyskym-litakom",
@@ -17,66 +16,30 @@
     "https://militarnyi.com/uk/news/u-shvetsiyi-zatrymaly-pidozriuvanoho-v-pidhotovtsi-dyversiyi-proty-vyrobnyka-sau-archer",
     "https://militarnyi.com/uk/news/ukrayina-proponuye-obminiaty-989-viyskovykh-iz-siroho-polonu-rosiyi",
     "https://militarnyi.com/uk/news/ukrayinska-skiftech-i-amerykanska-green-ammo-stvoryly-systemu-pidhotovky-do-protydiyi-dronam",
-    "https://militarnyi.com/uk/news/ukrayinska-u-force-predstavyla-symuliator-dlia-pidhotovky-pilotiv-droniv-perekhopliuvachiv",
     "https://militarnyi.com/uk/news/ukrayinski-f-16-zastriahly-na-remonti-v-belhiyi-cherez-defitsyt-dvyhuniv",
     "https://militarnyi.com/uk/news/z-kuby-tikaiut-dyplomaty-ssha-stiahuiut-korabli-nepodalik-vid-ostrova",
     "https://militarnyi.com/uk/news/zbyta-nad-finliandiyeiu-rosiyska-kh-101-letila-v-napriamku-skladiv-boyeprypasiv",
-    "https://navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine",
-    "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYWp0bjROeVFNdlRtRENpZ2Zqbmp0bjJTb043amFnY2J0aVVlVVJsVHNBbkZXdDdYR0Yweks4NENGTEtnZFFFZlNRRGpMeHBTMmhKekhraWNJTzhrb2pSa2RMb05aVWdrM0FJNnVEb1Nla0tYYzZnTnlBX2pJN09FRnVlXzBvWkgyV3JxbnY0Z1Jhbnpqc2duQWpjZHBNZVh0OWJlUWhWeVM5U3U3WGlyRTd3b0gtemk4NWowb2g2M0dIUWZMLWw4YlZvNVFkenA3V1VPVlRudGhWTmVrdkFrTlFXLTlzWXZSSzN4eURSemRwZw",
+    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbVVpeGRFTlRUZU1ES29NNmxLTXpDT3FfMm5nXzFGaFU5QV9ZUjVUM04xdERodFhJbUxyem5sZWhISEszYVYwU1hHWjRwYzhfUnhfTjZuVVJBaFZnMExXNFRsT0w2V19QcDRnVEpGV1cxdGc2aTdyXzhsRDdYaVMtamRnRU1Gb1RjS2FRdldZQVZhMjVsSzlZbmZQMFBiaUktWTlRR2lWYzBITnM4N0laUnhJN3NGdjB1MU12bkR2Z2ozN0w0eEZMWUJrS1ZDZVhYUGRkN1dIQllpOE5vdjBCWW9KYjYzR0F4V0I00gHwAUFVX3lxTFBZck1Odk95aTU1RXBDdVc1Q1h1M0V3UUJmVmhuOTVDX2w3RFVEOFpPZG9Nanh5SzBBTVpEbS03bkFTQ2dZcmFYWk8wVXZmcWhQb21WT3ZWWHNDSVRzc2ZaUlJlMC00d3NYRWREZzBrWHJaTkQtb2FnTkc1NUxWQWJXeGRGNTBNTjNPVE5iOVJTUkY2SmpZRktqVHVQOXhFU3RuM0taQkdhTFdCQ18tZFd5TmdjampoaDV3M1R1Q0pDTlg3NHpsUHB2WnBOLUdNend0VE53U1hSOFVFVHFVN0NGOVQ5RUxPMWY1ZFpISHFFWg",
+    "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAya1IxWVV2azRWRFFLSDZ4ZUVRV0tRV1U0Q3Yya294ZEh3ZXNybmNfYUZqODVkYUtEUXRPclpWOTBKLWFRbzFLaVpVaVdHRTZEbzhQUzgyNGc",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJb3VQcHl3SGhiUFlJTHFmR0tvRmhrcXVVallWYjNwWG1WTGdPWV9vZnBOXzluZEZ5LUI2QkFSOUd2aEFpelliSmhuTXJpTmlhRlRQODFkMGNpcnFHYXNWX1A0UHI2Nld6ZVNOUFhn",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYWRsQThZSEo3VkVIQmFqcHlSQnFCZVFzUTNsbkQ0V1R4ZG00WlZDaGlwRXJZWUJQYy1jVWxxSDZKNnpfcWJNM3pJa19YbkVSaDR4bHZmd0tpMXFXWXBFZEh5aGpZeS05Tkp0SXdVT2lTdGotZjctY2Z2d0xHZWtDSC1WM2NtNTBic2o0",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUDFwdTRiQ0VxcVkxRXNsSXhxdnUtYzNOYWNYeUw3YUR0Z1N0Y3VxMHpzMlBPZUJKU1A3WURnQWhUaTVxU01qaGV5SWVjRXhtemNTUm5HeGdtaG9ZdGY3aDFaZHo5VnlsY093ajlnM0g4bzlxUU1iQXh2WTAzLU03WHExak1EVEd2WkxtRFNrbGpvZw",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNXpHblg5VW5MTlAxMVVkZXdOV2pLZW9ySHVnbTRDRjkwdUczVi0wUl9tS3NnZEZvU0UtbGlqV0FhX0F4R21mcE5JazVyMDhyQzQ5aWxBLU1FMHRoeFhXbHluTFB6N2RYU3NyZFl1YlBUTTBIQWFaRWpZdVBmT2pBdnhvVFlEc09GR211VFU2bzZPdXJXWWc",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc2NiR1FqSUQxek1icEplVnlnZC00QzVqRUZYTEZxdzVreGRMMFFrODRkOWdaQkJicnZPTHBNWU55WDQ0MnVSNEhyYXp0eWZNODJWMjhpbTRhamRTYXBTemxSdzNxQXk1aE8td0VwS2RORjhlTlhoTEtpdU5vY1BDbG50U0RnMTcyTlYyTFlpVmt2MFByLUE",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYnhOSWsxbDN1Y1RHMW1jVktGQ3NnbW9vTko2MjMxbl9TWWJmUmZ4NEVWZkZsRmE1cUJjdTRqMmpZal9HT3g2UThJLThURlNOdFhOTmdBM2NFcHM3WEZSdjFvWUFTdlZaTmtCRnpuN3lGNjdoWFhwLTNOcWQ1UVE4X2d0WjZWUHhvME1sWVoxV0RCZjMwa2tNVEtZcw",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM1FaYVd6YU1oRFZjVFNEUGdPYlZxWEVYTXV0Z1Nwb2tIUWlRa0VudEdNN0dTYkJvaVlNSlVyQlBPaUdwcDlhd0ZNVzlzS3V3VVdYZHUwQVFBTVBNdlBVUERxQ2hGamtTWnNRemJiVHl4YXhNRzl0Z3I2MXM3amVodFNkVndkS3VDLWtZLU1xWmZqbGRndllRQkxEaVBJalk",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkdpeUQyQXp6ZHZPam5KejRFdWN3aTdaSG94VXJ5Z1hkb0dZVHp5LWhCS1FYclFWMHJDSnRXc181WkRBa2tpMmIxZjZxMnIteUVFMFN5Mnl5bFY0bkZSaGk2eHRsN1U3NGkwN0lQdzlVQmRDWTFBMVdhZGVEd1Y4czRtdHNCY0o1ZEFxRkdULVk5aHMyQm8yR2NmRzNqRVHSAacBQVVfeXFMTU1LZl90M2hDbkRMWng0NzVVSnZRbnpodXJwRGhfUVM0MDBLRmZidE5mQUd4a0xGb2dzX0p1LVV4Yy0wWGxKZmJ3SUpnVXhUbW5UTW9lcjEzLXhJTDhDOFZ0SE1NUDFBN0F1QVJpOVNPMGtFQnBPT0prTE56LWdiM3hEbnpFTXpKVmJET1p3YXhTYjhVSjk5RDh0Y09uOHVQNTY5d2RjQ1k",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxOLUtFbW9DS3FPRkhzR29ZdDNsU0NGcUxGR0NIdXgxQkZNZEtiUUctY2REcktUUC1VMUxnb3pHcVVjZXNaWU83MUVxYzh6cmZXZ3VQWEVDODBxaVpHeUFvaFNpaEh6Um1NSlF1VTRNN3p2aUJ2TlBlbklmODRyRjJBTHF5MlRrMl9uMjkxYVRHdHA5NENEeXpxd09NSy1LTzFUaUd1SQ",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHRIa3Zsb0dBbm5wTkFLRXo2UWtDb1FPa3ZENHJxbFN3NnpreVpJc1dpOS02bVhId09WajRIcm1DTHBRV3ZZUEVOSVlLc0owU3FCaGVyU21aQlJFdS1oZjAzbTdCYW8xOVJ0QjA3QS14VDR5VEs5RUdRUW1sOEhlY25leXZsSml6YWc3R1JqNVBHUlhOaE4zQ3BkS0NSUXJvLXBRRHl3",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlNncDNZeDVMX0x2dXVFZTlaZjROVWdfTlp0ZWxtcG54Y3NSX05KanVaZUxiN2FDU0ZGQldsazZ4bHNudlA4SmtlRThrVHpVQjBnQVJaVHRWWXVHQUk0ckxaZmhOVGEwMW44aXFtbzJtcWN1Z0FkOWFPZmNpeWtwZ3pnWGxfblBsZ05hTU5KX2xVbTEzeTNtaU11REk1Y0VzOTJoT2g1NVc",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEI0VHI1VEJ1YzBoRXJYdDVyUTQ3MXh5NTVyQ2tTM1FjdmtXdHFUSU94V2N5bkdGeUhxX082VEh3NFp0YzdjUEl0WGRsMVdIMkkyN3d5bkF1WTFUcWJkQXJRSVc0RnFtaEpaY0RaVTVKV0xHcmI5c0RuY3FnOGktX193S0Vad044Y2tiem9MSV9Oc3A5WU9RbnNfZ1hjanhmOG1BTU45bFdtRXd0MXZrSTFHakg",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxONmZ1dE1Td0pqZFhRV1BsOTFGdmZJZkNfUHlac09QdGdkb1ktendjRl8xVkJ1QldHV3VVNmNiV2hwb0VCQzVzemFLRGVhT0gtaEwtLUhLaFlHUFFrME55elEzbG4xWkhyX2E5elVWamVpQmxxVjZXX3haZ0ZaQWhDWEhna1ljd0FwLWowWWx4Z1FobXZKNTlLVFYwdTYzalhWYzAtNGVndXo4ZDBUTXQ1T2FUbU42QQ",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGtFdDQ2c2tNczVhM193NkpZTEZIY3kyTDRCQm9IWG1xLXAzRmJQTGpzSjA2NmhoQlJxZzNVanNoWEo4ZUNOdC1CQjBmRjZWbVpPTWYtUXFJd1hqTUxsZzRRWkUxYWVBd05OM3NNSDU1RjhaYVdaaGRVYTQweEoxbDNvM2xWbWhMMWdhLTVoOGMxUk9feUNOOWp1Tm5SeXROdlUxd3ZCbVZfX3d5ZmpPSjA5X1hubDA",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxOS2x3VlM0TlU3eWRQR09nbXhFa2M0emJZM3djSFdtc3Z4Qm5hVjd0NFpSX00xT2tyQkh6UGVUenBEVWRCXzd6ejdoX0JEYlNqZ1cyZUhNN1k3V3YzM3NOakFZdFg3bTM2UVhVMFZQaDYyWUNRMHJuT1Zial9xZUtpalh6NG9KVjVFV2ZCNmhTQnBNVlVpN2hhZVo4TXVaYW9mMUUxSEdsb0ZkMHF6STFQczhOei1RMjFyeldwbjhsUzVDcjhjTWc",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaUlNcjhUeGZSNzd3RFhRWHhKQ25qeU5WWTlpYm55Njg2NGM2RVVKZFZCOVhnTjZlRXAyM1JiQTAtTWhLU0lMTzRVWjRObEtEMTVCY3Z4eDJQcGtvd05fd1dOUHlIalRxRExpMmRkQ0w5bURrX04ydXFKNDNYZXNVbmNlN3J4SFBaVTRUYkZwT0kxMzYtWm1ValZYZHhkbEFCcGdKODBMN1k1U0FLZ0s0N0JBRU1GZmFuand0dHVXb0RPSWN3c2c",
     "https://twz.com/air/nasa-administrator-quotes-emperor-palpatine-in-response-to-sr-71-parts-hunt-report"
   ],
   "recent_posts": [
-    {
-      "title": "Прототип 2С14 «Жало-С» на БТР‑70 проти Leopard 1 та AMX‑30: чому не серійний",
-      "original_title": "2С14 \"Жало-С\" на БТР-70 проти Leopard 1 та AMX-30 виглядав цікаво, чому цей \"колісний танк\" в серію не пішов - Defense Express",
-      "summary": "2С14 «Жало-С» – концепція важкого озброєння, що розміщувала 152‑мм гармату 2А45 на базі БТР‑70, і була випробувана проти західних танків Leopard 1 і AMX‑30. Тест показав достатню вогневу міць, проте обмежену броню, проблеми з віддачею та складність інтеграції в існуючу технічну базу, що призвело до відмови від серійного виробництва. Якщо б проєкт був реалізований, він міг би забезпечити мобільну важку вогневу підтримку, проте його недоліки у практичному застосуванні перекрили потенційну користь.",
-      "source": "Defense Express",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYWp0bjROeVFNdlRtRENpZ2Zqbmp0bjJTb043amFnY2J0aVVlVVJsVHNBbkZXdDdYR0Yweks4NENGTEtnZFFFZlNRRGpMeHBTMmhKekhraWNJTzhrb2pSa2RMb05aVWdrM0FJNnVEb1Nla0tYYzZnTnlBX2pJN09FRnVlXzBvWkgyV3JxbnY0Z1Jhbnpqc2duQWpjZHBNZVh0OWJlUWhWeVM5U3U3WGlyRTd3b0gtemk4NWowb2g2M0dIUWZMLWw4YlZvNVFkenA3V1VPVlRudGhWTmVrdkFrTlFXLTlzWXZSSzN4eURSemRwZw",
-      "published": "2026-12-25T09:10:00+00:00"
-    },
-    {
-      "title": "Японія затвердила рекордний бюджет оборони 2027 р. з підводними човнами VLS",
-      "original_title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
-      "summary": "Уряд Японії представив проєкт бюджету оборони на 2027 фінансовий рік у розмірі 13,39 трлн ієн (приблизно 82,7 млрд доларів), який передбачає фінансування будівництва підводних човнів з вертикальними пусковими установками (VLS), розробки гіперзвукових ракет та трьох нових кораблів ВМС. VLS‑човни дозволять запускати крилаті та гіперзвукові ракети без виходу на поверхню, підвищуючи підводну ударну спроможність Японії та посилюючи її стратегічний стримуючий потенціал у регіоні.",
-      "source": "Naval News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine",
-      "published": "2026-12-25T10:36:14+00:00"
-    },
-    {
-      "title": "Прем'єр-міністр Ефіопії Абій Ахмед застеріг сили RSF від атак із прикордонної території",
-      "original_title": "Ethiopia warns Sudan's RSF paramilitary against attacks from its soil",
-      "summary": "Прем'єр-міністр Ефіопії Абій Ахмед підтвердив присутність суданських воєнізованих формувань Сил швидкого реагування (RSF) на прикордонній території та заявив, що їм наказано відійти від кордону і заборонено здійснювати атаки на Судан з ефіопської території. Водночас ефіопський лідер наполягає на нейтралітеті своєї країни та пропонує провести переговори. Однак суданська армія повідомила про бойові дії проти бійців RSF, які перетнули кордон з Ефіопії та атакували позиції в провінції Гедареф.",
-      "source": "Middle East Eye",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "https://middleeasteye.net/news/ethiopia-acknowledges-rsf-presence-sudan-border-warns-attacks-soil",
-      "published": "2026-12-25T13:26:45+00:00"
-    },
-    {
-      "title": "U‑FORCE представила симулятор DEFSTRIKE для підготовки операторів дрон‑перехоплювачів",
-      "original_title": "Українська U-FORCE представила симулятор для підготовки пілотів дронів-перехоплювачів",
-      "summary": "Симулятор DEFSTRIKE відтворює політ безпілотника, роботу бортової камери та різні погодні умови, використовуючи 3‑D модель реальної місцевості площею близько 400 км². Тренування проводяться у віртуальному середовищі через FPV‑окуляри або монітор, а результати зберігаються в індивідуальних профілях, що дозволяє відстежувати прогрес пілотів. Така система скорочує залежність від реальних дронів і полегшує підготовку персоналу для протидії БПЛА.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/ukrayinska-u-force-predstavyla-symuliator-dlia-pidhotovky-pilotiv-droniv-perekhopliuvachiv",
-      "published": "2026-12-25T14:25:48+00:00"
-    },
     {
       "title": "У Швеції затримали 62‑річного підозрюваного у підготовці диверсії проти BAE Systems Bofors",
       "original_title": "У Швеції затримали підозрюваного в підготовці диверсії проти виробника САУ Archer",
@@ -386,6 +349,76 @@
       "channel": "miltech",
       "link": "https://army-technology.com/news/rfcore-3d-aesa-radar-south-korea",
       "published": "2026-12-26T21:03:19+00:00"
+    },
+    {
+      "title": "Stephen Miran: Korea’s 20% GDP Surplus Unsustainable",
+      "original_title": "Stephen Miran on Korea’s 20%-of-GDP Surplus: “I Don’t Think That’s Sustainable” - 조선일보",
+      "summary": "Stephen Miran, former Fed official, warned that South Korea’s current surplus of 20% of GDP is not sustainable. This suggests potential fiscal adjustments may be needed to maintain economic stability.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "조선일보",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYWRsQThZSEo3VkVIQmFqcHlSQnFCZVFzUTNsbkQ0V1R4ZG00WlZDaGlwRXJZWUJQYy1jVWxxSDZKNnpfcWJNM3pJa19YbkVSaDR4bHZmd0tpMXFXWXBFZEh5aGpZeS05Tkp0SXdVT2lTdGotZjctY2Z2d0xHZWtDSC1WM2NtNTBic2o0",
+      "published": "2026-12-27T05:46:27+00:00"
+    },
+    {
+      "title": "НАТО та Японія працюють над першою оборонно-промисловою угодою",
+      "original_title": "NATO and Japan Pursue First Defense Industry Agreement - 파이낸셜뉴스",
+      "summary": "НАТО та Японія розпочали роботу над укладенням своєї першої оборонно-промислової угоди. Цей крок спрямований на поглиблення співпраці у сфері оборонних технологій та промисловості між Альянсом та японською стороною. Подія підкреслює розвиток партнерських відносин у галузі безпеки та оборони на тлі сучасних міжнародних викликів, проте конкретні параметри та терміни підписання документа наразі опрацьовуються сторонами.",
+      "source": "Treaties & Agreements",
+      "publisher": "파이낸셜뉴스",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAya1IxWVV2azRWRFFLSDZ4ZUVRV0tRV1U0Q3Yya294ZEh3ZXNybmNfYUZqODVkYUtEUXRPclpWOTBKLWFRbzFLaVpVaVdHRTZEbzhQUzgyNGc",
+      "published": "2026-12-27T06:16:58+00:00"
+    },
+    {
+      "title": "Global Oil Price Forecasts for 2028 Released",
+      "original_title": "What will happen to global oil prices in 2028? Forecasts from leading banks and energy agencies - Latest news from Azerbaijan",
+      "summary": "Leading banks and energy agencies have released forecasts for global oil prices in 2028. The forecasts indicate potential trends, but specific price levels are not disclosed in the article.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "Latest news from Azerbaijan",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONmZ1dE1Td0pqZFhRV1BsOTFGdmZJZkNfUHlac09QdGdkb1ktendjRl8xVkJ1QldHV3VVNmNiV2hwb0VCQzVzemFLRGVhT0gtaEwtLUhLaFlHUFFrME55elEzbG4xWkhyX2E5elVWamVpQmxxVjZXX3haZ0ZaQWhDWEhna1ljd0FwLWowWWx4Z1FobXZKNTlLVFYwdTYzalhWYzAtNGVndXo4ZDBUTXQ1T2FUbU42QQ",
+      "published": "2026-12-27T07:24:19+00:00"
+    },
+    {
+      "title": "G20 лідери зібралися на саміті у Флориді",
+      "original_title": "G20 Leaders’ Summit in Florida - The Malta Independent Online",
+      "summary": "Лідери країн G20 провели саміт у штаті Флорида, США. Подія об’єднала представників провідних економік світу, що може вплинути на глобальну макроекономічну політику.",
+      "source": "ЄС · макроекономіка та промисловість",
+      "publisher": "The Malta Independent Online",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlNncDNZeDVMX0x2dXVFZTlaZjROVWdfTlp0ZWxtcG54Y3NSX05KanVaZUxiN2FDU0ZGQldsazZ4bHNudlA4SmtlRThrVHpVQjBnQVJaVHRWWXVHQUk0ckxaZmhOVGEwMW44aXFtbzJtcWN1Z0FkOWFPZmNpeWtwZ3pnWGxfblBsZ05hTU5KX2xVbTEzeTNtaU11REk1Y0VzOTJoT2g1NVc",
+      "published": "2026-12-27T07:30:00+00:00"
+    },
+    {
+      "title": "AI – ключ до енергетичного хабу Кіпру",
+      "original_title": "Artificial intelligence seen as key to Cyprus becoming regional energy hub - Cyprus Mail",
+      "summary": "За даними Cyprus Mail, штучний інтелект розглядається як головний інструмент, який допоможе Кіпру стати регіональним енергетичним хабом. Це підкреслює роль технологій у планах країни щодо розвитку енергетичної інфраструктури та підвищення її конкурентоспроможності в регіоні.",
+      "source": "Коридори · IMEC",
+      "publisher": "Cyprus Mail",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUDFwdTRiQ0VxcVkxRXNsSXhxdnUtYzNOYWNYeUw3YUR0Z1N0Y3VxMHpzMlBPZUJKU1A3WURnQWhUaTVxU01qaGV5SWVjRXhtemNTUm5HeGdtaG9ZdGY3aDFaZHo5VnlsY093ajlnM0g4bzlxUU1iQXh2WTAzLU03WHExak1EVEd2WkxtRFNrbGpvZw",
+      "published": "2026-12-27T08:00:00+00:00"
+    },
+    {
+      "title": "India launches nationwide FTA outreach drive on Jan 5",
+      "original_title": "Centre plans nationwide FTA outreach drive from January 5 to boost exports - The Economic Times",
+      "summary": "Центр уряду Індії розпочне з 5 січня всеукраїнську інформаційну кампанію щодо вільних торгових угод (FTA) з метою підвищення експорту. За планом, ініціатива охопить різні регіони та галузі, інформуючи учасників про існуючі та майбутні FTA, що має сприяти збільшенню зовнішньоекономічної активності.",
+      "source": "Глобальна торгівля, СОТ і торговельні угоди",
+      "publisher": "The Economic Times",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbVVpeGRFTlRUZU1ES29NNmxLTXpDT3FfMm5nXzFGaFU5QV9ZUjVUM04xdERodFhJbUxyem5sZWhISEszYVYwU1hHWjRwYzhfUnhfTjZuVVJBaFZnMExXNFRsT0w2V19QcDRnVEpGV1cxdGc2aTdyXzhsRDdYaVMtamRnRU1Gb1RjS2FRdldZQVZhMjVsSzlZbmZQMFBiaUktWTlRR2lWYzBITnM4N0laUnhJN3NGdjB1MU12bkR2Z2ozN0w0eEZMWUJrS1ZDZVhYUGRkN1dIQllpOE5vdjBCWW9KYjYzR0F4V0I00gHwAUFVX3lxTFBZck1Odk95aTU1RXBDdVc1Q1h1M0V3UUJmVmhuOTVDX2w3RFVEOFpPZG9Nanh5SzBBTVpEbS03bkFTQ2dZcmFYWk8wVXZmcWhQb21WT3ZWWHNDSVRzc2ZaUlJlMC00d3NYRWREZzBrWHJaTkQtb2FnTkc1NUxWQWJXeGRGNTBNTjNPVE5iOVJTUkY2SmpZRktqVHVQOXhFU3RuM0taQkdhTFdCQ18tZFd5TmdjampoaDV3M1R1Q0pDTlg3NHpsUHB2WnBOLUdNend0VE53U1hSOFVFVHFVN0NGOVQ5RUxPMWY1ZFpISHFFWg",
+      "published": "2026-12-27T08:26:03+00:00"
+    },
+    {
+      "title": "Прибутки китайських автопроизводителів впали на 28,5%",
+      "original_title": "Chinese automakers’ profits fall 28.5% despite exports — Der Spiegel - UA.NEWS",
+      "summary": "Прибутки китайських автопроизводителів скоротились на 28,5% незважаючи на зростання експорту, повідомляє Der Spiegel (UA.NEWS). Зниження прибутковості свідчить про тиск на галузь, хоча експорт залишився стабільним.",
+      "source": "Китай · макроекономіка та монетарна політика",
+      "publisher": "UA.NEWS",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHRIa3Zsb0dBbm5wTkFLRXo2UWtDb1FPa3ZENHJxbFN3NnpreVpJc1dpOS02bVhId09WajRIcm1DTHBRV3ZZUEVOSVlLc0owU3FCaGVyU21aQlJFdS1oZjAzbTdCYW8xOVJ0QjA3QS14VDR5VEs5RUdRUW1sOEhlY25leXZsSml6YWc3R1JqNVBHUlhOaE4zQ3BkS0NSUXJvLXBRRHl3",
+      "published": "2026-12-27T08:40:22+00:00"
     }
   ]
 }

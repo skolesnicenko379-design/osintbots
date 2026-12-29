@@ -8,19 +8,23 @@
     "https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba",
     "https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview",
     "https://breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview",
+    "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview",
     "https://defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes",
     "https://defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
+    "https://defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs",
     "https://defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided",
     "https://defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba",
     "https://defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says",
     "https://defensescoop.com/2026/12/28/us-attack-cuba-alleged-drone-facility-gen-dan-caine",
     "https://defensescoop.com/2026/12/29/army-solicitation-mshorad-increment-4-air-defense-system",
     "https://militarnyi.com/uk/news/chekhy-zibraly-143-mln-yevro-na-rszv-dlia-ukrayinskoyi-rozvidky",
+    "https://militarnyi.com/uk/news/finliandiia-zakupyt-antydronovi-radary-pislia-intsydentu-z-rosiyskoiu-kh-101",
     "https://militarnyi.com/uk/news/kuba-rozirvala-dyplomatychni-vidnosyny-zi-ssha",
     "https://militarnyi.com/uk/news/kytayski-korabli-proyshly-za-120-km-vid-iaponiyi",
     "https://militarnyi.com/uk/news/rosiia-ponad-2-tysiachi-raziv-pidminiala-gps-brytanskykh-reysiv-za-rik-the-telegraph",
     "https://militarnyi.com/uk/news/sbu-maye-vykonuvaty-kontrrozviduvalnu-ta-operatyvno-boyovu-robotu-a-antykoruptsiiu-zalyshyty-nabu-poklad",
     "https://militarnyi.com/uk/news/ssha-atakuvaly-kubu-ta-pryhrozyly-novym-napadom",
+    "https://militarnyi.com/uk/news/ukrayinski-nazemni-drony-ratel-otrymaly-povnotsinnyy-avtopilot",
     "https://militarnyi.com/uk/news/vms-ukrayiny-znyshchyly-rosiyskyy-zrhk-pantsyr-s1-na-mysi-khersones-u-krymu",
     "https://militarnyi.com/uk/news/z-lohista-u-rszv-nrk-protector-otrymav-boyovyy-modul-sivalka-vm7",
     "https://militarnyi.com/uk/news/zi-starlink-i-dalnistiu-80-km-v-ukrayini-kodyfikuvaly-dron-baton-superstar",
@@ -630,6 +634,16 @@
       "published": "2026-12-29T15:19:56+00:00"
     },
     {
+      "title": "Наземні дрони Ratel отримали автономний автопілот без GPS",
+      "original_title": "Українські наземні дрони Ratel отримали повноцінний автопілот",
+      "summary": "Компанія Ratel Robotics інтегрувала в наземні роботизовані комплекси автопілот, який забезпечує автономний рух без GPS, розпізнавання людей та об’їзд водних перешкод. Система дозволяє одному оператору одночасно керувати кількома роботами, підвищуючи ефективність у умовах радіоелектронної боротьби. Це значно розширює тактичні можливості підрозділів, зменшуючи навантаження на операторів і підвищуючи стійкість до спуфінгу.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/ukrayinski-nazemni-drony-ratel-otrymaly-povnotsinnyy-avtopilot",
+      "published": "2026-12-29T16:12:58+00:00"
+    },
+    {
       "title": "Китай зафіксував рекордний торговий профіцит $1,18 трлн у 2025",
       "original_title": "China’s Trade Surplus Hit Record $1.18 Trillion in 2025, 52 Times 2001 - ClashReport",
       "summary": "У 2025 році Китай зафіксував торговий профіцит у розмірі $1,18 трильйона, що становить рекордний рівень і в 52 рази перевищує показник 2001 року. Такий обсяг свідчить про суттєве зростання експортної активності країни.",
@@ -648,6 +662,16 @@
       "channel": "diplomacy",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90M0NQdm9iRTktREQzeS1XOVNybzdFSGNENFNMVEJMR1FkX0lndHlxa1J5bW92eWNtc3VoTTAzNG84R1Q1TnNaNUNqYXNXRmFZdW5LdlZn",
       "published": "2026-12-29T16:30:44+00:00"
+    },
+    {
+      "title": "Фінляндія купує антидронові радари у Robin Radar Systems за 80 млн євро",
+      "original_title": "Фінляндія закупить антидронові радари після інциденту з російською Х-101",
+      "summary": "Після перехоплення російської крилатої ракети Х‑101 Фінляндія оголосила про закупівлю мобільних 3‑D радарних станцій для виявлення безпілотників уарті 80 млн євро у нідерландської компанії Robin Radar Systems. Радари забезпечують круговий огляд, використовують нейронні мережі та мікродоплерівський ефект, розпізнаючи дрони за обертанням гвинтів і мають діапазон до 12 км. Це значно підвищить здатність Фінляндії виявляти та нейтралізувати ворожі дрони, посилюючи протиповітряну оборону країни.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/finliandiia-zakupyt-antydronovi-radary-pislia-intsydentu-z-rosiyskoiu-kh-101",
+      "published": "2026-12-29T16:38:31+00:00"
     },
     {
       "title": "Армія оголосила запит на нову систему M‑SHORAD Increment 4 для знищення дронів",
@@ -738,6 +762,26 @@
       "channel": "economy",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjY0kweG5ySldUQ0t2X1ZOTW41VmZxaTU1MVJKN1g1Ui1ZMUU2SkhJeE5uZ040R29La0pUdXVpaXI1NkpUQUh6UUJFUUNtdDMzZ3FMbGFnSjNhdk8xdkZXR3MwONIBaEFVX3lxTE8yeVRsbVozSVl2aUlHNDRyQkJTTkptZndZZEp4dmM3ZHM5a01xNTl4c19BRkd1SUkzdVlZWXh4eGRYSGpvQW9LNUNmSWNFVUVUU05DOFZub3ZyT3lkb1hCTndsZTFhRGFl",
       "published": "2026-12-29T18:45:56+00:00"
+    },
+    {
+      "title": "Армія розширює впровадження NGC2: план на 2027 рік",
+      "original_title": "When the Army’s Next Generation C2 will go big: 2027 preview",
+      "summary": "Армія планує базувати (baseline) більше підрозділів, розгортаючи систему Next Generation C2 (NGC2) по всьому I Corps. Це передбачає масштабування цифрової архітектури управління, яка об'єднує мережеві комунікації, обробку даних у реальному часі та AI‑підтримку рішень, підвищуючи оперативну обізнаність і швидкість прийняття рішень. Очікується, що до 2027 року система значно покращить координацію підрозділів і прискорить модернізацію бойових можливостей армії.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview",
+      "published": "2026-12-29T20:00:00+00:00"
+    },
+    {
+      "title": "Пентагон шукає рой X‑променевих дронів для виявлення ядерних бомб",
+      "original_title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+      "summary": "Департамент оборони США у рамках SBIR‑програми DTRA планує створити рой безпілотників, оснащених бі-статичними X‑променевими сканерами, здатних дистанційно (до 5 км) досліджувати підозрілие об'єкти без контакту. Основна технічна проблема – розробка легкого, високопотужного X‑променевого джерела та детектора, які не порушать стабільність польоту. Якщо успішно реалізовано, така система дозволить безпечно і швидко ідентифікувати ядерні боєголовки та інші озброєння масового знищення, мінімізуючи ризик для персоналу розмінних підрозділів.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs",
+      "published": "2026-12-29T20:32:48+00:00"
     }
   ]
 }

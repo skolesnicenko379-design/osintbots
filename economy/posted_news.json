@@ -1,11 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNV19yY2hXNnpya29idnZ5TE04LU5JY3ZYWjlUMGoteWhOVHFXUFRzeFBFc1A2SlJZallmbmRGYldfWi1TeW1YQVd2QjlvcGtReW51MExmRS1QWWk2VFlRcUg1cG5YcjF3SkJ6RXlQR0doMFJFYjBqSzlpM3QzY3N1UmdtUjdCb3k1NGtYZ1ltOWhuMnVFQTJ2c2ZnX0NPbjB3WXlIakgzTTNLYmxuTzdWMHdndWVOU3JzSFVYbE80cFZSYkd2TVdVOGxncGh5Y2JPeENiZS1ibUgxbkkzeG1Gd2UwMlhvOEJHWUl3cnlVdHY?oc=5",
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00cDNuUWc4MWliQ3VjODE3a2ZucTlMSFFzWnptVWx6dFFQWWRJR3ZFVFU3RjdPalp4R1ZzbF9NQldNNDdFcnU4VnpBMlJ5SkVuTDlweUpHRHVSYll4?oc=5",
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcnoyekhwb1ZLaU1QdUtNZnFvLVNQbnlDZ1JkSm43MFBSVTBpSGVNRXhtQkFJbHRaWE52eFBCNmRmQThqSV9qS2ZDVlhQVTE1ZmdNUWVDYzZDTTdMbzhmRVU1djdjXy1FaG1sbXRIQ0ttdk9Fd0Ffcy1oZ2FLOURDVdIBlAFBVV95cUxPTVpvenpCYmVWOEZzTlB1QlVOSEpTMWdzUzhSZldibURIY0otLTRXQUVUUy03U0h0WHN0Wi05eGJfeUV1b2N3eFQ5X3U2T0t5SkswUllHQWt1bm9vQlRDSk1ld25DUWhQNk50bTZQS09rdmZaYUJxV3c2VGpjSHlDWS1Vd2tXRkpmcjkyQTV5OWdHR0dl?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbjBtZHJzaWs1Q0M1VEQ3LVg3VTRvdkdwTFNKY2xwbG82X0ZYZGR1X3ZYZk1uOGRqWFdhcl90YUNTVlQ5dWNjV0Y1bmpYcWo4TENqdnhTMy1VQVV6MEtpM2ZlQXRuN2o3TS11UUNrR0F3Vnp4T0NqNHBiTndVY1ZGMU1sT2Nka2c?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU3Y0RGFzY3NRTGE3dUVKMXBoUW1KczREQ0lva202bDNPUWFieldnY1BqRGNzWFZEaEU5c2h2VWhYTmNiZzBCRDBWc1NxNzhRS2NmQy1oZi1ESlBwYkNVUmxmS1drem1SeTZWcm5IZkVhRzVZUVFtVmtCOG5jaDdrR0sySW5DZS1hZ3hCamZMTmtMbm9wTGphSUFVVnQ5dVE?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUVk5ZDdwNFc1WlZfMUFJUEZiNnhhNDUzWVZ5eGVpUENfQW4wVWt4RXkzRC01SjlJSWhYZFduY2ZsV1VNQUliT3h0aW10VF9Ea2J0cWdUQVNTakg4ZW1pS2E0ZjVmcmUwWXRMMDV1NHg1RjgtTGQ5amotaGhLTFhkMzRFVXJ3LU5KNHM4cDFxV1V5SWh6dHl3a3ZTeUxVZFBMd3pzOTEzY2NoT1d4UGF0dzI4VTY5cVpH0gG8AUFVX3lxTE5kYkE3MWl2SkpjSjAxWmtWeFlwYjROdWR1NjlnaTVBQXU2bG04cGpDX1NxQjk2ZUVaUm1DZVhSaF9PWDc4NUUzSzZfWUNZdDhXWXR5bnpQVDlCQUhteldhclJVMmp6akpXMVBZWTRWY0tEM0dnT0V2SXJiaU9OVnh3bXZ6bkFJX1JoYk94OU03Szd3ZHVYUnlHa2otdW5VMUFZbS0yQnhFNmdUU2FfWkxTRUZvUEJXblFyRzdQ?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWnFqeldiTWNXNzFwNGJlRGtySWZIdW4xdzBQdGl0Z1JuR3VZTHlnZmJwak1mWW1nbWdHRldKQnNrNFBUY3dETWZ5LVduUzR4SENHdkJjT1JXVVdEZ2FGUDUwNHpnbFdKRG9XSXZ5aDhiZi1velBmZmZ0djFfbUotT2hYbVptMFRzbUhKbEJQV2llNXZ4eVhBWXpSaGp2V29iV2NrM0Vtcw?oc=5",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUGNrTURxeFhMWG00ZFdjOUxtMmYwQUlFem15dHJWd3V4bmRhWVlMb2VOWC1VQW53X01nRGVBRFNySFI5SHJhaXlkX2xyUS1rQ21Qc1ZOdHpvNXZqN3pZU3J0SnQ1amJtSjFUZ2tfYy1QZzNnM2h5TEFpWWxnUHUxWHUyLVNvWTZ3ajI1QndiSnBkTDVTZW44Ujg1VzJvZjI4Y3lQYmVHWDFZZw?oc=5",
     "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMkY1bHROM3dUYzFaMWQySUw2OHN6R3k5dGhQczlIS2U0bzFZSmFVdkRfRGU3WmFFQ0hSdGY3VVdxWFVhMF9BYXhQalJNc0hzR3NyUkg0WmU0LW5scEcxVXFxaTJLN2poeUdOdVdfMnVqTHAtWHFvSkFvQ19jS0VHRmE3THllTENvSG9SQkd3?oc=5",
@@ -1199,51 +1193,15 @@
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMXdZYnF2Tmp5elBhcGUwOFo3cnhnSnFYejJyel9COTVfRkM1eHROSmV3RUFpVW5jb014OEJRR0FlYjM3WTJIMXJiQXJlbjB3ekRNU0MwTzVoVUdGSWdxQTVCSTlaUjRhZ2ZicWp0Y1k5d0ljb1ZrMjlkYUM5UkRKMU9CNWNrMEdVcTlHQ0hGbE4zZk1yZkZYekozOHZ2QjRSU3BXYVJrRDU1d0ZWNXJuN0VHV2FZc2piekJKcmNWbnZhOS0xNDlST29CZnQzNENjbnVqa1RQYVJxak9SLWFEVHduYw?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSWRHZ3RZdHFZMUhwODRKS05WY0JIc1pIVlZUOHFYX2pWYWVGekhWd0NzOEhHNGpVNHF1OTBVZkdwc0h2RV9NT2Rfa2NQdlAtM2sySFNDejB5V3UxMGlCS3F2U0FLZ3BmQ20tZGdXLWh6N0tqLVc3VGdxeUdSZFV0RXRqTXFfSlNUOElJYWhVTnpodGVrcjZmcXZHdW9TX05kODF1NlBsNzhzcUNCRkY2OHJmQmY?oc=5",
     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU0ltVk5Xc3lXdEFVYms3aUxXRU00N1BTWGU3cmNVVnN5SHAwUTA2V3J1OUtxZHNsLVpUX25uX1N4bG14bUFKS0Mtb29aNi1FZDBIQnpRQ0hMaW9Qc0dpMHFDcDFBcWhVM2E3ajZhOE8zNnVfdDJONVdndTdaamJnZ1dWTTVSWTdVVHNVdkFSTjRvZFN6WXFQem1odDBBMk1UbjVqN3FPRmNhcUh5aHVNRlBnbktKeGRhY1NjLXROOGFXWVpnYU5QOHFsdGhBYmU2UGh6N2FqX2FjbDBEM0xLak1qdWI3Ui1sWGQ3ZA?oc=5",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpdmN3ZFVIZEwxUkk3Z2hyaUo4SHhHTUhwYnduYTB1cEFuNWZkTzVYZm5FWEhFUWVyN1JBYlh6MjRoSmFMRlN1Nkc3RFhZUW5FRUgwRENaZG1VUTJ3TzhvdkRVMEtmNzg?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpdmN3ZFVIZEwxUkk3Z2hyaUo4SHhHTUhwYnduYTB1cEFuNWZkTzVYZm5FWEhFUWVyN1JBYlh6MjRoSmFMRlN1Nkc3RFhZUW5FRUgwRENaZG1VUTJ3TzhvdkRVMEtmNzg?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQek1kd2xYTk9hdnR2SXpFN1JsNHlLTUtwRG5Qa2dMeGNxaV9Jcjk2WVgwQnFZbkhhVUcyTWpUeG1yZUFyMTYzWlhrMWM4dmdnMVItWlhacm5meS1xT2NIa1pRQ08wb05ON1lRVlI5Ml93eEVVdUV0dWYxblVqMFlyYkUyZ0dLa0ptMk8ycNIBjwFBVV95cUxOejFsT0hLUzFuRjNsSmlBbFUxSEFTc083TkgxYmxIZEN1OVR4bHA0N2FIbkQ3MXhCQklKTHIxY2VjZGRBLTFTRkRkQ1ZMTWZWa1ZORzBROG52RHdmOVZLQVNCUjVna3dXdEZEOXVyeW1zdk1FNS1PaF9jcHVFY2tNdzFkQlBfNmEtLVJzRnVFRQ?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRXpTN0pWdkQzSzdhcFhfdU5XTmVMZGFQNG9ROTl1T2pVYy1ucDNHbHNBYnJVc1l0WTdhQUxtU2UxRmc0TllZYk9iUmlnUUpLRTU5blpXR0U4emZfdjRsQml3bzlfTVRpVlVZaVZLQzdGOGw4VFdlMXp0bHN0Wi1iR1Z2c0Rfck9XZ3dWSWlDaktFZGFHeGphUENRQ3ZHRmdHeGZ2bXBTVVRkUDF2cHdWeWxwckFVdllfRXE2WThB0gHGAUFVX3lxTE1hejA5M1ZWQjJ6cEhCVkN4b25GRmdXNHhmTjVoZnNBS0p4bmF2Rm9IQzM0bTJoRmMxUVhWY2NPUUtmd0RUdUV4aEEwekhndFA2ZFdpSWZhUE9YeWNXQXB1VG16bXE1MmU5c3hHMkc3UzBEYWNTSzhwQ3dGV2dMXzN5dnNiZWg0anU2QXVuakc0QXdkeWtrWHctQzM4dWoyal9CZV9uUC1nRThGU3RhVHN0LWlrRHBxTjVyTjVRLVZQSmJlb0dFZw?oc=5",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVWgwM19PekdhVU1wcWdxeVNyNDRhSVJxV2tsUUVHZWFYcU82Sjg1MGtPOXByYk4zQzNoUEdYMGpjVmVJR1hpM2o0czdXbnkwT3ZiN1hCTmFlMWd5TllrdDlral9MUVNCUTBtaVV3dUxXZnRjdjlUOFlWVlRwR3ViQ2lBelZfeFJXajFOVmR2bVg4NFBQdzlpYjdHT21YOFFkVzVWbk9nZ1Q0MWp1Yjhhc190blVRM2JOeTZydzNHajg5VnFxLVVMb3dHZ24zN3hlZ3ExYzhiWS1IZjg2?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOU9ocHczaDhSYVFsNGRVQndXWWtrRFlvU3MwMHVhY0tJcEtTaXp5MUIzdnN6NVJfdXB1YzlsbEVraHVyalh6b1k1WFJPTHFyMlNEVWRfUGwwU0RvZlBMa1BTNnJZMlRtejI5a3NsdEN2UGxfQkp3S3JsMjNxRzNwak9XenBpd05xRU55bTllX1FKTXliUWlwYnhsZWNQZUxsdzZvenZ2MmpEZnNQYlZSWkZwYVlnTkVs?oc=5",
+    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNa2ViMVRKQlpOVU41ekF0YWFSb1B5WmdBT3Jib1FSS0VaSDBoblRBQkh1VnY1RXdlUWhPQmtMSTBfMGpJUWNjeGFnN2Z0Z2s4RXZDNXM3NHM2Um95TUM1anpNN2tXdjh5ZVNWRlJyX3BTUTVGWnRHRUFNR2lBdnBWbWZ6THlfT29NbFItY3ZOb3lDNHVNaVNmMjgtQWh0Z2t4Z3dROGVUX3MyaEl3ellYdkgxREM4TV9tN1YzRy1lN012dXZmMnNZOFFrVEZydGw5a200cjVDTEl3ZXpfM1BqMENvN1hRQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VUzBVRmtFYlZMWTNnQ244MGhvVGJfckRuLTVRbDBHcG14TFJmSS12M2JJN3FJVl9kZ3NTaGprdUdxWUtoTzZvMXA0MTVGQmpHUTltRkF6cHBYN2JNSTBYb2JnMktQVV82U1NXRlRLNGNPOEpf?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "ECB: Єврозональні боргові витрати найвищі з 2012",
-      "original_title": "ECB warns eurozone debt costs hit highest levels since 2012 - Daily Beirut",
-      "summary": "Європейський центральний банк попередив, що вартість позик державних боргових інструментів у єврозоні досягла найвищого рівня з 2012 року. Це свідчить про зростання ставок за державними облігаціями, що підвищує витрати на обслуговування боргу країн‑учасниць.",
-      "source": "ЄС · економіка, торгівля й промислова політика",
-      "publisher": "Daily Beirut"
-    },
-    {
-      "title": "EU і США виключили Туреччину з оборонних ініціатив",
-      "original_title": "EU and US security initiatives exclude Turkey from defense funding and regional corridors - ssbulten.com.tr",
-      "summary": "EU і США оголосили, що їхні нові безпекові програми не передбачають фінансування оборони Туреччини та не включають її у створювані регіональні коридори. Це означає, що Туреччина не отримає підтримки у цих проектах, що може вплинути на її роль у європейсько‑атлантичній безпеці.",
-      "source": "ЄС · економіка, торгівля й промислова політика",
-      "publisher": "ssbulten.com.tr"
-    },
-    {
-      "title": "Казахстан і Китай розширюють транспортні зв'язки",
-      "original_title": "Kazakhstan and China Expand Transport Connections - KarloBag.eu",
-      "summary": "Казахстан і Китай оголосили про розширення транспортних зв'язків між країнами. Це передбачає розвиток інфраструктури, що полегшить переміщення товарів і пасажирів уздовж спільних маршрутів, посилюючи економічну взаємодію регіону.",
-      "source": "Китай · економіка, торгівля й промисловість",
-      "publisher": "KarloBag.eu"
-    },
-    {
-      "title": "Trump Calls Fed America's Biggest Enemy",
-      "original_title": "Why Is Trump Calling the Fed America’s Biggest Enemy? Interest Rates Are the Fight - Around Prague",
-      "summary": "Former President Donald Trump criticized the Federal Reserve, labeling it as America's biggest enemy, arguing that high interest rates are the main battle. His remarks highlight ongoing debate over monetary policy's impact on the economy.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "Around Prague"
-    },
-    {
-      "title": "Імпорт в Єврозоні дорожчий: китайські товари втрачають дефляційний ефект",
-      "original_title": "Eurozone import costs rise as Chinese goods lose their disinflationary edge - Traders Union",
-      "summary": "У Єврозоні зростають витрати на імпорт, оскільки китайські товари втрачають свій дефляційний ефект. Це призводить до підвищення цін на імпортовані товари, що може посилити інфляційний тиск у регіоні.",
-      "source": "ЄС · макроекономіка та промисловість",
-      "publisher": "Traders Union"
-    },
-    {
-      "title": "Зниження інвестицій у ШІ може знизити ставки",
-      "original_title": "A Cooling AI Investment Boom Will Send Interest Rates Lower - Morningstar",
-      "summary": "Morningstar стверджує, що охолодження буму інвестицій у штучний інтелект у США призведе до зниження процентних ставок. За їхньою оцінкою, скорочення капіталовкладень у цю галузь зменшить інфляційний тиск і дозволить ФРС знизити рівень ставок.",
-      "source": "США · макроекономіка та ФРС",
-      "publisher": "Morningstar"
-    },
     {
       "title": "BRICS планує створити Grain Exchange",
       "original_title": "BRICS Grain Exchange: Why It Is Needed and What Could Change - African Times",
@@ -1341,6 +1299,48 @@
       "summary": "Sayuri Shirai, professor at Keio University and former member of the Bank of Japan’s Policy Board, publicly called for policymakers to have the courage to change their minds. Her remarks highlight the need for flexibility in Japan’s monetary policy decisions.",
       "source": "Японія · монетарна політика",
       "publisher": "CEO저널"
+    },
+    {
+      "title": "Китай контролює критичні мінерали в Центральній Азії",
+      "original_title": "Central Asia's Critical Minerals: Can the West Loosen China's Grip? - Radio Free Europe/Radio Liberty",
+      "summary": "У статті розглядається, що Китай контролює постачання критичних мінералів у країнах Центральної Азії, ускладнюючи західним країнам доступ до цих ресурсів. Оцінюються можливі кроки Заходу щодо зменшення китайської залежності.",
+      "source": "Китай · економіка, торгівля й промисловість",
+      "publisher": "Radio Free Europe/Radio Liberty"
+    },
+    {
+      "title": "Росія перенаправляє експорт СПГ після заборони ЄС",
+      "original_title": "Russia to redirect LNG exports as EU import ban takes effect: Deputy premier - Anadolu Ajansı",
+      "summary": "За словами заступника прем'єра, Росія планує перенаправити постачання зрідженого природного газу після набрання чинності заборони на імпорт СПГ в ЄС. Це означає зміну напрямків експорту російського СПГ у відповідь на нові регуляторні обмеження.",
+      "source": "РФ · економіка, бюджет і зовнішня торгівля",
+      "publisher": "Anadolu Ajansı"
+    },
+    {
+      "title": "Магдін: Румунія має виходити за межі інтеграції в ЄС",
+      "original_title": "EU.Romania.20/ Radu Magdin: Romania must move beyond EU integration and help shape Europe's future - Agerpres",
+      "summary": "Радо Магдін заявив, що Румунія повинна перейти від простої інтеграції в Європейський Союз до активного формування майбутнього Європи. За його словами, це вимагатиме нових стратегічних ініціатив та участі у визначенні спільної політики.",
+      "source": "ЄС · макроекономіка та промисловість",
+      "publisher": "Agerpres"
+    },
+    {
+      "title": "India-US Deal: 17% Tariff, Aluminium Faces Three Gates",
+      "original_title": "India-US trade deal: 17% tariff opens a door, but aluminium has to pass three gates - AL Circle",
+      "summary": "У рамках угоди між Індією та США встановлено 17% тариф на певні товари, що відкриває нові можливості для торгівлі. Однак алюміній залишається під контролем трьох регуляторних «воріт», що обмежує його вільний рух у рамках угоди.",
+      "source": "США · економіка, торгівля й державна політика",
+      "publisher": "AL Circle"
+    },
+    {
+      "title": "Уганді: підтримка інвестицій при зростанні витрат і кредитних обмежень",
+      "original_title": "BOB TWINOMUGISHA: Sustaining Uganda’s productive investment amid rising costs and tighter credit access conditions - PML Daily",
+      "summary": "Bob Twinomugisha зазначив, що для збереження продуктивних інвестицій в Уганді потрібно подолати зростання витрат і ускладнення доступу до кредиту. Це підкреслює виклики, які стоять перед економікою країни у поточних умовах.",
+      "source": "МВФ, ОЕСР і глобальні макроекономічні прогнози",
+      "publisher": "PML Daily"
+    },
+    {
+      "title": "Нові кредитні ставки в Японії підскочили на 85% у листопаді",
+      "original_title": "Japan new loan rates climb 85% in November 2026 - CEO Magazyn",
+      "summary": "У листопаді 2026 р. нові кредитні ставки в Японії зросли на 85 відсотка, згідно з CEO Magazyn. Така різка підвищення вказує на суттєве зростання вартості позик у країні, що може вплинути на попит на кредити та інфляційний тиск.",
+      "source": "Японія · монетарна політика",
+      "publisher": "CEO Magazyn"
     }
   ]
 }

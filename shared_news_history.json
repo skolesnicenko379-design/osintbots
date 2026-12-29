@@ -7,6 +7,7 @@
     "https://breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview",
     "https://defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes",
     "https://defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba",
+    "https://defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says",
     "https://defensescoop.com/2026/12/28/us-attack-cuba-alleged-drone-facility-gen-dan-caine",
     "https://middleeasteye.net/live-blog/live-blog-update/iran-condemns-israels-terrorist-killing-hezbollah-commander",
     "https://middleeasteye.net/live-blog/live-blog-update/us-asked-iran-direct-talks-says-senior-iranian-official",
@@ -21,6 +22,8 @@
     "https://militarnyi.com/uk/news/ukrayinski-krylati-ta-balistychni-rakety-urazyly-zavod-komplektuiuchykh-dlia-yskander-k-su-34-i-su-35",
     "https://militarnyi.com/uk/news/v-lytvi-vyprobuvaly-vlasnyy-analoh-shahed-136",
     "https://militarnyi.com/uk/news/vms-ukrayiny-znyshchyly-rosiyskyy-zrhk-pantsyr-s1-na-mysi-khersones-u-krymu",
+    "https://militarnyi.com/uk/news/z-lohista-u-rszv-nrk-protector-otrymav-boyovyy-modul-sivalka-vm7",
+    "https://militarnyi.com/uk/news/zi-starlink-i-dalnistiu-80-km-v-ukrayini-kodyfikuvaly-dron-baton-superstar",
     "https://navalnews.com/naval-news/2026/12/taiwan-hai-kun-submarine-first-deep-submergence-trial",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdllFeU5KeHNsTDVfWHlvOUhIQ2ZHb3Q5MTM3TDFEd1F6VXR2dzZCNDdjNm9TV19ReGRCUm9wdi1saXRsZjV2UC1WQkNIYVNJRUZlclVQSG1OU3BObW1qSlhWSkVTeE9sck9PM1ppX283Q0hzQTFmWmFyWEJVXzFHWEVFV19yZzBNbGRXeFVqSGFrbk5lQkc0RVdKUWE5NnAxdi1KYV9LNjV3WksxM0Y2QXdOSTlXT25ZUUU4bG5Zbk9pZElCbVZFRDRpUDJhQjhP",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVTNfMkxObGJVTElYZC02SVNuVnZUU1VrZzYwR0ZmeFgzVW5wVGN2dUF2ZEZpeWV0d0xuTnBGbExSUmZidjJ5MVVsVXA4OThRM1BmWU1lcDg2Wk9Scm1LWU1FQ2ppSF8yNTZQSmY1d3FTWk5hOV8wVzFPWFl3N2tHQUtQNF8wT3h0bEQzY3ViN0FKcjdfcWNhdXJmQ2FhWkp3bFY3UFZ6eVc3SDZWUVRuSUFMdERCZWdWdnFvOFFvT012WE5oQ0dwdjl2ZmtybUUtWWc",
@@ -28,7 +31,6 @@
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdXpnbGNIdE41UktERW5iUUlwakU5aXdWSHV2Z3c4dHVpWnhXUG5yUlUwV0l4RjNsX2c0MWQ4ZFBOUjFBVFA3dlpad2ZpS281cFAwWUdKcWZzSWc5WlVpZk45Rk5XcWlxdHFodFdYRWRYdGRYUWZ4b04tMTlTelZmTU9rckFtRGwyY3FKNjJYM3JVdkF3Q21YSGcxSWw0TnpvSkdYYjdUWjNNYzhHRUNfalJmMkJHYklnem9uZF9JTzVjVWU0RDE1bjAzWHlMQm1Gc3g3TFBhblN0eE9qSHFYT093",
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMXdZYnF2Tmp5elBhcGUwOFo3cnhnSnFYejJyel9COTVfRkM1eHROSmV3RUFpVW5jb014OEJRR0FlYjM3WTJIMXJiQXJlbjB3ekRNU0MwTzVoVUdGSWdxQTVCSTlaUjRhZ2ZicWp0Y1k5d0ljb1ZrMjlkYUM5UkRKMU9CNWNrMEdVcTlHQ0hGbE4zZk1yZkZYekozOHZ2QjRSU3BXYVJrRDU1d0ZWNXJuN0VHV2FZc2piekJKcmNWbnZhOS0xNDlST29CZnQzNENjbnVqa1RQYVJxak9SLWFEVHduYw",
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORnVBNWRxNDJ1OVpRQkxrS3NVQXZWUEt0LXlKcE9FRGNjXzFCaFF5dXpwbHdzRlo4dEVJQ0RNTkdLMG1IRVBJVmlReXAwaDZKTE51SVpaTzh0T01nUzAyX19vVWZQQWJKRUdDb3hhSXYyR0FwMDFzLVlSbVBVQkdVRDJMYzFKdEREMzdkblV1QzNMVV9tWUh3bUtsNFdybHExTTdxSlpQWnc5OEk1TUVRZG9oNVhvTks1dEtvVU1CbUk0MlAtaWtyVHdXM19zNVdTWTdnX3AwZm9TWEMwbXRhYTE1SlFpUQ",
-    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbVVpeGRFTlRUZU1ES29NNmxLTXpDT3FfMm5nXzFGaFU5QV9ZUjVUM04xdERodFhJbUxyem5sZWhISEszYVYwU1hHWjRwYzhfUnhfTjZuVVJBaFZnMExXNFRsT0w2V19QcDRnVEpGV1cxdGc2aTdyXzhsRDdYaVMtamRnRU1Gb1RjS2FRdldZQVZhMjVsSzlZbmZQMFBiaUktWTlRR2lWYzBITnM4N0laUnhJN3NGdjB1MU12bkR2Z2ozN0w0eEZMWUJrS1ZDZVhYUGRkN1dIQllpOE5vdjBCWW9KYjYzR0F4V0I00gHwAUFVX3lxTFBZck1Odk95aTU1RXBDdVc1Q1h1M0V3UUJmVmhuOTVDX2w3RFVEOFpPZG9Nanh5SzBBTVpEbS03bkFTQ2dZcmFYWk8wVXZmcWhQb21WT3ZWWHNDSVRzc2ZaUlJlMC00d3NYRWREZzBrWHJaTkQtb2FnTkc1NUxWQWJXeGRGNTBNTjNPVE5iOVJTUkY2SmpZRktqVHVQOXhFU3RuM0taQkdhTFdCQ18tZFd5TmdjampoaDV3M1R1Q0pDTlg3NHpsUHB2WnBOLUdNend0VE53U1hSOFVFVHFVN0NGOVQ5RUxPMWY1ZFpISHFFWg",
     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU0ltVk5Xc3lXdEFVYms3aUxXRU00N1BTWGU3cmNVVnN5SHAwUTA2V3J1OUtxZHNsLVpUX25uX1N4bG14bUFKS0Mtb29aNi1FZDBIQnpRQ0hMaW9Qc0dpMHFDcDFBcWhVM2E3ajZhOE8zNnVfdDJONVdndTdaamJnZ1dWTTVSWTdVVHNVdkFSTjRvZFN6WXFQem1odDBBMk1UbjVqN3FPRmNhcUh5aHVNRlBnbktKeGRhY1NjLXROOGFXWVpnYU5QOHFsdGhBYmU2UGh6N2FqX2FjbDBEM0xLak1qdWI3Ui1sWGQ3ZA",
     "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9US1VPUHc2ZkZFZThPUWJJOV9kanU4SjJCS2N5Z0VpYTcwTVlEdmROelBTREdzTmQ4ZTByMHFaeGZKa0gyZ3Q1YmVMTzFTbGgt",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpdmN3ZFVIZEwxUkk3Z2hyaUo4SHhHTUhwYnduYTB1cEFuNWZkTzVYZm5FWEhFUWVyN1JBYlh6MjRoSmFMRlN1Nkc3RFhZUW5FRUgwRENaZG1VUTJ3TzhvdkRVMEtmNzg",
@@ -42,10 +44,8 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNE8xOE1TdXlHakZfWFRieUZaR3pBRlRKM2RqOE1CWFZrNjZQYk4xNXRjV0hpYk56NExKUzZiaGVoUFNGMmExRkdaN2pzZVloQlRwUGVTZDFqcmhReUN0UDM5QVNURUlQMENpSXd2R19EaWdNZ2VhYW1oaVdMWkVDeV8yWFJMSkJSemhJR2VmaU9KNzdhZmxDN0c1MnVqYVdT",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUGpjY0c3QkR5SGg2SzFsQ1hQbl9SLVR3b3E2RE5ZMjgyOFYwOFdhR3J5aTlrY19TVDMxbGRCcXFhcTBJYjdNMUVDS19BV2xQQ2g1MUxZUnBNSkVBdjFVNjdDUGxFaFFYa3B0MDMzNWUxQ3d5dEE2bGliWU9yM1JIYTBWMlpqaHFxc1BkNHpUa0RiNnVubzU3cUtEQ0VNQWo4RXVn",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZllLRXZuRm1Fb2l6a3FHcXlIQ1N4UUZldGQ4N3RUTzZjZnptS2N0Y2tReWhYT21ZdzdPY0RhSG1LVGtVc3djMjhoRHE1UXhzVWdodkVhWTVROWJKSjZKTnNmbEZpNnlLT0dCcnhpR3pCT2pkZDlSdjZIQ3I3SFJESnpWLVBFYmlRZlE3WC1CX1B1OWgwcm5RVlhuWGdZTzI2TzE5UA",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHRIa3Zsb0dBbm5wTkFLRXo2UWtDb1FPa3ZENHJxbFN3NnpreVpJc1dpOS02bVhId09WajRIcm1DTHBRV3ZZUEVOSVlLc0owU3FCaGVyU21aQlJFdS1oZjAzbTdCYW8xOVJ0QjA3QS14VDR5VEs5RUdRUW1sOEhlY25leXZsSml6YWc3R1JqNVBHUlhOaE4zQ3BkS0NSUXJvLXBRRHl3",
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGV1b2tOUE5YRmRYVVlwZG8tMC16Q2xDZUFCQmZwbkJBRXRXeHg4NjFET25EdHE3YVVuZWcwZzFId2hnVU9zcXotZHRuVFROR1RrNkN0cnVWaWM0SXlSWnU5cVVOZG91ZDZua2ctQUtOVU85NmVkdl9xbm5hQVlDTWFVOVpXN3J2eU5VVWlkUlA1bVlGYXR1amdpWWpkS2FyU2p1N2t3",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeEdkYnpfRzgzNHE4MkRMdm93MzhIckJmOW1XQXZwVGR5ajFvTmFSamlUT1lBaDUzWE5YWndZN3pnbWg2c19SMjNJdDhzT2pHdUZNOE5sTVE2RVJ6dU0tV3ZOWE9ZMS01UFZRRzNJOHc3eUtBM2FNd244UnJUTU44Q1R0bHBxVXhyMW52em5SdnZ3czNxeUgzRmtfZkJvX3dwMHRYRjZTRHhMcmEx0gGrAUFVX3lxTFBENi1tSFVRWVFuVDA4M3Z5T28xTTNoVkV2Yk1oUlN5eDgwUF9vbXpvZWZqeVVZcGo3ekVRamdDOW1GQjJDck9BellhV21JZmRJZDg5dEpBbkFOUGMzRXQ1UjA1V0pOQng1emdVc29zbzBmcEI3Q3Z5UF93NFFST2RHNmtMSU5DVFJTYVdJQVowajJwaTFvZ1c1LVYxcU1YQnd6bjVFcl9rU3F3TQ",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOGpWc2xiaFFoMkREeHVhOVd6WFlQXzJYTFpIR2dmQTFQSTN3Um9kUGtqNkZUdC1CSWhlLUVLSjVJdlZ3SWI5aEhrblREX3hoOVdUX2pkSGpNRlhsZjU0SWp5U0twRS13dnpMTVZ1ellPWWFBU0pOTTZuTEF0OW5SV3FQX3JDRWNoTlo4TnlZR0hWNE5GUVhuZU5kMlhsenJobTlnSE8xYmd5eC1q",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmxyLUZUOVV6MGxsYjFYUHhuR0Z0OUtLSGRCT0g3QUI1QXotaDF0cUJ0RmJiTXFLSFNrSmlSa0psaU1VdWJOZDhNQ3ZyZzBWUzUzaDZ3b1ZBZUdGOC1Bc0VJZTFxZ1Bvb2JiZmZfVjBjOXdaVjBIcm5LSFoxR3FKSTdOUWpPTldqS1dzWDF4QzBjVm1jcFcwZFl4WjZlQjZpV0hHLVJTRFZrS2Nfb1E",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSWRHZ3RZdHFZMUhwODRKS05WY0JIc1pIVlZUOHFYX2pWYWVGekhWd0NzOEhHNGpVNHF1OTBVZkdwc0h2RV9NT2Rfa2NQdlAtM2sySFNDejB5V3UxMGlCS3F2U0FLZ3BmQ20tZGdXLWh6N0tqLVc3VGdxeUdSZFV0RXRqTXFfSlNUOElJYWhVTnpodGVrcjZmcXZHdW9TX05kODF1NlBsNzhzcUNCRkY2OHJmQmY",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSjJRS3BVUzBjLVMzOTRTR29BN3ViUWZBSk91bVZNMkFCV3pkWmcyN2RuLUhJa01mWWdEczV5dmxfekR3OXd3WUw5ZHhSSzhMRm9Qc3hBS2E4SnRNREhiWmRMdzBybDFHeUFocU1vZUJOTllKT3BMNHNwODdMZ2N0WkE5WVFqcVB3TV8tTkFuLXpUaFZER3FtRmNDMjZaNG5JZkNsVUhBcVRNUWdJd2EyZXZLWVFFdw",
@@ -59,39 +59,10 @@
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR3Y4T0pLMzZxeXdXRnJvbFR1TGhtQ0RsVjV3djZfbFBJdkpNR0x2NncybnNSazBKNHRNcEdUYmRaZWJVUVdOQjQ2bTAtVzFIdkd6RkhVZjg2bmRuQXA4NU1iX3d4MGc1Q0RuS0h2c3gwaUVuS0ZTd0E5eDM4d1liS0hjS1RkbmpCYkFoSHVpR0tHb2ZUX0pnaGZ5dkJyOEtnby1PRjJ6a3JEamF1ZnhsazI1aUtmMUhNUTRQWlpOeElGbjc1V2c",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ0h3cW9BMTJWdFhhRXA1WVlCbTlEZ04wTkR2RmlONEZjOWgtc09pWk9yWVZyLVJYRDJDdElUZEpYYlJ6Vm9BQWxEb2lvVTc3eXVGQ3VRZ3QweEQ4WFZHeS1YTkltSk04N25oLTVDMVRYM091T1V0RWZXSG1LaERLQUt1TTJpUlo4UnRpaWdqTU4xTVYwZWNrSEM4aUN2RFdGMEl2U2Vpb0xtcmJlT2ZYbWxKcnh0Q1hfMmZqTm5oa1FienBYZU9JUQ",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFRRQUtJSDMwemp3Z180ZWxTeGlpcUpFSl9HNDJUOHRWZnNPMUFBTndvSFVFSmxSSENTRE5GZXIzWndEV2k5dVNkeHY3TFl1U2sycmYzMnJWeXpHUXoxY3RxOHpTNmV1SDdRSWlFVWh2NU5XaW9uSWh6bElFc3dTbS1ZTkwyeERIMERfTGJ1aTExNkJQMWlsWU00cWtVVVVtcEN3OF9ITmhMXzExdjFMOVhjMGhBdFpqMHNYZ0p1R1d4RVpkMENCQQ",
+    "https://twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba",
     "https://twz.com/news-features/were-cubas-drones-really-a-threat"
   ],
   "recent_posts": [
-    {
-      "title": "India launches nationwide FTA outreach drive on Jan 5",
-      "original_title": "Centre plans nationwide FTA outreach drive from January 5 to boost exports - The Economic Times",
-      "summary": "Центр уряду Індії розпочне з 5 січня всеукраїнську інформаційну кампанію щодо вільних торгових угод (FTA) з метою підвищення експорту. За планом, ініціатива охопить різні регіони та галузі, інформуючи учасників про існуючі та майбутні FTA, що має сприяти збільшенню зовнішньоекономічної активності.",
-      "source": "Глобальна торгівля, СОТ і торговельні угоди",
-      "publisher": "The Economic Times",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbVVpeGRFTlRUZU1ES29NNmxLTXpDT3FfMm5nXzFGaFU5QV9ZUjVUM04xdERodFhJbUxyem5sZWhISEszYVYwU1hHWjRwYzhfUnhfTjZuVVJBaFZnMExXNFRsT0w2V19QcDRnVEpGV1cxdGc2aTdyXzhsRDdYaVMtamRnRU1Gb1RjS2FRdldZQVZhMjVsSzlZbmZQMFBiaUktWTlRR2lWYzBITnM4N0laUnhJN3NGdjB1MU12bkR2Z2ozN0w0eEZMWUJrS1ZDZVhYUGRkN1dIQllpOE5vdjBCWW9KYjYzR0F4V0I00gHwAUFVX3lxTFBZck1Odk95aTU1RXBDdVc1Q1h1M0V3UUJmVmhuOTVDX2w3RFVEOFpPZG9Nanh5SzBBTVpEbS03bkFTQ2dZcmFYWk8wVXZmcWhQb21WT3ZWWHNDSVRzc2ZaUlJlMC00d3NYRWREZzBrWHJaTkQtb2FnTkc1NUxWQWJXeGRGNTBNTjNPVE5iOVJTUkY2SmpZRktqVHVQOXhFU3RuM0taQkdhTFdCQ18tZFd5TmdjampoaDV3M1R1Q0pDTlg3NHpsUHB2WnBOLUdNend0VE53U1hSOFVFVHFVN0NGOVQ5RUxPMWY1ZFpISHFFWg",
-      "published": "2026-12-27T08:26:03+00:00"
-    },
-    {
-      "title": "Прибутки китайських автопроизводителів впали на 28,5%",
-      "original_title": "Chinese automakers’ profits fall 28.5% despite exports — Der Spiegel - UA.NEWS",
-      "summary": "Прибутки китайських автопроизводителів скоротились на 28,5% незважаючи на зростання експорту, повідомляє Der Spiegel (UA.NEWS). Зниження прибутковості свідчить про тиск на галузь, хоча експорт залишився стабільним.",
-      "source": "Китай · макроекономіка та монетарна політика",
-      "publisher": "UA.NEWS",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHRIa3Zsb0dBbm5wTkFLRXo2UWtDb1FPa3ZENHJxbFN3NnpreVpJc1dpOS02bVhId09WajRIcm1DTHBRV3ZZUEVOSVlLc0owU3FCaGVyU21aQlJFdS1oZjAzbTdCYW8xOVJ0QjA3QS14VDR5VEs5RUdRUW1sOEhlY25leXZsSml6YWc3R1JqNVBHUlhOaE4zQ3BkS0NSUXJvLXBRRHl3",
-      "published": "2026-12-27T08:40:22+00:00"
-    },
-    {
-      "title": "India trade deals could add $6.6bn to exports by FY31",
-      "original_title": "India-EU, US And Canada Trade Deals May Boost Exports By USD 6.6 Bn By FY31: ICRA - Mena FN",
-      "summary": "ICRA прогнозує, що угоди Індії з ЄС, США та Канадою підвищать експорт на 6,6 млрд доларів до фінансового року 2031. Це збільшить дохід експортерів і покращить зовнішньоекономічний баланс країни.",
-      "source": "ЄС · торгівля, угоди й економічна безпека",
-      "publisher": "Mena FN",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOGpWc2xiaFFoMkREeHVhOVd6WFlQXzJYTFpIR2dmQTFQSTN3Um9kUGtqNkZUdC1CSWhlLUVLSjVJdlZ3SWI5aEhrblREX3hoOVdUX2pkSGpNRlhsZjU0SWp5U0twRS13dnpMTVZ1ellPWWFBU0pOTTZuTEF0OW5SV3FQX3JDRWNoTlo4TnlZR0hWNE5GUVhuZU5kMlhsenJobTlnSE8xYmd5eC1q",
-      "published": "2026-12-27T08:44:53+00:00"
-    },
     {
       "title": "Українські ракети FP‑5 «Фламінго», «Нептун» та FP‑7 вразили завод «Електродеталь» у Брянщині",
       "original_title": "«Нептун», «Фламінго» та FP-7 уразили завод комплектуючих для «Искандер-К», Су-34 і Су-35",
@@ -383,6 +354,16 @@
       "published": "2026-12-28T08:00:38+00:00"
     },
     {
+      "title": "Навантажувальний роботизований комплекс Protector отримав бойовий модуль Sivalka VM7",
+      "original_title": "З логіста у РСЗВ: НРК Protector отримав бойовий модуль Sivalka VM7",
+      "summary": "На замовлення кластера Brave1 компанія «Українська бронетехніка» інтегрувала до важкого наземного роботизованого комплексу Protector автоматизований бойовий модуль Sivalka VM7, що замінює ручний пусковий пристрій. Модуль дозволяє вести вогонь ракетами 57–80 мм на дистанції 9‑10 км з кутовою точністю до 0,1°, а під час стрільби забезпечується стійкість завдяки висувним опорам. Це перетворює логістичний робот на універсальну вогневу платформу, здатну підтримувати піхоту на передовій.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/z-lohista-u-rszv-nrk-protector-otrymav-boyovyy-modul-sivalka-vm7",
+      "published": "2026-12-28T14:28:29+00:00"
+    },
+    {
       "title": "ПАР висловила солідарність із Кубою після ударів США по Гавані",
       "original_title": "South Africa expresses solidarity with Cuba after US airstrikes on Havana",
       "summary": "Південно-Африканська Республіка офіційно висловила солідарність із кубинським народом після того, як Сполучені Штати здійснили атаку на військово-морську верф у Гавані. У понеділок Преторія виступила із застереженням, що ці американські удари спровокують нестабільність та кризу в регіоні.",
@@ -401,6 +382,16 @@
       "channel": "miltech",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdllFeU5KeHNsTDVfWHlvOUhIQ2ZHb3Q5MTM3TDFEd1F6VXR2dzZCNDdjNm9TV19ReGRCUm9wdi1saXRsZjV2UC1WQkNIYVNJRUZlclVQSG1OU3BObW1qSlhWSkVTeE9sck9PM1ppX283Q0hzQTFmWmFyWEJVXzFHWEVFV19yZzBNbGRXeFVqSGFrbk5lQkc0RVdKUWE5NnAxdi1KYV9LNjV3WksxM0Y2QXdOSTlXT25ZUUU4bG5Zbk9pZElCbVZFRDRpUDJhQjhP",
       "published": "2026-12-28T14:46:00+00:00"
+    },
+    {
+      "title": "Батон Суперстар: український дрон пройшов кодифікацію, дальність 80 км, Starlink",
+      "original_title": "Зі Starlink і дальністю 80 км: в Україні кодифікували дрон Baton Superstar",
+      "summary": "Компанія Edrone отримала кодифікацію для нового безпілотника Baton Superstar, який оснащений терміналом Starlink і має дальність польоту 80 км, тактичний радіус 40 км та витривалість 55 хв. Корисне навантаження становить 1,5 кг, а дрон буде доступний на оборонних маркетплейсах Brave1 Market і DOT‑Chain Defence, що дозволить підрозділам швидко замовляти його для розширення розвідки та ударних можливостей.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/zi-starlink-i-dalnistiu-80-km-v-ukrayini-kodyfikuvaly-dron-baton-superstar",
+      "published": "2026-12-28T14:58:52+00:00"
     },
     {
       "title": "Куба розірвала дипломатичні відносини зі США після американського авіаудару",
@@ -581,6 +572,26 @@
       "channel": "miltech",
       "link": "https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview",
       "published": "2026-12-28T20:00:00+00:00"
+    },
+    {
+      "title": "Трамп погрожує новими ударами по Кубі після F‑35 бомбардування",
+      "original_title": "Everything We Know About The U.S. Strikes On Cuba",
+      "summary": "США здійснили точковий удар по об'єкту в Гавані, використовуючи винищувачі F‑35A Lightning і малодіаметральні бомби, знищивши безпілотну зброю, включаючи дрони, ракети та підводні торпедні системи. Президент Трамп заявив, що у випадку невдачі переговорів можливі нові удари та навіть зміна режиму на Кубі. Така ескалація підвищує ризик розширення конфлікту в регіоні та створює нові загрози безпеці США.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba",
+      "published": "2026-12-28T20:22:39+00:00"
+    },
+    {
+      "title": "Polymarket: нові акаунти ставили на успішний удар США по Кубі",
+      "original_title": "Polymarket bets placed before US strikes on Cuba, report says",
+      "summary": "За даними аналітичної фірми BETINT, 61 новостворений акаунт Polymarket розмістив ставки на військовий удар США по Кубі за годину до його початку, загалом поставивши близько 17 000 доларів і потенційно вигравши 143 000 доларів. Це свідчить про можливе використання внутрішньої інформації про плановану операцію, що підвищує ризики витоку військових та розвідувальних даних. Подібні випадки підкреслюють необхідність посилення моніторингу та регулювання платформ передбачувальних ринків у контексті національної безпеки.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says",
+      "published": "2026-12-28T21:12:53+00:00"
     },
     {
       "title": "Чи були дрони Куба справді загрозою?",

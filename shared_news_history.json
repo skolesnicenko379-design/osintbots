@@ -17,6 +17,7 @@
     "https://defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says",
     "https://defensescoop.com/2026/12/28/us-attack-cuba-alleged-drone-facility-gen-dan-caine",
     "https://defensescoop.com/2026/12/29/army-solicitation-mshorad-increment-4-air-defense-system",
+    "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack",
     "https://gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december",
     "https://militarnyi.com/uk/news/chekhy-zibraly-143-mln-yevro-na-rszv-dlia-ukrayinskoyi-rozvidky",
     "https://militarnyi.com/uk/news/finliandiia-zakupyt-antydronovi-radary-pislia-intsydentu-z-rosiyskoiu-kh-101",
@@ -31,10 +32,8 @@
     "https://militarnyi.com/uk/news/z-lohista-u-rszv-nrk-protector-otrymav-boyovyy-modul-sivalka-vm7",
     "https://militarnyi.com/uk/news/zi-starlink-i-dalnistiu-80-km-v-ukrayini-kodyfikuvaly-dron-baton-superstar",
     "https://navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium",
-    "https://navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeVVQQmpsUDRUSnRWZUppZXp1WmZ4NWFXYkNILUNGWEo2NVQ5TjZQLVYwTWoxN19yNVFHVGljbjFwNlYwb3F0X3BBOXNvLXBhS2hnTS1qQjl6bUtCcnExRDdzZGNuQzdudnZjZGJZejd3aVVzcGR5Nl9GaTJQVVVlLXBiYlhNN0VtT1FHTzBRMjNWYTNlekpNNnd6d3FjTGJpQmM2eW9FczhlSF9DNjg0bGNnVjNnbnBRRzRiYzJqb1VRaTNJZXlLRnVhT1poVXVY",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdllFeU5KeHNsTDVfWHlvOUhIQ2ZHb3Q5MTM3TDFEd1F6VXR2dzZCNDdjNm9TV19ReGRCUm9wdi1saXRsZjV2UC1WQkNIYVNJRUZlclVQSG1OU3BObW1qSlhWSkVTeE9sck9PM1ppX283Q0hzQTFmWmFyWEJVXzFHWEVFV19yZzBNbGRXeFVqSGFrbk5lQkc0RVdKUWE5NnAxdi1KYV9LNjV3WksxM0Y2QXdOSTlXT25ZUUU4bG5Zbk9pZElCbVZFRDRpUDJhQjhP",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbzJ2XzRmRzRMOVJvUzZVaTRzNFYtS2VmUXBlYmhnU2p4QW5MMTdkMjlpSDdsRy1qRDV5MmdzQTRZMTdBUmRtUzZMQ0oyOTVJRU1MWlFLTG12VDdQM2l4Qjl2Zi1aT0JXNDVZYXFZVUNyRGw4SzdPR2VxSjVQRUJnbzZJbVZ6U2dNTWpwVUJmTTE5U1NlbFlaOGMza1lnOEdaSGFmUk5IQlJGNTFtZ09PdGs0WFdwWG1kNTFNZWNqQzBaYkxZUDVFczJpRGZKVjhqZ2c",
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVWgwM19PekdhVU1wcWdxeVNyNDRhSVJxV2tsUUVHZWFYcU82Sjg1MGtPOXByYk4zQzNoUEdYMGpjVmVJR1hpM2o0czdXbnkwT3ZiN1hCTmFlMWd5TllrdDlral9MUVNCUTBtaVV3dUxXZnRjdjlUOFlWVlRwR3ViQ2lBelZfeFJXajFOVmR2bVg4NFBQdzlpYjdHT21YOFFkVzVWbk9nZ1Q0MWp1Yjhhc190blVRM2JOeTZydzNHajg5VnFxLVVMb3dHZ24zN3hlZ3ExYzhiWS1IZjg2",
     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeERsdWVVczE5cVIwR29GRE5yaGVCUVdtWnFiMWpxb1prYlRJV3FjZUFUVDJUVXJYRDM0dkVRTDZ6cDlxSkZXSmpHa1hfM3RHeHlyNTRoR1lYcldUYXlCUjBzeXJFMXpiSHplOEVYcUlDaTd6M3p5SjJYMXJScG1oVDY0cWgzb0xEeXNNVHpTY3dQX2FxaTFGQ3I4RnN3LUdJVU9BVnI4ZkxaQ2V4R2RHX2kxRWhhR2dqSDFoeWQxNHV5aU4xZ2RPTUhEa0VHblE4SUN0bE1HelBOYnd1RXow",
     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdXpnbGNIdE41UktERW5iUUlwakU5aXdWSHV2Z3c4dHVpWnhXUG5yUlUwV0l4RjNsX2c0MWQ4ZFBOUjFBVFA3dlpad2ZpS281cFAwWUdKcWZzSWc5WlVpZk45Rk5XcWlxdHFodFdYRWRYdGRYUWZ4b04tMTlTelZmTU9rckFtRGwyY3FKNjJYM3JVdkF3Q21YSGcxSWw0TnpvSkdYYjdUWjNNYzhHRUNfalJmMkJHYklnem9uZF9JTzVjVWU0RDE1bjAzWHlMQm1Gc3g3TFBhblN0eE9qSHFYT093",
@@ -69,6 +68,7 @@
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR3Y4T0pLMzZxeXdXRnJvbFR1TGhtQ0RsVjV3djZfbFBJdkpNR0x2NncybnNSazBKNHRNcEdUYmRaZWJVUVdOQjQ2bTAtVzFIdkd6RkhVZjg2bmRuQXA4NU1iX3d4MGc1Q0RuS0h2c3gwaUVuS0ZTd0E5eDM4d1liS0hjS1RkbmpCYkFoSHVpR0tHb2ZUX0pnaGZ5dkJyOEtnby1PRjJ6a3JEamF1ZnhsazI1aUtmMUhNUTRQWlpOeElGbjc1V2c",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVlCdnA0YmFnOVYxT0FRWVktSElfUnBWZFpCckdEZHhNRENWRldMbHZ1RWFkd2R2VElFNnVCY3BNakh0SnNtaDNDOVR1TWc3MUhPSVozZjM2bm4zTUR1Y2ZNcmV3QW1uV0RWbnRYVWF2c0JuWjNhcVZMZFpfTmxNdnFrQnZkY0JyY09XWGMxamlLMFg0SEhaUURnTW1TaHdJYVY0aUlEdzZkaERDSm9iZS1GbmRmdlMtLTd5NTVuZUV2OVlXb2R5dHV3",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY0wzYlBzVnlNekRiN3BUMnlEdmFRSEkydjFwVVJlZTQ1MVF1UHJBcG11Sld3ZmZsTVZoOFZxN1FsOHJyMXZkdnJyMTA3Y2g3WDlMMXVNakk5cHc4SnBGTmZSc2wxNlBoa3JpNHlVaWdYYk5HeW15RFpHOV85N3BXRUJzZE9sQXNQYV9NYnBhUjFCNnVaQW55bWpqRXdlY3cxU3VRV3Nrd2pOak9DTENhWUgyMk9lamdjNW03TkZRVjFUeXhFM1JxcnMyS3A",
+    "https://theafricareport.com/440766/ethiopia-brook-taye-the-dealmaker-running-the-states-9trn-birr-portfolio",
     "https://theafricareport.com/440791/calls-grow-for-abiy-to-stop-rapid-support-forces-militia-from-attacking-sudan",
     "https://twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
     "https://twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
@@ -76,26 +76,6 @@
     "https://twz.com/news-features/were-cubas-drones-really-a-threat"
   ],
   "recent_posts": [
-    {
-      "title": "Філіппінський флот провів випробування мінного загортання біля Субікової затоки",
-      "original_title": "Philippine Navy Tests Minelaying Off Subic Bay",
-      "summary": "Під час навчального маневру Exercise Pagbubuklod філіппінський флот здійснив мінне загортання у Субіковій затоці, використовуючи навчальні (пусті) міни, випущені з патрульного корабля BRP Waray. Це демонструє здатність ВМС Філіппін швидко розташовувати мінні поля для захисту архіпелагу та підвищує готовність до протиморської оборони. Подібні навчання дозволяють відпрацювати тактику розгортання мін у вузьких морських просторах, що може ускладнити потенційні агресивні дії противника.",
-      "source": "Naval News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://navalnews.com/naval-news/2026/12/philippine-navy-minelaying-subic-bay",
-      "published": "2026-12-28T09:28:37+00:00"
-    },
-    {
-      "title": "Куба має лише п'ять МиГ-29 та С-75 на шасі Т-55 і С-125",
-      "original_title": "Куба має лише пʼять МиГ-29 та С-75 на шасі Т-55 і С-125, то ж не дивно, що там не збивали F-35 - Defense Express",
-      "summary": "Куба володіє лише п'ятьма винищувачами МиГ-29 і п'ятьма зенітними ракетними системами С-75, розміщеними на шасі танка Т-55 і ракетної установки С-125. Через обмежену кількість та застарілий стан техніки, F-35 не змогли ефективно атакувати ці цілі. Це підкреслює слабкість кубинської авіаційної оборони й важливість модернізації.",
-      "source": "Defense Express",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbzJ2XzRmRzRMOVJvUzZVaTRzNFYtS2VmUXBlYmhnU2p4QW5MMTdkMjlpSDdsRy1qRDV5MmdzQTRZMTdBUmRtUzZMQ0oyOTVJRU1MWlFLTG12VDdQM2l4Qjl2Zi1aT0JXNDVZYXFZVUNyRGw4SzdPR2VxSjVQRUJnbzZJbVZ6U2dNTWpwVUJmTTE5U1NlbFlaOGMza1lnOEdaSGFmUk5IQlJGNTFtZ09PdGs0WFdwWG1kNTFNZWNqQzBaYkxZUDVFczJpRGZKVjhqZ2c",
-      "published": "2026-12-28T11:40:00+00:00"
-    },
     {
       "title": "Від конгресових розслідувань до нового командування дронів: огляд 2027 року",
       "original_title": "From congressional investigations to a new drone command: 2027 preview",
@@ -815,6 +795,26 @@
       "channel": "miltech",
       "link": "https://twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
       "published": "2026-12-30T00:35:11+00:00"
+    },
+    {
+      "title": "Радбез ООН обговорив удар США по Кубі на екстреному засіданні",
+      "original_title": "US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack",
+      "summary": "Сполучені Штати на засіданні Ради Безпеки ООН у вівторок захистили свій повітряний удар по Гавані, заявивши про нібито зростаючу військову загрозу від Куби та розробку ударних дронів неподалік від Флориди. Росія та Китай, які ініціювали екстрену сесію, засудили операцію як незаконну та неспровоковану. Представник Куби відкинув звинувачення як хибні. Генеральний секретар ООН Антоніу Гутерреш назвав удар порушенням міжнародного права, а представники Великої Британії, Франції та Німеччини заявили про відсутність доказів для виправдання дій США.",
+      "source": "MercoPress — Latin America",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack",
+      "published": "2026-12-30T06:04:00+00:00"
+    },
+    {
+      "title": "Ефіопія та Dangote Group підписали угоду про будівництво заводу добрив",
+      "original_title": "Ethiopia: Brook Taye, the dealmaker running the state’s 9trn birr portfolio",
+      "summary": "У серпні 2025 року в Адіс-Абебі Брук Тей підписав промислову угоду на суму 2,5 млрд доларів США. Прем'єр-міністр Абій Ахмед та найбагатша людина Африки Аліко Данготе були присутніми на церемонії. Угода передбачає створення комплексу з виробництва карбамідного добрива в регіоні Сомалі (місто Год). Частка Dangote Group становить 60%, Ethiopian Investment Holdings — 40%. Розрахункова потужність заводу сягатиме 3 млн тонн продукції на рік.",
+      "source": "The Africa Report",
+      "publisher": "",
+      "channel": "diplomacy",
+      "link": "https://theafricareport.com/440766/ethiopia-brook-taye-the-dealmaker-running-the-states-9trn-birr-portfolio",
+      "published": "2026-12-30T07:00:00+00:00"
     }
   ]
 }

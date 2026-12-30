@@ -23,8 +23,8 @@
     "https://militarnyi.com/uk/news/kuba-rozirvala-dyplomatychni-vidnosyny-zi-ssha",
     "https://militarnyi.com/uk/news/kytayski-korabli-proyshly-za-120-km-vid-iaponiyi",
     "https://militarnyi.com/uk/news/rosiia-ponad-2-tysiachi-raziv-pidminiala-gps-brytanskykh-reysiv-za-rik-the-telegraph",
+    "https://militarnyi.com/uk/news/sbs-stvoryly-vlasnyy-naukovyy-instytut-vin-formuye-zamovlennia-ta-akumuliuye-tekhnolohiyi",
     "https://militarnyi.com/uk/news/sbu-maye-vykonuvaty-kontrrozviduvalnu-ta-operatyvno-boyovu-robotu-a-antykoruptsiiu-zalyshyty-nabu-poklad",
-    "https://militarnyi.com/uk/news/ssha-atakuvaly-kubu-ta-pryhrozyly-novym-napadom",
     "https://militarnyi.com/uk/news/ukrayina-ochikuye-vid-rumuniyi-rakety-patriot-dlia-perekhoplennia-balistyky",
     "https://militarnyi.com/uk/news/ukrayinski-nazemni-drony-ratel-otrymaly-povnotsinnyy-avtopilot",
     "https://militarnyi.com/uk/news/vms-ukrayiny-znyshchyly-rosiyskyy-zrhk-pantsyr-s1-na-mysi-khersones-u-krymu",
@@ -46,7 +46,6 @@
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjY0kweG5ySldUQ0t2X1ZOTW41VmZxaTU1MVJKN1g1Ui1ZMUU2SkhJeE5uZ040R29La0pUdXVpaXI1NkpUQUh6UUJFUUNtdDMzZ3FMbGFnSjNhdk8xdkZXR3MwONIBaEFVX3lxTE8yeVRsbVozSVl2aUlHNDRyQkJTTkptZndZZEp4dmM3ZHM5a01xNTl4c19BRkd1SUkzdVlZWXh4eGRYSGpvQW9LNUNmSWNFVUVUU05DOFZub3ZyT3lkb1hCTndsZTFhRGFl",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpdmN3ZFVIZEwxUkk3Z2hyaUo4SHhHTUhwYnduYTB1cEFuNWZkTzVYZm5FWEhFUWVyN1JBYlh6MjRoSmFMRlN1Nkc3RFhZUW5FRUgwRENaZG1VUTJ3TzhvdkRVMEtmNzg",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE44d1N3elBxcWFrbmxqcXVKMkYzdVJYNGhuSkp1cEVORWdBeEpOQlFfNXl5cGRPcWViVEVJY3JKSW5nRUhSaWR0TlZONk5iUXlvSi1abjl0Wk94UERqTk1PckIwZHE0bmdRR3c",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE81QWw0VmxxVFU0UGlYdDJ1UXVMYkVxY1dKb0VfcFpmeXNpRzdNS2M5LUQ0X1F6X0hhbEo1bjRpdHY0eDVQNlp5STNKMWZfQklUMjNaQWc4UENhU1hnSC05S0k5Mk1tZlpwQy04Ug",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VUzBVRmtFYlZMWTNnQ244MGhvVGJfckRuLTVRbDBHcG14TFJmSS12M2JJN3FJVl9kZ3NTaGprdUdxWUtoTzZvMXA0MTVGQmpHUTltRkF6cHBYN2JNSTBYb2JnMktQVV82U1NXRlRLNGNPOEpf",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE05LUo4MXdnN1AtSlRSekV6ZEE3SUtZblhYRXFxYXI4UEE4eUo0TFJPeWcwYUQ5N1FqWWdDYjJucmZjajZacEEtVmRuTHMtSkowUjVGTm1taVZCUk5BeDZFcUNkVXNWSzQtNGV0SnFDQkxpSHdMTXc",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb2dCOGc0THF5WjdiaE1YbGxhYTBCYmw1aFBrZElHTEVVa0xvN1RXWUlCWE4tQXUtbk1zVC1NS29IRVRKM1ZRTVdVLUJWSlNISnY2TE5QVmJOSDVKRE92ZEt2a19HUXNzYWdFYWF0R3EtY1dNRzhmN0pxLTV4RjhVTg",
@@ -55,14 +54,12 @@
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYklOSGZmWHkxZlROXzltTjF0bWlpMHJiV09RTUN5MWZCcUVmZmtGRXV2aGVESENvc3FpdnV4QWE5TnVQNENWYVRaMHlQMXBDR1MyejBxX3NVd2EzdzNUVEhtNWVnbW54ZU9hM002V3pGY2Ftdkg0b21xRGVaV3MzY1ZreUZTR1czc0VtbVlzN2s0NERyRVJNaF80VTlpM2M",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWHlfWHBsREVBS0lqLUp3RDh4YnY3YTF0Y3FveXlxeGJBRGxJVXNPSkE1R0VncGZLSjh5ZnhISXV4OFVFNk0zVUh1aktpQkc2T1EyY0hxclEyS29lWXVZa19RTUFRLWludEt5cVNGX0dERWg2Wl82X002TzBPczgyUVFuWmV0bFRSODUxdVZoSGxZb1VOZ3BWRGM5MlNlZGUt",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUGpjY0c3QkR5SGg2SzFsQ1hQbl9SLVR3b3E2RE5ZMjgyOFYwOFdhR3J5aTlrY19TVDMxbGRCcXFhcTBJYjdNMUVDS19BV2xQQ2g1MUxZUnBNSkVBdjFVNjdDUGxFaFFYa3B0MDMzNWUxQ3d5dEE2bGliWU9yM1JIYTBWMlpqaHFxc1BkNHpUa0RiNnVubzU3cUtEQ0VNQWo4RXVn",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZllLRXZuRm1Fb2l6a3FHcXlIQ1N4UUZldGQ4N3RUTzZjZnptS2N0Y2tReWhYT21ZdzdPY0RhSG1LVGtVc3djMjhoRHE1UXhzVWdodkVhWTVROWJKSjZKTnNmbEZpNnlLT0dCcnhpR3pCT2pkZDlSdjZIQ3I3SFJESnpWLVBFYmlRZlE3WC1CX1B1OWgwcm5RVlhuWGdZTzI2TzE5UA",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGV1b2tOUE5YRmRYVVlwZG8tMC16Q2xDZUFCQmZwbkJBRXRXeHg4NjFET25EdHE3YVVuZWcwZzFId2hnVU9zcXotZHRuVFROR1RrNkN0cnVWaWM0SXlSWnU5cVVOZG91ZDZua2ctQUtOVU85NmVkdl9xbm5hQVlDTWFVOVpXN3J2eU5VVWlkUlA1bVlGYXR1amdpWWpkS2FyU2p1N2t3",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1l5Mm9ZMVdEODlTbFBLeVdmc3lJSDRfNVZFOWxsdXZudmhZbmR0ck9IMFBCM1doemVjRzhlb2FILUM1djh3SmVHTlNvWVF0ZjRpYXdQdkNVMlpaWGNEb0ctRG11Wjd4bUhwRjR4ejR1N2gwYzRtdXR4LXdoU0tkUXhsWkFLSGdnRndOenlDbDN5U3pxdG5zOGF5VnQxMm1HMWUtMkFMWUN0Zw",
     "https://news.google.com/rss/articles/CBMiqwJBVV95cUxObVR6eXl2WWZOclZ6SHZhR09tT0J0NkZ3MzJKTWc3VXVqS3M2c1NleS1sVm84SS05Xy1Kc0lMSmNBVXFSck5MRjVTYVZ3UnBLQWQ5Ny1LZVY0bUk4dGlTV1owcTZFdWE1eFFiVnZMcE5IZ3R3VlJVS0NORHY0V19GTTdncll6OHBMdFpRem12eUpZMHFfYmdnek45enJMckVXM2g4YjFXc1ZVdmhuUEN5R1p3MU80aDlKQ3UwYWVId2s2c3g3aFJGN3l2RFdyNUktR2JMZm5QSFRjb3V2cFRiRFJ0LWxPSDNBWkpVM1RCLVVQWjBSVllYcF9CY2Z5clkyT3UtS1RLVFlmRS0zUUtHNGxxSWd0Q0ItQUgyOGY3WWFLNjhuejRUVzZHd9IBsAJBVV95cUxOeGdKVlcxRjJyVjJ3LTFYVGttdFV5R2JZc2ZoVmNYY3RBVDY5cVdyTlJqZllYY05rVF9WVS13M2V3U3VNenZxOXJ3RDhyaVhKcEVESFZJVmNTTkRmUkNwd1lOSDMwMlJrcUFna0EwdWN0bkMzQmQ0WnBjWHhONkVtOVNCOTlSMWpqN2RFRHRacF9UV1JaWHRSUEV5c0NwNklkOUxxVXhyNl9kRm84b3FTcEw5X2tZRFJaZXZjdEtTZGVDeU96a3JBSk9oQVAtUXVrWGVBakttNVFOa05nanlOTWRSNlBFVHVfci1OZnhaTUd0aXpGLUdYd2VBMUxWTlR4cnpGNC1KXzM1U2NMdzV6NDNTaHdpZEthSEtBcVlWckNWU3JoSG9vNE5PcXE2azZw",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeEdkYnpfRzgzNHE4MkRMdm93MzhIckJmOW1XQXZwVGR5ajFvTmFSamlUT1lBaDUzWE5YWndZN3pnbWg2c19SMjNJdDhzT2pHdUZNOE5sTVE2RVJ6dU0tV3ZOWE9ZMS01UFZRRzNJOHc3eUtBM2FNd244UnJUTU44Q1R0bHBxVXhyMW52em5SdnZ3czNxeUgzRmtfZkJvX3dwMHRYRjZTRHhMcmEx0gGrAUFVX3lxTFBENi1tSFVRWVFuVDA4M3Z5T28xTTNoVkV2Yk1oUlN5eDgwUF9vbXpvZWZqeVVZcGo3ekVRamdDOW1GQjJDck9BellhV21JZmRJZDg5dEpBbkFOUGMzRXQ1UjA1V0pOQng1emdVc29zbzBmcEI3Q3Z5UF93NFFST2RHNmtMSU5DVFJTYVdJQVowajJwaTFvZ1c1LVYxcU1YQnd6bjVFcl9rU3F3TQ",
+    "https://news.google.com/rss/articles/CBMirgJBVV95cUxNbTgzMU84OVFQbUZyYVNvbHVWOThHMHl5WXg5SmMxQ0VzaE9mNHotcWVOSWVvdEdDTkNtZ3ZHVE9nMkdPX2dmVFljRXlIWUJyT01zS2U1T21YUjlBS284SnVfWTVhYlVuQ2JUa2tpQWxuT3ZJZzdlV05FemtxZGpYb1V2VUNaZE95SURhcVlmcUdOM2FIYjdNNzRUYTloOTFSR0hnUTRtd0JsS1czZXNBQ1hlU0hVdHplUzQtN2pKLWxzOTFielg1T2cxdFlseFUtQ0stcjAxR3VzUDB6Ny1mVEI5dE1yaE1ETThzTGxma1hrVjRPWWRpdTNLc3E3TmlEQ2NyTEVzaUk1ZDhjT3NRVGM5N2ZhZ2xodDFxYVlNSzZtcENnSHlSWVpwM3c5UQ",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3BmdXdSUkFseUVqVnZhaksySC1QUkdCMzBFVFpVZ2tBVkRSYmRnUGlhbC1xc3JNb1BBLWxaaURyRFhJRnZfNnBSc0JiVlEtN2FyaXM5M2Y4bk0tNTJRcFpXdmVmem9CMjlJLUptYkxLaEg0SF9TeUJJYU5HZFhpNlc1SXR0UHVIa1ZzS0FINk9SVkpxcldjMUZ3X2dpczVmQ2lwMDFFV0k5MHN4cjV0UWhEaw",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSWRHZ3RZdHFZMUhwODRKS05WY0JIc1pIVlZUOHFYX2pWYWVGekhWd0NzOEhHNGpVNHF1OTBVZkdwc0h2RV9NT2Rfa2NQdlAtM2sySFNDejB5V3UxMGlCS3F2U0FLZ3BmQ20tZGdXLWh6N0tqLVc3VGdxeUdSZFV0RXRqTXFfSlNUOElJYWhVTnpodGVrcjZmcXZHdW9TX05kODF1NlBsNzhzcUNCRkY2OHJmQmY",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV2dwc1ZUWWhLZlFNWDdYX0llSHhQWUJ3NzFOZTUyQXpycDdLY0tyaWltYWR2SmFua2R4QUI2TXlCdERDQXUxbmFUSDlaa0VFb1JQTXI4VTZGZV9zTm41V3NBU3RfVlAxbnk2WEpOdGRreEV1bVdmRUk5aktUTjQwcEprRm1Ya1JsYkRlUjhKVDFtNkJoRGY1Z1hUZUMtM2U3b2VHUzhaMm01aGtuakxIYXd1OTI5blBx",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOU9ocHczaDhSYVFsNGRVQndXWWtrRFlvU3MwMHVhY0tJcEtTaXp5MUIzdnN6NVJfdXB1YzlsbEVraHVyalh6b1k1WFJPTHFyMlNEVWRfUGwwU0RvZlBMa1BTNnJZMlRtejI5a3NsdEN2UGxfQkp3S3JsMjNxRzNwak9XenBpd05xRU55bTllX1FKTXliUWlwYnhsZWNQZUxsdzZvenZ2MmpEZnNQYlZSWkZwYVlnTkVs",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR1hSZkEwbjJYT0hnTFFvamxCU21TOG1KaU9URzFNbXloZkdCRmJzVGlMUlZzWjhOMFVUa2Jwczcwcms3dGh4SHM5bW9qSlM0NGpPLU1zQ0QteVBMaC1UU040X3h4X080VTJYNkpOTWpsRGk5R2J3NUF2UUpDemYzY242N3pkenZrVzZrdVpmcWEyS2dRU0lDTjBDeS1OQVhZX3FWT2FoZTloX0pZLXRRclcwZG52SDNmQ2c3MA",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWZXVlp3a0w3bm9NYmVxYjljNFpDc3VOVk8xd0pwdVo1OXJfZVhuMHZWMVE5YzJJY18yNzdKSzRZTU1NWW5MZjk5Vm0zRzg1WDd2TXdVYldxZzFsd2pQSTQ2aUh6R1RZOExwQ2JBcEx3Z2dBdy1OckhTY3Zyb21OT2xYVnktNXkyX19iV0lpQ1kxRkF0R09MYWFGZ2owTkZ0UXd6aXlNVzgwMXd0bmxFaHNqTExHelNMMUdVYdIBwgFBVV95cUxQZ3VnZnIwS2dXWDc5QXJYemRScTF4WUhGa1Nnc1pySVhtb2pRU2lYM2JOZmhLdUxNY0xtMUhjRFdhank5WURueXpuM0lheDhRaTZMczlNeEowUklqejlMODRIZjJhXzFaNUJqeU1ESW13aTJ3TUFIVnJ6ODRxdEcwejdwY0l0MjQyU1lFWE5fdzNFUDVKc1p0eFRIMkNNLTRhUzlONVpGX2N0WnI2bmo1eU5wNklKb2FBVDREejRrV1NMUQ",
@@ -70,74 +67,15 @@
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM3ZBa0NDYlpyM09CdU1neURFSDNIUHI0WGNQdjUzUTAtck56Rk9jRWd3cWpGV0hYWjNOUkpBRnBNbDd1d1NGRTFkRFpHcHl3XzAtUFBJXzlrRURqYjFnOWxmLXBaTVYwUFNoaGcwSnNnSVRHRWxDQktKdTFISWZadGtRNTZpcVI3MGsxczdLVzhlbjBaSDY1dk5NMHFrLWQ2S3BKNVBPS2FXY1d6TlFWckg3N2Z6QktQaExzYzFpWQ",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVXk2WnlDbFBBcklFZnpZZ1hvRjJxSmFUUklOeW1NZEJIbFJrbHNXU3dmMU8tZkJFNFdSUkptU3c1dXB0QXpWcVJjZmRPNC1sM1NMTU0tZm90NTB1SHoyZm1lY1ZZdmVtUEg5a29aeUJGdHhrTGVrcEdBcUNTakoxa2dnNmZSa19lc1NFLXpnQVczdG5lRXQ4NVdoQ0ZybjNJQ0Z4VE1oREN6REdTX1NJaG42aFJlbDQwS3VFX1BaZkFRZlFqeFE",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxPR3Y4T0pLMzZxeXdXRnJvbFR1TGhtQ0RsVjV3djZfbFBJdkpNR0x2NncybnNSazBKNHRNcEdUYmRaZWJVUVdOQjQ2bTAtVzFIdkd6RkhVZjg2bmRuQXA4NU1iX3d4MGc1Q0RuS0h2c3gwaUVuS0ZTd0E5eDM4d1liS0hjS1RkbmpCYkFoSHVpR0tHb2ZUX0pnaGZ5dkJyOEtnby1PRjJ6a3JEamF1ZnhsazI1aUtmMUhNUTRQWlpOeElGbjc1V2c",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ0h3cW9BMTJWdFhhRXA1WVlCbTlEZ04wTkR2RmlONEZjOWgtc09pWk9yWVZyLVJYRDJDdElUZEpYYlJ6Vm9BQWxEb2lvVTc3eXVGQ3VRZ3QweEQ4WFZHeS1YTkltSk04N25oLTVDMVRYM091T1V0RWZXSG1LaERLQUt1TTJpUlo4UnRpaWdqTU4xTVYwZWNrSEM4aUN2RFdGMEl2U2Vpb0xtcmJlT2ZYbWxKcnh0Q1hfMmZqTm5oa1FienBYZU9JUQ",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVlCdnA0YmFnOVYxT0FRWVktSElfUnBWZFpCckdEZHhNRENWRldMbHZ1RWFkd2R2VElFNnVCY3BNakh0SnNtaDNDOVR1TWc3MUhPSVozZjM2bm4zTUR1Y2ZNcmV3QW1uV0RWbnRYVWF2c0JuWjNhcVZMZFpfTmxNdnFrQnZkY0JyY09XWGMxamlLMFg0SEhaUURnTW1TaHdJYVY0aUlEdzZkaERDSm9iZS1GbmRmdlMtLTd5NTVuZUV2OVlXb2R5dHV3",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY0wzYlBzVnlNekRiN3BUMnlEdmFRSEkydjFwVVJlZTQ1MVF1UHJBcG11Sld3ZmZsTVZoOFZxN1FsOHJyMXZkdnJyMTA3Y2g3WDlMMXVNakk5cHc4SnBGTmZSc2wxNlBoa3JpNHlVaWdYYk5HeW15RFpHOV85N3BXRUJzZE9sQXNQYV9NYnBhUjFCNnVaQW55bWpqRXdlY3cxU3VRV3Nrd2pOak9DTENhWUgyMk9lamdjNW03TkZRVjFUeXhFM1JxcnMyS3A",
     "https://theafricareport.com/440791/calls-grow-for-abiy-to-stop-rapid-support-forces-militia-from-attacking-sudan",
     "https://twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
+    "https://twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
     "https://twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba",
     "https://twz.com/news-features/were-cubas-drones-really-a-threat"
   ],
   "recent_posts": [
-    {
-      "title": "BRICS планує створити Grain Exchange",
-      "original_title": "BRICS Grain Exchange: Why It Is Needed and What Could Change - African Times",
-      "summary": "African Times повідомив про обґрунтування створення Grain Exchange у рамках BRICS та можливі зміни, які можуть вплинути на торгівлю зерном серед країн блоку.",
-      "source": "Коридори · Північ–Південь (INSTC)",
-      "publisher": "African Times",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81QWw0VmxxVFU0UGlYdDJ1UXVMYkVxY1dKb0VfcFpmeXNpRzdNS2M5LUQ0X1F6X0hhbEo1bjRpdHY0eDVQNlp5STNKMWZfQklUMjNaQWc4UENhU1hnSC05S0k5Mk1tZlpwQy04Ug",
-      "published": "2026-12-28T07:00:53+00:00"
-    },
-    {
-      "title": "2026: Which Stock Markets Outperformed Wall Street?",
-      "original_title": "World’s Top-Performing Stock Markets In 2026 — Did Wall Street Keep Up? - TradingView",
-      "summary": "The article reviews the best‑performing global equity markets of 2026 and questions whether the U.S. market kept pace with international leaders.",
-      "source": "Китай · макроекономіка та монетарна політика",
-      "publisher": "TradingView",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ0h3cW9BMTJWdFhhRXA1WVlCbTlEZ04wTkR2RmlONEZjOWgtc09pWk9yWVZyLVJYRDJDdElUZEpYYlJ6Vm9BQWxEb2lvVTc3eXVGQ3VRZ3QweEQ4WFZHeS1YTkltSk04N25oLTVDMVRYM091T1V0RWZXSG1LaERLQUt1TTJpUlo4UnRpaWdqTU4xTVYwZWNrSEM4aUN2RFdGMEl2U2Vpb0xtcmJlT2ZYbWxKcnh0Q1hfMmZqTm5oa1FienBYZU9JUQ",
-      "published": "2026-12-28T07:11:00+00:00"
-    },
-    {
-      "title": "Імпорт в Єврозоні дорожчий: китайські товари втрачають дефляційний ефект",
-      "original_title": "Eurozone import costs rise as Chinese goods lose their disinflationary edge - Traders Union",
-      "summary": "У Єврозоні зростають витрати на імпорт, оскільки китайські товари втрачають свій дефляційний ефект. Це призводить до підвищення цін на імпортовані товари, що може посилити інфляційний тиск у регіоні.",
-      "source": "ЄС · макроекономіка та промисловість",
-      "publisher": "Traders Union",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdGV1b2tOUE5YRmRYVVlwZG8tMC16Q2xDZUFCQmZwbkJBRXRXeHg4NjFET25EdHE3YVVuZWcwZzFId2hnVU9zcXotZHRuVFROR1RrNkN0cnVWaWM0SXlSWnU5cVVOZG91ZDZua2ctQUtOVU85NmVkdl9xbm5hQVlDTWFVOVpXN3J2eU5VVWlkUlA1bVlGYXR1amdpWWpkS2FyU2p1N2t3",
-      "published": "2026-12-28T07:26:28+00:00"
-    },
-    {
-      "title": "Казахстан і Китай розширюють транспортні зв'язки",
-      "original_title": "Kazakhstan and China Expand Transport Connections - KarloBag.eu",
-      "summary": "Казахстан і Китай оголосили про розширення транспортних зв'язків між країнами. Це передбачає розвиток інфраструктури, що полегшить переміщення товарів і пасажирів уздовж спільних маршрутів, посилюючи економічну взаємодію регіону.",
-      "source": "Китай · економіка, торгівля й промисловість",
-      "publisher": "KarloBag.eu",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV2dwc1ZUWWhLZlFNWDdYX0llSHhQWUJ3NzFOZTUyQXpycDdLY0tyaWltYWR2SmFua2R4QUI2TXlCdERDQXUxbmFUSDlaa0VFb1JQTXI4VTZGZV9zTm41V3NBU3RfVlAxbnk2WEpOdGRreEV1bVdmRUk5aktUTjQwcEprRm1Ya1JsYkRlUjhKVDFtNkJoRGY1Z1hUZUMtM2U3b2VHUzhaMm01aGtuakxIYXd1OTI5blBx",
-      "published": "2026-12-28T07:32:33+00:00"
-    },
-    {
-      "title": "США атакували Кубу: знищено об’єкти, загроза новим нападами",
-      "original_title": "США атакували Кубу та пригрозили новим нападом",
-      "summary": "У відповідь на заяву президента Трампа США здійснили точкові удари по військовому об’єкту та військово‑морській верфі в порту Гавани, що, ймовірно, включало використання крилатих ракет або точкових бомб. Ці дії спрямовані на знищення програм ударних дронів і ракет Куби, що зменшує потенціал острова протистояти американським військовим діям. Загроза подальшими атаками підвищує ризик ескалації конфлікту в Карибському регіоні.",
-      "source": "mil.in.ua",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://militarnyi.com/uk/news/ssha-atakuvaly-kubu-ta-pryhrozyly-novym-napadom",
-      "published": "2026-12-28T07:33:28+00:00"
-    },
-    {
-      "title": "Зниження інвестицій у ШІ може знизити ставки",
-      "original_title": "A Cooling AI Investment Boom Will Send Interest Rates Lower - Morningstar",
-      "summary": "Morningstar стверджує, що охолодження буму інвестицій у штучний інтелект у США призведе до зниження процентних ставок. За їхньою оцінкою, скорочення капіталовкладень у цю галузь зменшить інфляційний тиск і дозволить ФРС знизити рівень ставок.",
-      "source": "США · макроекономіка та ФРС",
-      "publisher": "Morningstar",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZllLRXZuRm1Fb2l6a3FHcXlIQ1N4UUZldGQ4N3RUTzZjZnptS2N0Y2tReWhYT21ZdzdPY0RhSG1LVGtVc3djMjhoRHE1UXhzVWdodkVhWTVROWJKSjZKTnNmbEZpNnlLT0dCcnhpR3pCT2pkZDlSdjZIQ3I3SFJESnpWLVBFYmlRZlE3WC1CX1B1OWgwcm5RVlhuWGdZTzI2TzE5UA",
-      "published": "2026-12-28T08:00:38+00:00"
-    },
     {
       "title": "Філіппінський флот провів випробування мінного загортання біля Субікової затоки",
       "original_title": "Philippine Navy Tests Minelaying Off Subic Bay",
@@ -609,6 +547,16 @@
       "published": "2026-12-29T13:43:19+00:00"
     },
     {
+      "title": "СБС створили власний науковий інститут для розробки та експорту технологій",
+      "original_title": "СБС створили власний науковий інститут — він формує замовлення та акумулює технології",
+      "summary": "СБС заснували науковий інститут, який формує замовлення на нові безпілотні технології, акумулює результати НДР та розробляє законодавчі пропозиції щодо експорту. Інститут працює над реактивними дронами‑перехоплювачами, тактичними радіолокаційними станціями та засобами РЕБ, а також готує методики підготовки військових. Це дозволить швидше впроваджувати інновації на полі бою та створити експортний потенціал української безпілотної індустрії.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/sbs-stvoryly-vlasnyy-naukovyy-instytut-vin-formuye-zamovlennia-ta-akumuliuye-tekhnolohiyi",
+      "published": "2026-12-29T15:14:27+00:00"
+    },
+    {
       "title": "ООН закликала негайно припинити атаки сил RSF у Судані",
       "original_title": "Calls grow for Abiy to stop Rapid Support Forces militia from attacking Sudan",
       "summary": "28 грудня 2024 року генеральний секретар ООН Антоніу Гутерреш закликав до негайного припинення атак з боку ополчення Силь швидкого реагування (RSF) у Судані. За даними ООН, у регіоні Гедареф понад 200 000 людей, які раніше втекли від конфлікту в інших районах країни, опинилися під загрозою. Речник Гутерреша Стефан Дюжаррік наголосив, що подальша регіоналізація конфлікту матиме руйнівні наслідки для цивільних і загрожуватиме стабільності в Розі Африки.",
@@ -637,6 +585,16 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/ukrayina-ochikuye-vid-rumuniyi-rakety-patriot-dlia-perekhoplennia-balistyky",
       "published": "2026-12-29T15:45:12+00:00"
+    },
+    {
+      "title": "Чому Росії потрібен окремий підводний човен «Академік Макеев» для ракет Синева та Булава",
+      "original_title": "Чому РФ треба окремий 107-метровий \"Академик Макеев\" під ракети Р-29МУ2 \"Синева\" або Р-30 \"Булава\" - Defense Express",
+      "summary": "У статті пояснюється, що 107‑метровий підводний човен «Академік Макеев» розглядається як спеціальна платформа для запуску стратегічних баллістичних ракет Р-29МУ2 «Синева» та Р-30 «Булава». Такі ракети мають дальність понад 8 000 км і здатні нести ядерні боєголовки, що підвищує стратегічну стійкість Росії у відкритих океанах. Виділення окремого субмарино для цих систем дозволяє збільшити кількість одночасних запусків і ускладнити протиракетну оборону противника.",
+      "source": "Defense Express",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY0wzYlBzVnlNekRiN3BUMnlEdmFRSEkydjFwVVJlZTQ1MVF1UHJBcG11Sld3ZmZsTVZoOFZxN1FsOHJyMXZkdnJyMTA3Y2g3WDlMMXVNakk5cHc4SnBGTmZSc2wxNlBoa3JpNHlVaWdYYk5HeW15RFpHOV85N3BXRUJzZE9sQXNQYV9NYnBhUjFCNnVaQW55bWpqRXdlY3cxU3VRV3Nrd2pOak9DTENhWUgyMk9lamdjNW03TkZRVjFUeXhFM1JxcnMyS3A",
+      "published": "2026-12-29T15:57:00+00:00"
     },
     {
       "title": "Наземні дрони Ratel отримали автономний автопілот без GPS",
@@ -696,6 +654,16 @@
       "publisher": "",
       "channel": "miltech",
       "link": "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview",
+      "published": "2026-12-29T17:00:00+00:00"
+    },
+    {
+      "title": "Skorpion 2 замінює людей у інженерних місіях, підписані контракти Латвії, Данії, Німечини",
+      "original_title": "За рахунок чого модульна система мінування Skorpion 2 здатна витіснити із інженерних місій людину та чим взагалі обумовлені контракти Латвії, Данії, а тепер і ФРН - Defense Express",
+      "summary": "Система Skorpion 2 – це модульна мінна платформа, яку можна швидко розгорнути та керувати дистанційно, що дозволяє виключити особовий склад з інженерних робіт з мінування. Вона оснащена різними типами мінних модулів, автоматичним плануванням та інтеграцією з розвідданими, що підвищує швидкість створення загороджень і знижує ризики для підрозділів. Підписані контракти з Латвією, Данією та Німеччиною свідчать про її потенціал у західноєвропейських арміях та можливе масштабне впровадження у майбутньому.",
+      "source": "Defense Express",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNbTgzMU84OVFQbUZyYVNvbHVWOThHMHl5WXg5SmMxQ0VzaE9mNHotcWVOSWVvdEdDTkNtZ3ZHVE9nMkdPX2dmVFljRXlIWUJyT01zS2U1T21YUjlBS284SnVfWTVhYlVuQ2JUa2tpQWxuT3ZJZzdlV05FemtxZGpYb1V2VUNaZE95SURhcVlmcUdOM2FIYjdNNzRUYTloOTFSR0hnUTRtd0JsS1czZXNBQ1hlU0hVdHplUzQtN2pKLWxzOTFielg1T2cxdFlseFUtQ0stcjAxR3VzUDB6Ny1mVEI5dE1yaE1ETThzTGxma1hrVjRPWWRpdTNLc3E3TmlEQ2NyTEVzaUk1ZDhjT3NRVGM5N2ZhZ2xodDFxYVlNSzZtcENnSHlSWVpwM3c5UQ",
       "published": "2026-12-29T17:00:00+00:00"
     },
     {
@@ -817,6 +785,16 @@
       "channel": "diplomacy",
       "link": "https://gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december",
       "published": "2026-12-29T21:45:00+00:00"
+    },
+    {
+      "title": "Супутникові знімки: 32 малодіаметральних бомби знищили кубинську військову верфу",
+      "original_title": "Cuban Shipyard Before And After 32 Small Diameter Bombs Hit It",
+      "summary": "США застосували 32 малодіаметральні бомби GBU‑39/B з F‑35, уразивши військовий індустріальний комплекс Granma у районі Касабланка, Гавана. Супутникові знімки «до‑і‑після» показують повне руйнування довгої будівлі, серйозні пошкодження прилеглих споруд і кілька пробитих дахів великого складу. Це підтверджує ефективність SDB у точному ураженні морської інфраструктури з мінімальними побічними збитками.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
+      "published": "2026-12-29T22:36:41+00:00"
     },
     {
       "title": "Geopolitical tensions вплинули на O&G у 2026, гравці не піднялись",

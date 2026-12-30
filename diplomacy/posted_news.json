@@ -1,19 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMipwJBVV95cUxNS183X3NfaEZONzV0OWR2aUlXLUZBeXJkN3k2VUVCajE3NjdvMlBlY2Q2UzBoZ3pYWllQR2lxbC1oMFdKakhna1RuT2tYMjI0bHQ3eGh3NUtna2xNcUNXUFpUOWZxc1hmQ0hjTTJoTmh4UERfRi00OEV0YzRrZzJIeEp1QnZISW9sWWw1X2ZrTG4wbVJUU21DWHo4T09EVzZyRmxDaVRyRlF6azZzSHprby1IN01JZllZVDVORlBhNjFrOFhyWkdPcHRmTGdtN0c3MjRXaUVYVFlsQkVCUjdaZzVSVU1yMTYxbENEZ0ZUczhUdkt5cXZMZE94eG03emRVblJYaGlNd2xVWjVNWTdkRXVGZ2pkOHlhT0U4VXlmMFJMQ2tTQW9F?oc=5",
-    "https://news.google.com/rss/articles/CBMingJBVV95cUxQVTJYLVFxUVZYLTBLYlcxYUZ0QmVqWFpxQ2pEZmdBR2VfU0h2ai1kd0R0MkhkTEFJaWY4ZWd5MGhnNkEyVzdnNFBnR0R4M2pyR285MWFMa0E4YUVxTmdBSjRVUXRwME5DTWtSMDdoNGR3UW0wOEtERk13cGdHZXlGR242RzhGWjFqbERQUGpLdG4tckJFQmZRTWowRjQ5ZXphTjNjNXduV0RjTmVLYzN4czhkQmtxMllsRFBac3FmSEF2SzZVeHUwejdneEJSYVZsR1ZBdkxxd3dSMzNzZ0VJNktiTUhvMHNscXZRaW9lVXk4NWNYNHdhalRaOGYzYU5hMWdZa1RldEN4anZDUFczamlyaTQxU0RKcUFwUUdR?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUjY3Sm9MUkZXUEQyNDc3MFdwRlFBaWcyWkpxbDRYT21RVFYySkgtUm9WeFNFb1lZUU9lM1BqbDBWLW5VLW9PR1ZvMjFxVHZNX2Q2b01rNXdVQUJIYmZ5ZHd4eEI1RkI3dlctelgwODgwczQta2ZWZEpDU2Jwa29MT21ZMlJ1clVNMkM0?oc=5",
-    "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/remarks-by-president-antonio-costa-at-the-press-conference-following-the-special-european-council-meeting-of-26-november-2026/",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kdlAzN1JUQVRnazFiZnZQNExQSlNGdHkwWTQ2Yk1FRHEza2JldGRTTm1xT3dLMVhOeGQyeWdpSlZLbVM0cjM2MldOc3NkQ0Y0SENSd0stNWkzTFNpUjE3OXd3Vndfb19pbDdNOThSeFU4ZVpZQWJ4ZDRGUDFhUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZjRtZGdiS1k1Z3RDalJia0llT2NmaEwzN0I4ajR3X0VNSzNZdmVRLWJkYVBBUjhieklkWXJRSGN6NllQWVNWV0NPdHAydXVUWlBMbUg1dVRTdHpQQjN1UE1TbklrVjJVSlV3b19QM2R3YlFCT2lvalVDM3owMHRUdFJ1dFk1bTF4Z19ZemtUT194TlMwQzdNM0czeVQ5dm1ReEkyNzk1Z3lLU09OanAyZEZLUVBGN3R1M2l5NDI0SnRpdklqSDJ5cnliMldZTUJtMzdxNHM5WW1sbFloNEg2dXBOek5sMElUdkZmZ2ZZbVNGS0c2dEVSS2t3?oc=5",
-    "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/",
-    "http://www.africanews.com/2026/11/26/germany-christmas-markets-open-across-the-country-amid-tight-security/",
-    "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/statement-of-the-euro-summit-26-november-2026/",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUtYQWlVT1Y3M0FnR3hNR2dDZlh2NDV1VmR2TUVFWnJGQmV3Z2dXZGVkZmp6Ym5Zb2pHQ3BZWWY0aU9NbmlzZFJIZVd2VWhUbWJNMjBma3UxU3JnMHpERUFESzcwQkNMOElmMWdtX2RQR0R2aS0wQi1HdzVpeDVHSFNXSTBBQ2UyUHF1VzlfQk1URkpOeEE?oc=5",
-    "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPbU1IVUN6a2oxMmNWWEVaRFFMd1lYZWtrZHN0Q2JBWm5EZWtMeGQwbDVxUHQzU1FFNWJVbzdvOXFPLWhvQWVrNzJmRWpCM3JNbF8tVTdZUm82UDFuOTNVUWdaX0tEMnRCX29WVHRUNG0yd00yYXNyZUdLVm9DSUQyTUxxV3RNQlR0M3drS2Roal91VGcwZ0JpQzh0RkxBY3ktN0FER3VWWlpocGRYanRJVlRBUjdJM2JCMlVmdW5xVEFYelBPeGJudmw2WmpER2t4VGxzX3M0RUFLb1J4UGVDTTVmMG8wYmFJSjZJMlFqRWJWU1U5ZndIMThlb2JKR0x0b2t1Zng0eWgzSEdBcEV6YmFBeVdqNDQwdzhad0ZRaXk4RUpBM3RQRTZ3Y1VCY29VeGw1Y1pVS29NWWZsNWplcDVKVHdFMDdWOFVYdVA1Q1pnUGlKVVBqWnpDTUo?oc=5",
-    "https://www.middleeasteye.net/big-story/evictions-and-erasure-how-palestinian-life-east-jerusalem-being-extinguished",
-    "https://www.middleeasteye.net/live-blog/live-blog-update/uk-government-deleted-record-meeting-between-blair-and-shabana-mahmood",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOGl2V21aaEJERVg3eUhSYjVycTVIOEE3NU9NLWF3UzUtbkhEcTJMSW9WaFhwUklZMktPN29UaVpRcWhvb1k3WDZMRVZEWDkwZktuYzI4NUlmZC1YRW1jZHd5Z2NsQ2RpVjVwV2lVcWpPaGg5T2xHSG0wTVVJTWRhRnRnemNtTXVZY2hBNHM4dnd5eXQ1MnZwZA?oc=5",
     "https://www.theafricareport.com/437035/south-africa-10-things-about-herman-mashaba-johannesburgs-new-mayor/",
     "https://www.gov.uk/government/news/uk-education-support-in-syria-reaches-one-million-children",
     "http://www.africanews.com/2026/11/27/egypt-arrests-driver-accused-of-causing-deadly-cairo-fuel-tanker-crash/",
@@ -1199,23 +1185,23 @@
     "https://en.mercopress.com/2026/12/30/trump-tells-shield-of-the-americas-allies-us-will-do-whatever-is-necessary-on-cuba?utm_source=feed&utm_medium=rss&utm_content=latin-america&utm_campaign=rss",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWYkN5STZ3SENHN2R1U0tUa2s1TDB2anl3d2V2eXh4bkhibE9paUNHQkhBZjBlMlhFckJrS3VOQzNNV3lFYW5FVFZiTXhpbFlTdEdlc2dFQmZUeEk?oc=5",
     "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMVR4M21uQl9XcDlzNUhfeDVFRXFfR3p4Tll3SU0yRFFKM21sbWVZVFFjSjQ3YldhSG56b3NWc19mQjFoM0N1aDJqbWtiMnlSbDB1ZmNkb1pyTkdtRmdUb1VqTmxXQXBVYk1KeXgxN19oamNqcVh0YUJWUld2eExtcUkyOTg4UFFjUG9tN2V0aFVkQmhJN0ZlLV9BaUY1b0c1VnJMTG05bkxfeEVXbU5HdDhIenBjUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbUt4SldObFZ2ZlhDNW1XSTNiQjB0akVUV0s0MWdqQllSczIyb1NpQXpFZTg0b1drMXJIVFptMGc1TWl5SVczMFFRa1ZFTTc3VXhaZ3dhRXA3TWQxUnF0T01yXzcwWmRKQkRJdmtjYjZuRjRmdjlLVHA0dlNqNkRNRUhOZURCSHFJdEU0UktTT0RSY2VMRjd1MnFSUFlyZTZwUUkya3lBRy1HdTdqOW1mTkFzSHVUbzRGUnNSUW91MVZsbjA?oc=5"
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbUt4SldObFZ2ZlhDNW1XSTNiQjB0akVUV0s0MWdqQllSczIyb1NpQXpFZTg0b1drMXJIVFptMGc1TWl5SVczMFFRa1ZFTTc3VXhaZ3dhRXA3TWQxUnF0T01yXzcwWmRKQkRJdmtjYjZuRjRmdjlLVHA0dlNqNkRNRUhOZURCSHFJdEU0UktTT0RSY2VMRjd1MnFSUFlyZTZwUUkya3lBRy1HdTdqOW1mTkFzSHVUbzRGUnNSUW91MVZsbjA?oc=5",
+    "https://www.middleeasteye.net/opinion/democratic-congress-trump-china-russia-iran-israel-foreign-policy",
+    "https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-braces-turbulent-new-year-hezbollah-stand-collides-israeli",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0lWUzNCc3NvMVZyMDJ1R2VWcjBBOWFhd0wtcTNXN2NCMmh5TU9VOU9JdEFsa0syb18wa3dpR3FBcHVJeXFrQ0ZMN01EU2Jyc3Y1U3dfandLNUNZMk04bEYwNDFSU3BBS0hvSkVnYmZPc1ZJSElkLXB4endKYjFUb3o4ZWVzTUdYTUN2dUdsdmVmR0lCVFJVYUs1cXJpZ0ROcWJjeUlHcEFaUQ?oc=5",
+    "http://www.africanews.com/2026/12/30/pix-of-the-day-30-december-2026-hooded-vultures-poisoned-and-beheaded-in-the-gambia/",
+    "https://www.middleeasteye.net/opinion/under-new-management-its-business-usual-apartheid-israel",
+    "https://www.theafricareport.com/440845/the-gambia-why-a-celebrated-california-lawyers-appointment-could-bring-the-courts-to-a-standstill/",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLWRSWGcxbExWSXBwSHpaYmxQYWNEN3VoeTZaV1NDd3FzSExFRnkxSEpkV28tVkVhNXpMeHI1TEx1dUczQi12NDhoZVhzemFaZnBoQ20xWnhURlhMaTVSazdfV092WTZUWm43SjByTXNNam92UVlPakc2cjJhYjlQaW85OGdKTks5ODhGSk5VMGlBVXBjYk42Nlpn?oc=5",
+    "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEt1Z1RqbnlPbzMwVTQzWUd6Mk1RUDE2V0t2MnFOby1WOF9aVHI1N2xybUVmMmxHZUJ1Q3F0UjAxaE9PbTJtLXpEZ1loLWRmemQzMXhaV2VtbFBMakV2OGtuU3VTVWdPZ24yT1VrTnhhV3JHWU10WUFsSEJoRzUzNTJhdlBucjlxNWFCb1doa2xvY01Z?oc=5",
+    "http://www.africanews.com/2026/12/30/egypt-targets-prominent-actors-and-writer-in-new-terrorism-trial-amid-crackdown-on-dissent/",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcFlLRUdOMEUtY3ZIMXdGd294SVJWZVA4dGk5aGpLbHdjLTBFUkNQU1ZvWU5fMzI3STFiMENrV3VZcGx1M0Nrc2ZEcjAtVTNNbVNCeldkaFkzSHZzTEZSNDFNTmt1OWRWbHdiTFRCQTdPS0lLVkNERl9yR1RDS1g4cFRkWXh0ZGl6ekE?oc=5",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45ZWFHLUxIdC1fcVE0dENOR255bTRnc1p5TmdiM3Mzc3lOTDdHMzVyWUFjSzlwWlNtY2E3Vkl3SDBtUkJmNldxaHBGSUhCN3BZN2Eza0ZfVnZjMlFMYmVEQld0U1N4b2c?oc=5",
+    "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nQ21jekxJOVdvWEo2cmY1SDBBaXA2eldKa3drWDJjTndWdmwzd1JORnFzVm1KdGNWMl8yQnB6aWZuNS1EcGQzdFBSUXdZclEzbnZUTVJMUXNBc3hMNW5JQTRGR2dsYzhkbkd3Z0tkMFAwU0JONnlLR2cxay0?oc=5",
+    "https://www.theafricareport.com/440832/liberia-president-boakai-approves-5-7bn-infrastructure-deal/"
   ],
   "recent_posts": [
-    {
-      "title": "Сенатори США вимагають від Айсенкота відкрити медичні евакуації з Гази",
-      "summary": "Понад 20 сенаторів США на чолі з Пітером Велчем направили лист новому прем'єр-міністру Ізраїлю Гаді Айсенкоту, вимагаючи терміново відкрити коридори для медичної евакуації понад 21 000 палестинців із Гази. У документі зазначається, що 100% лікарень у секторі зруйновані або пошкоджені, а в Східному Єрусалимі та Західному березі є вільні ліжка для критичних випадків. За даними ВООЗ, з липня 2024 по листопад 2025 року щонайменше 1 000 людей померли, чекаючи на евакуацію, тоді як загальна кількість ",
-      "source": "Middle East Eye",
-      "publisher": "",
-      "published": "2026-12-24T19:05:57+00:00"
-    },
-    {
-      "title": "Прем'єр-міністр Гаді Айсенкот відвідав штаб-квартиру Моссаду",
-      "summary": "Прем'єр-міністр Ізраїлю Гаді Айсенкот здійснив свій перший офіційний візит до розвідувального агентства Моссад на посаді глави уряду. Під час відвідин шпигунської агенції він зробив офіційну заяву про те, що країна все ще може здобути перемогу. Інших деталей щодо зустрічі, точної дати чи складу учасників у короткому тексті джерела не наведено.",
-      "source": "Bilateral Meetings",
-      "publisher": "The Jerusalem Post",
-      "published": "2026-12-24T18:45:25+00:00"
-    },
     {
       "title": "Ізраїльські лідери після зустрічі з Трампом планують відновити зв’язки з демократами США",
       "summary": "Після зустрічі з колишнім президентом США Дональдом Трампом ізраїльський міністр оборони Гаді Айзенкот і колишній прем’єр‑міністр Яір Лапід заявили про намір відновити контакти з Демократичною партією США. У заяві підкреслено, що будуть організовані переговори, телефонні дзвінки та інші дипломатичні кроки для поліпшення двосторонніх відносин, хоча конкретних угод чи підписаних документів ще не передбачено.",
@@ -1411,6 +1397,20 @@
       "source": "MercoPress — Latin America",
       "publisher": "",
       "published": "2026-12-30T06:04:00+00:00"
+    },
+    {
+      "title": "Індія та АБР підписали кредитну угоду на 139,5 млн доларів",
+      "summary": "Уряд Індії та Азійський банк розвитку (ADB) офіційно підписали кредитну угоду на суму 139,546 мільйона доларів США. Цей дипломатичний крок зафіксований у повідомленні джерела News On AIR. Документ встановлює фінансові зобов'язання між державою та міжнародною фінансовою організацією, що є конкретним міжнародним рішенням. Текст не містить додаткових деталей щодо призначення коштів чи строків, тому аналіз обмежується фактом підписання та вказаною сумою.",
+      "source": "Treaties & Agreements",
+      "publisher": "News On AIR",
+      "published": "2026-12-30T15:11:45+00:00"
+    },
+    {
+      "title": "Президент Лівану провів переговори з послом Саудівської Аравії в Бейруті",
+      "summary": "Президент Лівану провів офіційну зустріч із послом Саудівської Аравії в Бейруті. Дипломатичний діалог між представниками двох країн відбувся у столиці Лівану, де сторони обговорили актуальні питання двосторонніх відносин та регіональної взаємодії.",
+      "source": "Bilateral Meetings",
+      "publisher": "ASHARQ AL-AWSAT English",
+      "published": "2026-12-30T14:11:59+00:00"
     }
   ]
 }

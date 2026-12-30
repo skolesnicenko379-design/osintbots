@@ -1,18 +1,13 @@
 {
   "links": [
     "https://army-technology.com/news/japan-defence-budget-record",
-    "https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview",
     "https://breakingdefense.com/2026/12/european-navies-expand-drone-fleets-and-autonomous-units-2027-preview",
     "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview",
-    "https://defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes",
     "https://defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force",
+    "https://defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses",
     "https://defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute",
-    "https://defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
     "https://defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs",
     "https://defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided",
-    "https://defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba",
-    "https://defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says",
-    "https://defensescoop.com/2026/12/28/us-attack-cuba-alleged-drone-facility-gen-dan-caine",
     "https://defensescoop.com/2026/12/29/army-solicitation-mshorad-increment-4-air-defense-system",
     "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack",
     "https://gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december",
@@ -23,14 +18,16 @@
     "https://militarnyi.com/uk/news/sbs-stvoryly-vlasnyy-naukovyy-instytut-vin-formuye-zamovlennia-ta-akumuliuye-tekhnolohiyi",
     "https://militarnyi.com/uk/news/sbu-maye-vykonuvaty-kontrrozviduvalnu-ta-operatyvno-boyovu-robotu-a-antykoruptsiiu-zalyshyty-nabu-poklad",
     "https://militarnyi.com/uk/news/ukrayina-ochikuye-vid-rumuniyi-rakety-patriot-dlia-perekhoplennia-balistyky",
+    "https://militarnyi.com/uk/news/ukrayina-planuye-povernuty-z-rosiyskoho-polonu-shche-500-oborontsiv-pid-chas-dodatkovoho-obminu-7-sichnia",
     "https://militarnyi.com/uk/news/ukrayinski-nazemni-drony-ratel-otrymaly-povnotsinnyy-avtopilot",
     "https://navalnews.com/naval-news/2026/12/denmark-reconcraft-combatant-craft-medium",
+    "https://navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeVVQQmpsUDRUSnRWZUppZXp1WmZ4NWFXYkNILUNGWEo2NVQ5TjZQLVYwTWoxN19yNVFHVGljbjFwNlYwb3F0X3BBOXNvLXBhS2hnTS1qQjl6bUtCcnExRDdzZGNuQzdudnZjZGJZejd3aVVzcGR5Nl9GaTJQVVVlLXBiYlhNN0VtT1FHTzBRMjNWYTNlekpNNnd6d3FjTGJpQmM2eW9FczhlSF9DNjg0bGNnVjNnbnBRRzRiYzJqb1VRaTNJZXlLRnVhT1poVXVY",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWnR0LThJQ0xVaVRFbzZZODdVbXdGdHBBNVRNVktNaXR0NGtUaDZ2emhoaU42YXlzdjc4X1JEQnVzVE1MMjFYbGtSOVFSTjFoZ01aN18tbWZjZVUtalpvY3ltZW9aTGFocFJjR0Z3TXNUeHNBQWsyZFBDRTFucFh1aXV3cVJVbjRKSkkwYm5hQ01oSGlOeHdFQlBtTFpINzB2WjQ2QW1lckhBWTUwTEt0SkJVVk1rT3lqSmR2TlY1T2NLYU5uZzBSSHFFVDdNWHhDODFUcXp3",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZ3R0dnlsOHFzLWNFUEd2TEZhSzFIcUVpeFNvV0I4Q3NqR0sxWE9kQWx3UjhIUmVxNUFPdTdzUTNIVS1tbEpnM1JWdVVROVJaMm5rUlBKZGxlRG1XYmRMelJ0RkU0WWxReEhCeFlQYVoxZ3diY1Y0SFNkV2dFYkpEbThZSTRXenYtUHVkTDR3MDBiZEh0dUU0UUlDRWV2cmJQWmdWU1VhUVQwdEVxb21CRzBiSTAydmdGN0dyZFljQ0hlWHRFNGZLTDZMSFY3cTJTcVJNRm4xU0dXUQ",
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVWgwM19PekdhVU1wcWdxeVNyNDRhSVJxV2tsUUVHZWFYcU82Sjg1MGtPOXByYk4zQzNoUEdYMGpjVmVJR1hpM2o0czdXbnkwT3ZiN1hCTmFlMWd5TllrdDlral9MUVNCUTBtaVV3dUxXZnRjdjlUOFlWVlRwR3ViQ2lBelZfeFJXajFOVmR2bVg4NFBQdzlpYjdHT21YOFFkVzVWbk9nZ1Q0MWp1Yjhhc190blVRM2JOeTZydzNHajg5VnFxLVVMb3dHZ24zN3hlZ3ExYzhiWS1IZjg2",
     "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeERsdWVVczE5cVIwR29GRE5yaGVCUVdtWnFiMWpxb1prYlRJV3FjZUFUVDJUVXJYRDM0dkVRTDZ6cDlxSkZXSmpHa1hfM3RHeHlyNTRoR1lYcldUYXlCUjBzeXJFMXpiSHplOEVYcUlDaTd6M3p5SjJYMXJScG1oVDY0cWgzb0xEeXNNVHpTY3dQX2FxaTFGQ3I4RnN3LUdJVU9BVnI4ZkxaQ2V4R2RHX2kxRWhhR2dqSDFoeWQxNHV5aU4xZ2RPTUhEa0VHblE4SUN0bE1HelBOYnd1RXow",
-    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMXdZYnF2Tmp5elBhcGUwOFo3cnhnSnFYejJyel9COTVfRkM1eHROSmV3RUFpVW5jb014OEJRR0FlYjM3WTJIMXJiQXJlbjB3ekRNU0MwTzVoVUdGSWdxQTVCSTlaUjRhZ2ZicWp0Y1k5d0ljb1ZrMjlkYUM5UkRKMU9CNWNrMEdVcTlHQ0hGbE4zZk1yZkZYekozOHZ2QjRSU3BXYVJrRDU1d0ZWNXJuN0VHV2FZc2piekJKcmNWbnZhOS0xNDlST29CZnQzNENjbnVqa1RQYVJxak9SLWFEVHduYw",
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNa2ViMVRKQlpOVU41ekF0YWFSb1B5WmdBT3Jib1FSS0VaSDBoblRBQkh1VnY1RXdlUWhPQmtMSTBfMGpJUWNjeGFnN2Z0Z2s4RXZDNXM3NHM2Um95TUM1anpNN2tXdjh5ZVNWRlJyX3BTUTVGWnRHRUFNR2lBdnBWbWZ6THlfT29NbFItY3ZOb3lDNHVNaVNmMjgtQWh0Z2t4Z3dROGVUX3MyaEl3ellYdkgxREM4TV9tN1YzRy1lN012dXZmMnNZOFFrVEZydGw5a200cjVDTEl3ZXpfM1BqMENvN1hRQQ",
-    "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORnVBNWRxNDJ1OVpRQkxrS3NVQXZWUEt0LXlKcE9FRGNjXzFCaFF5dXpwbHdzRlo4dEVJQ0RNTkdLMG1IRVBJVmlReXAwaDZKTE51SVpaTzh0T01nUzAyX19vVWZQQWJKRUdDb3hhSXYyR0FwMDFzLVlSbVBVQkdVRDJMYzFKdEREMzdkblV1QzNMVV9tWUh3bUtsNFdybHExTTdxSlpQWnc5OEk1TUVRZG9oNVhvTks1dEtvVU1CbUk0MlAtaWtyVHdXM19zNVdTWTdnX3AwZm9TWEMwbXRhYTE1SlFpUQ",
     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU0ltVk5Xc3lXdEFVYms3aUxXRU00N1BTWGU3cmNVVnN5SHAwUTA2V3J1OUtxZHNsLVpUX25uX1N4bG14bUFKS0Mtb29aNi1FZDBIQnpRQ0hMaW9Qc0dpMHFDcDFBcWhVM2E3ajZhOE8zNnVfdDJONVdndTdaamJnZ1dWTTVSWTdVVHNVdkFSTjRvZFN6WXFQem1odDBBMk1UbjVqN3FPRmNhcUh5aHVNRlBnbktKeGRhY1NjLXROOGFXWVpnYU5QOHFsdGhBYmU2UGh6N2FqX2FjbDBEM0xLak1qdWI3Ui1sWGQ3ZA",
     "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ3R3ZkVOREwwWV9OWFdzTzRadld0b285Y1ZWaEtIT1NhMVVYXzBWYk91Z25pMWdrNkYzUW5VWmVHOWNudDJvRy1aa2xvdTJ1cXpOazFQSjVkMUs1X1Ixc1U3NV9pRWxhN2pVQ2ZxY1ZXaWdPcHhfVTByMll6OTR5RFluTlFicDJ6YWVlZFJIVnpVY24zWWJZOGluVXdCY0xzUTQ4UV9JUDRleTRPeHdWdlkycG5fZ0l0b1M4dlBTSm1IR01rTWdCakt0R3FiRVVhdmZ3c0p5amhqQXpnMVM4LXBVS3dKNEdCUlpGZzNRdmFGNWNmZTJV",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90M0NQdm9iRTktREQzeS1XOVNybzdFSGNENFNMVEJMR1FkX0lndHlxa1J5bW92eWNtc3VoTTAzNG84R1Q1TnNaNUNqYXNXRmFZdW5LdlZn",
@@ -38,19 +35,26 @@
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpdmN3ZFVIZEwxUkk3Z2hyaUo4SHhHTUhwYnduYTB1cEFuNWZkTzVYZm5FWEhFUWVyN1JBYlh6MjRoSmFMRlN1Nkc3RFhZUW5FRUgwRENaZG1VUTJ3TzhvdkRVMEtmNzg",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE44d1N3elBxcWFrbmxqcXVKMkYzdVJYNGhuSkp1cEVORWdBeEpOQlFfNXl5cGRPcWViVEVJY3JKSW5nRUhSaWR0TlZONk5iUXlvSi1abjl0Wk94UERqTk1PckIwZHE0bmdRR3c",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VUzBVRmtFYlZMWTNnQ244MGhvVGJfckRuLTVRbDBHcG14TFJmSS12M2JJN3FJVl9kZ3NTaGprdUdxWUtoTzZvMXA0MTVGQmpHUTltRkF6cHBYN2JNSTBYb2JnMktQVV82U1NXRlRLNGNPOEpf",
+    "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNGVJLUgtbWFUMGduOFZfenBXc0F6RWVpS3lIMloxMGltZ2d4VFFFRTlEX3Y4RGdNRGc5TkFsRWNIWHFwZHIxZFN0RU50TmlHTzB2OGlLR3R0TmQwYkwyN2FDaENTUXgyeGloblZSc3B6eVdlaFV1d1BuU2NnbDVMMw",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQek1kd2xYTk9hdnR2SXpFN1JsNHlLTUtwRG5Qa2dMeGNxaV9Jcjk2WVgwQnFZbkhhVUcyTWpUeG1yZUFyMTYzWlhrMWM4dmdnMVItWlhacm5meS1xT2NIa1pRQ08wb05ON1lRVlI5Ml93eEVVdUV0dWYxblVqMFlyYkUyZ0dLa0ptMk8ycNIBjwFBVV95cUxOejFsT0hLUzFuRjNsSmlBbFUxSEFTc083TkgxYmxIZEN1OVR4bHA0N2FIbkQ3MXhCQklKTHIxY2VjZGRBLTFTRkRkQ1ZMTWZWa1ZORzBROG52RHdmOVZLQVNCUjVna3dXdEZEOXVyeW1zdk1FNS1PaF9jcHVFY2tNdzFkQlBfNmEtLVJzRnVFRQ",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLWRSWGcxbExWSXBwSHpaYmxQYWNEN3VoeTZaV1NDd3FzSExFRnkxSEpkV28tVkVhNXpMeHI1TEx1dUczQi12NDhoZVhzemFaZnBoQ20xWnhURlhMaTVSazdfV092WTZUWm43SjByTXNNam92UVlPakc2cjJhYjlQaW85OGdKTks5ODhGSk5VMGlBVXBjYk42Nlpn",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxNSndydnhzRXBCOUEyVUFsMXMzeWFEY0liM1ZKN2ItMU0xY0E3ZkFiTU5fZlBBTmxYRjlNa0RrS3h5cEdtSGo0dTRZWGNiNVluNUFHaHlDZmpYOXRhSXNza3NrT0NSVDU4MjluNzNFenlMVDg2VVB6MkVjcjlEMzM0clRnVlQ5ZHJuT19taTNDa2hFczllaXlkUld4SzNqZw",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0RDR2NtbFRnTnB0eDU5U0NCODA5WGV5WWUwTWFSS1Q1cXRPZUowcm1tU09fWmJHOHdVSnEyNFljbU9YU0R3QWRvVmVseUdvY3RvbXE4VEwzX3lsYUM3bUExYk1XMHZvaDI3aEJvVjNlZXZUWnh2NVM3bm0wYV9ETDI5cXYtRDJMOE02amtyVWhUM0xoWjBSODdCTGRFU0E",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYklOSGZmWHkxZlROXzltTjF0bWlpMHJiV09RTUN5MWZCcUVmZmtGRXV2aGVESENvc3FpdnV4QWE5TnVQNENWYVRaMHlQMXBDR1MyejBxX3NVd2EzdzNUVEhtNWVnbW54ZU9hM002V3pGY2Ftdkg0b21xRGVaV3MzY1ZreUZTR1czc0VtbVlzN2s0NERyRVJNaF80VTlpM2M",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQm03S2VzT3VvTVRPN3lYN0lfNTgzVnhDVFhMMEZuY1FWRmJPakplMWE4ejdUNkdaYU9yZ0Z6VHBZZEU2eFZxQWp0Qng3UlJDakcxWm1lZ2lxX2NLQUVYZGFUZUJRZWxjb1VFZ0dxQ3FlM3ltVVdXRTgwUDZwd0p5VFFEZVdDWkNVR2VGMnROZzJqNWMwbFZ1UXhzMm1nZnV2X1E",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1l5Mm9ZMVdEODlTbFBLeVdmc3lJSDRfNVZFOWxsdXZudmhZbmR0ck9IMFBCM1doemVjRzhlb2FILUM1djh3SmVHTlNvWVF0ZjRpYXdQdkNVMlpaWGNEb0ctRG11Wjd4bUhwRjR4ejR1N2gwYzRtdXR4LXdoU0tkUXhsWkFLSGdnRndOenlDbDN5U3pxdG5zOGF5VnQxMm1HMWUtMkFMWUN0Zw",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0lWUzNCc3NvMVZyMDJ1R2VWcjBBOWFhd0wtcTNXN2NCMmh5TU9VOU9JdEFsa0syb18wa3dpR3FBcHVJeXFrQ0ZMN01EU2Jyc3Y1U3dfandLNUNZMk04bEYwNDFSU3BBS0hvSkVnYmZPc1ZJSElkLXB4endKYjFUb3o4ZWVzTUdYTUN2dUdsdmVmR0lCVFJVYUs1cXJpZ0ROcWJjeUlHcEFaUQ",
     "https://news.google.com/rss/articles/CBMiqwJBVV95cUxObVR6eXl2WWZOclZ6SHZhR09tT0J0NkZ3MzJKTWc3VXVqS3M2c1NleS1sVm84SS05Xy1Kc0lMSmNBVXFSck5MRjVTYVZ3UnBLQWQ5Ny1LZVY0bUk4dGlTV1owcTZFdWE1eFFiVnZMcE5IZ3R3VlJVS0NORHY0V19GTTdncll6OHBMdFpRem12eUpZMHFfYmdnek45enJMckVXM2g4YjFXc1ZVdmhuUEN5R1p3MU80aDlKQ3UwYWVId2s2c3g3aFJGN3l2RFdyNUktR2JMZm5QSFRjb3V2cFRiRFJ0LWxPSDNBWkpVM1RCLVVQWjBSVllYcF9CY2Z5clkyT3UtS1RLVFlmRS0zUUtHNGxxSWd0Q0ItQUgyOGY3WWFLNjhuejRUVzZHd9IBsAJBVV95cUxOeGdKVlcxRjJyVjJ3LTFYVGttdFV5R2JZc2ZoVmNYY3RBVDY5cVdyTlJqZllYY05rVF9WVS13M2V3U3VNenZxOXJ3RDhyaVhKcEVESFZJVmNTTkRmUkNwd1lOSDMwMlJrcUFna0EwdWN0bkMzQmQ0WnBjWHhONkVtOVNCOTlSMWpqN2RFRHRacF9UV1JaWHRSUEV5c0NwNklkOUxxVXhyNl9kRm84b3FTcEw5X2tZRFJaZXZjdEtTZGVDeU96a3JBSk9oQVAtUXVrWGVBakttNVFOa05nanlOTWRSNlBFVHVfci1OZnhaTUd0aXpGLUdYd2VBMUxWTlR4cnpGNC1KXzM1U2NMdzV6NDNTaHdpZEthSEtBcVlWckNWU3JoSG9vNE5PcXE2azZw",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeEdkYnpfRzgzNHE4MkRMdm93MzhIckJmOW1XQXZwVGR5ajFvTmFSamlUT1lBaDUzWE5YWndZN3pnbWg2c19SMjNJdDhzT2pHdUZNOE5sTVE2RVJ6dU0tV3ZOWE9ZMS01UFZRRzNJOHc3eUtBM2FNd244UnJUTU44Q1R0bHBxVXhyMW52em5SdnZ3czNxeUgzRmtfZkJvX3dwMHRYRjZTRHhMcmEx0gGrAUFVX3lxTFBENi1tSFVRWVFuVDA4M3Z5T28xTTNoVkV2Yk1oUlN5eDgwUF9vbXpvZWZqeVVZcGo3ekVRamdDOW1GQjJDck9BellhV21JZmRJZDg5dEpBbkFOUGMzRXQ1UjA1V0pOQng1emdVc29zbzBmcEI3Q3Z5UF93NFFST2RHNmtMSU5DVFJTYVdJQVowajJwaTFvZ1c1LVYxcU1YQnd6bjVFcl9rU3F3TQ",
     "https://news.google.com/rss/articles/CBMirgJBVV95cUxNbTgzMU84OVFQbUZyYVNvbHVWOThHMHl5WXg5SmMxQ0VzaE9mNHotcWVOSWVvdEdDTkNtZ3ZHVE9nMkdPX2dmVFljRXlIWUJyT01zS2U1T21YUjlBS284SnVfWTVhYlVuQ2JUa2tpQWxuT3ZJZzdlV05FemtxZGpYb1V2VUNaZE95SURhcVlmcUdOM2FIYjdNNzRUYTloOTFSR0hnUTRtd0JsS1czZXNBQ1hlU0hVdHplUzQtN2pKLWxzOTFielg1T2cxdFlseFUtQ0stcjAxR3VzUDB6Ny1mVEI5dE1yaE1ETThzTGxma1hrVjRPWWRpdTNLc3E3TmlEQ2NyTEVzaUk1ZDhjT3NRVGM5N2ZhZ2xodDFxYVlNSzZtcENnSHlSWVpwM3c5UQ",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3BmdXdSUkFseUVqVnZhaksySC1QUkdCMzBFVFpVZ2tBVkRSYmRnUGlhbC1xc3JNb1BBLWxaaURyRFhJRnZfNnBSc0JiVlEtN2FyaXM5M2Y4bk0tNTJRcFpXdmVmem9CMjlJLUptYkxLaEg0SF9TeUJJYU5HZFhpNlc1SXR0UHVIa1ZzS0FINk9SVkpxcldjMUZ3X2dpczVmQ2lwMDFFV0k5MHN4cjV0UWhEaw",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSWRHZ3RZdHFZMUhwODRKS05WY0JIc1pIVlZUOHFYX2pWYWVGekhWd0NzOEhHNGpVNHF1OTBVZkdwc0h2RV9NT2Rfa2NQdlAtM2sySFNDejB5V3UxMGlCS3F2U0FLZ3BmQ20tZGdXLWh6N0tqLVc3VGdxeUdSZFV0RXRqTXFfSlNUOElJYWhVTnpodGVrcjZmcXZHdW9TX05kODF1NlBsNzhzcUNCRkY2OHJmQmY",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOU9ocHczaDhSYVFsNGRVQndXWWtrRFlvU3MwMHVhY0tJcEtTaXp5MUIzdnN6NVJfdXB1YzlsbEVraHVyalh6b1k1WFJPTHFyMlNEVWRfUGwwU0RvZlBMa1BTNnJZMlRtejI5a3NsdEN2UGxfQkp3S3JsMjNxRzNwak9XenBpd05xRU55bTllX1FKTXliUWlwYnhsZWNQZUxsdzZvenZ2MmpEZnNQYlZSWkZwYVlnTkVs",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUjV2TTMtdEdwTm1FQl9YeG9NaEsyOTBXNkxhX2hJdzV5ZjVVNXB0OFdtVVFjbWRQd1pZUjBCVlUwM1JVSVg2cDdteWhRSm1CZ3JKdVVIcy1oUkRoVkh4Vi10VVZ4dVVuejAtTUhwb19lTmwxalN4YmdxZmZCb1lDbHJwdDBleVo0WHJ5ekFpek1LblRSLWV3a3JicHZjYmo0M0xMTnFpa3lGbk9wb092dGkwUzIzM29VOEHSAb8BQVVfeXFMT1llVGZUckpTUDlpVmxVTW93TGNEakZ1b1h1SURWc1U0SGo4bjZKeWR1NW5vbmtidmlyZFY4SGo4dV9lSW8yNXBRZXk5T3VLVkVWSngyWXpNZC12UklTN0RobTFEZExjQnBObVdpNUFLUnV0bkR5NTVjVFNUWWZPT21KX1EyUVZfa1FvS0o2SzJrdFV1dU9Hd0ZqYXRJcHl0QjFVQlJOcjJlbW83eElyMjEzMWltaWpseFhDTkJxSUk",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR1hSZkEwbjJYT0hnTFFvamxCU21TOG1KaU9URzFNbXloZkdCRmJzVGlMUlZzWjhOMFVUa2Jwczcwcms3dGh4SHM5bW9qSlM0NGpPLU1zQ0QteVBMaC1UU040X3h4X080VTJYNkpOTWpsRGk5R2J3NUF2UUpDemYzY242N3pkenZrVzZrdVpmcWEyS2dRU0lDTjBDeS1OQVhZX3FWT2FoZTloX0pZLXRRclcwZG52SDNmQ2c3MA",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWZXVlp3a0w3bm9NYmVxYjljNFpDc3VOVk8xd0pwdVo1OXJfZVhuMHZWMVE5YzJJY18yNzdKSzRZTU1NWW5MZjk5Vm0zRzg1WDd2TXdVYldxZzFsd2pQSTQ2aUh6R1RZOExwQ2JBcEx3Z2dBdy1OckhTY3Zyb21OT2xYVnktNXkyX19iV0lpQ1kxRkF0R09MYWFGZ2owTkZ0UXd6aXlNVzgwMXd0bmxFaHNqTExHelNMMUdVYdIBwgFBVV95cUxQZ3VnZnIwS2dXWDc5QXJYemRScTF4WUhGa1Nnc1pySVhtb2pRU2lYM2JOZmhLdUxNY0xtMUhjRFdhank5WURueXpuM0lheDhRaTZMczlNeEowUklqejlMODRIZjJhXzFaNUJqeU1ESW13aTJ3TUFIVnJ6ODRxdEcwejdwY0l0MjQyU1lFWE5fdzNFUDVKc1p0eFRIMkNNLTRhUzlONVpGX2N0WnI2bmo1eU5wNklKb2FBVDREejRrV1NMUQ",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRXpTN0pWdkQzSzdhcFhfdU5XTmVMZGFQNG9ROTl1T2pVYy1ucDNHbHNBYnJVc1l0WTdhQUxtU2UxRmc0TllZYk9iUmlnUUpLRTU5blpXR0U4emZfdjRsQml3bzlfTVRpVlVZaVZLQzdGOGw4VFdlMXp0bHN0Wi1iR1Z2c0Rfck9XZ3dWSWlDaktFZGFHeGphUENRQ3ZHRmdHeGZ2bXBTVVRkUDF2cHdWeWxwckFVdllfRXE2WThB0gHGAUFVX3lxTE1hejA5M1ZWQjJ6cEhCVkN4b25GRmdXNHhmTjVoZnNBS0p4bmF2Rm9IQzM0bTJoRmMxUVhWY2NPUUtmd0RUdUV4aEEwekhndFA2ZFdpSWZhUE9YeWNXQXB1VG16bXE1MmU5c3hHMkc3UzBEYWNTSzhwQ3dGV2dMXzN5dnNiZWg0anU2QXVuakc0QXdkeWtrWHctQzM4dWoyal9CZV9uUC1nRThGU3RhVHN0LWlrRHBxTjVyTjVRLVZQSmJlb0dFZw",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHgtUkFGS0l0cDBBX3lJdDljTlN1Qkp0VXVUc0tQaU04cFIzQ3psOHd3YlBQdUowYU5DTmI1VUd5eGVsT0ZDTGJ1SUNTelZMRUhaaGk2X3FkUWZFTzRYSERUdVg4amFTNFBfWEJ5Vl9ReGZWbTEtUmVmdFZ4UXF6TmxnYUgyN1gySmhCTS1sZWFTaGJNN29zd0Z6UFRNVEJKZjBIX3NiMTMzOVA1YWhfMnMySmJ4VjRGY19sd0ZHQkJ4ajBM",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVXk2WnlDbFBBcklFZnpZZ1hvRjJxSmFUUklOeW1NZEJIbFJrbHNXU3dmMU8tZkJFNFdSUkptU3c1dXB0QXpWcVJjZmRPNC1sM1NMTU0tZm90NTB1SHoyZm1lY1ZZdmVtUEg5a29aeUJGdHhrTGVrcEdBcUNTakoxa2dnNmZSa19lc1NFLXpnQVczdG5lRXQ4NVdoQ0ZybjNJQ0Z4VE1oREN6REdTX1NJaG42aFJlbDQwS3VFX1BaZkFRZlFqeFE",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVlCdnA0YmFnOVYxT0FRWVktSElfUnBWZFpCckdEZHhNRENWRldMbHZ1RWFkd2R2VElFNnVCY3BNakh0SnNtaDNDOVR1TWc3MUhPSVozZjM2bm4zTUR1Y2ZNcmV3QW1uV0RWbnRYVWF2c0JuWjNhcVZMZFpfTmxNdnFrQnZkY0JyY09XWGMxamlLMFg0SEhaUURnTW1TaHdJYVY0aUlEdzZkaERDSm9iZS1GbmRmdlMtLTd5NTVuZUV2OVlXb2R5dHV3",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY0wzYlBzVnlNekRiN3BUMnlEdmFRSEkydjFwVVJlZTQ1MVF1UHJBcG11Sld3ZmZsTVZoOFZxN1FsOHJyMXZkdnJyMTA3Y2g3WDlMMXVNakk5cHc4SnBGTmZSc2wxNlBoa3JpNHlVaWdYYk5HeW15RFpHOV85N3BXRUJzZE9sQXNQYV9NYnBhUjFCNnVaQW55bWpqRXdlY3cxU3VRV3Nrd2pOak9DTENhWUgyMk9lamdjNW03TkZRVjFUeXhFM1JxcnMyS3A",
@@ -58,111 +62,9 @@
     "https://theafricareport.com/440791/calls-grow-for-abiy-to-stop-rapid-support-forces-militia-from-attacking-sudan",
     "https://twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
     "https://twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
-    "https://twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
-    "https://twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba",
-    "https://twz.com/news-features/were-cubas-drones-really-a-threat"
+    "https://twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it"
   ],
   "recent_posts": [
-    {
-      "title": "Голова Joint Chiefs уточнює атаку Трампа на кубинську дронову базу",
-      "original_title": "Joint Chiefs chairman provides new details about Trump-ordered attack on alleged Cuban drone facility",
-      "summary": "У США застосували F‑35 та інші літаки для точного удару по військовому об’єкту, що підтримує кубинську програму безпілотників. Операція, керована Southern Command, знищила інфраструктуру, що виробляє атакувальні дрони, і підготувала евакуацію персоналу з американського посольства. Це посилює позицію США щодо запобігання розповсюдженню озброєнь, але й підвищує ризик протидії з боку Куби.",
-      "source": "DefenseScoop",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensescoop.com/2026/12/28/us-attack-cuba-alleged-drone-facility-gen-dan-caine",
-      "published": "2026-12-28T18:22:52+00:00"
-    },
-    {
-      "title": "Пентагон посилив гарнізон у Гуантанамо перед ударом США по Кубі",
-      "original_title": "Pentagon reinforced Guantanamo Bay ahead of US strikes on Cuba",
-      "summary": "Пентагон направив додаткові підрозділи Joint Task Force Western Hemisphere для захисту військової бази та посольства в Гавані, підкресливши готовність до евакуації персоналу. На морському фронті діє експедиційна морська база USS Hershel “Woody” Williams — 800‑футовий корабель з можливістю розміщення особового складу, вертольотних майданчиків та підтримки спецоперацій. Такі кроки підвищують обороноздатність США у Карибському регіоні та слугують сигналом про готовність до швидкого реагування на конфліктні ситуації.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/newsletters/daily-news-roundup/2026/12/28/pentagon-reinforced-guantanamo-bay-ahead-of-us-strikes-on-cuba",
-      "published": "2026-12-28T18:29:36+00:00"
-    },
-    {
-      "title": "Critical Metals ETF підскочив 25% через страхи перед Китаєм",
-      "original_title": "Critical Metals Soars 25%, USA Rare Earth Jumps 11% as Fears of China Trade Retaliation Lift Rare-Earth Stocks - 24/7 Wall St.",
-      "summary": "ETF «Critical Metals» зріс на 25%, а фонд USA Rare Earth – на 11% після посилення побоювань щодо можливої торгової реталіації Китаю. Підвищення вартості цих фондів свідчить про швидку реакцію інвесторів на ризики у сфері редкоземельних металів, пов'язані з торговими відносинами між США та Китаєм.",
-      "source": "Китай · торгівля, угоди й обмеження",
-      "publisher": "24/7 Wall St.",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORnVBNWRxNDJ1OVpRQkxrS3NVQXZWUEt0LXlKcE9FRGNjXzFCaFF5dXpwbHdzRlo4dEVJQ0RNTkdLMG1IRVBJVmlReXAwaDZKTE51SVpaTzh0T01nUzAyX19vVWZQQWJKRUdDb3hhSXYyR0FwMDFzLVlSbVBVQkdVRDJMYzFKdEREMzdkblV1QzNMVV9tWUh3bUtsNFdybHExTTdxSlpQWnc5OEk1TUVRZG9oNVhvTks1dEtvVU1CbUk0MlAtaWtyVHdXM19zNVdTWTdnX3AwZm9TWEMwbXRhYTE1SlFpUQ",
-      "published": "2026-12-28T18:54:00+00:00"
-    },
-    {
-      "title": "США застосували розвідницькі, заправні та бойові літаки у ударах по Гавані",
-      "original_title": "US used refueling, intelligence, fighter aircraft in Cuba strikes",
-      "summary": "Уночі США провели точкові удари по кубинському об'єкту безпілотної зброї, використовуючи заправні літаки KC‑135 та KC‑46, а також чотири винищувачі F‑35A Lightning, які скинули малодіаметрові бомби. Після удару над Кубою залишилися в повітрі A‑10 Warthog та F‑15E Strike Eagle, готові до реакції на будь‑які загрози, що підкреслює готовність США захищати Гуантанамо та посилює їхню здатність проєктувати силу в регіоні.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes",
-      "published": "2026-12-28T19:08:23+00:00"
-    },
-    {
-      "title": "EU Circular Economy Act may boost circularity, competitiveness",
-      "original_title": "EU Circular Economy Act: A Turning Point For Circularity And Business Competitiveness? - Legal 500",
-      "summary": "Legal 500 опублікував статтю, у якій розглядає, чи Європейський закон про циркулярну економіку стане переломним кроком для впровадження циркулярних практик і підвищення конкурентоспроможності бізнесу. У матеріалі зазначається, що закон передбачає посилення вимог щодо повторного використання ресурсів у межах ЄС, що може вплинути на операційну діяльність компаній.",
-      "source": "ЄС · торгівля, угоди й економічна безпека",
-      "publisher": "Legal 500",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMXdZYnF2Tmp5elBhcGUwOFo3cnhnSnFYejJyel9COTVfRkM1eHROSmV3RUFpVW5jb014OEJRR0FlYjM3WTJIMXJiQXJlbjB3ekRNU0MwTzVoVUdGSWdxQTVCSTlaUjRhZ2ZicWp0Y1k5d0ljb1ZrMjlkYUM5UkRKMU9CNWNrMEdVcTlHQ0hGbE4zZk1yZkZYekozOHZ2QjRSU3BXYVJrRDU1d0ZWNXJuN0VHV2FZc2piekJKcmNWbnZhOS0xNDlST29CZnQzNENjbnVqa1RQYVJxak9SLWFEVHduYw",
-      "published": "2026-12-28T19:27:38+00:00"
-    },
-    {
-      "title": "Зміни у керівництві армії, автономна війна та конкурсний проєкт XM30: огляд 2027",
-      "original_title": "Army leadership changes, autonomous warfare and the XM30: 2027 preview",
-      "summary": "У новому огляді 2027 розглядаються питання, хто очолить армію, як буде впроваджено автономні бойові системи та який варіант виграє у конкурсі на нову автоматичну гвинтівку XM30. Згадується, що XM30 має модульну конструкцію, полегшену вагу та інтеграцію цифрових підсистем, що може підвищити вогневу ефективність піхоти. Очікується, що зміни у керівництві та впровадження автономних технологій суттєво вплинуть на оперативну готовність та стратегічну гнучкість армії.",
-      "source": "Breaking Defense",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview",
-      "published": "2026-12-28T20:00:00+00:00"
-    },
-    {
-      "title": "Трамп погрожує новими ударами по Кубі після F‑35 бомбардування",
-      "original_title": "Everything We Know About The U.S. Strikes On Cuba",
-      "summary": "США здійснили точковий удар по об'єкту в Гавані, використовуючи винищувачі F‑35A Lightning і малодіаметральні бомби, знищивши безпілотну зброю, включаючи дрони, ракети та підводні торпедні системи. Президент Трамп заявив, що у випадку невдачі переговорів можливі нові удари та навіть зміна режиму на Кубі. Така ескалація підвищує ризик розширення конфлікту в регіоні та створює нові загрози безпеці США.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/news-features/everything-we-know-about-the-u-s-strikes-on-cuba",
-      "published": "2026-12-28T20:22:39+00:00"
-    },
-    {
-      "title": "Пентагон пропонує приз у 300 тис. доларів за інтерцептори, що знищують дрони з реактивним двигуном",
-      "original_title": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
-      "summary": "Пентагон запустив конкурс з призом у 300 тис. доларів за розробку інтерцепторів, здатних знищувати реактивні дрони класу Group 3 (56–1 320 lb) зі швидкістю 500–600 км/год і висотою 600–30 000 фт. Учасники повинні продемонструвати автоматизовану систему з швидким запуском, M2M‑інтеграцією та здатністю працювати у умовах радіо‑заглушення і поганої погоди. Якщо успішно розроблено, така технологія забезпечить швидку реакцію на масові дронові атаки, зменшуючи ризик для наземних сил і авіації.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones",
-      "published": "2026-12-28T21:02:20+00:00"
-    },
-    {
-      "title": "Polymarket: нові акаунти ставили на успішний удар США по Кубі",
-      "original_title": "Polymarket bets placed before US strikes on Cuba, report says",
-      "summary": "За даними аналітичної фірми BETINT, 61 новостворений акаунт Polymarket розмістив ставки на військовий удар США по Кубі за годину до його початку, загалом поставивши близько 17 000 доларів і потенційно вигравши 143 000 доларів. Це свідчить про можливе використання внутрішньої інформації про плановану операцію, що підвищує ризики витоку військових та розвідувальних даних. Подібні випадки підкреслюють необхідність посилення моніторингу та регулювання платформ передбачувальних ринків у контексті національної безпеки.",
-      "source": "Defense News",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says",
-      "published": "2026-12-28T21:12:53+00:00"
-    },
-    {
-      "title": "Чи були дрони Куба справді загрозою?",
-      "original_title": "Were Cuba’s Drones Really A Threat?",
-      "summary": "У США розпочали точні удари по Кубі, щоб знищити їхню армію безпілотних систем. Зображення, розкриті в прес-конференції, показують китайський дрон Skywalker X8, що підкреслює використання дешевих, але потенційно небезпечних технологій. Якщо збірка дронів та ракетна система розвивається, це може збільшити ризик порушення безпеки в Карибському басейні.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/news-features/were-cubas-drones-really-a-threat",
-      "published": "2026-12-28T21:59:29+00:00"
-    },
     {
       "title": "Gold stays under $3,600, silver falls 2% as USD rises",
       "original_title": "Gold hold below $3,600, silver loses nearly 2% as USD strengthens following strikes on Cuba – Kitco PM Report - Kitco",
@@ -654,6 +556,16 @@
       "published": "2026-12-30T07:00:00+00:00"
     },
     {
+      "title": "Прототип танка M1E3 Abrams за рік оновився: нові характеристики та план випробувань",
+      "original_title": "Як за рік змінився прототип танка M1E3 Abrams та коли планують вивести його на формальні випробування - Defense Express",
+      "summary": "За останні 12 місяців прототип M1E3 Abrams отримав удосконалення: покращений дизельний двигун з більшою потужністю, модернізовану броню з композитних матеріалів та нову електронну боєздатну підсистему. За словами виробника, формальні випробування нової версії заплановано на початку 2025 року, що дозволить швидше ввести його в експлуатацію. Ці зміни підвищать мобільність та захищеність танка, що може суттєво вплинути на баланс бронетехніки у майбутніх конфліктах.",
+      "source": "Defense Express",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZ3R0dnlsOHFzLWNFUEd2TEZhSzFIcUVpeFNvV0I4Q3NqR0sxWE9kQWx3UjhIUmVxNUFPdTdzUTNIVS1tbEpnM1JWdVVROVJaMm5rUlBKZGxlRG1XYmRMelJ0RkU0WWxReEhCeFlQYVoxZ3diY1Y0SFNkV2dFYkpEbThZSTRXenYtUHVkTDR3MDBiZEh0dUU0UUlDRWV2cmJQWmdWU1VhUVQwdEVxb21CRzBiSTAydmdGN0dyZFljQ0hlWHRFNGZLTDZMSFY3cTJTcVJNRm4xU0dXUQ",
+      "published": "2026-12-30T09:27:00+00:00"
+    },
+    {
       "title": "Росія вперше за пів року застосувала ракету Х‑47М2 «Кинжал» у масованій атаці",
       "original_title": "Росія вперше за пів року атакувала Україну ракетою «Кинжал»",
       "summary": "У ніч на 30 грудня російські війська використали аеробалістичну ракету Х‑47М2 «Кинжал», запущену з винищувача МиГ‑31К. «Кинжал» має гіперзвукову швидкість (до Мах 10) і дальність до 2000 км, що дозволяє уразити цілі на великій відстані з високою точністю. Це свідчить про відновлення можливості застосування гіперзвукових озброєнь у масштабних комбінованих ударах, що підвищує загрозу для стратегічних об'єктів України.",
@@ -672,6 +584,116 @@
       "channel": "miltech",
       "link": "https://defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute",
       "published": "2026-12-30T12:01:16+00:00"
+    },
+    {
+      "title": "У 2026 році переможці оборони Європи: BAE, Saab, ICEYE; FCAS розпадається",
+      "original_title": "Europe’s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses",
+      "summary": "У 2026 році Європа продовжила інвестувати в оборону, що принесло вигоди таким компаніям, як BAE Systems, Saab і новому учаснику ICEYE. У той же час проект Future Combat Air System (FCAS) розпався після тривалих суперечок між Airbus і Dassault Aviation, що підриває спільні зусилля щодо наступного покоління істріляльних літаків. Ці події підкреслюють розбіжності між європейськими державами у розробці високотехнологічної зброї, що може уповільнити впровадження нових бойових систем, але одночасно посилює позиції окремих виробників.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses",
+      "published": "2026-12-30T13:12:17+00:00"
+    },
+    {
+      "title": "Турецькі бізнес‑групи закликають включити їх у політику ЄС",
+      "original_title": "Turkish business groups urge inclusion in EU industrial policy, signal possible reciprocal measures - Anadolu Ajansı",
+      "summary": "Турецькі бізнес‑групи звернулися з проханням включити їх у промислову політику Європейського Союзу. Водночас вони повідомили про можливість вжиття взаємних заходів у відповідь. Це сигналізує про потенційне посилення економічних зв’язків і можливі реакції у сфері торгівлі між Туреччиною та ЄС.",
+      "source": "ЄС · макроекономіка та промисловість",
+      "publisher": "Anadolu Ajansı",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWnR0LThJQ0xVaVRFbzZZODdVbXdGdHBBNVRNVktNaXR0NGtUaDZ2emhoaU42YXlzdjc4X1JEQnVzVE1MMjFYbGtSOVFSTjFoZ01aN18tbWZjZVUtalpvY3ltZW9aTGFocFJjR0Z3TXNUeHNBQWsyZFBDRTFucFh1aXV3cVJVbjRKSkkwYm5hQ01oSGlOeHdFQlBtTFpINzB2WjQ2QW1lckhBWTUwTEt0SkJVVk1rT3lqSmR2TlY1T2NLYU5uZzBSSHFFVDdNWHhDODFUcXp3",
+      "published": "2026-12-30T13:56:51+00:00"
+    },
+    {
+      "title": "Президент Лівану провів переговори з послом Саудівської Аравії в Бейруті",
+      "original_title": "Lebanese President Holds Talks with Saudi Ambassador in Beirut - ASHARQ AL-AWSAT English",
+      "summary": "Президент Лівану провів офіційну зустріч із послом Саудівської Аравії в Бейруті. Дипломатичний діалог між представниками двох країн відбувся у столиці Лівану, де сторони обговорили актуальні питання двосторонніх відносин та регіональної взаємодії.",
+      "source": "Bilateral Meetings",
+      "publisher": "ASHARQ AL-AWSAT English",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLWRSWGcxbExWSXBwSHpaYmxQYWNEN3VoeTZaV1NDd3FzSExFRnkxSEpkV28tVkVhNXpMeHI1TEx1dUczQi12NDhoZVhzemFaZnBoQ20xWnhURlhMaTVSazdfV092WTZUWm43SjByTXNNam92UVlPakc2cjJhYjlQaW85OGdKTks5ODhGSk5VMGlBVXBjYk42Nlpn",
+      "published": "2026-12-30T14:11:59+00:00"
+    },
+    {
+      "title": "Протоколи FOMC дадуть підказки щодо політики до 2027",
+      "original_title": "FOMC minutes to provide cues for monetary policy path in 2027 - FXStreet",
+      "summary": "FOMC minutes будуть містити вказівки щодо майбутнього напрямку монетарної політики США до 2027 року, що може вплинути на очікування ринків щодо ставок та інфляційних цілей.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "FXStreet",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSndydnhzRXBCOUEyVUFsMXMzeWFEY0liM1ZKN2ItMU0xY0E3ZkFiTU5fZlBBTmxYRjlNa0RrS3h5cEdtSGo0dTRZWGNiNVluNUFHaHlDZmpYOXRhSXNza3NrT0NSVDU4MjluNzNFenlMVDg2VVB6MkVjcjlEMzM0clRnVlQ5ZHJuT19taTNDa2hFczllaXlkUld4SzNqZw",
+      "published": "2026-12-30T15:00:00+00:00"
+    },
+    {
+      "title": "Китай проти США в AI: акції впали 36%",
+      "original_title": "China Is Taking On America In AI. But Its Tech Stocks Have Crashed 36% As Asian Rivals Soar. - International Business Times",
+      "summary": "Китай посилює конкуренцію зі Сполученими Штатами у сфері штучного інтелекту, проте його технологічні акції зазнали різкого падіння на 36 %. У той же час акції азійських конкурентів продовжують зростати, що свідчить про переорієнтацію інвесторів у регіоні.",
+      "source": "Китай · макроекономіка та монетарна політика",
+      "publisher": "International Business Times",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNGVJLUgtbWFUMGduOFZfenBXc0F6RWVpS3lIMloxMGltZ2d4VFFFRTlEX3Y4RGdNRGc5TkFsRWNIWHFwZHIxZFN0RU50TmlHTzB2OGlLR3R0TmQwYkwyN2FDaENTUXgyeGloblZSc3B6eVdlaFV1d1BuU2NnbDVMMw",
+      "published": "2026-12-30T15:09:16+00:00"
+    },
+    {
+      "title": "Індія та АБР підписали кредитну угоду на 139,5 млн доларів",
+      "original_title": "Government of India and ADB sign loan agreement worth 139.546 million US dollars - News On AIR",
+      "summary": "Уряд Індії та Азійський банк розвитку (ADB) офіційно підписали кредитну угоду на суму 139,546 мільйона доларів США. Цей дипломатичний крок зафіксований у повідомленні джерела News On AIR. Документ встановлює фінансові зобов'язання між державою та міжнародною фінансовою організацією, що є конкретним міжнародним рішенням. Текст не містить додаткових деталей щодо призначення коштів чи строків, тому аналіз обмежується фактом підписання та вказаною сумою.",
+      "source": "Treaties & Agreements",
+      "publisher": "News On AIR",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0lWUzNCc3NvMVZyMDJ1R2VWcjBBOWFhd0wtcTNXN2NCMmh5TU9VOU9JdEFsa0syb18wa3dpR3FBcHVJeXFrQ0ZMN01EU2Jyc3Y1U3dfandLNUNZMk04bEYwNDFSU3BBS0hvSkVnYmZPc1ZJSElkLXB4endKYjFUb3o4ZWVzTUdYTUN2dUdsdmVmR0lCVFJVYUs1cXJpZ0ROcWJjeUlHcEFaUQ",
+      "published": "2026-12-30T15:11:45+00:00"
+    },
+    {
+      "title": "Торгову угоду Milei‑Trump затримали в сенаті Аргентини",
+      "original_title": "Milei’s trade deal with Trump stalls in Argentina’s Senate as critics call treaty ‘subjugation’ - Argentina Reports",
+      "summary": "Пропозиція торгового договору між президентом Аргентини Хав’єром Мілеї та президентом США Дональдом Трампом зазнала затримки у сенаті Аргентини. Критики назвали угоду «підкоренням», що ускладнює її ухвалення та відстрочує можливе посилення торгових зв’язків між країнами.",
+      "source": "Глобальна торгівля, СОТ і торговельні угоди",
+      "publisher": "Argentina Reports",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHgtUkFGS0l0cDBBX3lJdDljTlN1Qkp0VXVUc0tQaU04cFIzQ3psOHd3YlBQdUowYU5DTmI1VUd5eGVsT0ZDTGJ1SUNTelZMRUhaaGk2X3FkUWZFTzRYSERUdVg4amFTNFBfWEJ5Vl9ReGZWbTEtUmVmdFZ4UXF6TmxnYUgyN1gySmhCTS1sZWFTaGJNN29zd0Z6UFRNVEJKZjBIX3NiMTMzOVA1YWhfMnMySmJ4VjRGY19sd0ZHQkJ4ajBM",
+      "published": "2026-12-30T15:28:53+00:00"
+    },
+    {
+      "title": "Україна та Росія планують додатковий обмін 500 військовополонених 7 січня",
+      "original_title": "Україна планує повернути з російського полону ще 500 оборонців під час додаткового обміну 7 січня",
+      "summary": "За новим домовленістю обмін збільшується до 500 на 500, що підвищить загальну кількість звільнених до 2200 з кожної сторони. Повернення бойовиків, у тому числі «Азову», і цивільних може зміцнити мораль українських підрозділів та полегшити гуманітарну ситуацію. Операція запланована на 7 січня 2027 року, що вказує на тривалу дипломатичну роботу та координацію з Міжнародним комітетом Червоного Хреста.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/ukrayina-planuye-povernuty-z-rosiyskoho-polonu-shche-500-oborontsiv-pid-chas-dodatkovoho-obminu-7-sichnia",
+      "published": "2026-12-30T15:32:33+00:00"
+    },
+    {
+      "title": "Jaishankar may visit Israel in January",
+      "original_title": "Jaishankar likely to visit Israel in January - ET Government",
+      "summary": "Індійський міністр закордонних справ С. Джайшанкар, ймовірно, здійснить візит до Ізраїлю в січні, повідомляє ET Government. Візит може вплинути на двосторонні політичні та економічні зв’язки між Індією та Ізраїлем.",
+      "source": "Коридори · IMEC",
+      "publisher": "ET Government",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUjV2TTMtdEdwTm1FQl9YeG9NaEsyOTBXNkxhX2hJdzV5ZjVVNXB0OFdtVVFjbWRQd1pZUjBCVlUwM1JVSVg2cDdteWhRSm1CZ3JKdVVIcy1oUkRoVkh4Vi10VVZ4dVVuejAtTUhwb19lTmwxalN4YmdxZmZCb1lDbHJwdDBleVo0WHJ5ekFpek1LblRSLWV3a3JicHZjYmo0M0xMTnFpa3lGbk9wb092dGkwUzIzM29VOEHSAb8BQVVfeXFMT1llVGZUckpTUDlpVmxVTW93TGNEakZ1b1h1SURWc1U0SGo4bjZKeWR1NW5vbmtidmlyZFY4SGo4dV9lSW8yNXBRZXk5T3VLVkVWSngyWXpNZC12UklTN0RobTFEZExjQnBObVdpNUFLUnV0bkR5NTVjVFNUWWZPT21KX1EyUVZfa1FvS0o2SzJrdFV1dU9Hd0ZqYXRJcHl0QjFVQlJOcjJlbW83eElyMjEzMWltaWpseFhDTkJxSUk",
+      "published": "2026-12-30T15:47:05+00:00"
+    },
+    {
+      "title": "Українські дрони підвищують витрати російських водіїв",
+      "original_title": "Russian drivers face the price of Ukraine drone strikes - Reuters",
+      "summary": "Російські водії стикаються зі зростанням витрат у зв’язку з ударними діями українських безпілотників, повідомляє Reuters.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "Reuters",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQm03S2VzT3VvTVRPN3lYN0lfNTgzVnhDVFhMMEZuY1FWRmJPakplMWE4ejdUNkdaYU9yZ0Z6VHBZZEU2eFZxQWp0Qng3UlJDakcxWm1lZ2lxX2NLQUVYZGFUZUJRZWxjb1VFZ0dxQ3FlM3ltVVdXRTgwUDZwd0p5VFFEZVdDWkNVR2VGMnROZzJqNWMwbFZ1UXhzMm1nZnV2X1E",
+      "published": "2026-12-30T15:57:18+00:00"
+    },
+    {
+      "title": "Військово-морські сили США розглядають Silent Anvil – повітряну безконтактну протипідводну зброю",
+      "original_title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
+      "summary": "US Navy запросила пропозиції від оборонної промисловості щодо Silent Anvil (SAA‑LT) – 250‑фунтової безпілотної глайдерної зброї для протипідводних операцій, яку можна випускати з пілотованих і безпілотних літаків. Це озброєння забезпечує дальність ураження підводних цілей без необхідності прямого надходження над ними, розширюючи тактичний радіус ASW. Завдяки стелс‑характеристикам і можливості запуску з великої висоти, Silent Anvil підвищить ефективність виявлення та знищення ворожих підводних човнів у відкритих океанах.",
+      "source": "Naval News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery",
+      "published": "2026-12-30T15:59:38+00:00"
     }
   ]
 }

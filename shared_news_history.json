@@ -8,6 +8,8 @@
     "https://defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute",
     "https://defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs",
     "https://defensenews.com/industry/techwatch/2026/12/29/trump-says-cuban-drones-had-a-lot-of-bite-experts-are-divided",
+    "https://defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds",
+    "https://defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype",
     "https://defensescoop.com/2026/12/29/army-solicitation-mshorad-increment-4-air-defense-system",
     "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack",
     "https://gov.uk/government/news/uk-government-position-on-us-strikes-on-cuba-29-december",
@@ -26,7 +28,6 @@
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWnR0LThJQ0xVaVRFbzZZODdVbXdGdHBBNVRNVktNaXR0NGtUaDZ2emhoaU42YXlzdjc4X1JEQnVzVE1MMjFYbGtSOVFSTjFoZ01aN18tbWZjZVUtalpvY3ltZW9aTGFocFJjR0Z3TXNUeHNBQWsyZFBDRTFucFh1aXV3cVJVbjRKSkkwYm5hQ01oSGlOeHdFQlBtTFpINzB2WjQ2QW1lckhBWTUwTEt0SkJVVk1rT3lqSmR2TlY1T2NLYU5uZzBSSHFFVDdNWHhDODFUcXp3",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZ3R0dnlsOHFzLWNFUEd2TEZhSzFIcUVpeFNvV0I4Q3NqR0sxWE9kQWx3UjhIUmVxNUFPdTdzUTNIVS1tbEpnM1JWdVVROVJaMm5rUlBKZGxlRG1XYmRMelJ0RkU0WWxReEhCeFlQYVoxZ3diY1Y0SFNkV2dFYkpEbThZSTRXenYtUHVkTDR3MDBiZEh0dUU0UUlDRWV2cmJQWmdWU1VhUVQwdEVxb21CRzBiSTAydmdGN0dyZFljQ0hlWHRFNGZLTDZMSFY3cTJTcVJNRm4xU0dXUQ",
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVWgwM19PekdhVU1wcWdxeVNyNDRhSVJxV2tsUUVHZWFYcU82Sjg1MGtPOXByYk4zQzNoUEdYMGpjVmVJR1hpM2o0czdXbnkwT3ZiN1hCTmFlMWd5TllrdDlral9MUVNCUTBtaVV3dUxXZnRjdjlUOFlWVlRwR3ViQ2lBelZfeFJXajFOVmR2bVg4NFBQdzlpYjdHT21YOFFkVzVWbk9nZ1Q0MWp1Yjhhc190blVRM2JOeTZydzNHajg5VnFxLVVMb3dHZ24zN3hlZ3ExYzhiWS1IZjg2",
-    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeERsdWVVczE5cVIwR29GRE5yaGVCUVdtWnFiMWpxb1prYlRJV3FjZUFUVDJUVXJYRDM0dkVRTDZ6cDlxSkZXSmpHa1hfM3RHeHlyNTRoR1lYcldUYXlCUjBzeXJFMXpiSHplOEVYcUlDaTd6M3p5SjJYMXJScG1oVDY0cWgzb0xEeXNNVHpTY3dQX2FxaTFGQ3I4RnN3LUdJVU9BVnI4ZkxaQ2V4R2RHX2kxRWhhR2dqSDFoeWQxNHV5aU4xZ2RPTUhEa0VHblE4SUN0bE1HelBOYnd1RXow",
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNa2ViMVRKQlpOVU41ekF0YWFSb1B5WmdBT3Jib1FSS0VaSDBoblRBQkh1VnY1RXdlUWhPQmtMSTBfMGpJUWNjeGFnN2Z0Z2s4RXZDNXM3NHM2Um95TUM1anpNN2tXdjh5ZVNWRlJyX3BTUTVGWnRHRUFNR2lBdnBWbWZ6THlfT29NbFItY3ZOb3lDNHVNaVNmMjgtQWh0Z2t4Z3dROGVUX3MyaEl3ellYdkgxREM4TV9tN1YzRy1lN012dXZmMnNZOFFrVEZydGw5a200cjVDTEl3ZXpfM1BqMENvN1hRQQ",
     "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU0ltVk5Xc3lXdEFVYms3aUxXRU00N1BTWGU3cmNVVnN5SHAwUTA2V3J1OUtxZHNsLVpUX25uX1N4bG14bUFKS0Mtb29aNi1FZDBIQnpRQ0hMaW9Qc0dpMHFDcDFBcWhVM2E3ajZhOE8zNnVfdDJONVdndTdaamJnZ1dWTTVSWTdVVHNVdkFSTjRvZFN6WXFQem1odDBBMk1UbjVqN3FPRmNhcUh5aHVNRlBnbktKeGRhY1NjLXROOGFXWVpnYU5QOHFsdGhBYmU2UGh6N2FqX2FjbDBEM0xLak1qdWI3Ui1sWGQ3ZA",
     "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ3R3ZkVOREwwWV9OWFdzTzRadld0b285Y1ZWaEtIT1NhMVVYXzBWYk91Z25pMWdrNkYzUW5VWmVHOWNudDJvRy1aa2xvdTJ1cXpOazFQSjVkMUs1X1Ixc1U3NV9pRWxhN2pVQ2ZxY1ZXaWdPcHhfVTByMll6OTR5RFluTlFicDJ6YWVlZFJIVnpVY24zWWJZOGluVXdCY0xzUTQ4UV9JUDRleTRPeHdWdlkycG5fZ0l0b1M4dlBTSm1IR01rTWdCakt0R3FiRVVhdmZ3c0p5amhqQXpnMVM4LXBVS3dKNEdCUlpGZzNRdmFGNWNmZTJV",
@@ -45,13 +46,10 @@
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1l5Mm9ZMVdEODlTbFBLeVdmc3lJSDRfNVZFOWxsdXZudmhZbmR0ck9IMFBCM1doemVjRzhlb2FILUM1djh3SmVHTlNvWVF0ZjRpYXdQdkNVMlpaWGNEb0ctRG11Wjd4bUhwRjR4ejR1N2gwYzRtdXR4LXdoU0tkUXhsWkFLSGdnRndOenlDbDN5U3pxdG5zOGF5VnQxMm1HMWUtMkFMWUN0Zw",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0lWUzNCc3NvMVZyMDJ1R2VWcjBBOWFhd0wtcTNXN2NCMmh5TU9VOU9JdEFsa0syb18wa3dpR3FBcHVJeXFrQ0ZMN01EU2Jyc3Y1U3dfandLNUNZMk04bEYwNDFSU3BBS0hvSkVnYmZPc1ZJSElkLXB4endKYjFUb3o4ZWVzTUdYTUN2dUdsdmVmR0lCVFJVYUs1cXJpZ0ROcWJjeUlHcEFaUQ",
     "https://news.google.com/rss/articles/CBMiqwJBVV95cUxObVR6eXl2WWZOclZ6SHZhR09tT0J0NkZ3MzJKTWc3VXVqS3M2c1NleS1sVm84SS05Xy1Kc0lMSmNBVXFSck5MRjVTYVZ3UnBLQWQ5Ny1LZVY0bUk4dGlTV1owcTZFdWE1eFFiVnZMcE5IZ3R3VlJVS0NORHY0V19GTTdncll6OHBMdFpRem12eUpZMHFfYmdnek45enJMckVXM2g4YjFXc1ZVdmhuUEN5R1p3MU80aDlKQ3UwYWVId2s2c3g3aFJGN3l2RFdyNUktR2JMZm5QSFRjb3V2cFRiRFJ0LWxPSDNBWkpVM1RCLVVQWjBSVllYcF9CY2Z5clkyT3UtS1RLVFlmRS0zUUtHNGxxSWd0Q0ItQUgyOGY3WWFLNjhuejRUVzZHd9IBsAJBVV95cUxOeGdKVlcxRjJyVjJ3LTFYVGttdFV5R2JZc2ZoVmNYY3RBVDY5cVdyTlJqZllYY05rVF9WVS13M2V3U3VNenZxOXJ3RDhyaVhKcEVESFZJVmNTTkRmUkNwd1lOSDMwMlJrcUFna0EwdWN0bkMzQmQ0WnBjWHhONkVtOVNCOTlSMWpqN2RFRHRacF9UV1JaWHRSUEV5c0NwNklkOUxxVXhyNl9kRm84b3FTcEw5X2tZRFJaZXZjdEtTZGVDeU96a3JBSk9oQVAtUXVrWGVBakttNVFOa05nanlOTWRSNlBFVHVfci1OZnhaTUd0aXpGLUdYd2VBMUxWTlR4cnpGNC1KXzM1U2NMdzV6NDNTaHdpZEthSEtBcVlWckNWU3JoSG9vNE5PcXE2azZw",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeEdkYnpfRzgzNHE4MkRMdm93MzhIckJmOW1XQXZwVGR5ajFvTmFSamlUT1lBaDUzWE5YWndZN3pnbWg2c19SMjNJdDhzT2pHdUZNOE5sTVE2RVJ6dU0tV3ZOWE9ZMS01UFZRRzNJOHc3eUtBM2FNd244UnJUTU44Q1R0bHBxVXhyMW52em5SdnZ3czNxeUgzRmtfZkJvX3dwMHRYRjZTRHhMcmEx0gGrAUFVX3lxTFBENi1tSFVRWVFuVDA4M3Z5T28xTTNoVkV2Yk1oUlN5eDgwUF9vbXpvZWZqeVVZcGo3ekVRamdDOW1GQjJDck9BellhV21JZmRJZDg5dEpBbkFOUGMzRXQ1UjA1V0pOQng1emdVc29zbzBmcEI3Q3Z5UF93NFFST2RHNmtMSU5DVFJTYVdJQVowajJwaTFvZ1c1LVYxcU1YQnd6bjVFcl9rU3F3TQ",
     "https://news.google.com/rss/articles/CBMirgJBVV95cUxNbTgzMU84OVFQbUZyYVNvbHVWOThHMHl5WXg5SmMxQ0VzaE9mNHotcWVOSWVvdEdDTkNtZ3ZHVE9nMkdPX2dmVFljRXlIWUJyT01zS2U1T21YUjlBS284SnVfWTVhYlVuQ2JUa2tpQWxuT3ZJZzdlV05FemtxZGpYb1V2VUNaZE95SURhcVlmcUdOM2FIYjdNNzRUYTloOTFSR0hnUTRtd0JsS1czZXNBQ1hlU0hVdHplUzQtN2pKLWxzOTFielg1T2cxdFlseFUtQ0stcjAxR3VzUDB6Ny1mVEI5dE1yaE1ETThzTGxma1hrVjRPWWRpdTNLc3E3TmlEQ2NyTEVzaUk1ZDhjT3NRVGM5N2ZhZ2xodDFxYVlNSzZtcENnSHlSWVpwM3c5UQ",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3BmdXdSUkFseUVqVnZhaksySC1QUkdCMzBFVFpVZ2tBVkRSYmRnUGlhbC1xc3JNb1BBLWxaaURyRFhJRnZfNnBSc0JiVlEtN2FyaXM5M2Y4bk0tNTJRcFpXdmVmem9CMjlJLUptYkxLaEg0SF9TeUJJYU5HZFhpNlc1SXR0UHVIa1ZzS0FINk9SVkpxcldjMUZ3X2dpczVmQ2lwMDFFV0k5MHN4cjV0UWhEaw",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSWRHZ3RZdHFZMUhwODRKS05WY0JIc1pIVlZUOHFYX2pWYWVGekhWd0NzOEhHNGpVNHF1OTBVZkdwc0h2RV9NT2Rfa2NQdlAtM2sySFNDejB5V3UxMGlCS3F2U0FLZ3BmQ20tZGdXLWh6N0tqLVc3VGdxeUdSZFV0RXRqTXFfSlNUOElJYWhVTnpodGVrcjZmcXZHdW9TX05kODF1NlBsNzhzcUNCRkY2OHJmQmY",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOU9ocHczaDhSYVFsNGRVQndXWWtrRFlvU3MwMHVhY0tJcEtTaXp5MUIzdnN6NVJfdXB1YzlsbEVraHVyalh6b1k1WFJPTHFyMlNEVWRfUGwwU0RvZlBMa1BTNnJZMlRtejI5a3NsdEN2UGxfQkp3S3JsMjNxRzNwak9XenBpd05xRU55bTllX1FKTXliUWlwYnhsZWNQZUxsdzZvenZ2MmpEZnNQYlZSWkZwYVlnTkVs",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUjV2TTMtdEdwTm1FQl9YeG9NaEsyOTBXNkxhX2hJdzV5ZjVVNXB0OFdtVVFjbWRQd1pZUjBCVlUwM1JVSVg2cDdteWhRSm1CZ3JKdVVIcy1oUkRoVkh4Vi10VVZ4dVVuejAtTUhwb19lTmwxalN4YmdxZmZCb1lDbHJwdDBleVo0WHJ5ekFpek1LblRSLWV3a3JicHZjYmo0M0xMTnFpa3lGbk9wb092dGkwUzIzM29VOEHSAb8BQVVfeXFMT1llVGZUckpTUDlpVmxVTW93TGNEakZ1b1h1SURWc1U0SGo4bjZKeWR1NW5vbmtidmlyZFY4SGo4dV9lSW8yNXBRZXk5T3VLVkVWSngyWXpNZC12UklTN0RobTFEZExjQnBObVdpNUFLUnV0bkR5NTVjVFNUWWZPT21KX1EyUVZfa1FvS0o2SzJrdFV1dU9Hd0ZqYXRJcHl0QjFVQlJOcjJlbW83eElyMjEzMWltaWpseFhDTkJxSUk",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR1hSZkEwbjJYT0hnTFFvamxCU21TOG1KaU9URzFNbXloZkdCRmJzVGlMUlZzWjhOMFVUa2Jwczcwcms3dGh4SHM5bW9qSlM0NGpPLU1zQ0QteVBMaC1UU040X3h4X080VTJYNkpOTWpsRGk5R2J3NUF2UUpDemYzY242N3pkenZrVzZrdVpmcWEyS2dRU0lDTjBDeS1OQVhZX3FWT2FoZTloX0pZLXRRclcwZG52SDNmQ2c3MA",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWZXVlp3a0w3bm9NYmVxYjljNFpDc3VOVk8xd0pwdVo1OXJfZVhuMHZWMVE5YzJJY18yNzdKSzRZTU1NWW5MZjk5Vm0zRzg1WDd2TXdVYldxZzFsd2pQSTQ2aUh6R1RZOExwQ2JBcEx3Z2dBdy1OckhTY3Zyb21OT2xYVnktNXkyX19iV0lpQ1kxRkF0R09MYWFGZ2owTkZ0UXd6aXlNVzgwMXd0bmxFaHNqTExHelNMMUdVYdIBwgFBVV95cUxQZ3VnZnIwS2dXWDc5QXJYemRScTF4WUhGa1Nnc1pySVhtb2pRU2lYM2JOZmhLdUxNY0xtMUhjRFdhank5WURueXpuM0lheDhRaTZMczlNeEowUklqejlMODRIZjJhXzFaNUJqeU1ESW13aTJ3TUFIVnJ6ODRxdEcwejdwY0l0MjQyU1lFWE5fdzNFUDVKc1p0eFRIMkNNLTRhUzlONVpGX2N0WnI2bmo1eU5wNklKb2FBVDREejRrV1NMUQ",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRXpTN0pWdkQzSzdhcFhfdU5XTmVMZGFQNG9ROTl1T2pVYy1ucDNHbHNBYnJVc1l0WTdhQUxtU2UxRmc0TllZYk9iUmlnUUpLRTU5blpXR0U4emZfdjRsQml3bzlfTVRpVlVZaVZLQzdGOGw4VFdlMXp0bHN0Wi1iR1Z2c0Rfck9XZ3dWSWlDaktFZGFHeGphUENRQ3ZHRmdHeGZ2bXBTVVRkUDF2cHdWeWxwckFVdllfRXE2WThB0gHGAUFVX3lxTE1hejA5M1ZWQjJ6cEhCVkN4b25GRmdXNHhmTjVoZnNBS0p4bmF2Rm9IQzM0bTJoRmMxUVhWY2NPUUtmd0RUdUV4aEEwekhndFA2ZFdpSWZhUE9YeWNXQXB1VG16bXE1MmU5c3hHMkc3UzBEYWNTSzhwQ3dGV2dMXzN5dnNiZWg0anU2QXVuakc0QXdkeWtrWHctQzM4dWoyal9CZV9uUC1nRThGU3RhVHN0LWlrRHBxTjVyTjVRLVZQSmJlb0dFZw",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHgtUkFGS0l0cDBBX3lJdDljTlN1Qkp0VXVUc0tQaU04cFIzQ3psOHd3YlBQdUowYU5DTmI1VUd5eGVsT0ZDTGJ1SUNTelZMRUhaaGk2X3FkUWZFTzRYSERUdVg4amFTNFBfWEJ5Vl9ReGZWbTEtUmVmdFZ4UXF6TmxnYUgyN1gySmhCTS1sZWFTaGJNN29zd0Z6UFRNVEJKZjBIX3NiMTMzOVA1YWhfMnMySmJ4VjRGY19sd0ZHQkJ4ajBM",
@@ -62,49 +60,11 @@
     "https://theafricareport.com/440791/calls-grow-for-abiy-to-stop-rapid-support-forces-militia-from-attacking-sudan",
     "https://twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
     "https://twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
-    "https://twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it"
+    "https://twz.com/news-features/cuban-shipyard-before-and-after-32-small-diameter-bombs-hit-it",
+    "https://twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options",
+    "https://twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report"
   ],
   "recent_posts": [
-    {
-      "title": "Gold stays under $3,600, silver falls 2% as USD rises",
-      "original_title": "Gold hold below $3,600, silver loses nearly 2% as USD strengthens following strikes on Cuba – Kitco PM Report - Kitco",
-      "summary": "Золото залишилося нижче $3 600, а срібло впало майже на 2 % після посилення долара, що сталося у зв’язку зі страйками на Кубі. Підвищення вартості USD спричинило корекцію цін на дорогоцінні метали на ринках.",
-      "source": "США · макроекономіка та ФРС",
-      "publisher": "Kitco",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSWRHZ3RZdHFZMUhwODRKS05WY0JIc1pIVlZUOHFYX2pWYWVGekhWd0NzOEhHNGpVNHF1OTBVZkdwc0h2RV9NT2Rfa2NQdlAtM2sySFNDejB5V3UxMGlCS3F2U0FLZ3BmQ20tZGdXLWh6N0tqLVc3VGdxeUdSZFV0RXRqTXFfSlNUOElJYWhVTnpodGVrcjZmcXZHdW9TX05kODF1NlBsNzhzcUNCRkY2OHJmQmY",
-      "published": "2026-12-28T22:09:02+00:00"
-    },
-    {
-      "title": "Московські військові замовлення рекордні, ВВП зростає 1%",
-      "original_title": "Russian Security Council: Moscow reports record military orders and 1% GDP growth - INSIGHT EU MONITORING",
-      "summary": "Секретар Ради національної безпеки повідомив, що в Росії зафіксовано рекордні військові замовлення, а ВВП зріс на 1 %. Це свідчить про підвищення оборонного бюджету і стабільне економічне зростання країни.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "INSIGHT EU MONITORING",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeERsdWVVczE5cVIwR29GRE5yaGVCUVdtWnFiMWpxb1prYlRJV3FjZUFUVDJUVXJYRDM0dkVRTDZ6cDlxSkZXSmpHa1hfM3RHeHlyNTRoR1lYcldUYXlCUjBzeXJFMXpiSHplOEVYcUlDaTd6M3p5SjJYMXJScG1oVDY0cWgzb0xEeXNNVHpTY3dQX2FxaTFGQ3I4RnN3LUdJVU9BVnI4ZkxaQ2V4R2RHX2kxRWhhR2dqSDFoeWQxNHV5aU4xZ2RPTUhEa0VHblE4SUN0bE1HelBOYnd1RXow",
-      "published": "2026-12-28T22:52:30+00:00"
-    },
-    {
-      "title": "Роберт Фіцо виступив за відновлення прямих переговорів між ЄС та Росією",
-      "original_title": "\"Putin expressed agreement\" – Fico wants to resume direct talks between the EU and Russia - Українські Національні Новини (УНН)",
-      "summary": "Прем'єр-міністр Словаччини Роберт Фіцо заявив про необхідність відновлення прямих переговорів між Європейським Союзом та Російською Федерацією. За його словами, російський лідер Володимир Путін нібито висловив згоду на таку ініціативу. Про це повідомило агентство «Українські Національні Новини» (УНН), посилаючись на позицію словацького очільника уряду щодо дипломатичних відносин із Москвою на тлі триваючої війни в Україні.",
-      "source": "Treaties & Agreements",
-      "publisher": "Українські Національні Новини (УНН)",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeEdkYnpfRzgzNHE4MkRMdm93MzhIckJmOW1XQXZwVGR5ajFvTmFSamlUT1lBaDUzWE5YWndZN3pnbWg2c19SMjNJdDhzT2pHdUZNOE5sTVE2RVJ6dU0tV3ZOWE9ZMS01UFZRRzNJOHc3eUtBM2FNd244UnJUTU44Q1R0bHBxVXhyMW52em5SdnZ3czNxeUgzRmtfZkJvX3dwMHRYRjZTRHhMcmEx0gGrAUFVX3lxTFBENi1tSFVRWVFuVDA4M3Z5T28xTTNoVkV2Yk1oUlN5eDgwUF9vbXpvZWZqeVVZcGo3ekVRamdDOW1GQjJDck9BellhV21JZmRJZDg5dEpBbkFOUGMzRXQ1UjA1V0pOQng1emdVc29zbzBmcEI3Q3Z5UF93NFFST2RHNmtMSU5DVFJTYVdJQVowajJwaTFvZ1c1LVYxcU1YQnd6bjVFcl9rU3F3TQ",
-      "published": "2026-12-28T22:56:00+00:00"
-    },
-    {
-      "title": "Dhaka відкидає альтернативу, вимагає повернення Хасіни через екстрадиційний договір",
-      "original_title": "Dhaka rules out alternative; says Hasina, others must return through extradition treaty - The Business Standard",
-      "summary": "За повідомленням Business Standard уряд Бангладешу заявив, що не розглядатиме жодних альтернативних шляхів щодо повернення колишньої прем’єр‑міністр Шехер Хасіни та інших осіб, підкреслюючи, що їхнє повернення має здійснюватися лише за межами діючого екстрадиційного договору між країнами. Це офіційна позиція, озвучена представниками влади, і вказує на використання існуючого правового інструменту для вирішення питання.",
-      "source": "Treaties & Agreements",
-      "publisher": "The Business Standard",
-      "channel": "diplomacy",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR1hSZkEwbjJYT0hnTFFvamxCU21TOG1KaU9URzFNbXloZkdCRmJzVGlMUlZzWjhOMFVUa2Jwczcwcms3dGh4SHM5bW9qSlM0NGpPLU1zQ0QteVBMaC1UU040X3h4X080VTJYNkpOTWpsRGk5R2J3NUF2UUpDemYzY242N3pkenZrVzZrdVpmcWEyS2dRU0lDTjBDeS1OQVhZX3FWT2FoZTloX0pZLXRRclcwZG52SDNmQ2c3MA",
-      "published": "2026-12-29T01:41:24+00:00"
-    },
     {
       "title": "Shirai urges BOJ policymakers to change minds",
       "original_title": "Sayuri Shirai, Professor at Keio University and Former Bank of Japan Policy Board Member: \"Policymakers Must Have the Courage to Change Their Minds\" - CEO저널",
@@ -694,6 +654,46 @@
       "channel": "miltech",
       "link": "https://navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery",
       "published": "2026-12-30T15:59:38+00:00"
+    },
+    {
+      "title": "Армія США офіційно прийняла перший прототип танка M1E3 Abrams",
+      "original_title": "US Army accepts first M1E3 Abrams prototype",
+      "summary": "US Army офіційно прийняв перший прототип M1E3 Abrams, доставлений на рік раніше запланованого терміну. Новий танк має трьохосібну екіпаж, безлюдну башту з автозарядником, гібридну дизель‑електричну силову установку, що зменшує вагу на 25 % і підвищує паливну ефективність до 50 %, а також зберігає 120‑мм гладкоствольну гармату та інтегрує AI‑інструменти для швидкої модернізації. Це дозволить швидше впроваджувати сучасні технології, підвищити маневреність і витривалість танка на полі бою, зокрема у протистоянні з безпілотними системами та високоточними озброєннями.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype",
+      "published": "2026-12-30T18:49:25+00:00"
+    },
+    {
+      "title": "Китай розглядає створення морського винищувача 6‑го покоління, повідомляє Пентагон",
+      "original_title": "China Eying Sixth-Generation Naval Fighter: Pentagon Report",
+      "summary": "За даними не класифікованого звіту Пентагону, КНР вивчає можливість створення морської версії шостипоколінного винищувача, заснованого на існуючому прототипі J‑36 з трьома двигунами. Така платформа обіцяє підвищений радіус дії, швидкість і кращу стелс‑характеристику, що дозволить ВМС Китаю значно розширити можливості проєкції сил з авіаносців.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report",
+      "published": "2026-12-30T19:24:50+00:00"
+    },
+    {
+      "title": "Експедиційна морська база США біля Куби дає Пентагону нові можливості",
+      "original_title": "U.S. Navy Expeditionary Sea Base Near Cuba Gives Pentagon Lots Of Options",
+      "summary": "У водах біля Куби розташована експедиційна морська база (ESB) – універсальна плавуча платформа, здатна одночасно розміщувати авіацію, наземні підрозділи та логістичні засоби. Завдяки великій вантажопідйомності та можливості швидкого переобладнання, ESB може слугувати базою для розгортання безпілотників, ракетних систем та забезпечення евакуації дипломатичного персоналу. Така гнучкість розширює стратегічні варіанти США у випадку ескалації конфлікту в регіоні.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options",
+      "published": "2026-12-30T19:27:05+00:00"
+    },
+    {
+      "title": "SOCOM і морська піхота отримали автономний дрон‑вбивцю Bandit для знищення Shahed",
+      "original_title": "SOCOM, Marines get autonomous drone killer that can take out Shaheds",
+      "summary": "Компанія Neros розпочала поставки нової системи‑перехоплювача Bandit до України, SOCOM та морської піхоти США. Дрон розганяється до 300 км/год, має радіус дії 15 км і знищує ворожі Shahed‑дрони зіткненням, працюючи проти безпілотників вагою до 1 300 фунтів. Це підвищує можливості короткочасної протиповітряної оборони баз і підрозділів у зоні конфлікту.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds",
+      "published": "2026-12-30T19:36:07+00:00"
     }
   ]
 }

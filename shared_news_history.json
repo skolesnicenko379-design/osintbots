@@ -10,11 +10,13 @@
     "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond",
     "https://breakingdefense.com/2026/12/will-europes-cca-push-instill-industry-confidence-2027-preview",
     "https://defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says",
+    "https://defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says",
     "https://defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses",
     "https://defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute",
     "https://defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
     "https://defensenews.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds",
     "https://defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype",
+    "https://defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant",
     "https://defensescoop.com/2026/12/30/2026-china-military-power-report",
     "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack",
     "https://militarnyi.com/uk/news/19-ta-raketna-bryhada-natiaknula-na-zastosuvannia-otrk-sapsan",
@@ -22,6 +24,7 @@
     "https://militarnyi.com/uk/news/kuba-i-rosiyski-dyversiyi-v-yevropi-adastra-ta-militarnyy-nazvaly-nayimovirnishi-eskalatsiyi-2027-roku",
     "https://militarnyi.com/uk/news/rosiia-porushyla-novorichne-peremyria-vze-674-razy-u-kharkovi-zahynuv-pidlitok",
     "https://militarnyi.com/uk/news/rosiia-vpershe-za-piv-roku-atakuvala-ukrayinu-raketoiu-kynzal",
+    "https://militarnyi.com/uk/news/rozvidka-ssha-ne-pidtverdyla-slova-trampa-pro-zahrozu-z-kuby-drony-ne-dolitaiut-raket-ne-znayshly",
     "https://militarnyi.com/uk/news/syly-oborony-urazyly-rosiyski-su-34-na-aerodromi-khanskaia-henshtab",
     "https://militarnyi.com/uk/news/turechchyna-pozbulasia-rosiyskykh-s-400-zarady-povernennia-do-prohramy-f-35",
     "https://militarnyi.com/uk/news/u-nimechchyni-zasudyly-dvokh-pidpryyemtsiv-za-prodaz-rosiyi-verstativ-v-obkhid-sanktsiy",
@@ -32,11 +35,13 @@
     "https://navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery",
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQWVhMDVTMXB2NUF4eGNSSUE2aEdrcTdUOHhoRGVyVE5Sa1RNQlo4MkJuNWpVMVlYZjdSeE1ieC1XaUNiUHFVeUlQbWpPQ1hfSHpHUTEwNzY3Sy1ib1VkbW41OTRQMnJ3M2tvYmhGZnlJMDVGTFFKZndZdlM1ZjAwejJuekZFTlFIc3YyazNDckdaZmpqaGU3ck56WWwyVEtHNDQ0YkdTdk5LdVpvSG5udDlwdVhaSUt0OUZVOFgwRkZjRk91WS16WTlRRkZXRkJKS2hfTzNR0gHbAUFVX3lxTE9OTnEyOHFRck0wLU5yMG9ZY1hobjJaVFN5NlNkc095Tmd1ZzBBNTFWWlJfM2lyUWV4T3pHeWJsV1ExVDQwaTJ2bXNxVWJxcFp5eXc0WU9neXkyOVY5dFE1QlVVZHpncUxVT0g1TzRsSGY4SUF0VkowT19xQzVRUEZTTE9FVFFoRXg0R2tkblhtNUF1YUlTNndSQkVQdDg2RmRGdXl2Vnk2aHI1U0NtR2I2dWU0RWtOZjdjOGU4dU5uaWxKMXl1REdaX25yTzFnbjBRV1lEWTZyeVZUdw",
     "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWnR0LThJQ0xVaVRFbzZZODdVbXdGdHBBNVRNVktNaXR0NGtUaDZ2emhoaU42YXlzdjc4X1JEQnVzVE1MMjFYbGtSOVFSTjFoZ01aN18tbWZjZVUtalpvY3ltZW9aTGFocFJjR0Z3TXNUeHNBQWsyZFBDRTFucFh1aXV3cVJVbjRKSkkwYm5hQ01oSGlOeHdFQlBtTFpINzB2WjQ2QW1lckhBWTUwTEt0SkJVVk1rT3lqSmR2TlY1T2NLYU5uZzBSSHFFVDdNWHhDODFUcXp3",
+    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQemIxRkplSTNhUVIyclpDSlJSMXVmZTlWZVNXWldvUmtzbmk3UGhDdmN1czFuMEU0ZHBVQS0tY19aaHhPbGJ4a0pnTEw2ZHZTUENhR1doOC1LaklFc3Jpb3BSU2owVkhQVlZ5NXJSWWlkVTl2UmhLYVhRakVZNGt5UHpUR0VDV2thczFGTlRhSDlyUF82OFdoTFBIWWZIWFM5SV9RMTVCMDBzUGRibGRGcUF2OTM4cGRuWHRMSXBUQmM3eE5GQ2xUYTdDc3I3a3RFYlEzbEJsZw",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZ3R0dnlsOHFzLWNFUEd2TEZhSzFIcUVpeFNvV0I4Q3NqR0sxWE9kQWx3UjhIUmVxNUFPdTdzUTNIVS1tbEpnM1JWdVVROVJaMm5rUlBKZGxlRG1XYmRMelJ0RkU0WWxReEhCeFlQYVoxZ3diY1Y0SFNkV2dFYkpEbThZSTRXenYtUHVkTDR3MDBiZEh0dUU0UUlDRWV2cmJQWmdWU1VhUVQwdEVxb21CRzBiSTAydmdGN0dyZFljQ0hlWHRFNGZLTDZMSFY3cTJTcVJNRm4xU0dXUQ",
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRWFQbEdnazd2ZFVEclNBeHJ1YzFEd1BrbjJHM2JmTEc4UmNlRHhlUGwyQ2lYTEZ0OFJfQ0g4MEQ1TXF6LUt6WEJ1R0tyQUxDSC1YSF9Va3E3Y2JGaWpSaENSS3QwcUtMVkFTNFJsME0zdFd5dENNU0xtMHdfVVBzazAzNk9CVmxYY1Nsdnp2VWFwZUlGSmUybFoxNHVuN25BbHdsQkNvc2FvWEpXai04Z3ZFeWZxVk1QbDE0RGEyN1B6UU5uQmVGZkZWN0ZmVUczX1U3NXc0SlBmUUJs0gHiAUFVX3lxTFBVdzkzaHMyOGp1Q3k0cWJhVzBrY0VoZWg1SUNSekFuTjhidmFCNERXV18wcjI5a2hScm5IOE84V3o1alBnU0k2LUdRMThNNnYwLW42RmVkUEZUU1ZVeGI2RVplcElTQTFvM2ZxbXp6OXRIZGV5SmJqOG1qQTdrMzBral9ZaWQzZktlcnJXek1OSzR0YkwySUJvSzFfbFFJWTBHVDJQTGNKNGZYdkV0NldyU0IyWS1TeUdXZDhXN1hHSDhpcmduNlZncFBEdllYRjRFZm9kbWNUcF92aWRxRXNiTmc",
     "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdVlTY3I1TnE0b0cwdTgtTXJzSlBmcEdxQVdSZkFaNTlwRDg1aGRYV05tWGpIaTJ0NFRLc0NWWGQyMU9wY3l5Wm40X0QyLVJkbkdNQlhpSklJek41N0RJY1FYY285alBWZlRXQ0ExMWEzbWxTWk9rSkRIakhjaVQ1aUxIRnM1UGpiTlVJTGp1azhYX0x0VGhYLUt4SHJyUjl3VEpxazF1R1JZWHlMNjZPaElLeVppQXBHZGtaVXFrTTJ3eGduNGw3M1YtVkJNcXdpRVZmbTc5LWprby1SSzM2ajBnUVRUdTVWcFHSAe8BQVVfeXFMUFdwN3Nla1FtMnFUbHNGNzU0WWFuS1A4WElTQWNMMmxWRE4wdDlfRDBRUndFRnFkZXg4RHhzMHNQTlZzZGtmWXR0TE1YTlFOSkJXcFRlVXpYTGxMRkt2b1lxUkxPaVFEUUlTbWhMV1hYWHVsMzZLR2t2Ym1JbjRMZjV5d0FmT05nMFpUNnhyZ0o1MVpjVzVKTVRFS0xHMF8zWWF0WVA3R0w1YXBEanhJVmNMTkFqX0ptWUNjRXlxMG5wSVZueklrcmNFS0VXYkVfOENTcEYzV2lBbU1pVTB0bWZ2REtKUzh0ZjVmanpTYlE",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YaUxCNGd6T3J6ZGhHT2stMjBOM1A2eElid01HUTVzbGQzT0dxVjRaemJZNnZIM0M2eEUzc1RBWElsSndnMVZpMkFaVXFEYTRhaVJqUXFvRQ",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15MnFqX3phM1V4bFRpWkxna0doU1VfbHFjbU1QSDg4aUFYZkNEcXZOTHU3Zm0tZDhVRk9ZTE1XNVB4UWp3WHhNR2ttT2prWF9lZ2xJWjJKalQ",
+    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zRmZBM1JVQjAzN2JzYXhWVE5uWjJtZEg0c3FZVHVhck9zUFJqdWhqZmVSWHZCQjBGalpnV1JQS2hVZUZTSE1pZHlKZHA1NGtfZzBEc3hTeFdNRml0",
     "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BdmlyN0JONlUtM2lhRFhLOTJBWmFRR2RsVFBUTEhjVURsbFM1X2paZ0w4S2diNmdkaUY1eHR6MS1qS1o0TlBkM05MRVM5UlVuZG1rQUswVENOR25vNGdxam8wOXFiWUc0YzNz",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmTkNNa09USjF4Q18wZHd4UWQ3UFV5WjV3elhmUXN5eGo5cHlHVDN6SFlLMHJsWmstQThKZG5IVlRpWmdoWWkxLUxoUlFGR3NIaEtqa2FKSHprM090YXRIdzd5alpfaEtLa2JTWWV2TmVobXZGbmc",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTFB4ekhnbEsya09TTV9RbFh5T0lVZlprM3NCbHlvdVNxWkhOLThySFJXSy1Nc05BWTV3alVCdUZIcnRQS21wNVFOUVZrZy1SMGY1MXNFVEVzS3p1WFd1azFXMDJBZTBFZE5SLU1iUkdvZkVJYlZpVVFjbmxNNA",
@@ -45,6 +50,8 @@
     "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcVdMaktvcE15SXB5ZWVPclYycGZjTk5sLU91cGs4OGpBUDcydFFFdXlXZHZqek1zRUZteFVZR28tdk84cXFER1lnTWtGUzFySXV4RGJHbTRyb2xzbDdONnFtekhleHBoU1VjdDl2OUd2SEZyY1hsVlJ5YUJQTlJUXzg5WXl5WS03aTlKM0xFckFVVGdTaGJ5YTN4X2VEb2RfVDNYWUVzNkJ0Zklqb1VUNnZpNHJaTFNvRGw5blN4OUVsZnNVWnRyOUhOYjU5UmVGb0ZHaXhxSzMtT0tZdUUtN0twNFMtRFlGbC1kZ0cta2VXYjBrdGY5Q04wY3lPdlpoX3c",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaXE2emI4NzU3VW13RVdLRzhLTHM0T29lTDdVT2dheVFxR01ZbjFhSmpnSDhEaU5YM1d3TEtuVXBDeG1FU3o1YzlNR3dQY2xiMFJvUW1OcTJGREFtOVhfTVVXZHJNRjVhWjBITHlta2ZkR3BrN0hxczVNdW1nSW1lVEtsV2s",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnRNYjdXYWR1QTJiazdYaGZsZU5pM1BHOGdrYmxVRTI5QkJHZ1V2SV9JV0VzZ1lyMnVDTzh4SGU1S1NXU3FDUG1laUg0U3lUamRWRFY2b3JYcDZmWm03b3JXMVFsNmdBQVJmNHZ0N1lQa0xVZGl3ZmxOaW1oVGRya3gxZi1pcDhENzZN",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNzlLMm9BNFZnQUlCVGhoVUJhdkdsZ1U2Q25FTzJVdWR3SFM2NlVGTnh4Y3puWFBIcDh5VkVMTHhEMFFrUHJoQW4tVFp1bTEtRkFScU1PRXFoUlBtR2FyS2czRnNqYWFvenZOQ1d4cGoxOHpheXg2cHY1cHBhMTNndDBNUXU5OXpQSVJLSw",
+    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbnhYYUVWc25nM3Q2VWVHaWpoS3doX0lZUFZ5Y3ZaRTUyQUJWaXBGclpTbzZwQVMzbHhITkVfVFlNNEVsd0lxUl8ycHVzekpGOGNZWTJodVg1aEJLTkZHcWlhWEZZV2pqazVCTXBRZVJyN0ZXNDdNSEN0X25Fcmc4OTJCMlFSWkRhd3hvYk1hZw",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWDZ5eFJTYUw4SklabHZ0dzNUTjRDaU5BMTZBTEVOVFhxY2hTVjhPbmFtZEllREJWT3FWaXFPTkZLV3hPWHFiREVZcHVqb2l3cmJ6WXFyaG14ZGdNVzR3R1lRVzc3d3NfbG9LUXN1TUY1QWVxTTZtOEZxVnRFRkFuQXNCOG5OR0dOaDc1cjZpWHcwY19neWEzcA",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLWRSWGcxbExWSXBwSHpaYmxQYWNEN3VoeTZaV1NDd3FzSExFRnkxSEpkV28tVkVhNXpMeHI1TEx1dUczQi12NDhoZVhzemFaZnBoQ20xWnhURlhMaTVSazdfV092WTZUWm43SjByTXNNam92UVlPakc2cjJhYjlQaW85OGdKTks5ODhGSk5VMGlBVXBjYk42Nlpn",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxNSndydnhzRXBCOUEyVUFsMXMzeWFEY0liM1ZKN2ItMU0xY0E3ZkFiTU5fZlBBTmxYRjlNa0RrS3h5cEdtSGo0dTRZWGNiNVluNUFHaHlDZmpYOXRhSXNza3NrT0NSVDU4MjluNzNFenlMVDg2VVB6MkVjcjlEMzM0clRnVlQ5ZHJuT19taTNDa2hFczllaXlkUld4SzNqZw",
@@ -54,40 +61,20 @@
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNemh2eGgxdldCMUJxNXNTQXhVX0VwOVU0c1JmN2pRNkEzMjFWaEE3Z0lyWGtVSVI5Wk5FdF9KVk9yamVFX0lIYlRRcWRjMVMyY2pyRi1hQ2FHelgtSkh5eW5Qd2p5VmdSRmZzd1pTZUpwTmkweVlrSGJidzFSN0xVNGw2MUFlR2JaZFR0UndPaERfaENleGZ0V1VUc2o2bWV5ejZHMXBB",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0lWUzNCc3NvMVZyMDJ1R2VWcjBBOWFhd0wtcTNXN2NCMmh5TU9VOU9JdEFsa0syb18wa3dpR3FBcHVJeXFrQ0ZMN01EU2Jyc3Y1U3dfandLNUNZMk04bEYwNDFSU3BBS0hvSkVnYmZPc1ZJSElkLXB4endKYjFUb3o4ZWVzTUdYTUN2dUdsdmVmR0lCVFJVYUs1cXJpZ0ROcWJjeUlHcEFaUQ",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMnFKX0lmRzBONTh3aTJNNW16d25HNElDdTFsQXNvd2ZNSlBMUk45b0U2QmpiWUEzcEJzZThaVGFqUGVvam1ST0VhM0hXamQtRU5xZ1B5eXRuYkpJdGtKdFVWeXlLOE54RzROMzhGQURLdHRhNEoxRGdMc3AzZERsSFFzLTlwb0tWdktXdFVpNGMzVk1kLVBpY3owZkFRZ2xWaVlCUWZSNHMwdC1nd3gw",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTC1VUDlXc05EN2E1eWtfb2pNNm56d01NRTRiVWtBdk1GQUZkRy1GbjREZmVaTHRMLXgwSnhVdzZMZkR2M09uMEZJLTdlMVpyX0o2Mi1ya0ZwQmRyVUgtWVp0VjFKMGRCMkFiWVl0czljbTNMNWllZXdJOHJOakF5X19pUWp6U2xQZnV2MERPSm0yR0dRN0JzM1FqU1hNcmtEZFliYTc0N3dRVDNUVU1GTXVn0gG2AUFVX3lxTE5XYUFQV2wtcG5sQTZnZE1ZejlzblUzYmtfRExVRzgtQTdZaHNlcGM4MTdSZ3BKc0U4MFdybFlUQWhSc19uOWljakZvTmJIaDhnQW1Ba3JRQTdYWTNwMUFXOWl3Nng3VVhiVzdGUWUzTGpsenFlWWp5SURIeDFLcGlmTUxQRnNRamdodFJxbFVvZ2VhbkhqSS1ndm51eGlXQl9wUHlLU1B0eWhPOFRUempmaGhtbHh3",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRTFvMkczOGhYUG9sUUl4VWpDdEZ6SzZVTzFkS2NDeC1EaF9YSGFQSDBMeXkzNlVsdVUtbmZFek9YRmpGclFBdWNxOTZnSGFUazEyUWUyODA5ZFVNTlowWmZsaDZNNVBjSVlNU1I4dnNRS3RMNzBCT1RUMEJFNHJEalZfejZwQmRFS1BhUWtnYkNwQXdIeFBvMWRBZkhWN0tYNzlSLVNSM3FMdGNlamR4N29Uaw",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUnlvQ2xGU19qNDY0c0doc182MlVPaktsS1ZUd1hRX1NHLTJxa2V2a1BOTV9oQlMwVnhMNHM5S2swbkNhNHpfZ3ZiT25WRTdTN0JxekxPckFfLXg3Z1RDdHI2Q1VtMTkyUDJvN21DdXhic3FtdVdwRXBIZEFuSFpIVzFRWFFTc2hHZUt4bV9nZkRzZFlvb2tsLUlpM19xWnZUSXRkOHdWUHFUWG56V3lNaDJPUTZMRm9Z",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUjV2TTMtdEdwTm1FQl9YeG9NaEsyOTBXNkxhX2hJdzV5ZjVVNXB0OFdtVVFjbWRQd1pZUjBCVlUwM1JVSVg2cDdteWhRSm1CZ3JKdVVIcy1oUkRoVkh4Vi10VVZ4dVVuejAtTUhwb19lTmwxalN4YmdxZmZCb1lDbHJwdDBleVo0WHJ5ekFpek1LblRSLWV3a3JicHZjYmo0M0xMTnFpa3lGbk9wb092dGkwUzIzM29VOEHSAb8BQVVfeXFMT1llVGZUckpTUDlpVmxVTW93TGNEakZ1b1h1SURWc1U0SGo4bjZKeWR1NW5vbmtidmlyZFY4SGo4dV9lSW8yNXBRZXk5T3VLVkVWSngyWXpNZC12UklTN0RobTFEZExjQnBObVdpNUFLUnV0bkR5NTVjVFNUWWZPT21KX1EyUVZfa1FvS0o2SzJrdFV1dU9Hd0ZqYXRJcHl0QjFVQlJOcjJlbW83eElyMjEzMWltaWpseFhDTkJxSUk",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTFhwd2ZPMVBiOEVMeFYxbjJmc09fTmVVa0FPQ2NNMlA3Y0w0eXRKUlBxamo2bEp5b2ExMEk1cWJVbmNCalBkeVMtcENRcktSTEVnQmVleVJzUk9iZzVXazlsMVNfTW4tZ0ZEVXJOSUdXZjdXY0hwcG5zUUJmaUI2SG5DR2kzbDYzcVktRy1MRWltLXNzWjlVREJhUm5mUGd1aldQUDFSRG04b0JZX1hBMTA3UjNTeHoyZkpKZA",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWZXVlp3a0w3bm9NYmVxYjljNFpDc3VOVk8xd0pwdVo1OXJfZVhuMHZWMVE5YzJJY18yNzdKSzRZTU1NWW5MZjk5Vm0zRzg1WDd2TXdVYldxZzFsd2pQSTQ2aUh6R1RZOExwQ2JBcEx3Z2dBdy1OckhTY3Zyb21OT2xYVnktNXkyX19iV0lpQ1kxRkF0R09MYWFGZ2owTkZ0UXd6aXlNVzgwMXd0bmxFaHNqTExHelNMMUdVYdIBwgFBVV95cUxQZ3VnZnIwS2dXWDc5QXJYemRScTF4WUhGa1Nnc1pySVhtb2pRU2lYM2JOZmhLdUxNY0xtMUhjRFdhank5WURueXpuM0lheDhRaTZMczlNeEowUklqejlMODRIZjJhXzFaNUJqeU1ESW13aTJ3TUFIVnJ6ODRxdEcwejdwY0l0MjQyU1lFWE5fdzNFUDVKc1p0eFRIMkNNLTRhUzlONVpGX2N0WnI2bmo1eU5wNklKb2FBVDREejRrV1NMUQ",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVHgtUkFGS0l0cDBBX3lJdDljTlN1Qkp0VXVUc0tQaU04cFIzQ3psOHd3YlBQdUowYU5DTmI1VUd5eGVsT0ZDTGJ1SUNTelZMRUhaaGk2X3FkUWZFTzRYSERUdVg4amFTNFBfWEJ5Vl9ReGZWbTEtUmVmdFZ4UXF6TmxnYUgyN1gySmhCTS1sZWFTaGJNN29zd0Z6UFRNVEJKZjBIX3NiMTMzOVA1YWhfMnMySmJ4VjRGY19sd0ZHQkJ4ajBM",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTTJFLVh6NDB3RXpYZDQwUS1USUxoNkdyeGxWYTJLN1FGbXVMNnhrM05nLUVjQkhVRU5yX0NxWGhLeTRRaUJiaGNEZXhWdlhiMHZWd0RaM3pKOUttcXU2UTJtcUZpUE1mRUVqaEtPMk5sbUFLLWxGSGJFelZSeGNwNTFVVGtZaE9teVEtZVZ0WUtneGN0UWlla0lESm45QXJuWVNzSldMMnZqdFlyV25Rci1pRXVjejU5UjZoRV9ZX3M5Q25jN1FfWkpLZHfSAdIBQVVfeXFMT190bDFFdEtLYzFWaGVKV1JoTkZldElQOFNFTU8wYlVYb2ZrMWIwbjNfdnZuWHdBVkNwS1liOGhyWU5rZ19vX2hfQnU5cnM4ajdFS3drRFRHYnFPMk1nRlh3UXZJVWdSNXBHNEFjQjNSelBHNHM2Q3BKSzJlUUUyMXo5Wl81dFNONHk4WUtmNGtrOGd2R01HclNsOFg5ZHplMTc4TlMwSTdOMV9OVlRhbUNoVldHNkFZOXZJSzctMEZHTklCd3dzYWRUdHVOdFFlWWFB",
     "https://theafricareport.com/440766/ethiopia-brook-taye-the-dealmaker-running-the-states-9trn-birr-portfolio",
     "https://theafricareport.com/440868/international-outcry-after-deadly-mozambique-attacks-on-christians",
-    "https://twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
+    "https://twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why",
     "https://twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options",
     "https://twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report"
   ],
   "recent_posts": [
-    {
-      "title": "Geopolitical tensions вплинули на O&G у 2026, гравці не піднялись",
-      "original_title": "Geopolitical tensions shaped O&G in 2026, but industry players not lifted - NST Online",
-      "summary": "У 2026 році геополітична напруга визначила динаміку на ринку нафти та газу, проте це не призвело до підвищення прибутковості чи активності основних учасників галузі, згідно з NST Online.",
-      "source": "Енергетика та LNG",
-      "publisher": "NST Online",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWZXVlp3a0w3bm9NYmVxYjljNFpDc3VOVk8xd0pwdVo1OXJfZVhuMHZWMVE5YzJJY18yNzdKSzRZTU1NWW5MZjk5Vm0zRzg1WDd2TXdVYldxZzFsd2pQSTQ2aUh6R1RZOExwQ2JBcEx3Z2dBdy1OckhTY3Zyb21OT2xYVnktNXkyX19iV0lpQ1kxRkF0R09MYWFGZ2owTkZ0UXd6aXlNVzgwMXd0bmxFaHNqTExHelNMMUdVYdIBwgFBVV95cUxQZ3VnZnIwS2dXWDc5QXJYemRScTF4WUhGa1Nnc1pySVhtb2pRU2lYM2JOZmhLdUxNY0xtMUhjRFdhank5WURueXpuM0lheDhRaTZMczlNeEowUklqejlMODRIZjJhXzFaNUJqeU1ESW13aTJ3TUFIVnJ6ODRxdEcwejdwY0l0MjQyU1lFWE5fdzNFUDVKc1p0eFRIMkNNLTRhUzlONVpGX2N0WnI2bmo1eU5wNklKb2FBVDREejRrV1NMUQ",
-      "published": "2026-12-30T00:00:18+00:00"
-    },
-    {
-      "title": "Нова модель прототипу танка M1E3 Abrams, що доставлено армії",
-      "original_title": "This Is The New M1E3 Abrams Next-Gen Tank Prototype Just Delivered To The Army",
-      "summary": "У США отримали перший ранній прототип M1E3 Abrams – наступного покоління бойового танка. Він має безпілотну башту з автозавантажувачем, що зменшує екіпаж до трьох осіб, і новий дизайн башти з ширшим мантілом і плоским верхом. Ці зміни підвищують бойову ефективність і швидкість розгортання, що може скоротити час переходу від прототипу до серійного виробництва.",
-      "source": "The War Zone",
-      "publisher": "",
-      "channel": "miltech",
-      "link": "https://twz.com/land/this-is-the-new-m1e3-abrams-next-gen-tank-prototype-just-delivered-to-the-army",
-      "published": "2026-12-30T00:35:11+00:00"
-    },
     {
       "title": "Радбез ООН обговорив удар США по Кубі на екстреному засіданні",
       "original_title": "US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack",
@@ -699,6 +686,26 @@
       "published": "2026-12-31T14:00:00+00:00"
     },
     {
+      "title": "Розвідка США не підтвердила загрозу Куби дронами та ракетами",
+      "original_title": "Розвідка США не підтвердила слова Трампа про загрозу з Куби: дрони не долітають, ракет не знайшли",
+      "summary": "За даними ЦРУ, кубинські безпілотники не мають достатньої дальності для атаки континентальних штатів, а їхня програма орієнтована на оборону. Уряд Куби заперечує розробку чи закупівлю ракетних систем, здатних уразити США. Це спростовує заяви Трампа про пряму військову загрозу і підриває підґрунтя його удару по Гавані.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/rozvidka-ssha-ne-pidtverdyla-slova-trampa-pro-zahrozu-z-kuby-drony-ne-dolitaiut-raket-ne-znayshly",
+      "published": "2026-12-31T14:19:50+00:00"
+    },
+    {
+      "title": "Пентагон заявляє, що Китай розвиває стратегічну ядерну тактику «launch on warning»",
+      "original_title": "China pursues ‘launch-on-warning’ nuclear posture, new Pentagon report says",
+      "summary": "Пентагон у новому звіті вказує, що Китай розвиває тактику «launch on warning», що передбачає запуск ракет після отримання радарного сигналу про надходження ворожих ракет. Звіт підкреслює вдосконалення системи командування, раннього попередження та швидкої реакції, а також розгортання нових стратегічних супутників і радарів. Така здатність підвищує ризик раптових ядерних ударів і ускладнює міжнародне розпізнавання реальних загроз.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says",
+      "published": "2026-12-31T14:44:49+00:00"
+    },
+    {
       "title": "У Харкові під час новорічного перемир'я загинув підліток, 674 порушення вогню",
       "original_title": "Росія порушила новорічне перемир'я вже 674 рази: у Харкові загинув підліток",
       "summary": "За даними речника Генштабу ЗСУ, до полудня 31 грудня російські війська порушили новорічне припинення вогню 674 рази: 120 разів обстріляли лінію зіткнення артилерією і 554 рази атакували безпілотниками, зокрема FPV‑дронами «Молнія». Унаслідок удару дрона у Немишлянському районі Харкова влучив у приватний автомобіль – загинув підліток, ще двоє отримали поранення; подальший повторний удар підтвердив активність російських дронів у новорічний час. Такі масовані порушення підривають ефективність перемир'я, ускладнюють захист прикордонних та прикордонних районів і підвищують ризик ескалації бойових д",
@@ -707,6 +714,36 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/rosiia-porushyla-novorichne-peremyria-vze-674-razy-u-kharkovi-zahynuv-pidlitok",
       "published": "2026-12-31T15:18:28+00:00"
+    },
+    {
+      "title": "Прем'єр-міністр Ізраїлю запросив Хав'єра Мілея відвідати країну",
+      "original_title": "Israel’s new PM invites Javier Milei to visit, lauds fight against antisemitism - The Jerusalem Post",
+      "summary": "Новий прем'єр-міністр Ізраїлю запросив президента Аргентини Хав'єра Мілея здійснити візит до Ізраїлю. Під час оголошення цього рішення ізраїльський прем'єр високо оцінив боротьбу аргентинського лідера проти антисемітизму. Цей дипломатичний крок спрямований на зміцнення двосторонніх відносин між двома державами та підтвердження взаємної підтримки на політичному рівні.",
+      "source": "Bilateral Meetings",
+      "publisher": "The Jerusalem Post",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zRmZBM1JVQjAzN2JzYXhWVE5uWjJtZEg0c3FZVHVhck9zUFJqdWhqZmVSWHZCQjBGalpnV1JQS2hVZUZTSE1pZHlKZHA1NGtfZzBEc3hTeFdNRml0",
+      "published": "2026-12-31T16:06:25+00:00"
+    },
+    {
+      "title": "DARPA шукає способи добування ракетного палива з астероїдів",
+      "original_title": "DARPA explores mining asteroids for rocket propellant",
+      "summary": "DARPA оголосила конкурс на розробку технології ISRU, яка дозволить отримувати зберігане ракетне паливо з карбонатних близько-земних астероїдів, з вартістю виробництва нижче $10 000 за кілограм. У проєкт залучають стартапи космічної галузі, хімічних інженерів та фахівців нафтової індустрії. Успішна реалізація знизить масу корисного навантаження при старті, скоротить вартість запусків і створить мережу орбітальних депо палива.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant",
+      "published": "2026-12-31T16:40:53+00:00"
+    },
+    {
+      "title": "Китай досягнув річних економічних цілей, прогнозує зростання 4,6%",
+      "original_title": "China attains year’s major economic goals, expects growth of 4.6%: Xi - Kuwait Times",
+      "summary": "Президент Сі Сіньпін заявив, що Китай виконав головні економічні цілі за поточний рік і очікує темпи ВВП у 4,6 %. Це підтверджує виконання запланованих макроекономічних показників та формує основу для подальшої економічної політики країни.",
+      "source": "Китай · макроекономіка та монетарна політика",
+      "publisher": "Kuwait Times",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTC1VUDlXc05EN2E1eWtfb2pNNm56d01NRTRiVWtBdk1GQUZkRy1GbjREZmVaTHRMLXgwSnhVdzZMZkR2M09uMEZJLTdlMVpyX0o2Mi1ya0ZwQmRyVUgtWVp0VjFKMGRCMkFiWVl0czljbTNMNWllZXdJOHJOakF5X19pUWp6U2xQZnV2MERPSm0yR0dRN0JzM1FqU1hNcmtEZFliYTc0N3dRVDNUVU1GTXVn0gG2AUFVX3lxTE5XYUFQV2wtcG5sQTZnZE1ZejlzblUzYmtfRExVRzgtQTdZaHNlcGM4MTdSZ3BKc0U4MFdybFlUQWhSc19uOWljakZvTmJIaDhnQW1Ba3JRQTdYWTNwMUFXOWl3Nng3VVhiVzdGUWUzTGpsenFlWWp5SURIeDFLcGlmTUxQRnNRamdodFJxbFVvZ2VhbkhqSS1ndm51eGlXQl9wUHlLU1B0eWhPOFRUempmaGhtbHh3",
+      "published": "2026-12-31T16:57:07+00:00"
     },
     {
       "title": "Європейські CCA‑дрони‑партнери: огляд 2027 року",
@@ -719,6 +756,16 @@
       "published": "2026-12-31T17:00:00+00:00"
     },
     {
+      "title": "Лівія та Китай підписали угоду про співробітництво в галузі розвитку",
+      "original_title": "Libya and China Sign Development Cooperation Agreement - Libya Herald",
+      "summary": "Лівія та Китай офіційно підписали угоду про співробітництво в галузі розвитку. Цей дипломатичний крок зафіксований у повідомленні видання Libya Herald. Підписаний документ передбачає двосторонню взаємодію між країнами, проте детальні умови угоди, суми або конкретні терміни реалізації у джерелі не уточнюються.",
+      "source": "Treaties & Agreements",
+      "publisher": "Libya Herald",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbnhYYUVWc25nM3Q2VWVHaWpoS3doX0lZUFZ5Y3ZaRTUyQUJWaXBGclpTbzZwQVMzbHhITkVfVFlNNEVsd0lxUl8ycHVzekpGOGNZWTJodVg1aEJLTkZHcWlhWEZZV2pqazVCTXBRZVJyN0ZXNDdNSEN0X25Fcmc4OTJCMlFSWkRhd3hvYk1hZw",
+      "published": "2026-12-31T17:09:00+00:00"
+    },
+    {
       "title": "Росія заливає Starshield: нові системи радіоелектронної боротьби порушують зв’язок дронів",
       "original_title": "Slowed by SpaceX, jammed by Russia: Ukraine and allies need a Starlink satellite substitute fast",
       "summary": "Українські війська повідомляють, що нові російські системи радіоелектронної боротьби блокують супутникові канали Starshield, через що дрони втрачають зв’язок і стають вразливими. Через це командування змушене збільшувати кількість безпілотників на ціль, а обмеження швидкості від SpaceX лише ускладнює використання дронів у бойових умовах.",
@@ -727,6 +774,36 @@
       "channel": "miltech",
       "link": "https://defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast",
       "published": "2026-12-31T17:45:10+00:00"
+    },
+    {
+      "title": "India розширює ринки новими торговими угодами у 2026",
+      "original_title": "India Trade Deals 2026: New Agreements and Expanding Markets - IndiaWest",
+      "summary": "India продовжує підписувати нові торгові угоди у 2026 році, розширюючи доступ до зовнішніх ринків. Це свідчить про активізацію зовнішньоекономічної політики країни.",
+      "source": "Глобальна торгівля, СОТ і торговельні угоди",
+      "publisher": "IndiaWest",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNzlLMm9BNFZnQUlCVGhoVUJhdkdsZ1U2Q25FTzJVdWR3SFM2NlVGTnh4Y3puWFBIcDh5VkVMTHhEMFFrUHJoQW4tVFp1bTEtRkFScU1PRXFoUlBtR2FyS2czRnNqYWFvenZOQ1d4cGoxOHpheXg2cHY1cHBhMTNndDBNUXU5OXpQSVJLSw",
+      "published": "2026-12-31T17:45:46+00:00"
+    },
+    {
+      "title": "Виробництво ядерних боєприпасів Китаю сповільнилося, а Пентагон не розуміє чому",
+      "original_title": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
+      "summary": "Пентагон повідомив, що кількість нових ядерних боєприпасів Китаю зменшилася, хоча загальна кількість зброї зросла до приблизно 600 одиниць. Причини включають зміну пріоритетів, обмежені ресурси, корупцію та можливий «плановий перерву» у виробництві. Це створює невизначеність щодо майбутнього розширення арсеналу та може змінити баланс ядерної сили в Азії.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why",
+      "published": "2026-12-31T18:00:53+00:00"
+    },
+    {
+      "title": "Ізраїль запускає 120‑денний план індо‑європейського торгового коридору",
+      "original_title": "Israel’s 120-day plan for India-Europe trade corridor opens up major opportunities for Greece and Cyprus - ProtoThema English",
+      "summary": "Ізраїль оголосив про 120‑денний план включення у індо‑європейський торговий коридор, що відкриває великі можливості для Греції та Кіпру. За планом країна має сприяти розвитку транзиту товарів між Індією та Європою, що підвищить роль зазначених середземноморських держав у міжнародній торгівлі.",
+      "source": "Коридори · Північ–Південь (INSTC)",
+      "publisher": "ProtoThema English",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQemIxRkplSTNhUVIyclpDSlJSMXVmZTlWZVNXWldvUmtzbmk3UGhDdmN1czFuMEU0ZHBVQS0tY19aaHhPbGJ4a0pnTEw2ZHZTUENhR1doOC1LaklFc3Jpb3BSU2owVkhQVlZ5NXJSWWlkVTl2UmhLYVhRakVZNGt5UHpUR0VDV2thczFGTlRhSDlyUF82OFdoTFBIWWZIWFM5SV9RMTVCMDBzUGRibGRGcUF2OTM4cGRuWHRMSXBUQmM3eE5GQ2xUYTdDc3I3a3RFYlEzbEJsZw",
+      "published": "2026-12-31T18:31:27+00:00"
     }
   ]
 }

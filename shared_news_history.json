@@ -7,6 +7,7 @@
     "https://breakingdefense.com/2026/12/getting-ai-agents-under-control-hopefully-2027-preview",
     "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond",
     "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview",
+    "https://defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says",
     "https://defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force",
     "https://defensenews.com/global/europe/2026/12/30/europes-2026-defense-winners-include-bae-saab-iceye-fcas-collapses",
     "https://defensenews.com/global/europe/2026/12/30/turkey-confirms-departure-of-russian-air-defense-system-at-heart-of-f-35-dispute",
@@ -21,11 +22,13 @@
     "https://militarnyi.com/uk/news/19-ta-raketna-bryhada-natiaknula-na-zastosuvannia-otrk-sapsan",
     "https://militarnyi.com/uk/news/chekhy-zibraly-143-mln-yevro-na-rszv-dlia-ukrayinskoyi-rozvidky",
     "https://militarnyi.com/uk/news/finliandiia-zakupyt-antydronovi-radary-pislia-intsydentu-z-rosiyskoiu-kh-101",
+    "https://militarnyi.com/uk/news/fpv-dron-zi-starlink-povstantsiv-atakuvav-reaktyvnyy-litak-k-8-khunty-u-mianmi",
     "https://militarnyi.com/uk/news/kytayski-korabli-proyshly-za-120-km-vid-iaponiyi",
     "https://militarnyi.com/uk/news/rosiia-vpershe-za-piv-roku-atakuvala-ukrayinu-raketoiu-kynzal",
     "https://militarnyi.com/uk/news/sbs-stvoryly-vlasnyy-naukovyy-instytut-vin-formuye-zamovlennia-ta-akumuliuye-tekhnolohiyi",
     "https://militarnyi.com/uk/news/sbu-maye-vykonuvaty-kontrrozviduvalnu-ta-operatyvno-boyovu-robotu-a-antykoruptsiiu-zalyshyty-nabu-poklad",
     "https://militarnyi.com/uk/news/syly-oborony-urazyly-rosiyski-su-34-na-aerodromi-khanskaia-henshtab",
+    "https://militarnyi.com/uk/news/turechchyna-pozbulasia-rosiyskykh-s-400-zarady-povernennia-do-prohramy-f-35",
     "https://militarnyi.com/uk/news/ukrayina-ochikuye-vid-rumuniyi-rakety-patriot-dlia-perekhoplennia-balistyky",
     "https://militarnyi.com/uk/news/ukrayina-planuye-povernuty-z-rosiyskoho-polonu-shche-500-oborontsiv-pid-chas-dodatkovoho-obminu-7-sichnia",
     "https://militarnyi.com/uk/news/ukrayinski-nazemni-drony-ratel-otrymaly-povnotsinnyy-avtopilot",
@@ -37,13 +40,17 @@
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVWgwM19PekdhVU1wcWdxeVNyNDRhSVJxV2tsUUVHZWFYcU82Sjg1MGtPOXByYk4zQzNoUEdYMGpjVmVJR1hpM2o0czdXbnkwT3ZiN1hCTmFlMWd5TllrdDlral9MUVNCUTBtaVV3dUxXZnRjdjlUOFlWVlRwR3ViQ2lBelZfeFJXajFOVmR2bVg4NFBQdzlpYjdHT21YOFFkVzVWbk9nZ1Q0MWp1Yjhhc190blVRM2JOeTZydzNHajg5VnFxLVVMb3dHZ24zN3hlZ3ExYzhiWS1IZjg2",
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNa2ViMVRKQlpOVU41ekF0YWFSb1B5WmdBT3Jib1FSS0VaSDBoblRBQkh1VnY1RXdlUWhPQmtMSTBfMGpJUWNjeGFnN2Z0Z2s4RXZDNXM3NHM2Um95TUM1anpNN2tXdjh5ZVNWRlJyX3BTUTVGWnRHRUFNR2lBdnBWbWZ6THlfT29NbFItY3ZOb3lDNHVNaVNmMjgtQWh0Z2t4Z3dROGVUX3MyaEl3ellYdkgxREM4TV9tN1YzRy1lN012dXZmMnNZOFFrVEZydGw5a200cjVDTEl3ZXpfM1BqMENvN1hRQQ",
     "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQ3R3ZkVOREwwWV9OWFdzTzRadld0b285Y1ZWaEtIT1NhMVVYXzBWYk91Z25pMWdrNkYzUW5VWmVHOWNudDJvRy1aa2xvdTJ1cXpOazFQSjVkMUs1X1Ixc1U3NV9pRWxhN2pVQ2ZxY1ZXaWdPcHhfVTByMll6OTR5RFluTlFicDJ6YWVlZFJIVnpVY24zWWJZOGluVXdCY0xzUTQ4UV9JUDRleTRPeHdWdlkycG5fZ0l0b1M4dlBTSm1IR01rTWdCakt0R3FiRVVhdmZ3c0p5amhqQXpnMVM4LXBVS3dKNEdCUlpGZzNRdmFGNWNmZTJV",
+    "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YaUxCNGd6T3J6ZGhHT2stMjBOM1A2eElid01HUTVzbGQzT0dxVjRaemJZNnZIM0M2eEUzc1RBWElsSndnMVZpMkFaVXFEYTRhaVJqUXFvRQ",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90M0NQdm9iRTktREQzeS1XOVNybzdFSGNENFNMVEJMR1FkX0lndHlxa1J5bW92eWNtc3VoTTAzNG84R1Q1TnNaNUNqYXNXRmFZdW5LdlZn",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15MnFqX3phM1V4bFRpWkxna0doU1VfbHFjbU1QSDg4aUFYZkNEcXZOTHU3Zm0tZDhVRk9ZTE1XNVB4UWp3WHhNR2ttT2prWF9lZ2xJWjJKalQ",
     "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjY0kweG5ySldUQ0t2X1ZOTW41VmZxaTU1MVJKN1g1Ui1ZMUU2SkhJeE5uZ040R29La0pUdXVpaXI1NkpUQUh6UUJFUUNtdDMzZ3FMbGFnSjNhdk8xdkZXR3MwONIBaEFVX3lxTE8yeVRsbVozSVl2aUlHNDRyQkJTTkptZndZZEp4dmM3ZHM5a01xNTl4c19BRkd1SUkzdVlZWXh4eGRYSGpvQW9LNUNmSWNFVUVUU05DOFZub3ZyT3lkb1hCTndsZTFhRGFl",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VUzBVRmtFYlZMWTNnQ244MGhvVGJfckRuLTVRbDBHcG14TFJmSS12M2JJN3FJVl9kZ3NTaGprdUdxWUtoTzZvMXA0MTVGQmpHUTltRkF6cHBYN2JNSTBYb2JnMktQVV82U1NXRlRLNGNPOEpf",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmTkNNa09USjF4Q18wZHd4UWQ3UFV5WjV3elhmUXN5eGo5cHlHVDN6SFlLMHJsWmstQThKZG5IVlRpWmdoWWkxLUxoUlFGR3NIaEtqa2FKSHprM090YXRIdzd5alpfaEtLa2JTWWV2TmVobXZGbmc",
     "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNGVJLUgtbWFUMGduOFZfenBXc0F6RWVpS3lIMloxMGltZ2d4VFFFRTlEX3Y4RGdNRGc5TkFsRWNIWHFwZHIxZFN0RU50TmlHTzB2OGlLR3R0TmQwYkwyN2FDaENTUXgyeGloblZSc3B6eVdlaFV1d1BuU2NnbDVMMw",
     "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOVZDY0U2OEdfSmJlWDBjWTliUkRGeGJWWWpzS3E5MEZ3SDJXR0VqSWpUQkl5YnhmSGVFY0RBeEFqa3p2ak9sWEx3RFJibjh4bVdNeHprVFNOcHQ5MmVGN3diaDAzTzg0RWRhdkdaYlc5TmJzN3ZlblB3NmxOUlpVNy10QW1TbnViSjNqNkJrOHU4UVhwUUx4WWFqVVNBN3phWmVUVkR1NDhtYmpFRTdCUmVIa3lPdVJqS0d2ZlZfWm9TYjBqeXVUU0ZqZUhpdVBvM0pEUlZvNE52d210Zk96aDFTbEE0ZGx3c08zSVYxV0x3N3dVZ1NCamZkZGF6cGVa",
+    "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcVdMaktvcE15SXB5ZWVPclYycGZjTk5sLU91cGs4OGpBUDcydFFFdXlXZHZqek1zRUZteFVZR28tdk84cXFER1lnTWtGUzFySXV4RGJHbTRyb2xzbDdONnFtekhleHBoU1VjdDl2OUd2SEZyY1hsVlJ5YUJQTlJUXzg5WXl5WS03aTlKM0xFckFVVGdTaGJ5YTN4X2VEb2RfVDNYWUVzNkJ0Zklqb1VUNnZpNHJaTFNvRGw5blN4OUVsZnNVWnRyOUhOYjU5UmVGb0ZHaXhxSzMtT0tZdUUtN0twNFMtRFlGbC1kZ0cta2VXYjBrdGY5Q04wY3lPdlpoX3c",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaXE2emI4NzU3VW13RVdLRzhLTHM0T29lTDdVT2dheVFxR01ZbjFhSmpnSDhEaU5YM1d3TEtuVXBDeG1FU3o1YzlNR3dQY2xiMFJvUW1OcTJGREFtOVhfTVVXZHJNRjVhWjBITHlta2ZkR3BrN0hxczVNdW1nSW1lVEtsV2s",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnRNYjdXYWR1QTJiazdYaGZsZU5pM1BHOGdrYmxVRTI5QkJHZ1V2SV9JV0VzZ1lyMnVDTzh4SGU1S1NXU3FDUG1laUg0U3lUamRWRFY2b3JYcDZmWm03b3JXMVFsNmdBQVJmNHZ0N1lQa0xVZGl3ZmxOaW1oVGRya3gxZi1pcDhENzZN",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQek1kd2xYTk9hdnR2SXpFN1JsNHlLTUtwRG5Qa2dMeGNxaV9Jcjk2WVgwQnFZbkhhVUcyTWpUeG1yZUFyMTYzWlhrMWM4dmdnMVItWlhacm5meS1xT2NIa1pRQ08wb05ON1lRVlI5Ml93eEVVdUV0dWYxblVqMFlyYkUyZ0dLa0ptMk8ycNIBjwFBVV95cUxOejFsT0hLUzFuRjNsSmlBbFUxSEFTc083TkgxYmxIZEN1OVR4bHA0N2FIbkQ3MXhCQklKTHIxY2VjZGRBLTFTRkRkQ1ZMTWZWa1ZORzBROG52RHdmOVZLQVNCUjVna3dXdEZEOXVyeW1zdk1FNS1PaF9jcHVFY2tNdzFkQlBfNmEtLVJzRnVFRQ",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWDZ5eFJTYUw4SklabHZ0dzNUTjRDaU5BMTZBTEVOVFhxY2hTVjhPbmFtZEllREJWT3FWaXFPTkZLV3hPWHFiREVZcHVqb2l3cmJ6WXFyaG14ZGdNVzR3R1lRVzc3d3NfbG9LUXN1TUY1QWVxTTZtOEZxVnRFRkFuQXNCOG5OR0dOaDc1cjZpWHcwY19neWEzcA",
     "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLWRSWGcxbExWSXBwSHpaYmxQYWNEN3VoeTZaV1NDd3FzSExFRnkxSEpkV28tVkVhNXpMeHI1TEx1dUczQi12NDhoZVhzemFaZnBoQ20xWnhURlhMaTVSazdfV092WTZUWm43SjByTXNNam92UVlPakc2cjJhYjlQaW85OGdKTks5ODhGSk5VMGlBVXBjYk42Nlpn",
@@ -53,6 +60,7 @@
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYklOSGZmWHkxZlROXzltTjF0bWlpMHJiV09RTUN5MWZCcUVmZmtGRXV2aGVESENvc3FpdnV4QWE5TnVQNENWYVRaMHlQMXBDR1MyejBxX3NVd2EzdzNUVEhtNWVnbW54ZU9hM002V3pGY2Ftdkg0b21xRGVaV3MzY1ZreUZTR1czc0VtbVlzN2s0NERyRVJNaF80VTlpM2M",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQm03S2VzT3VvTVRPN3lYN0lfNTgzVnhDVFhMMEZuY1FWRmJPakplMWE4ejdUNkdaYU9yZ0Z6VHBZZEU2eFZxQWp0Qng3UlJDakcxWm1lZ2lxX2NLQUVYZGFUZUJRZWxjb1VFZ0dxQ3FlM3ltVVdXRTgwUDZwd0p5VFFEZVdDWkNVR2VGMnROZzJqNWMwbFZ1UXhzMm1nZnV2X1E",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYzhxTkJBZnliNEFOYXU0aDFpWThYR3hjV1dubVREU29jTTBqLXl4NUlPSmlXZlhjcFRaRktfY1hkSGg2bnFpLTRLbjdrNnQtc2tSSUJkSEpHNnV3aTdHeVNYZTQ1bldYZGRDd1l5bjUtN1hrMEpuZTIzSXpiZWl1dHlrLXl2MEk1eFlFdXNPMUlTVm1ET2RtRHpnN2lZYzZwd1U1Vw",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNemh2eGgxdldCMUJxNXNTQXhVX0VwOVU0c1JmN2pRNkEzMjFWaEE3Z0lyWGtVSVI5Wk5FdF9KVk9yamVFX0lIYlRRcWRjMVMyY2pyRi1hQ2FHelgtSkh5eW5Qd2p5VmdSRmZzd1pTZUpwTmkweVlrSGJidzFSN0xVNGw2MUFlR2JaZFR0UndPaERfaENleGZ0V1VUc2o2bWV5ejZHMXBB",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX1l5Mm9ZMVdEODlTbFBLeVdmc3lJSDRfNVZFOWxsdXZudmhZbmR0ck9IMFBCM1doemVjRzhlb2FILUM1djh3SmVHTlNvWVF0ZjRpYXdQdkNVMlpaWGNEb0ctRG11Wjd4bUhwRjR4ejR1N2gwYzRtdXR4LXdoU0tkUXhsWkFLSGdnRndOenlDbDN5U3pxdG5zOGF5VnQxMm1HMWUtMkFMWUN0Zw",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0lWUzNCc3NvMVZyMDJ1R2VWcjBBOWFhd0wtcTNXN2NCMmh5TU9VOU9JdEFsa0syb18wa3dpR3FBcHVJeXFrQ0ZMN01EU2Jyc3Y1U3dfandLNUNZMk04bEYwNDFSU3BBS0hvSkVnYmZPc1ZJSElkLXB4endKYjFUb3o4ZWVzTUdYTUN2dUdsdmVmR0lCVFJVYUs1cXJpZ0ROcWJjeUlHcEFaUQ",
     "https://news.google.com/rss/articles/CBMiqwJBVV95cUxObVR6eXl2WWZOclZ6SHZhR09tT0J0NkZ3MzJKTWc3VXVqS3M2c1NleS1sVm84SS05Xy1Kc0lMSmNBVXFSck5MRjVTYVZ3UnBLQWQ5Ny1LZVY0bUk4dGlTV1owcTZFdWE1eFFiVnZMcE5IZ3R3VlJVS0NORHY0V19GTTdncll6OHBMdFpRem12eUpZMHFfYmdnek45enJMckVXM2g4YjFXc1ZVdmhuUEN5R1p3MU80aDlKQ3UwYWVId2s2c3g3aFJGN3l2RFdyNUktR2JMZm5QSFRjb3V2cFRiRFJ0LWxPSDNBWkpVM1RCLVVQWjBSVllYcF9CY2Z5clkyT3UtS1RLVFlmRS0zUUtHNGxxSWd0Q0ItQUgyOGY3WWFLNjhuejRUVzZHd9IBsAJBVV95cUxOeGdKVlcxRjJyVjJ3LTFYVGttdFV5R2JZc2ZoVmNYY3RBVDY5cVdyTlJqZllYY05rVF9WVS13M2V3U3VNenZxOXJ3RDhyaVhKcEVESFZJVmNTTkRmUkNwd1lOSDMwMlJrcUFna0EwdWN0bkMzQmQ0WnBjWHhONkVtOVNCOTlSMWpqN2RFRHRacF9UV1JaWHRSUEV5c0NwNklkOUxxVXhyNl9kRm84b3FTcEw5X2tZRFJaZXZjdEtTZGVDeU96a3JBSk9oQVAtUXVrWGVBakttNVFOa05nanlOTWRSNlBFVHVfci1OZnhaTUd0aXpGLUdYd2VBMUxWTlR4cnpGNC1KXzM1U2NMdzV6NDNTaHdpZEthSEtBcVlWckNWU3JoSG9vNE5PcXE2azZw",
@@ -68,6 +76,7 @@
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVXk2WnlDbFBBcklFZnpZZ1hvRjJxSmFUUklOeW1NZEJIbFJrbHNXU3dmMU8tZkJFNFdSUkptU3c1dXB0QXpWcVJjZmRPNC1sM1NMTU0tZm90NTB1SHoyZm1lY1ZZdmVtUEg5a29aeUJGdHhrTGVrcEdBcUNTakoxa2dnNmZSa19lc1NFLXpnQVczdG5lRXQ4NVdoQ0ZybjNJQ0Z4VE1oREN6REdTX1NJaG42aFJlbDQwS3VFX1BaZkFRZlFqeFE",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOVlCdnA0YmFnOVYxT0FRWVktSElfUnBWZFpCckdEZHhNRENWRldMbHZ1RWFkd2R2VElFNnVCY3BNakh0SnNtaDNDOVR1TWc3MUhPSVozZjM2bm4zTUR1Y2ZNcmV3QW1uV0RWbnRYVWF2c0JuWjNhcVZMZFpfTmxNdnFrQnZkY0JyY09XWGMxamlLMFg0SEhaUURnTW1TaHdJYVY0aUlEdzZkaERDSm9iZS1GbmRmdlMtLTd5NTVuZUV2OVlXb2R5dHV3",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY0wzYlBzVnlNekRiN3BUMnlEdmFRSEkydjFwVVJlZTQ1MVF1UHJBcG11Sld3ZmZsTVZoOFZxN1FsOHJyMXZkdnJyMTA3Y2g3WDlMMXVNakk5cHc4SnBGTmZSc2wxNlBoa3JpNHlVaWdYYk5HeW15RFpHOV85N3BXRUJzZE9sQXNQYV9NYnBhUjFCNnVaQW55bWpqRXdlY3cxU3VRV3Nrd2pOak9DTENhWUgyMk9lamdjNW03TkZRVjFUeXhFM1JxcnMyS3A",
+    "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTTJFLVh6NDB3RXpYZDQwUS1USUxoNkdyeGxWYTJLN1FGbXVMNnhrM05nLUVjQkhVRU5yX0NxWGhLeTRRaUJiaGNEZXhWdlhiMHZWd0RaM3pKOUttcXU2UTJtcUZpUE1mRUVqaEtPMk5sbUFLLWxGSGJFelZSeGNwNTFVVGtZaE9teVEtZVZ0WUtneGN0UWlla0lESm45QXJuWVNzSldMMnZqdFlyV25Rci1pRXVjejU5UjZoRV9ZX3M5Q25jN1FfWkpLZHfSAdIBQVVfeXFMT190bDFFdEtLYzFWaGVKV1JoTkZldElQOFNFTU8wYlVYb2ZrMWIwbjNfdnZuWHdBVkNwS1liOGhyWU5rZ19vX2hfQnU5cnM4ajdFS3drRFRHYnFPMk1nRlh3UXZJVWdSNXBHNEFjQjNSelBHNHM2Q3BKSzJlUUUyMXo5Wl81dFNONHk4WUtmNGtrOGd2R01HclNsOFg5ZHplMTc4TlMwSTdOMV9OVlRhbUNoVldHNkFZOXZJSzctMEZHTklCd3dzYWRUdHVOdFFlWWFB",
     "https://theafricareport.com/440766/ethiopia-brook-taye-the-dealmaker-running-the-states-9trn-birr-portfolio",
     "https://theafricareport.com/440791/calls-grow-for-abiy-to-stop-rapid-support-forces-militia-from-attacking-sudan",
     "https://twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
@@ -498,6 +507,16 @@
       "published": "2026-12-30T07:00:00+00:00"
     },
     {
+      "title": "Прем'єр-міністр Ісландії Крістрюн Фростадоттір відвідає Китай з офіційним візитом",
+      "original_title": "Prime Minister Kristrún Frostadóttir of Iceland to Visit China_Ministry of Foreign Affairs of the People's Republic of China - 中华人民共和国外交部",
+      "summary": "Міністерство закордонних справ Китайської Народної Республіки офіційно оголосило про майбутній візит прем'єр-міністра Ісландії Крістрюн Фростадоттір до Китайської Народної Республіки. Подія передбачає проведення офіційних переговорів на рівні глав урядів та розгляд двосторонніх дипломатичних питань між двома країнами. Конкретні дати проведення візиту, порядок денний та підписання потенційних угод у повідомленні не уточнюються.",
+      "source": "China Diplomacy",
+      "publisher": "中华人民共和国外交部",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBmTkNNa09USjF4Q18wZHd4UWQ3UFV5WjV3elhmUXN5eGo5cHlHVDN6SFlLMHJsWmstQThKZG5IVlRpWmdoWWkxLUxoUlFGR3NIaEtqa2FKSHprM090YXRIdzd5alpfaEtLa2JTWWV2TmVobXZGbmc",
+      "published": "2026-12-30T07:01:00+00:00"
+    },
+    {
       "title": "Прототип танка M1E3 Abrams за рік оновився: нові характеристики та план випробувань",
       "original_title": "Як за рік змінився прототип танка M1E3 Abrams та коли планують вивести його на формальні випробування - Defense Express",
       "summary": "За останні 12 місяців прототип M1E3 Abrams отримав удосконалення: покращений дизельний двигун з більшою потужністю, модернізовану броню з композитних матеріалів та нову електронну боєздатну підсистему. За словами виробника, формальні випробування нової версії заплановано на початку 2025 року, що дозволить швидше ввести його в експлуатацію. Ці зміни підвищать мобільність та захищеність танка, що може суттєво вплинути на баланс бронетехніки у майбутніх конфліктах.",
@@ -568,6 +587,16 @@
       "published": "2026-12-30T15:00:00+00:00"
     },
     {
+      "title": "Туреччина позбулася С-400, щоб отримати F‑35",
+      "original_title": "Туреччина позбулася російських С-400 заради повернення до програми F-35",
+      "summary": "Туреччина розпочала процедуру передачі російських систем С‑400, що дозволить зняти перешкоди для отримання винищувачів F‑35. Система С‑400 – це довготривала ППО з ракетами «Бук», що забезпечує захист від повітряних атак. Після передачі очікується зняття американських санкцій і можливість закупівлі F‑35.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/turechchyna-pozbulasia-rosiyskykh-s-400-zarady-povernennia-do-prohramy-f-35",
+      "published": "2026-12-30T15:02:36+00:00"
+    },
+    {
       "title": "Китай проти США в AI: акції впали 36%",
       "original_title": "China Is Taking On America In AI. But Its Tech Stocks Have Crashed 36% As Asian Rivals Soar. - International Business Times",
       "summary": "Китай посилює конкуренцію зі Сполученими Штатами у сфері штучного інтелекту, проте його технологічні акції зазнали різкого падіння на 36 %. У той же час акції азійських конкурентів продовжують зростати, що свідчить про переорієнтацію інвесторів у регіоні.",
@@ -628,6 +657,16 @@
       "published": "2026-12-30T15:57:18+00:00"
     },
     {
+      "title": "Норвегія встановила першу РЛС TPY-4 для спостереження за російською авіацією на півночі",
+      "original_title": "Після 4 років очікування, Норвегія нарешті встановила першу РЛС TPY-4 для спостереження за російською авіацією на півночі - Defense Express",
+      "summary": "Норвегія розгорнула мобільну радіолокаційну станцію TPY-4, що забезпечує виявлення літаків, ракет і дронів на великій відстані. Система має дальність до 400 км і може працювати в складних погодних умовах, що підвищує оперативну готовність Північного альянсу. Це значно посилює раннє попередження про російські авіаційні операції у північних регіонах.",
+      "source": "Defense Express",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcVdMaktvcE15SXB5ZWVPclYycGZjTk5sLU91cGs4OGpBUDcydFFFdXlXZHZqek1zRUZteFVZR28tdk84cXFER1lnTWtGUzFySXV4RGJHbTRyb2xzbDdONnFtekhleHBoU1VjdDl2OUd2SEZyY1hsVlJ5YUJQTlJUXzg5WXl5WS03aTlKM0xFckFVVGdTaGJ5YTN4X2VEb2RfVDNYWUVzNkJ0Zklqb1VUNnZpNHJaTFNvRGw5blN4OUVsZnNVWnRyOUhOYjU5UmVGb0ZHaXhxSzMtT0tZdUUtN0twNFMtRFlGbC1kZ0cta2VXYjBrdGY5Q04wY3lPdlpoX3c",
+      "published": "2026-12-30T15:59:00+00:00"
+    },
+    {
       "title": "Військово-морські сили США розглядають Silent Anvil – повітряну безконтактну протипідводну зброю",
       "original_title": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
       "summary": "US Navy запросила пропозиції від оборонної промисловості щодо Silent Anvil (SAA‑LT) – 250‑фунтової безпілотної глайдерної зброї для протипідводних операцій, яку можна випускати з пілотованих і безпілотних літаків. Це озброєння забезпечує дальність ураження підводних цілей без необхідності прямого надходження над ними, розширюючи тактичний радіус ASW. Завдяки стелс‑характеристикам і можливості запуску з великої висоти, Silent Anvil підвищить ефективність виявлення та знищення ворожих підводних човнів у відкритих океанах.",
@@ -636,6 +675,16 @@
       "channel": "miltech",
       "link": "https://navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery",
       "published": "2026-12-30T15:59:38+00:00"
+    },
+    {
+      "title": "FPV-дрон з Starlink атакував навчально-бойовий літак K-8 у М’янмі",
+      "original_title": "FPV-дрон зі Starlink повстанців атакував реактивний літак K-8 хунти у М’янмі",
+      "summary": "Підрозділ Warazein Drone Force використав FPV‑дрон, оснащений терміналом Starlink, щоб атакувати навчально‑бойовий літак Hongdu K‑8 Karakorum на авіабазі Кетуматі. За даними OSINT‑дослідників, удар призвів до пошкодження одного літака та запалення пожежі, хоча ефективність удару під питанням. Таке застосування безпілотника демонструє можливість повстанців обійти традиційні системи ППО, але й підкреслює обмежену потужність FPV‑дронів у порівнянні з тяжкими ракетними системами.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/fpv-dron-zi-starlink-povstantsiv-atakuvav-reaktyvnyy-litak-k-8-khunty-u-mianmi",
+      "published": "2026-12-30T16:43:50+00:00"
     },
     {
       "title": "Українські сили уразили російські Су-34 на аеродромі Ханська",
@@ -788,6 +837,16 @@
       "published": "2026-12-30T20:34:10+00:00"
     },
     {
+      "title": "Економічне невдоволення підсилює націоналістичний правий у ЄС",
+      "original_title": "[Europe’s Right Takes Power] Economic Discontent Reshapes European Elections, Boosting the Nation-First Right - economy.ac",
+      "summary": "Економічне невдоволення змінює хід виборів у Європі, підвищуючи підтримку національно‑орієнтованих правих партій. За даними статті, це впливає на політичний ландшафт ЄС, посилюючи позиції правих сил, орієнтованих на інтереси держави.",
+      "source": "ЄС · макроекономіка та промисловість",
+      "publisher": "economy.ac",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5YaUxCNGd6T3J6ZGhHT2stMjBOM1A2eElid01HUTVzbGQzT0dxVjRaemJZNnZIM0M2eEUzc1RBWElsSndnMVZpMkFaVXFEYTRhaVJqUXFvRQ",
+      "published": "2026-12-30T21:06:05+00:00"
+    },
+    {
       "title": "Промислові прибутки Китаю зросли на 4,9%",
       "original_title": "China's industrial profits rise 4.9% as growth slows - The Business Standard",
       "summary": "Промислова частина економіки Китаю показала зростання прибутків на 4,9% у порівнянні з попереднім періодом, хоча загальне економічне зростання уповільнилося. Це свідчить про підвищення ефективності або цін у промисловому секторі, незважаючи на загальну макроекономічну слабкість.",
@@ -826,6 +885,46 @@
       "channel": "miltech",
       "link": "https://defensescoop.com/2026/12/30/2026-china-military-power-report",
       "published": "2026-12-30T23:26:23+00:00"
+    },
+    {
+      "title": "Трамп підписав EastMed Act: Греція і Кіпр отримали переваги",
+      "original_title": "Trump Signs EastMed Act Strengthening Greece and Cyprus’ Role While Excluding Turkey - GreekReporter.com",
+      "summary": "Президент США Дональд Трамп підписав EastMed Act, який посилює роль Греції та Кіпру у східному середземноморському енергетичному коридорі, виключаючи Туреччину. Законодавча ініціатива розширює їхній доступ до потенційних енергоресурсів у регіоні.",
+      "source": "Коридори · IMEC",
+      "publisher": "GreekReporter.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnRNYjdXYWR1QTJiazdYaGZsZU5pM1BHOGdrYmxVRTI5QkJHZ1V2SV9JV0VzZ1lyMnVDTzh4SGU1S1NXU3FDUG1laUg0U3lUamRWRFY2b3JYcDZmWm03b3JXMVFsNmdBQVJmNHZ0N1lQa0xVZGl3ZmxOaW1oVGRya3gxZi1pcDhENzZN",
+      "published": "2026-12-30T23:31:08+00:00"
+    },
+    {
+      "title": "Удар США по Кубі використано Росією як привід для війни в Україні, заявив колишній посол",
+      "original_title": "US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says",
+      "summary": "У США у передранкову годину вчора вдарили по озброєвому підрозділу на гаванському морському заводі, заявивши, що знищують програму дронів і ракет, які, за словами Трампа, могли б за кілька хвилин дістатися до американського берега. Російське МЗС назвало удар незаконним, а колишній посол підкреслив, що це дає Кремлю нове виправдання для війни в Україні та може спонукати інші великі держави до подібних дій проти менших сусідів.",
+      "source": "Defense News",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says",
+      "published": "2026-12-31T01:47:56+00:00"
+    },
+    {
+      "title": "Bangladesh will contest US proposal of up to 18% tariff",
+      "original_title": "Bangladesh to contest US proposal for up to 18 per cent tariff - The Financial Express",
+      "summary": "Бангладеш оголосив про намір оскаржити пропозицію США щодо введення тарифу до 18 % на його товари. Це свідчить про можливе загострення торговельних відносин між країнами та може вплинути на експорт Бангладешу до США.",
+      "source": "США · економіка, торгівля й державна політика",
+      "publisher": "The Financial Express",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNemh2eGgxdldCMUJxNXNTQXhVX0VwOVU0c1JmN2pRNkEzMjFWaEE3Z0lyWGtVSVI5Wk5FdF9KVk9yamVFX0lIYlRRcWRjMVMyY2pyRi1hQ2FHelgtSkh5eW5Qd2p5VmdSRmZzd1pTZUpwTmkweVlrSGJidzFSN0xVNGw2MUFlR2JaZFR0UndPaERfaENleGZ0V1VUc2o2bWV5ejZHMXBB",
+      "published": "2026-12-31T02:26:40+00:00"
+    },
+    {
+      "title": "2026: Великі торгові угоди проти глобальних напружень",
+      "original_title": "Rewind 2026: Huge trade deals counter global and neighbourhood strains | India News - Hindustan Times",
+      "summary": "У 2026 році, за даними Hindustan Times, були підписані масштабні торгові угоди, спрямовані на протидію глобальним та регіональним напруженням. Угоди розглядаються як інструмент стабілізації економічних зв’язків у складному міжнародному середовищі.",
+      "source": "Глобальна торгівля, СОТ і торговельні угоди",
+      "publisher": "Hindustan Times",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTTJFLVh6NDB3RXpYZDQwUS1USUxoNkdyeGxWYTJLN1FGbXVMNnhrM05nLUVjQkhVRU5yX0NxWGhLeTRRaUJiaGNEZXhWdlhiMHZWd0RaM3pKOUttcXU2UTJtcUZpUE1mRUVqaEtPMk5sbUFLLWxGSGJFelZSeGNwNTFVVGtZaE9teVEtZVZ0WUtneGN0UWlla0lESm45QXJuWVNzSldMMnZqdFlyV25Rci1pRXVjejU5UjZoRV9ZX3M5Q25jN1FfWkpLZHfSAdIBQVVfeXFMT190bDFFdEtLYzFWaGVKV1JoTkZldElQOFNFTU8wYlVYb2ZrMWIwbjNfdnZuWHdBVkNwS1liOGhyWU5rZ19vX2hfQnU5cnM4ajdFS3drRFRHYnFPMk1nRlh3UXZJVWdSNXBHNEFjQjNSelBHNHM2Q3BKSzJlUUUyMXo5Wl81dFNONHk4WUtmNGtrOGd2R01HclNsOFg5ZHplMTc4TlMwSTdOMV9OVlRhbUNoVldHNkFZOXZJSzctMEZHTklCd3dzYWRUdHVOdFFlWWFB",
+      "published": "2026-12-31T02:30:05+00:00"
     }
   ]
 }

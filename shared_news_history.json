@@ -5,6 +5,7 @@
     "https://breakingdefense.com/2026/12/a-critical-year-for-air-force-pilot-training-2027-preview",
     "https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon",
     "https://breakingdefense.com/2026/12/chinas-military-muscle-japans-currency-crunch-and-russias-asian-outreach-2027-preview",
+    "https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview",
     "https://breakingdefense.com/2026/12/getting-ai-agents-under-control-hopefully-2027-preview",
     "https://breakingdefense.com/2026/12/space-force-braces-for-congressional-scrutiny-and-turbulence-abroad-2027-preview",
     "https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond",
@@ -18,10 +19,12 @@
     "https://defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype",
     "https://defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant",
     "https://defensescoop.com/2026/12/30/2026-china-military-power-report",
+    "https://defensescoop.com/2026/12/31/army-3d-mapping-operations-task-order-contract",
     "https://en.mercopress.com/2026/12/30/us-defends-cuba-strike-at-un-as-russia-and-china-condemn-unlawful-attack",
     "https://militarnyi.com/uk/news/19-ta-raketna-bryhada-natiaknula-na-zastosuvannia-otrk-sapsan",
     "https://militarnyi.com/uk/news/fpv-dron-zi-starlink-povstantsiv-atakuvav-reaktyvnyy-litak-k-8-khunty-u-mianmi",
     "https://militarnyi.com/uk/news/kuba-i-rosiyski-dyversiyi-v-yevropi-adastra-ta-militarnyy-nazvaly-nayimovirnishi-eskalatsiyi-2027-roku",
+    "https://militarnyi.com/uk/news/lytva-planuye-prydbaty-ukrayinski-morski-drony-magura",
     "https://militarnyi.com/uk/news/rosiia-porushyla-novorichne-peremyria-vze-674-razy-u-kharkovi-zahynuv-pidlitok",
     "https://militarnyi.com/uk/news/rosiia-vpershe-za-piv-roku-atakuvala-ukrayinu-raketoiu-kynzal",
     "https://militarnyi.com/uk/news/rozvidka-ssha-ne-pidtverdyla-slova-trampa-pro-zahrozu-z-kuby-drony-ne-dolitaiut-raket-ne-znayshly",
@@ -71,6 +74,7 @@
     "https://theafricareport.com/440766/ethiopia-brook-taye-the-dealmaker-running-the-states-9trn-birr-portfolio",
     "https://theafricareport.com/440868/international-outcry-after-deadly-mozambique-attacks-on-christians",
     "https://twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why",
+    "https://twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
     "https://twz.com/news-features/u-s-navy-expeditionary-sea-base-near-cuba-gives-pentagon-lots-of-options",
     "https://twz.com/sea/china-eying-sixth-generation-naval-fighter-pentagon-report"
   ],
@@ -676,6 +680,16 @@
       "published": "2026-12-31T10:41:42+00:00"
     },
     {
+      "title": "Литва замовить українські морські дрони Magura для захисту Клайпеди",
+      "original_title": "Литва планує придбати українські морські дрони Magura",
+      "summary": "Литва затвердила закупівлю пробної партії морських дронів‑камікадзе Magura у різних комплектаціях, яку здійснюватиме британська компанія Uforce Global Limited. Дрони оснащені бойовими модулями, апаратами‑носіями та системами інтеграції, що дозволить включити їх у морську оборону для захисту порту Клайпеда, енергетичної інфраструктури, підводних трубопроводів і кабелів. Це підвищить потенціал стримування Литви на морі та розширить використання української безпілотної техніки за межами України.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/lytva-planuye-prydbaty-ukrayinski-morski-drony-magura",
+      "published": "2026-12-31T13:07:34+00:00"
+    },
+    {
       "title": "Військова космічна служба готується до парламентського розслідування та зовнішньої турбулентності: попередній огляд 2027",
       "original_title": "Space Force braces for congressional scrutiny and turbulence abroad: 2027 preview",
       "summary": "У 2027 році Космічна служба США очікує посилений контроль з боку Конгресу, що може вплинути на бюджетні рішення та стратегічні плани. Паралельно збільшується геополітична напруга за кордоном, що підвищує потребу у швидкому реагуванні та модернізації ракетних систем. Це створює умови для розгортання нових технологій у космічних операціях.",
@@ -804,6 +818,36 @@
       "channel": "economy",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQemIxRkplSTNhUVIyclpDSlJSMXVmZTlWZVNXWldvUmtzbmk3UGhDdmN1czFuMEU0ZHBVQS0tY19aaHhPbGJ4a0pnTEw2ZHZTUENhR1doOC1LaklFc3Jpb3BSU2owVkhQVlZ5NXJSWWlkVTl2UmhLYVhRakVZNGt5UHpUR0VDV2thczFGTlRhSDlyUF82OFdoTFBIWWZIWFM5SV9RMTVCMDBzUGRibGRGcUF2OTM4cGRuWHRMSXBUQmM3eE5GQ2xUYTdDc3I3a3RFYlEzbEJsZw",
       "published": "2026-12-31T18:31:27+00:00"
+    },
+    {
+      "title": "Армія розглядає $1,6 млрд контракт на 3D‑картографію та інтеграцію технологій",
+      "original_title": "Army eyeing potential $1.6B contract for 3D mapping operations and tech integration services",
+      "summary": "Армія планує укласти IDIQ‑контракт до $1,6 млрд на п'ятирічний період з п'ятьма однорічними продовженнями для програми 3D‑високошвидкісного та високовисотного картографування. Замовник вимагатиме експлуатації маневрених пілотованих і безпілотних літаків, інтеграції LiDAR, електро‑оптичних, SAR, гіперспектральних сенсорів та обробки великих обсягів даних. Отримані 3D‑геопросторові дані підвищать точність аналізу місцевості, планування місій та підтримку розвідки, інженерних та інших оперативних потреб армії.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2026/12/31/army-3d-mapping-operations-task-order-contract",
+      "published": "2026-12-31T19:22:16+00:00"
+    },
+    {
+      "title": "Демократи взяли кермо оборонного бюджету: прев’ю 2027 року",
+      "original_title": "Democrats take the defense budget reins: 2027 preview",
+      "summary": "Демократи, перемігши на середніх виборах 2026 року, отримали контроль над оборонним бюджетом і тепер формують його стратегію на 2027 рік. У прев’ю бюджету передбачено збільшення фінансування на новітні технології, зокрема безпілотники, кіберзахист та системи протиракетної оборони, що може змінити пріоритети закупівель Пентагону. Це створює потенціал для посилення військових можливостей США та впливу на глобальний баланс сил.",
+      "source": "Breaking Defense",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://breakingdefense.com/2026/12/democrats-take-the-defense-budget-reins-2027-preview",
+      "published": "2026-12-31T20:00:00+00:00"
+    },
+    {
+      "title": "Трамп розглядає нові удари по Ірану, Пентагон готує плани у випадку реакції Куби",
+      "original_title": "Trump Mulls New Iran Strikes While Pentagon Reworks Contingency Plans For A Retaliation From Cuba",
+      "summary": "Президент США розглядає можливість нових повітряних ударів по Ірану, а Пентагон оновлює сценарії реагування у випадку відповіді Куби. До регіону повертаються американські танкери для дозаправки, що свідчить про підготовку до масштабної операції. Така ескалація підвищує ризик широкомасштабного конфлікту в Південному регіоні та ускладнює дипломатичні зусилля.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba",
+      "published": "2026-12-31T20:38:29+00:00"
     }
   ]
 }

@@ -1,9 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHdndjFRTjRDbTFXeUp2TmxLRVdFTFVUOXBKNDNncllOamN3Q1d3bnFPRU1pQXoxc2pCWTdiNnMzdGFaZmhGS2MyN0djblhrOUdyN0w2YkhPSXZVOFlFTjBIRTBuYUdGLTFOUmdhX3Nsb1FXZ1ZyTFhRU3oyVnhYbDNwNmNKRjlKUmNWWE5XWlJlcEJQd1d5VERuMEFDSHRLbl82OFJXX29OY0RRNmhnWE9RSzVabmdZWGZxRlBEalZLdDlIYUtZYUZ5NENTbm1Fdml3aDFXZDfSAdgBQVVfeXFMTnB3Z3YxUU40Q20xV3lKdk5sS0VXRUxVVDlwSjQzZ3JZTmpjd0NXd25xT0VNaUF6MXNqQlk3YjZzM3RhWmZoRktjMjdHY25YazlHcjdMNmJIT0l2VThZRU4wSEUwbmFHRi0xTlJnYV9zbG9RV2dWckxYUVN6MlZ4WGwzcDZjSkY5SlJjVlhOV1pSZXBCUHdXeVREbjBBQ0h0S25fNjhSV19vTmNEUTZoZ1hPUUs1Wm5nWVhmcUZQRGpWS3Q5SGFLWWFGeTRDU25tRXZpd2gxV2Q3?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRkZPeHZVMllZWG83OWVybzJTMUpBQ3hUWG9jeE1QUV9FSmlwbU5qc3NRS0lZXzdib0pIQ2gwclhBaUh2eUNqallUUXZiQmstOUNWdW1Xb0sxR3djRHNtZTdtX2hoMlZxRHdzcTUtVlFPNC03eHBrcEZCZlBkY3NmV19oZmdOZHBDZWVGQ0x5UnNPN0xnY0x4djZxRUhwemNQVkHSAaoBQVVfeXFMUEpjeVFiV2hLMTA0Y2xNNG5EYjFwaDNxZGpZeFYzWkd4Q0NxN1RtM0tHUFYxU3MyRHBMZFlveEdOZWpzTHgxb282Yk00eHVoWVhONXNGMVdyZkdLclRXdDVSekJXV3dHd0RqYm8ySFd0MVNhc1NnMHg5RUg5aEZLUU1iSl9IVFRKMlpjUmsyeVdOblZDOXo4LUlkU1BDMXpnSWlDSkhpZW16ZGc?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0F4YVdUUHFjcEI4SG5FbUR2U08zSlNLbTd6MGhNaUxRdm1sSXZDd1JoVmlMemQ3VXZKaUViTW5NbWowVlhLd296THFKeE9VcDBrbUhtYTJmWkp1NG5LUWVoRWdoUDVHeTRieWNWcWNTV1ZJQWE1a3RvdTJlRkF3REtFNW5QYm16NGdHS2dKUGdVQVJ5Y0poTEhZQko1dHpRM0sxTTBzRE4?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxQREhGd3BldFpLUVRZMkRJNGZGcHJubUx4THNIMjZaeE9wLVpBakczcGt4NWlMaWtLOFpPbUt6XzVaVVE0b2lfdlREeG95QmNzYjJ3YVBVcnhERkV4c0ppRl9EcG9hb1ZPUUgxMXhpQl9WQS1GWGFWUzRWby0wd21YX0p4QU1SakxMMjl6SG0yZ3FSTUZlZGNsQVZIT0x1bERuX3dV?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQUNhSmF4eFJYc2FLSkdISXF6cVU2VTFTN3pHWFc4dmxvU1p4eWdFb09ZS1V1OHNQbGo1T05JbUJCblRwRjdUNXBqOWZPd3c0NVltbTR0RG9PSmVvU3c4bXRzOHpJNENBdDN2SFpFY0pQOXpmR1l5Sk9FY0RYbVNBWmE5RE43TjN3SlJxamN6aWpFRzVLTHBVbjM1dmRSZWI2U3JTRGZUa0QxU3M?oc=5",
     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aNndUeWFBMmdRZXFLQV9zQ2VVb014OXkxSlc5cGY0TnVHaE5jaFJjYTVET3dpU01jMnpFRXRtdUtnTm9yNk1VQ0lHQVk0U0ctbzlaNmJJSXBuaXFxNFFjWUxsM0Q1QXkycHFBdFBR?oc=5",
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU5UaW1ycE5CQ0lWUXpDNDZiS05zWWE0MDZaWi0xdkpxS0dxTUVmUXplWmUzQ0VkR1JKYmF4ZVVjTXR1d2UyaVdCTENIZFpYSjg1dTdKM080d0hZVV9oajNpZm5tbXRSV1RTYWprVU5RUWVScGJqbzdrSEdvR2VkVVhYZ0xLUHhZYW1rRF9Pa2JCVm9aRDJUYXVmR2k2UDhoUzFUU2dHNmE3UTVfd0lrQmpNcnhqVDV5dzlpX0xyVUplNUZrak1Bb3pLVjhybFU?oc=5",
@@ -1199,37 +1195,13 @@
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdEhiZEQwRkJyUkZlS3NJbVYwN1JuaGVqbEhjVGVkY0FBTjRMX2lBZmpCV2JSVlZUSDdIV1lFOFpnMHVJYktPTnhaRU9TWnNVMDd0THFQZExab1E5Yi1tal9URFhUWjdHTTJrT3N6dkV5NTMzQjFaZXU4RFFlLUdDalNnTUNDYldFSjFqbDNDTC10RlV2WlNWV0tOZGFxRVlXdXlVVW05S2c1X2I1VGVJVlZYdk9iQWp1aWxqUnhpUXdNc3c?oc=5",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFd6d1V0bnJpOE9FemxmQ19tTFZ6cTVHNDUtU0ROTzQ3eEMzRFdpY1p5SWJmelEydkx6bURiV0lYdVl4d1JOX1ppVjBpUTJIODVkZzBRZ2V5NFNOR1J6M0V2NWF4a1JQbFJSamhoOWpOZWFDRHhYT3A3NVZQSng4N3YwR1RMX2I4X2pKNVJxbEpBTHpsaHF4TnJmUGo0MGZGaFhGSjlWLUhmc19DMUJ1N3hJNXR2clR1R3dr?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM1N0ek1OZWt2QmlMSTlmZndsc3FUUlRKVjYzaElSdXpfbzQwNVZWZWdEam9kbE1Zcjl0RVVkUERyaURXVGpBeVktWl9WRkhkeXQ3M1lFQjV5emZyaHRRR2lDQU5nUndmbVhnbThGX1lNQ2MxdkZ1VmFVS2JsUGdUZUs3UjRwUU9JeklmZGFLU2U5aVlId1RKRjFLRHMxMG9PY3NsVlF3?oc=5"
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM1N0ek1OZWt2QmlMSTlmZndsc3FUUlRKVjYzaElSdXpfbzQwNVZWZWdEam9kbE1Zcjl0RVVkUERyaURXVGpBeVktWl9WRkhkeXQ3M1lFQjV5emZyaHRRR2lDQU5nUndmbVhnbThGX1lNQ2MxdkZ1VmFVS2JsUGdUZUs3UjRwUU9JeklmZGFLU2U5aVlId1RKRjFLRHMxMG9PY3NsVlF3?oc=5",
+    "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOVFhYXVMbWQ0bmNMTlZRQVFyXzVEdTBkR3ZKTWhKaDVhUUtEaUNzZ29uR2FoTzR1MUN2enpLMmlUOVJxQ2hTSUZ1czFzWHhHMmM4ZzhyODdpdTB6VWgyQy1Sc282Nngya2hZRzFDS25iRFFnSVBJMWc1U2ZrSXFMYWp6ZVdsTWRZYkdEcVd5NVM0LWoyS1E1b3BIMF95SGUzR0FNT0tER0VpdDY2TVcyVXpWamE1b0UtaWozZ045NkVyRGM1dkQzNG1RNW14X3VuX0xUOXZZSmYzVHhIRG91TmpYMVI0dDZKUUEwWlJrbi1QOUhaekZCYXJ5UGFhdGl2Q2xR0gGIAkFVX3lxTFAwQXNyeXVmMU9nemo2NmtRY1JyVXA0NS0tZXZEaWhqRlZ3NDFENHBILW5jYnpGcUdZYlN6VExDUG9YTk5udHVoZUM4V0VqbUw1LTBUSHJYMHBPbGJYWEFWeElMcnVqOHcweGNXYmlVTTVVSk9rM3hlS2NuNlphLUQ2d1llYUtlVXBrRFdEMG4wT1R0cDIwTlJiRzUyOWRvVy1oU19YUk5kVGMyaVhWUlcwN0ViOUJqM1Y5VV9La3VIVzZ4LVhsMkpjbm5FZERxSmg5X2tyWFNVdHB0TDZmSHJpVHFoNVhnR1B4bU83ejVpRi0wSVE1dktFR0JpZFUxVEJFdEI1bXJNTA?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE16dWU1Mk05bThndGRGX0NBZFNsU2ZXODV4MTlETnFlMVBWT0l4T1FfSVZtekxza0tlOFM0SHRYQU9mUEw5OXZYTkgxN2w4a2ZWQUNKTGNoTTFhenpCVDc5RXFrRGs4RTdFMU9RamdUMXV0UXJYLWRtNy1B?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaLVRMMHhZTF9aUzlkdzk0NkN2RkxCUk1Ka2JEbXlRUTdCNlZLN3pwTUo1Zy12ZmlNbDNhWHEzYUN0dzBwZVhWNzh6UkVfSnVkVmhQZkhGLXNwbk1Ha3dFQmFYUllfcWR4LWUycWExWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNVE4MC1zVUhSeWhKMlQ5Z21sdTVPWTU3cmMwRW5ObEh4aFNQeGJISk0tOFhmSlpuVl9pTFhkWUJkUzY4Tng5TzR6akdfYU5ORnBjRDhsTzNodi13Tm91V3VuZEFPVndPMHAwTjkyNGxfNF9Pbl9JQzQxUDNFVmR1ZGkxQ0R4UkpIUVR5MnEwdjUyYm5ncHh4N3ktY1oxTmpFcTlzSGlEMXk4ZkxqbkUxR1ZIUDRJbFJEUXVUdWxkSmhuM0pEVkMwanpaSjdRNURFRjdBTFdrV0gzUQ?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "Іран, Узбекистан та партнери планують розширення коридору Північ‑Південь",
-      "original_title": "Iran, Uzbekistan and regional partners plan expanded north-south transit corridor - AL Circle",
-      "summary": "Іран, Узбекистан і інші регіональні партнери оголосили про намір розширити транзитний коридор Північ‑Південь (INSTC). Розширення передбачає підвищення пропускної здатності та посилення ролі коридору в транзитній торгівлі між Перською затокою та Центральною Азією.",
-      "source": "Коридори · Північ–Південь (INSTC)",
-      "publisher": "AL Circle"
-    },
-    {
-      "title": "Єгипетська економіка 2026: стабільність попри виклики",
-      "original_title": "2026 Yearender: Egypt economy weathers the storm, but challenges remain - Economy - Business - Ahram Online",
-      "summary": "У підсумку 2026 року єгипетська економіка змогла протистояти труднощам, проте залишаються суттєві виклики. Це зазначено у підсумковому огляді Ahram Online.",
-      "source": "МВФ, ОЕСР і глобальні макроекономічні прогнози",
-      "publisher": "Ahram Online"
-    },
-    {
-      "title": "Bangladesh will contest US proposal of up to 18% tariff",
-      "original_title": "Bangladesh to contest US proposal for up to 18 per cent tariff - The Financial Express",
-      "summary": "Бангладеш оголосив про намір оскаржити пропозицію США щодо введення тарифу до 18 % на його товари. Це свідчить про можливе загострення торговельних відносин між країнами та може вплинути на експорт Бангладешу до США.",
-      "source": "США · економіка, торгівля й державна політика",
-      "publisher": "The Financial Express"
-    },
-    {
-      "title": "Трамп підписав EastMed Act: Греція і Кіпр отримали переваги",
-      "original_title": "Trump Signs EastMed Act Strengthening Greece and Cyprus’ Role While Excluding Turkey - GreekReporter.com",
-      "summary": "Президент США Дональд Трамп підписав EastMed Act, який посилює роль Греції та Кіпру у східному середземноморському енергетичному коридорі, виключаючи Туреччину. Законодавча ініціатива розширює їхній доступ до потенційних енергоресурсів у регіоні.",
-      "source": "Коридори · IMEC",
-      "publisher": "GreekReporter.com"
-    },
     {
       "title": "2026: Великі торгові угоди проти глобальних напружень",
       "original_title": "Rewind 2026: Huge trade deals counter global and neighbourhood strains | India News - Hindustan Times",
@@ -1341,6 +1313,34 @@
       "summary": "Президент США Дональд Трамп оголосив про підвищення тарифів на канадські легкові автомобілі та автозапчастини. Це рішення ускладнить торгівлю між США та Канадою, підвищивши вартість імпорту автотоварів у Сполучені Штати.",
       "source": "США · економіка, торгівля й державна політика",
       "publisher": "The Canberra Times"
+    },
+    {
+      "title": "Китайський суд оголосив банкрутство головного підрозділу Evergrande",
+      "original_title": "China court declares Evergrande’s main property unit bankrupt as debt crisis deepens - The Economic Times",
+      "summary": "Суд у Китаї визнав головний підрозділ Evergrande банкрутним, що підкреслює загострення боргової кризи компанії. Це рішення може посилити тиск на китайський ринок нерухомості та підвищити ризики для кредиторів.",
+      "source": "Китай · макроекономіка та монетарна політика",
+      "publisher": "The Economic Times"
+    },
+    {
+      "title": "EU та Індія обговорюють перспективи торгової угоди",
+      "original_title": "EU-India Trade Deal: Prospects And Questions - WE News English",
+      "summary": "У статті зазначено, що Європейський Союз і Індія розглядають можливість укладення торгової угоди, обговорюючи її перспективи та відкриті питання. Це свідчить про продовження переговорного процесу між сторонами.",
+      "source": "ЄС · торгівля, угоди й економічна безпека",
+      "publisher": "WE News English"
+    },
+    {
+      "title": "Zhu Tian: Китайські економічні проблеми повністю виправні",
+      "original_title": "Zhu Tian: China’s economic problems are entirely fixable - The East is Read",
+      "summary": "Економіст Zhu Tian заявив, що всі поточні економічні проблеми Китаю можна вирішити. За його словами, це відкриває можливість для відновлення темпів зростання без необхідності радикальних реформ. Коментар підкреслює оптимістичний тон у політичному та інвестиційному середовищі.",
+      "source": "Китай · макроекономіка та монетарна політика",
+      "publisher": "The East is Read"
+    },
+    {
+      "title": "Індія‑Росія: ціль $100 млрд торгівлі до 2030",
+      "original_title": "Piyush Goyal calls for accelerating India-Russia economic partnership to achieve $100 billion bilateral trade by 2030 - DD News",
+      "summary": "Міністр фінансів Індії Пійуш Гойал закликав прискорити економічне співробітництво з Росією з метою досягнення обсягу двосторонньої торгівлі у $100 млрд до 2030 року. Це підкреслює стратегічний пріоритет обох країн у розширенні торгових зв’язків у найближчі роки.",
+      "source": "РФ · економіка, бюджет і зовнішня торгівля",
+      "publisher": "DD News"
     }
   ]
 }

@@ -1,13 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aNndUeWFBMmdRZXFLQV9zQ2VVb014OXkxSlc5cGY0TnVHaE5jaFJjYTVET3dpU01jMnpFRXRtdUtnTm9yNk1VQ0lHQVk0U0ctbzlaNmJJSXBuaXFxNFFjWUxsM0Q1QXkycHFBdFBR?oc=5",
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNU5UaW1ycE5CQ0lWUXpDNDZiS05zWWE0MDZaWi0xdkpxS0dxTUVmUXplWmUzQ0VkR1JKYmF4ZVVjTXR1d2UyaVdCTENIZFpYSjg1dTdKM080d0hZVV9oajNpZm5tbXRSV1RTYWprVU5RUWVScGJqbzdrSEdvR2VkVVhYZ0xLUHhZYW1rRF9Pa2JCVm9aRDJUYXVmR2k2UDhoUzFUU2dHNmE3UTVfd0lrQmpNcnhqVDV5dzlpX0xyVUplNUZrak1Bb3pLVjhybFU?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRHZmWUhvZVA1RnBtU0hIWkVmdklfODJSMDBEZ3RWcTVQNEIyNEhQTmxQb2kyZ1kzbElmUnR3cUh0alJweWlsREtwc01JOUhJRDIxZ1dRT3lpaFp6OFgzYV95RlZBNDR6a2JFUHpnd0t3OWpqRC1adElGcHVqbGpqY0llSnN6MWlOVGVQaVd6UzQ?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUZlVjZGZVcXJqODZyUnlsSTNIOGVGLVJtWHRhZjhkUE8tR0paMlFvbDdXSnZnZFZPRHRYa1VwbkV6S2RNZG9DUk9FQ1FJQ2FkSzFqbmNxZy1SUTBLVHYyMWQ0a25oandkeVY4bjc1RjZMWkFIMGc?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTFBrUGFlcTFsV2UzVnFjbnlFTVQ0WS1meVVaMHZ6Vk5YZnlwbXFmek5UYVRNQmF6emQ2cXhLQzc4X2t1ZmxEVXlOODhmTXJMdzUwVmJfVk9YODRuUDRENGloS0JKNXFxX05VTHh1Q3dlaFk2ZFZCX0QxdEpNMFhMUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ3NtTERVdHd1NkpFS1NWdUVwRnpXQTRTS0R4QWpXdnNQZmgxQU5Yel94YnZ6Z1AtNEFnNnJrY1BybWoxd3QzU3drWkx0TG5DLVJtWDFxUjVENVpEYjliU09DNnZqdFM4TVVCZlV4d1lmY1g0VGthenpGN0ZsMHBEWGE1YWQ0aV9Bc1pjOHVneklxM1BxeTRfejdFWndmVFlGcS1ZU2MteENKa0JoMDgxUlRyLXE2T2tjSEpr?oc=5",
-    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZXI2WFh5NW42NFAtQW9TMzNvR3VKd19yV0N1cHdtamM1MG5ENHdnMFhtUDJSX1otTG5SQU91VG9fSTNlajhvQTQxc2I0RUw2bFhGbGNtRVg5YVl6UmlfanRSYzg3TjBEWkp6cHZOdlpyV2EzSHJ6MEVNRU9DNkxMRTQ2UTNSTGY5VjA3eDBvYXdfSnBLcFRxNE9sQ3ZIX21LeHRENERrRmtBRmlILWVLclFrV3VmTDEyRUtpWEF1dFJMUlJzVE1vYlNSblFULUJkVDAwVjJybml5WXk0TDNPQUlWaVdrNlVNei1jVWpmUDdvaHRIRmNLQXRn?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZVliOHpiSjdRUlBXamtXdjNWS1prTTcxa2tQU3hORDUyenJtaFFJSEFQQWtqR1F5Rk1WZHpvYmgxS1VWY0ZQQThHNG9xOEVUcEl0eXdkc2NqcnNmVW5tRV9lQVd4RDlCVlNWRjFwUWZBVm82RjhxVmJvY2oyXzNwcDN3c1pGdVVnS09LRF9NSzQxZDdkcWlkWnNCS3U3ZGRKMjVfNlBIS21Edjc0UG12RlpoV2R3aWhnVGVXb2F3?oc=5",
     "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdGw1S09Uek4xeWhtaTZyYm45M0otTGdCcUJISS1YTklKSWxYZTMwaDh3Q0Q4RkJkNkVOdDU1RkN5NmJ6Sjc4REV5dlZYaUhsekZRMnd6MjAzNlBCRVhKSk5XY1VpVWxSSDBqWmNvZWV2NWpsWVBIU0daeVlUWWt1cm5UQWpzNDdiaE1kWm1qOG45UzVGMFl2OXJXM2tMdlNuc1JKbjhnaVRFc3BiWWtvdTFBek94VlQ2dmJWcnY1b3d1c256aGl1djdLWkdMRTFCTVBFRF9yOUF0RHdqVm9BSGFsNNIB6AFBVV95cUxPcjhCTC1kNXZuaGk3U0xjRDlPb2dEQWVUSnhJSjcwLUd0M0xRUGdWVDA4TEtURkdEOHY5ZzkxT2FXZjlxOGhyVGhRSE5DdjgyX2c0SGpvdEpXTnNibGxYY21wMFE4dzBoRW5mZXY3elREUmVobDdUd2pGYk1MNkNhVjExRk0tdWE2ZkxCb0dYbnp5WVVvQ2dMRnMzN0U0TEswR0NnQlVlZDBFMU1Qa3ZWQ1F3VVpkbFdROXVib1NYLVFfRURNdDRfZkxMc2MxSXRZS0JKYURUc3FtZFNMcUZ2ME9iWVJFbnVf?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb2NIbG9VdUZ2MmxYa1NTajdvU2NvczJWV21RaENCNkhDODRZS2xuT0xiOUFubkEyNEZvZTRhb1N3Sjhyekk1TjBPOThmTXNvZVZCdS1QRTAyOHpaZjVFVktSeWdkN2c2dEd6RUE5QmltdE04eV9ZX04tZ0VkTU1VaVlCbEg?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUGJ0bkN3cDh4bnpsTDQ0RGVYY2ozOU5uT3YzaG8yNnd2dzVnbUZUdGFDcHQxMUh3aEotZTJ3QV9kaXF6eXdoTVJJM0hjZ05xUXFkYmJTWlprSllGUWMzbDhpRnFNS25UUzdSdjVtMHNIRzFkSmdyS2VjMldSbzdxMXZBNVdJcmE4TFZ5SUF5WE5fWVFWSS1OaUNaUTE2TnNWQVE?oc=5",
@@ -1199,51 +1191,17 @@
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE16dWU1Mk05bThndGRGX0NBZFNsU2ZXODV4MTlETnFlMVBWT0l4T1FfSVZtekxza0tlOFM0SHRYQU9mUEw5OXZYTkgxN2w4a2ZWQUNKTGNoTTFhenpCVDc5RXFrRGs4RTdFMU9RamdUMXV0UXJYLWRtNy1B?oc=5",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaLVRMMHhZTF9aUzlkdzk0NkN2RkxCUk1Ka2JEbXlRUTdCNlZLN3pwTUo1Zy12ZmlNbDNhWHEzYUN0dzBwZVhWNzh6UkVfSnVkVmhQZkhGLXNwbk1Ha3dFQmFYUllfcWR4LWUycWExWQ?oc=5",
     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNVE4MC1zVUhSeWhKMlQ5Z21sdTVPWTU3cmMwRW5ObEh4aFNQeGJISk0tOFhmSlpuVl9pTFhkWUJkUzY4Tng5TzR6akdfYU5ORnBjRDhsTzNodi13Tm91V3VuZEFPVndPMHAwTjkyNGxfNF9Pbl9JQzQxUDNFVmR1ZGkxQ0R4UkpIUVR5MnEwdjUyYm5ncHh4N3ktY1oxTmpFcTlzSGlEMXk4ZkxqbkUxR1ZIUDRJbFJEUXVUdWxkSmhuM0pEVkMwanpaSjdRNURFRjdBTFdrV0gzUQ?oc=5",
-    "https://www.consilium.europa.eu/en/press/press-releases/2027/01/01/weekly-schedule-of-president-antonio-costa/"
+    "https://www.consilium.europa.eu/en/press/press-releases/2027/01/01/weekly-schedule-of-president-antonio-costa/",
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmV6TndHV296YjV1c2RxX2V0Sl9RcE00NmxDU2dxRENxMEVzN2ExYnFxMm9qQlVSTmRlUUpDNTMxYWpmRmNNelprRUppODlhZkoxdDlOeEtqdlhMMDdheTVOSnJjM0ZFZTZ2WTBDd1dMaHJSaDF5OWxyU2h4V0hZcF9ZdU1UcnlaSzNfTTFKY1RPUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmhSMFBVcUwwNGwwWm9aX1FVcG1SWllBNk90OUlFendaTWlPV2RyYTd1dUJfbEUwWjNfN1VlY1B3N21JOGVZTmJyYTh1SUxzVDdLQmQwcmlRUUZvZ01OODdmc2RGdUZ0OVBsN1VLNDI4VFNtN3BubWVrT24wZUNQUHJHX1loRTBkSjFFVWdGSkpUR0FrZUtab05IdGV4anFYNjVmTnBneHptWERweDNiV2lCOURXVEp5TG1lN21ndk9CS1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51WHNhY00zNnJ6R21XMkxleUxBblU1dGdDckVqajFKbE0zLVp5VHU5b2FFLWpMbF96eWp5OXdsY25FRmoycjVTT0g5a2Zqb3V1?oc=5",
+    "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMlhoTFI0a2dsVzB1Mm5nMFNvTW5HSHoxOVBvUTB1bFlKTTcwX1h2cXRUR3UtaVVCX0tvVTV4alJpaXp1RzV5b2xRVUF0S2l0U2h5alNLWmJxdm8wUmI0anJsY3h2YWYwV2J3SXZVVGxtdkFUYncyMUhpeGVLTDZITXQwZGFKU2Y5WXNLTUhtVWJ3R2FLOGFVWkhTNEV0M0lza0htN0RSUEZUUjVqU29wSm1MRV9GTGNqN241a3NZRUNocXU0TUxnRE9Xa0FKd1BJY3dBRnlKck1YNGk0dmlzNw?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2NUU0NWTUxNTFIxa1ZYd0lkcVRuQ3FlRVpjeGFpZE94MXE0cGxqM19ydUhwd3hoT3dUSXNTcG1NX2VOYWV0emlrTEFodFBQQ1lHQ0U1OUloS3NXYm9QYTNTenNUWmZyT2ZkWTRTTHI1YnhtaVhydXRzZGgxUnZaUGlQR1k5Y1h4NzFuYXBDVEVfRXNON2hHbDhvcFhLQzQ5X0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaS1RMGZxcm5fWk1nU2I5YkdGNi01ZjdrWWFQcUlWM1FoQXNlUDNwTXhtV2FySi1lMlQ4NEZRTTJQdHY5ZW5QTVREMlUtb1NycXpXZFB5SXlLRE50VFVUOHdMRzVJSmZQYUJYajBWM2ZkcjBfRVBmNkF5c1p1VVYzMTQ5bFJ6dXVNQnFV?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQkVjNzBHeWpZUkNpUnN3TkppYnRZUUVPMnhFVUVNSmQxbFVZT1c4VFRxU3RYNlZUNXVxTWhad2pRbkZRYkNadVE0MHBMVXc5S2JGSUQyUzNvdjgzbWg3OTBOdS1DWTR2R2VMRU9xa3pQRzdaQ2RGOTV6MDY4WnlleVlmbWI2VDFrMFM2dHBzNGtxRUFIYVEzckYxVzByaWJaYlpCQnM2LUF0Qy1FTEVJMDlFSDJNOW5YYXlJM1JrNVRfQm8?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxONXhOd1F4YTcxRWNXU1BYTjJLQXo5bTZ1cFdHZkxHemQyZ0RKRk5yMFpXUXJ5bngza2dtcmJ4ZXp2YmVNbUdXVTc5c0VPb2Q5RDlFeDVHOURPbjBQTjRKUkdvOG9FVHh2TDVsd2ZDaVhWWWRDUURXRTZFeUhpcDBKa1hWd0VNR0UtZXJDcUUyeV96dlFDeWlPcHZtei1aRnRtczZaQ0k2OUFvTjJKa3lz?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "2026: Великі торгові угоди проти глобальних напружень",
-      "original_title": "Rewind 2026: Huge trade deals counter global and neighbourhood strains | India News - Hindustan Times",
-      "summary": "У 2026 році, за даними Hindustan Times, були підписані масштабні торгові угоди, спрямовані на протидію глобальним та регіональним напруженням. Угоди розглядаються як інструмент стабілізації економічних зв’язків у складному міжнародному середовищі.",
-      "source": "Глобальна торгівля, СОТ і торговельні угоди",
-      "publisher": "Hindustan Times"
-    },
-    {
-      "title": "Економічне невдоволення підсилює націоналістичний правий у ЄС",
-      "original_title": "[Europe’s Right Takes Power] Economic Discontent Reshapes European Elections, Boosting the Nation-First Right - economy.ac",
-      "summary": "Економічне невдоволення змінює хід виборів у Європі, підвищуючи підтримку національно‑орієнтованих правих партій. За даними статті, це впливає на політичний ландшафт ЄС, посилюючи позиції правих сил, орієнтованих на інтереси держави.",
-      "source": "ЄС · макроекономіка та промисловість",
-      "publisher": "economy.ac"
-    },
-    {
-      "title": "США ввели заборону на китайські автомобілі",
-      "original_title": "Trump Chinese Cars Ban: What the New Law Blocks and Can China Fight It? - Diplomacy and Law",
-      "summary": "Новий закон США забороняє імпорт і продаж автомобілів, виготовлених у Китаї. У статті розглядаються обмеження, які вводить закон, та можливі юридичні кроки Китаю щодо його оскарження.",
-      "source": "Китай · економіка, торгівля й промисловість",
-      "publisher": "Diplomacy and Law"
-    },
-    {
-      "title": "Імпортні платежі в рупі зросли завдяки російській нафті",
-      "original_title": "Rupee import payments jump as Russian oil, local-currency trade gain ground - rajasthan.economictimes.indiatimes.com",
-      "summary": "Імпортні платежі в індійській рупії різко збільшились, оскільки зросла закупівля російської нафти та розширилася торгівля у місцевій валюті. Це свідчить про посилення ролі російської нафти в індійському імпорті та збільшення використання рупії у зовнішньоторгових розрахунках.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "rajasthan.economictimes.indiatimes.com"
-    },
-    {
-      "title": "Торговельна війна між Канадою та США у 2026 році",
-      "original_title": "From trade tensions to trade war: How the Canada-U.S. relationship blew up in 2026 - 650 CKOM",
-      "summary": "У 2026 році торговельні відносини Канади та США різко погіршилися, перейшовши у стан торговельної війни. Це позначилося на двосторонньому обміні товарами та послугами, підвищивши напругу в північноамериканському економічному регіоні.",
-      "source": "США · економіка, торгівля й державна політика",
-      "publisher": "650 CKOM"
-    },
-    {
-      "title": "Ізраїль уряд голосуватиме про включення в індо‑європейський торговий коридор",
-      "original_title": "Israeli Cabinet To Vote on Plan To Integrate Israel Into India–Europe Trade Corridor - The Media Line",
-      "summary": "Уряд Ізраїлю планує на засіданні Кабінету проголосувати за включення країни до індо‑європейського торгового коридору, який з’єднує Індію з Європою. Рішення передбачає інтеграцію ізраїльської інфраструктури у цей транзитний шлях, що може розширити можливості зовнішньої торгівлі.",
-      "source": "Коридори · IMEC",
-      "publisher": "The Media Line"
-    },
     {
       "title": "India запровадила третій транш тарифних поступок за угодою з EFTA",
       "original_title": "India implements third tranche of tariff concessions under EFTA trade deal - Business Standard",
@@ -1341,6 +1299,48 @@
       "summary": "Міністр фінансів Індії Пійуш Гойал закликав прискорити економічне співробітництво з Росією з метою досягнення обсягу двосторонньої торгівлі у $100 млрд до 2030 року. Це підкреслює стратегічний пріоритет обох країн у розширенні торгових зв’язків у найближчі роки.",
       "source": "РФ · економіка, бюджет і зовнішня торгівля",
       "publisher": "DD News"
+    },
+    {
+      "title": "Китай збільшує субсидії на EV при падінні продажів",
+      "original_title": "China Expands EV Subsidies as Home Sales Slump and BYD Leans on Exports - Briefs Finance",
+      "summary": "Китай розширив субсидії на електромобілі, щоб підтримати споживчий попит, оскільки внутрішні продажі авто знизилися. Компанія BYD покладається на експорт, щоб компенсувати зменшення внутрішнього попиту. Це сигналізує про зусилля уряду стимулювати ринок EV у контексті сповільнення споживчої активност",
+      "source": "Китай · макроекономіка та монетарна політика",
+      "publisher": "Briefs Finance"
+    },
+    {
+      "title": "Naftogaz шукає іноземних партнерів для чотирьох газових блоків",
+      "original_title": "CORPWATCH: Ukraine's Naftogaz seeks foreign partners for four gas blocks as Russian strikes double - IntelliNews",
+      "summary": "Naftogaz оголосив про пошук іноземних партнерів для розробки чотирьох газових блоків в Україні. Це рішення прийнято у контексті подвоєння кількості російських ударів, що підвищує потребу у зовнішньому фінансуванні та технологіях для забезпечення енергетичної безпеки.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "IntelliNews"
+    },
+    {
+      "title": "Пенсії Social Security зростуть на 3,6% у 2027 році",
+      "original_title": "NBC 6. . Social Security checks are going up, but so are living costs.\n\nMillions of Americans are seeing a 3.6% increase in Social Security benefits in 2027. However, some beneficiaries say the extra money won't cover rising expenses.\n\n#SocialSecurity #USA - Facebook",
+      "summary": "У 2027 році виплати за програмою Social Security підвищаться на 3,6 %. За словами деяких отримувачів, підвищення не покриє зростаючі витрати на життя.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "Facebook"
+    },
+    {
+      "title": "Kazakhstan і Чехія обговорюють глибші зв’язки в Коридорі",
+      "original_title": "Kazakhstan and Czechia Explore Deeper Transport Ties Through the Middle Corridor - DKNews.kz",
+      "summary": "Казахстан і Чехія розпочали переговори щодо розширення транспортної співпраці в рамках Середнього коридору. Сторони вивчають можливості посилення логістичних зв’язків між Центральною Азією та Європою, що може підвищити ефективність торгівлі між регіонами.",
+      "source": "Коридори · Середній і Транскаспійський",
+      "publisher": "DKNews.kz"
+    },
+    {
+      "title": "USD/JPY може досягти 163.99 при 5,21% доходності",
+      "original_title": "USD/JPY Price Forecast — USDJPY (162.92) 163.99 Upside Target on 5.21% Treasury Yield and Intervention Risk - TradingNEWS",
+      "summary": "Прогноз TradingNEWS передбачає, що курс USD/JPY може піднятись до 163,99, орієнтуючись на доходність 10‑річних казначейських облігацій США у 5,21 % та ризик інтервенції. Підвищення курсу вказує на можливе послаблення єни та вплив на валютний ринок Японії.",
+      "source": "Японія · монетарна політика",
+      "publisher": "TradingNEWS"
+    },
+    {
+      "title": "Critical Metals Stock Climbs 27% This Week",
+      "original_title": "Why Critical Metals Stock Rocketed 27% Higher This Week - The Motley Fool",
+      "summary": "Акції Critical Metals піднялися на 27 % протягом тижня, що відображає підвищену інвестиційну довіру до компанії.",
+      "source": "Китай · торгівля, угоди й обмеження",
+      "publisher": "The Motley Fool"
     }
   ]
 }

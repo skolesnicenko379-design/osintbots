@@ -1,11 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT0ZOYU1tOTNrYzFpdWhmQUNQQno4LXRxd0FHTlhrOEM5V2czUExVSEU4YWZXZlcyTVRmV3NJUkRFQmdRLUdBQnJnNGFPNC14eDRoVHdqV252UDV0TFdwbDVvMkRaUGpkeVZEcThvZlV1eGhiZjRPaXJqS00wT0JqR2JITzY1VDhmSkNSeFFaZXVqWmRaQUdmbEV5ZVdrd1NNOEFmY21qOUlaZw?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZXhFbm1ySVNTMFUtQndTZl9XZjh3cDRNT2U3VEtTdHFYSmNnOEllQUdwTEp0bDN5bTdCd3A5WnlfWlpkQmJMN0FGbWl2TUd6MUh2MlF6VEZBSlU0cFhvZ0xTUmYyT3RzNEVDZ2ZxNnF1QUZuWW1ONERuX2RlaUxLbXBLWFk2MWtWb0dFYzZiMkxOMzNQS3RxQllpRFU1NjRXbDV5Zg?oc=5",
-    "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdmk3ZVdsSXpvSG1xUVdQckgyZXRzXzZndGpBZnhIMkg1cWg3MUppRllmdnFDSTNYTE04RDVvcXY5dUFQM2NkNFBFYlVKNnZWT1hFRml2eWx0cllaVTBaV29YVHJuWkFrdU5KOXhSb0lONDhOY3FFS3dMSU5nVlZuRGR1bVBRbHZtUXA0YlppX2tveTZEQ1lVM0VsS3ZDZ082U29xSjI4d3NaSGctUHNnaG83YVhNSU1GNUlJYWNLS1BKMURWNlQ3SW1fYUlPSk9lcmFEaGFLMG41VUnSAeABQVVfeXFMT2gwUmxBNktJcmNyeWtLLVZkdDM1S3ZhUkE3VmFZRGNKWnJFR1FUNHYweVVPMEs1djhqZmlDaXd0ZHprZDdtQjhxSW9qMzJMRkxKSG1mTTY3UXE2ZG5sdjd2NE9vcHpkeS1VTGR2OVpoSXFKM2ZyU1RHQVdoc1RlTTk4WkZXbDFaVUNGZzk0MnVhM2NxcUQ1MTRBYjZoR0tTQVJfLWIxREc1OUYzQ1B5c01DX1prUmhwcWxkRUg1T0h3MXBEZGYzLVJ6TzhqX0tLOHR3R0YyNWZmUmpkNlNmUHU?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY3ByOW1SRFo0S2hXRWxSbjZ1M0owWjhHTVJGWEtNd2o3N29acW9IaVdsRDJZN0VPUWRvS1E3YVBUbW5ZWS1rXzFnWThQVlN6UUFLNXVTaGFLdzlBMXpMV010djNLWjlxbC1KaFRxMnJCZWlxQ0xBU3p5dmlqVEVmeTFwTzZhMlFVanN4Q0NpZkFNeDdiejV2OEt2aWRDN1ltZUVHanZjdTYwTWtjT2ppVFRnNzItdGtPUDlKbUNlRQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMm9rS0Rkb0NKdkZrVXI2MDlVZ0RZRmY1ajhFN3dIV3R0YkhGQ3dFdzBubmtmejdmWkIyMVJwaWRCTG42cHViTzF5SjM0Q3JnSlpLcEhWSnVPaDJOdkRBTjdManF0a3I2LVNEN01xS2RfRnJLOUlnTXAxTE40ek1TcXRGdG51dzhfRU1NcHBoLXhOQ3J1TzliTlpEcFZlcE5fYlE?oc=5",
-    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRXhseTZCSUlWU2dvdUlVY1BrYXZINDJ6SlpaLU9neFB3X1VNNDFmUXgycHJQTXpJUVVpVjB5YnlhOXR5ZjBoLUViN1d2NWppdHNReDRwUGprN0k1dEVVYXN6Q1RiX1FGeW5zTU5fM3pGMjJ1S2k3YXFLVlZONlJFbTZZLUhIOUx5clBBTG5KeXZoZEhTbDBkZVZYWllZWjdKN2ZYRGtRT0VRY0wyMUx4R2FLTHoyT2JQa0h6ZmwxZTJXZy16bzB2dWVkTUFIdFdtMmhNb2ZURno3eS1fUE1iVWhkNk90ZkIyQUHSAeoBQVVfeXFMUEV4bHk2QklJVlNnb3VJVWNQa2F2SDQyekpaWi1PZ3hQd19VTTQxZlF4MnByUE16SVFVaVYweWJ5YTl0eWYwaC1FYjdXdjVqaXRzUXg0cFBqazdJNXRFVWFzekNUYl9RRnluc01OXzN6RjIydUtpN2FxS1ZWTjZSRW02WS1ISDlMeXJQQUxuSnl2aGRIU2wwZGVWWFpZWVo3SjdmWERrUU9FUWNMMjFMeEdhS0x6Mk9iUGtIemZsMWUyV2ctem8wdnVlZE1BSHRXbTJoTW9mVEZ6N3ktX1BNYlVoZDZPdGZCMkFB?oc=5",
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcHdndjFRTjRDbTFXeUp2TmxLRVdFTFVUOXBKNDNncllOamN3Q1d3bnFPRU1pQXoxc2pCWTdiNnMzdGFaZmhGS2MyN0djblhrOUdyN0w2YkhPSXZVOFlFTjBIRTBuYUdGLTFOUmdhX3Nsb1FXZ1ZyTFhRU3oyVnhYbDNwNmNKRjlKUmNWWE5XWlJlcEJQd1d5VERuMEFDSHRLbl82OFJXX29OY0RRNmhnWE9RSzVabmdZWGZxRlBEalZLdDlIYUtZYUZ5NENTbm1Fdml3aDFXZDfSAdgBQVVfeXFMTnB3Z3YxUU40Q20xV3lKdk5sS0VXRUxVVDlwSjQzZ3JZTmpjd0NXd25xT0VNaUF6MXNqQlk3YjZzM3RhWmZoRktjMjdHY25YazlHcjdMNmJIT0l2VThZRU4wSEUwbmFHRi0xTlJnYV9zbG9RV2dWckxYUVN6MlZ4WGwzcDZjSkY5SlJjVlhOV1pSZXBCUHdXeVREbjBBQ0h0S25fNjhSV19vTmNEUTZoZ1hPUUs1Wm5nWVhmcUZQRGpWS3Q5SGFLWWFGeTRDU25tRXZpd2gxV2Q3?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRkZPeHZVMllZWG83OWVybzJTMUpBQ3hUWG9jeE1QUV9FSmlwbU5qc3NRS0lZXzdib0pIQ2gwclhBaUh2eUNqallUUXZiQmstOUNWdW1Xb0sxR3djRHNtZTdtX2hoMlZxRHdzcTUtVlFPNC03eHBrcEZCZlBkY3NmV19oZmdOZHBDZWVGQ0x5UnNPN0xnY0x4djZxRUhwemNQVkHSAaoBQVVfeXFMUEpjeVFiV2hLMTA0Y2xNNG5EYjFwaDNxZGpZeFYzWkd4Q0NxN1RtM0tHUFYxU3MyRHBMZFlveEdOZWpzTHgxb282Yk00eHVoWVhONXNGMVdyZkdLclRXdDVSekJXV3dHd0RqYm8ySFd0MVNhc1NnMHg5RUg5aEZLUU1iSl9IVFRKMlpjUmsyeVdOblZDOXo4LUlkU1BDMXpnSWlDSkhpZW16ZGc?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0F4YVdUUHFjcEI4SG5FbUR2U08zSlNLbTd6MGhNaUxRdm1sSXZDd1JoVmlMemQ3VXZKaUViTW5NbWowVlhLd296THFKeE9VcDBrbUhtYTJmWkp1NG5LUWVoRWdoUDVHeTRieWNWcWNTV1ZJQWE1a3RvdTJlRkF3REtFNW5QYm16NGdHS2dKUGdVQVJ5Y0poTEhZQko1dHpRM0sxTTBzRE4?oc=5",
@@ -1199,44 +1193,15 @@
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdU5raGdiQXFUN1NlX1lsVFZrc0ZsMm9NN1JwT3NEWENHamFkbTBteDAzT1JLVUpoeGVFZDFlUFNSX09fQWFCazNZUEpEeERidFAxMXE2Z3JJanZhRTZ1RjAweGkwbS1DcU1IVGNBQVE1Vm54eUZPd25CZ0hTVUhrTkxucllRZUxPQV84aXBVZGRGZUJDd3d1YkNDVDNfbFZkSWJYVkxOSHdwbjZFc0ZVdEo5Yw?oc=5",
     "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQemIxRkplSTNhUVIyclpDSlJSMXVmZTlWZVNXWldvUmtzbmk3UGhDdmN1czFuMEU0ZHBVQS0tY19aaHhPbGJ4a0pnTEw2ZHZTUENhR1doOC1LaklFc3Jpb3BSU2owVkhQVlZ5NXJSWWlkVTl2UmhLYVhRakVZNGt5UHpUR0VDV2thczFGTlRhSDlyUF82OFdoTFBIWWZIWFM5SV9RMTVCMDBzUGRibGRGcUF2OTM4cGRuWHRMSXBUQmM3eE5GQ2xUYTdDc3I3a3RFYlEzbEJsZw?oc=5",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNzlLMm9BNFZnQUlCVGhoVUJhdkdsZ1U2Q25FTzJVdWR3SFM2NlVGTnh4Y3puWFBIcDh5VkVMTHhEMFFrUHJoQW4tVFp1bTEtRkFScU1PRXFoUlBtR2FyS2czRnNqYWFvenZOQ1d4cGoxOHpheXg2cHY1cHBhMTNndDBNUXU5OXpQSVJLSw?oc=5",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVHNzSS1OSndSVVpRelBNNDBMb1pZV2NScExKWXdvN1JmV1FxVm5oaDdOcVN4Z21vZkNkbHNuVi1jMHhocU9PbEx6ZllhVWRkdEhVZzQ2b2R6NWpTRkQzMTRHeXZqeFgtRTRaTW5Bd0lCRjBEVUNmVHdiTFlkTjNDemZFYS1QYlZOb1M3cXBOcnhRZHdoM1JqQkdZVHB2b3J6X1lnUVlDSklzQTRUbW5yZHlYaXFxNzBTSENCTFM5cXM?oc=5"
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVHNzSS1OSndSVVpRelBNNDBMb1pZV2NScExKWXdvN1JmV1FxVm5oaDdOcVN4Z21vZkNkbHNuVi1jMHhocU9PbEx6ZllhVWRkdEhVZzQ2b2R6NWpTRkQzMTRHeXZqeFgtRTRaTW5Bd0lCRjBEVUNmVHdiTFlkTjNDemZFYS1QYlZOb1M3cXBOcnhRZHdoM1JqQkdZVHB2b3J6X1lnUVlDSklzQTRUbW5yZHlYaXFxNzBTSENCTFM5cXM?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxON3laNWNSRjRSVi01RldmbHFLLVpfRnNPckZQWUZYVmg0R3ZySjBTRVQwQnk2eDRTOFBCOVd6VzV1a0h0RnBQdEJ6ZHJiNUtveEQ2ZktES3Y5VU9mVGF2VXpGUWtmaUdUZWFueXRvRkVPblJLTm5FdUZTWW0zQm1ya1VRMS1PZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiowJBVV95cUxNdVpfWGdwTDZHcmRzN2NNTmhFXzZZQ1ZDZGRfb19GUzFLRW91U29Ca2l5LWlGUWlNV2tFemE2bng2SWxSUVl6dnpLSDFieXdReERvLUkweWYtMHVFeTlsdFFmaHg3ZzdmUGZpVnZScTJOZC1lTEpKdWFQOFRFLUlnTHh2U2NTckpKbmhOTWtlNmZsVW91Nl9MUGRXLU1ZTklKVm1Uc3VBaWNidE5BVy1aNUZCLW9oSlViN2NYaHB5VjNINkM3bzRESXQyTXdPTXhvZlU3SnJsT0h1ay0tVlIyXzNPTUpQMTBpOERXZUdHWXlpcE9QbXNvdW1fbGlvZTlJcU84V3FfYnM1OGFzWVpOMDJwcDUzcVlDVE1udTl1Y0FyWmM?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdEhiZEQwRkJyUkZlS3NJbVYwN1JuaGVqbEhjVGVkY0FBTjRMX2lBZmpCV2JSVlZUSDdIV1lFOFpnMHVJYktPTnhaRU9TWnNVMDd0THFQZExab1E5Yi1tal9URFhUWjdHTTJrT3N6dkV5NTMzQjFaZXU4RFFlLUdDalNnTUNDYldFSjFqbDNDTC10RlV2WlNWV0tOZGFxRVlXdXlVVW05S2c1X2I1VGVJVlZYdk9iQWp1aWxqUnhpUXdNc3c?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFd6d1V0bnJpOE9FemxmQ19tTFZ6cTVHNDUtU0ROTzQ3eEMzRFdpY1p5SWJmelEydkx6bURiV0lYdVl4d1JOX1ppVjBpUTJIODVkZzBRZ2V5NFNOR1J6M0V2NWF4a1JQbFJSamhoOWpOZWFDRHhYT3A3NVZQSng4N3YwR1RMX2I4X2pKNVJxbEpBTHpsaHF4TnJmUGo0MGZGaFhGSjlWLUhmc19DMUJ1N3hJNXR2clR1R3dr?oc=5",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM1N0ek1OZWt2QmlMSTlmZndsc3FUUlRKVjYzaElSdXpfbzQwNVZWZWdEam9kbE1Zcjl0RVVkUERyaURXVGpBeVktWl9WRkhkeXQ3M1lFQjV5emZyaHRRR2lDQU5nUndmbVhnbThGX1lNQ2MxdkZ1VmFVS2JsUGdUZUs3UjRwUU9JeklmZGFLU2U5aVlId1RKRjFLRHMxMG9PY3NsVlF3?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "Торгову угоду Milei‑Trump затримали в сенаті Аргентини",
-      "original_title": "Milei’s trade deal with Trump stalls in Argentina’s Senate as critics call treaty ‘subjugation’ - Argentina Reports",
-      "summary": "Пропозиція торгового договору між президентом Аргентини Хав’єром Мілеї та президентом США Дональдом Трампом зазнала затримки у сенаті Аргентини. Критики назвали угоду «підкоренням», що ускладнює її ухвалення та відстрочує можливе посилення торгових зв’язків між країнами.",
-      "source": "Глобальна торгівля, СОТ і торговельні угоди",
-      "publisher": "Argentina Reports"
-    },
-    {
-      "title": "Промислові прибутки Китаю зросли на 4,9%",
-      "original_title": "China's industrial profits rise 4.9% as growth slows - The Business Standard",
-      "summary": "Промислова частина економіки Китаю показала зростання прибутків на 4,9% у порівнянні з попереднім періодом, хоча загальне економічне зростання уповільнилося. Це свідчить про підвищення ефективності або цін у промисловому секторі, незважаючи на загальну макроекономічну слабкість.",
-      "source": "Китай · макроекономіка та монетарна політика",
-      "publisher": "The Business Standard"
-    },
-    {
-      "title": "Росія перевищила бюджет 2026 р. на $55 млрд у сфері безпеки",
-      "original_title": "Russia overspends its 2026 budget by $55bn on security costs, Siluanov says - IntelliNews",
-      "summary": "За словами міністра фінансів Силуановa, у 2026 році російський бюджет буде перевищений на $55 млрд через зростання витрат на безпеку. Це свідчить про суттєве збільшення оборонних та безпекових видатків у державних фінансах.",
-      "source": "РФ · економіка, бюджет і експорт",
-      "publisher": "IntelliNews"
-    },
-    {
-      "title": "Румунія, Болгарія: 20 років у ЄС",
-      "original_title": "Romania and Bulgaria: 20 years of EU economic integration - CEO Magazyn",
-      "summary": "Румунія та Болгарія відзначають 20-річну участь у ЄС. За цей час країни інтегрувалися в європейську економіку, що підвищило їхню конкурентоспроможність.",
-      "source": "ЄС · макроекономіка та промисловість",
-      "publisher": "CEO Magazyn"
-    },
-    {
-      "title": "Fed minutes foresee possible rate hikes in 2027",
-      "original_title": "Fed minutes signal further interest rate hikes in 2027 as inflation progress stalls - Beinsure",
-      "summary": "Протоколи засідання ФРС вказали, що через затримку у зниженні інфляції можливе підвищення облікових ставок у 2027 році. Це свідчить про готовність політики продовжувати жорстку монетарну позицію, якщо інфляційний тиск не знизиться.",
-      "source": "США · макроекономіка та ФРС",
-      "publisher": "Beinsure"
-    },
     {
       "title": "Іран, Узбекистан та партнери планують розширення коридору Північ‑Південь",
       "original_title": "Iran, Uzbekistan and regional partners plan expanded north-south transit corridor - AL Circle",
@@ -1341,6 +1306,41 @@
       "summary": "India продовжує підписувати нові торгові угоди у 2026 році, розширюючи доступ до зовнішніх ринків. Це свідчить про активізацію зовнішньоекономічної політики країни.",
       "source": "Глобальна торгівля, СОТ і торговельні угоди",
       "publisher": "IndiaWest"
+    },
+    {
+      "title": "Beijing запровадив селективний стимул, Goldman Sachs про споживчий перехід",
+      "original_title": "Beijing's Selective Stimulus: Goldman Sachs on China's Great Consumer Rebalancing - The Dark Side Of The Boom",
+      "summary": "Beijing запровадив селективний стимул, спрямований на підтримку споживчого попиту, а Goldman Sachs зазначив, що в Китаї відбувається великий перехід у споживанні. Коментарі підкреслюють зміну структури споживчого ринку в умовах нових політичних заходів.",
+      "source": "Китай · макроекономіка та монетарна політика",
+      "publisher": "The Dark Side Of The Boom"
+    },
+    {
+      "title": "Russia outlines 2026 diplomatic and economic review",
+      "original_title": "Russia’s 2026 Diplomatic & Economic Review: Advancing Multilateral Cooperation, Global Trade & Strategic Partnerships Across Asia, Africa, Latin America, The Arab World & Beyond - russia's pivot to asia",
+      "summary": "Russia announced a 2026 diplomatic and economic review aimed at advancing multilateral cooperation, global trade and strategic partnerships across Asia, Africa, Latin America and the Arab world.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "russia's pivot to asia"
+    },
+    {
+      "title": "Serbia Trade 60% with EU Confirmed",
+      "original_title": "‘60% of Our Trade Is With the EU’: Saičić’s Claim Checked Against Serbia’s Data - ClashReport",
+      "summary": "Serbian trade data shows that 60% of imports and exports are with EU member states, confirming Saičić's claim. This underscores Serbia's economic reliance on EU markets and may influence its trade policy decisions.",
+      "source": "ЄС · торгівля, угоди й економічна безпека",
+      "publisher": "ClashReport"
+    },
+    {
+      "title": "Ринки коливаються наприкінці року через нові тарифи та ризик удару США по Ірану",
+      "original_title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
+      "summary": "На фінальному етапі року ринки демонстрували підвищену волатильність у відповідь на оголошення нових тарифних мір і зростання побоювань щодо можливого удару США по Ірану. Ці фактори вплинули на інвесторські настрої, викликаючи коливання цін на фінансових ринках.",
+      "source": "США · економіка, торгівля й державна політика",
+      "publisher": "The Washington Post"
+    },
+    {
+      "title": "Трамп підвищив тарифи США на канадські авто",
+      "original_title": "Trump raises US tariffs on Canadian cars and auto parts - The Canberra Times",
+      "summary": "Президент США Дональд Трамп оголосив про підвищення тарифів на канадські легкові автомобілі та автозапчастини. Це рішення ускладнить торгівлю між США та Канадою, підвищивши вартість імпорту автотоварів у Сполучені Штати.",
+      "source": "США · економіка, торгівля й державна політика",
+      "publisher": "The Canberra Times"
     }
   ]
 }

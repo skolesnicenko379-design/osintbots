@@ -2,11 +2,13 @@
   "links": [
     "http://africanews.com/2027/01/01/niger-extends-deadline-for-expelled-mahamid-arabs-departure",
     "https://defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting",
-    "https://middleeasteye.net/live-blog/live-blog-update/iran-host-regional-summit-egypt-saudi-arabia-among-expected-attendees",
+    "https://defensescoop.com/2027/01/02/iran-war-cyberattacks-gen-caine",
     "https://middleeasteye.net/live-blog/live-blog-update/turkey-condemns-israel-attacks-gaza-amid-ceasefire",
     "https://middleeasteye.net/news/iran-war-burnham-urged-trump-not-strike-will-us-use-britain-bases",
     "https://middleeasteye.net/news/somalia-warns-humanitarian-crisis-after-trump-bans-us-remittances-country",
     "https://militarnyi.com/uk/news/drony-kilka-hodyn-pospil-atakuvaly-rayon-roztashuvannia-rosiyskoho-khimzavodu-azot",
+    "https://militarnyi.com/uk/news/durov-ziznavavsia-u-spivpratsi-telegram-z-vladoiu-riznykh-krayin-ta-peredacheiu-osobystykh-danykh-spetssluzbam",
+    "https://militarnyi.com/uk/news/iran-atakuvav-naybilshi-npz-saudivskoyi-araviyi-ta-oae",
     "https://militarnyi.com/uk/news/raketnyy-udar-znyshchyv-kliuchovyy-tsekh-rosiyskoho-zavodu-elektrodetal",
     "https://militarnyi.com/uk/news/rozrobnyky-p1-sun-zasvityly-ymovirnu-novu-raketu-perekhopliuvach",
     "https://militarnyi.com/uk/news/tramp-vidnovyv-viynu-z-iranom-shchob-zavershyty-yiyi-z-pozytsiyi-syly-axios",
@@ -14,66 +16,32 @@
     "https://militarnyi.com/uk/news/zelenskyy-pokazav-novi-kadry-fp-7-i-anonsuvav-rehuliarne-zastosuvannia-u-2027-rotsi",
     "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMlhoTFI0a2dsVzB1Mm5nMFNvTW5HSHoxOVBvUTB1bFlKTTcwX1h2cXRUR3UtaVVCX0tvVTV4alJpaXp1RzV5b2xRVUF0S2l0U2h5alNLWmJxdm8wUmI0anJsY3h2YWYwV2J3SXZVVGxtdkFUYncyMUhpeGVLTDZITXQwZGFKU2Y5WXNLTUhtVWJ3R2FLOGFVWkhTNEV0M0lza0htN0RSUEZUUjVqU29wSm1MRV9GTGNqN241a3NZRUNocXU0TUxnRE9Xa0FKd1BJY3dBRnlKck1YNGk0dmlzNw",
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQN1QwOE00Q1NHOFloTTBoSWFBbTVJdFF6LWpleEhkb25mS2dqN2xwb05rWGVMWUdIVFJsMXVSdkJpa1VpMW45SC1CZmdicjFfaEJ1MkRvYUM5X1pRd1h5UjJDUUdZLXJfTXk3MFR4dHZUb2ZkZUFVTFZuMThrd1VEQklxc3p0U3JFUEZZZWxLYlkxZzJUZEt5cHNSZE91OU5VejA0SUZEN2Y3Z1pNam5WZGpxQXkzSUVLeVVyTVJOYXJqWkZTb2dhMkRMZWFVd3FzQWdnNlktTnh4bWZLVG92RVlrdTc",
+    "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9vZ29KT1k4ZmZ1Q2xTX1NRdGd5M2Uybm05SVdyUlRkYW5EZmdfNVhBc1NPWFNUN3FyQ2wwSDZZZmw5NzFZYVE",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WM2xaQndBd1RGUXhJa29ZLVQ2NnJwNUlyazVENFJGaGhlbUFnSnBiNXkzNlhVUXB5OWZ2TXhQM013c2I1NE1fdFh0eGN2c0F1c0E",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2UVVWckpkRlJ6VnpzVVhLNE0zLXlkbVZwUXBZUXQwamt1RXlhazNVN1lBa001Mk9rdm1DeXhUeTcxXzBpaTBIUXN4SDVfNXFHSUJ5d01jSHdvbHh2Q1UyQlVQNEFBd3VCeW9qc3V5Yw",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaLVRMMHhZTF9aUzlkdzk0NkN2RkxCUk1Ka2JEbXlRUTdCNlZLN3pwTUo1Zy12ZmlNbDNhWHEzYUN0dzBwZVhWNzh6UkVfSnVkVmhQZkhGLXNwbk1Ha3dFQmFYUllfcWR4LWUycWExWQ",
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE16dWU1Mk05bThndGRGX0NBZFNsU2ZXODV4MTlETnFlMVBWT0l4T1FfSVZtekxza0tlOFM0SHRYQU9mUEw5OXZYTkgxN2w4a2ZWQUNKTGNoTTFhenpCVDc5RXFrRGs4RTdFMU9RamdUMXV0UXJYLWRtNy1B",
     "https://news.google.com/rss/articles/CBMigwJBVV95cUxPOVFhYXVMbWQ0bmNMTlZRQVFyXzVEdTBkR3ZKTWhKaDVhUUtEaUNzZ29uR2FoTzR1MUN2enpLMmlUOVJxQ2hTSUZ1czFzWHhHMmM4ZzhyODdpdTB6VWgyQy1Sc282Nngya2hZRzFDS25iRFFnSVBJMWc1U2ZrSXFMYWp6ZVdsTWRZYkdEcVd5NVM0LWoyS1E1b3BIMF95SGUzR0FNT0tER0VpdDY2TVcyVXpWamE1b0UtaWozZ045NkVyRGM1dkQzNG1RNW14X3VuX0xUOXZZSmYzVHhIRG91TmpYMVI0dDZKUUEwWlJrbi1QOUhaekZCYXJ5UGFhdGl2Q2xR0gGIAkFVX3lxTFAwQXNyeXVmMU9nemo2NmtRY1JyVXA0NS0tZXZEaWhqRlZ3NDFENHBILW5jYnpGcUdZYlN6VExDUG9YTk5udHVoZUM4V0VqbUw1LTBUSHJYMHBPbGJYWEFWeElMcnVqOHcweGNXYmlVTTVVSk9rM3hlS2NuNlphLUQ2d1llYUtlVXBrRFdEMG4wT1R0cDIwTlJiRzUyOWRvVy1oU19YUk5kVGMyaVhWUlcwN0ViOUJqM1Y5VV9La3VIVzZ4LVhsMkpjbm5FZERxSmg5X2tyWFNVdHB0TDZmSHJpVHFoNVhnR1B4bU83ejVpRi0wSVE1dktFR0JpZFUxVEJFdEI1bXJNTA",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxON3laNWNSRjRSVi01RldmbHFLLVpfRnNPckZQWUZYVmg0R3ZySjBTRVQwQnk2eDRTOFBCOVd6VzV1a0h0RnBQdEJ6ZHJiNUtveEQ2ZktES3Y5VU9mVGF2VXpGUWtmaUdUZWFueXRvRkVPblJLTm5FdUZTWW0zQm1ya1VRMS1PZw",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWFBNeTRKcnJjWXFteWtNRXRyOHpGU212Ykg0ck1lUzBHUEhzZTdMNDN3c01NZ2xKUVdyMlh2YnJxcTJLUE1MWHRaNzFTdnlJTTJQSHpUekJnX2RLT0doY05JbDJIbzA1U1pQdThQQzhKTGhlVzBEODZQUmZRNThqdWVLeE11YmFQ",
     "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUmV6TndHV296YjV1c2RxX2V0Sl9RcE00NmxDU2dxRENxMEVzN2ExYnFxMm9qQlVSTmRlUUpDNTMxYWpmRmNNelprRUppODlhZkoxdDlOeEtqdlhMMDdheTVOSnJjM0ZFZTZ2WTBDd1dMaHJSaDF5OWxyU2h4V0hZcF9ZdU1UcnlaSzNfTTFKY1RPUQ",
     "https://news.google.com/rss/articles/CBMilgJBVV95cUxOd3k5NDJQTm1ualFpWXg2RnNlNnMxeEhGQUZZT2RCeEpvY2JVT0locDlmaUFxZC0xN1RvZXJXaUdJcnNKS1RRemFxeGk4dDhfY3RaekUxUnZPcEZUeHhaaDFDVUQ3dXYxcncxOHMtSUVra2JsSGZ6Ni1abzhpS0hQZXp0VU4yWFJjVDJ5djVVSS1iNkpURnFXU0JfR3JjVklwTW1OeWNaY0FOcG5NQlRxQW5EZzBuZWJDeWhueml6c281b2Y3cG9CbTNZX2dCdkhRbTZFX2VYUHlUd28tWlFtOTU2RWJKUS1qTTlZVDViSWZXWlQzSC1FVlJsQzhZWFQyckh6bHNpdWFIRVQwYVNEbHNKMTVVUQ",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVko4MlBtbTdINHd6S05jam50Ml9aMThLM2ZadzZNaFllZ0Y1UEl0dmFlMnlDamlvS1BVS0JZTFlpOURjX3RHc1lvUHNkVEtfcVhxNWk5QUE3YjREWUlOMTFkQWJ1bWdqU3cxMmlVNm0wUnVFT2U3cl9kRmk4R1pBZld4MWZXRGdpbGo3Rk84R3MxenpqaG5GSQ",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2NUU0NWTUxNTFIxa1ZYd0lkcVRuQ3FlRVpjeGFpZE94MXE0cGxqM19ydUhwd3hoT3dUSXNTcG1NX2VOYWV0emlrTEFodFBQQ1lHQ0U1OUloS3NXYm9QYTNTenNUWmZyT2ZkWTRTTHI1YnhtaVhydXRzZGgxUnZaUGlQR1k5Y1h4NzFuYXBDVEVfRXNON2hHbDhvcFhLQzQ5X0E",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM1N0ek1OZWt2QmlMSTlmZndsc3FUUlRKVjYzaElSdXpfbzQwNVZWZWdEam9kbE1Zcjl0RVVkUERyaURXVGpBeVktWl9WRkhkeXQ3M1lFQjV5emZyaHRRR2lDQU5nUndmbVhnbThGX1lNQ2MxdkZ1VmFVS2JsUGdUZUs3UjRwUU9JeklmZGFLU2U5aVlId1RKRjFLRHMxMG9PY3NsVlF3",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeEtvZ3l3MFA5dUx1aGliblFDNFpIQWs4RjVCa21ub2xxSXdCdVp6RVJqOE9tSUFVZW4zSEZQSEpRRlJlb0FjUzN4MXFidDJGaUZUQmxCQmQ3OTRFNV9IQkdpUEJkSUgta3Y3QkJMQWVNejl5STkzNUxLcWd1ZjFCMkNldmdQM1IwNWs2VE41TWxfeC1WMFAwUVQwVi1kbGpBY1FWckhxdVk",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxONXhOd1F4YTcxRWNXU1BYTjJLQXo5bTZ1cFdHZkxHemQyZ0RKRk5yMFpXUXJ5bngza2dtcmJ4ZXp2YmVNbUdXVTc5c0VPb2Q5RDlFeDVHOURPbjBQTjRKUkdvOG9FVHh2TDVsd2ZDaVhWWWRDUURXRTZFeUhpcDBKa1hWd0VNR0UtZXJDcUUyeV96dlFDeWlPcHZtei1aRnRtczZaQ0k2OUFvTjJKa3lz",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTXVuTmFQbzYyMHNyTG0zR2w1aFl3Undubm4zai1MLWd1OUZRZzVOakdWNUxuRTJtQUJkTlRpWjM5Wko0Rm1kM2U1ZFhPQTdnUG5YRXVCR19Wa3ZfYjJ5WWhmMjlfY25JbC1HVzBYOUowRG1RS0pwTzFlSG1BaDYwanlDcW02T3FwamVtVUpUQWZUcWZJRzlsbmVtYkUtdTRLd1NBNlAyMjdUOXJWUUN4dA",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMUk1SFZVOG9mc2xRME9UUFlvMDB2Y1Npd3M3ZjBxdU0xemd1RVVseUZVQVpZaG4yUlc3dnRpVi10a0RDZ3doVXAxUzgyb1d4cXRmX0VQZ1hpcmZpSzNyRkdvSE9wOUJQSk8xdml5ZUZlMEdUTFZVZGdEVUhnbEtGNDJHbmtlWnExM3hIWHhmc2pENFFraDhURHJGS0xsM1VDZlBlRTVmNXplVGF3bXFoOFZ0ZmhUX3lxMlE",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORnJTeldGZkdqSXJsdzI3dWRERXJzZlIxclBuOTQ2eklNTnV3N2dDS2poblBFNTFsQ3lmckNxdEtGVENrZjZrWFludmJNQmVURWV2LUZ0aUdlSzFtSTMyaVhFUTltZ1FSUjJrWmRrcVEyME1HZHJ6d3paUXM3MjNZZFktZ1h4QXRreDRoUWRNUkhnUVdVTFVPWHMySUFoSklNVk8xSmpyZllvR2RKRk11aFE5LXFlcDVncmhuYWdVcmJMQQ",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVWZORlNoNVJoTXJDemkxSDFCSFVQMFJXZXFwNGxCZWVueU5MVlJJQjNwY1hrOVdrVVVhY1FLbXprenY3dGpqZzJkWTYybU5ud0NFTVQ3cWE0OElqdEFiZnI0V0hmcWUwV1VvbU9obGFuR0RVSGVVRzc0dmtQc0RIOGJxdXY1V0NXSlBDazFKR2pkX0FZX1pubWNQU0dRaWtlVnZpczYyRm80U0tkek43YjhfSklMeVljczdnYTdtZlRYZw",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbU1CSkE5ZWNIXzJ4X0w2aWdlMVZTeWdRTFhuZlY5ZGducEE0aWNzMFpjdUhtNEFnZ2ZEbzhlUWQ5Yms2eVRVcDlUOHM1cUNXcDZyNnl4WFJXMXN0NERidmFGZ3EzUEE5RnJ6RThIa2w2ejZ4SFpVYmhHeE16V2RzNjNuakJQVXRveGtmTS1OUV80VDYzOTM4QWxyQjg3Z01xZGRJV3NCY0cxdVg1bi1pR0p6NFk0emQtMEVpVzN1Nzl3dw",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQkVjNzBHeWpZUkNpUnN3TkppYnRZUUVPMnhFVUVNSmQxbFVZT1c4VFRxU3RYNlZUNXVxTWhad2pRbkZRYkNadVE0MHBMVXc5S2JGSUQyUzNvdjgzbWg3OTBOdS1DWTR2R2VMRU9xa3pQRzdaQ2RGOTV6MDY4WnlleVlmbWI2VDFrMFM2dHBzNGtxRUFIYVEzckYxVzByaWJaYlpCQnM2LUF0Qy1FTEVJMDlFSDJNOW5YYXlJM1JrNVRfQm8",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmhSMFBVcUwwNGwwWm9aX1FVcG1SWllBNk90OUlFendaTWlPV2RyYTd1dUJfbEUwWjNfN1VlY1B3N21JOGVZTmJyYTh1SUxzVDdLQmQwcmlRUUZvZ01OODdmc2RGdUZ0OVBsN1VLNDI4VFNtN3BubWVrT24wZUNQUHJHX1loRTBkSjFFVWdGSkpUR0FrZUtab05IdGV4anFYNjVmTnBneHptWERweDNiV2lCOURXVEp5TG1lN21ndk9CS1E",
     "https://twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-striking-an-irgc-island-outpost-in-the-persian-gulf",
     "https://twz.com/news-features/bunker-talk-lets-talk-about-all-the-things-we-did-and-didnt-cover-this-week-221",
+    "https://twz.com/news-features/trump-declares-irans-supreme-leader-dead",
     "https://twz.com/news-features/u-s-israel-launch-new-strikes-on-iran"
   ],
   "recent_posts": [
-    {
-      "title": "Трамп підвищив тарифи США на канадські авто",
-      "original_title": "Trump raises US tariffs on Canadian cars and auto parts - The Canberra Times",
-      "summary": "Президент США Дональд Трамп оголосив про підвищення тарифів на канадські легкові автомобілі та автозапчастини. Це рішення ускладнить торгівлю між США та Канадою, підвищивши вартість імпорту автотоварів у Сполучені Штати.",
-      "source": "США · економіка, торгівля й державна політика",
-      "publisher": "The Canberra Times",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM1N0ek1OZWt2QmlMSTlmZndsc3FUUlRKVjYzaElSdXpfbzQwNVZWZWdEam9kbE1Zcjl0RVVkUERyaURXVGpBeVktWl9WRkhkeXQ3M1lFQjV5emZyaHRRR2lDQU5nUndmbVhnbThGX1lNQ2MxdkZ1VmFVS2JsUGdUZUs3UjRwUU9JeklmZGFLU2U5aVlId1RKRjFLRHMxMG9PY3NsVlF3",
-      "published": "2026-12-31T23:04:19+00:00"
-    },
-    {
-      "title": "Beijing запровадив селективний стимул, Goldman Sachs про споживчий перехід",
-      "original_title": "Beijing's Selective Stimulus: Goldman Sachs on China's Great Consumer Rebalancing - The Dark Side Of The Boom",
-      "summary": "Beijing запровадив селективний стимул, спрямований на підтримку споживчого попиту, а Goldman Sachs зазначив, що в Китаї відбувається великий перехід у споживанні. Коментарі підкреслюють зміну структури споживчого ринку в умовах нових політичних заходів.",
-      "source": "Китай · макроекономіка та монетарна політика",
-      "publisher": "The Dark Side Of The Boom",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON3laNWNSRjRSVi01RldmbHFLLVpfRnNPckZQWUZYVmg0R3ZySjBTRVQwQnk2eDRTOFBCOVd6VzV1a0h0RnBQdEJ6ZHJiNUtveEQ2ZktES3Y5VU9mVGF2VXpGUWtmaUdUZWFueXRvRkVPblJLTm5FdUZTWW0zQm1ya1VRMS1PZw",
-      "published": "2026-12-31T23:09:03+00:00"
-    },
-    {
-      "title": "Іран прийме регіональний саміт із Саудівською Аравією та Єгиптом",
-      "original_title": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees",
-      "summary": "Речник МЗС Ірану Есмаїл Багаї повідомив, що Тегеран прийме регіональний саміт наступного тижня. За даними кувейтської газети Al-Jarida, 3 січня очікується прибуття міністрів закордонних справ Катару, Туреччини, Пакистану, Саудівської Аравії та Єгипту. Ця зустріч є офіційним дипломатичним заходом, що передбачає прямі переговори між керівництвом зовнішньополітичних відомств перелічених держав на території Ірану.",
-      "source": "Middle East Eye",
-      "publisher": "",
-      "channel": "diplomacy",
-      "link": "https://middleeasteye.net/live-blog/live-blog-update/iran-host-regional-summit-egypt-saudi-arabia-among-expected-attendees",
-      "published": "2026-12-31T23:29:15+00:00"
-    },
-    {
-      "title": "Ринки коливаються наприкінці року через нові тарифи та ризик удару США по Ірану",
-      "original_title": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran - The Washington Post",
-      "summary": "На фінальному етапі року ринки демонстрували підвищену волатильність у відповідь на оголошення нових тарифних мір і зростання побоювань щодо можливого удару США по Ірану. Ці фактори вплинули на інвесторські настрої, викликаючи коливання цін на фінансових ринках.",
-      "source": "США · економіка, торгівля й державна політика",
-      "publisher": "The Washington Post",
-      "channel": "economy",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdVlPRGN4QnJnS1Z6TDRNa005VVQ5X0xSX2RfZmN3Snc5dHJWdnA0blBqTWgxMWZwbVU1NXlpaUVoWms0cHRiYWlHa01Bd0FUT09OOHNEUlVveFE5MlhvTjNBT19pWmlUaW5zQUQwSUg4bEdTMTlaY2hURFl2RUpwMzc4LUpXY1FUOGlKMTBYSmprb3hycEFuYjhYSm5oUjNwT2d1dzVLYWI2N19aQWdSZWJCcGJYOEF4",
-      "published": "2026-12-31T23:56:11+00:00"
-    },
     {
       "title": "Zhu Tian: Китайські економічні проблеми повністю виправні",
       "original_title": "Zhu Tian: China’s economic problems are entirely fixable - The East is Read",
@@ -335,6 +303,16 @@
       "published": "2027-01-02T12:43:58+00:00"
     },
     {
+      "title": "Нове обстрілявання Ірану підриває очікування Європи щодо дешевшої енергії у 2027",
+      "original_title": "Renewed strikes on Iran threaten Europe’s hopes of cheaper energy in 2027 - EU Perspectives",
+      "summary": "За даними EU Perspectives, відновлені удари по Ірану створюють загрозу для планів Європи отримати більш доступну енергію до 2027 року. Це ускладнює очікування щодо зниження енергетичних витрат у регіоні.",
+      "source": "ЄС · економіка, торгівля й промислова політика",
+      "publisher": "EU Perspectives",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWFBNeTRKcnJjWXFteWtNRXRyOHpGU212Ykg0ck1lUzBHUEhzZTdMNDN3c01NZ2xKUVdyMlh2YnJxcTJLUE1MWHRaNzFTdnlJTTJQSHpUekJnX2RLT0doY05JbDJIbzA1U1pQdThQQzhKTGhlVzBEODZQUmZRNThqdWVLeE11YmFQ",
+      "published": "2027-01-02T13:42:01+00:00"
+    },
+    {
       "title": "Трамп ініціював нову військову операцію проти Ірану спільно з Ізраїлем",
       "original_title": "Трамп відновив війну з Іраном, щоб завершити її з позиції сили — Axios",
       "summary": "Президент США оголосив про відновлення війни з Іраном, уклавши таємну угоду з прем’єр-міністром Ізраїлю та назвавши операцію «True Alliance». У ній беруть участь понад 200 ізраїльських літаків, два американських авіаносних ударних груп і стратегічна авіація. Така масштабна координація може підсилити позиції Вашингтона на дипломатичному фронті, але одночасно підвищує ризик ескалації конфлікту в регіоні.",
@@ -345,6 +323,46 @@
       "published": "2027-01-02T14:03:38+00:00"
     },
     {
+      "title": "МЗС Туреччини провело надзвичайну зустріч із колегами з Єгипту, Пакистану та Саудівської Аравії",
+      "original_title": "Turkey's foreign minister holds emergency meeting with counterparts from Egypt, Pakistan and Saudi Arabia - Middle East Eye",
+      "summary": "Міністерство закордонних справ Туреччини провело надзвичайну зустріч із міністрами закордонних справ Єгипту, Пакистану та Саудівської Аравії. Переговори відбулися за участю керівників дипломатичних відомств цих держав. Сторони обговорили актуальні питання міжнародного порядку денного та регіональної взаємодії у рамках екстреного дипломатичного засідання. Жодних додаткових деталей щодо підписаних угод чи конкретних рішень у джерелі не наведено.",
+      "source": "Bilateral Meetings",
+      "publisher": "Middle East Eye",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbU1CSkE5ZWNIXzJ4X0w2aWdlMVZTeWdRTFhuZlY5ZGducEE0aWNzMFpjdUhtNEFnZ2ZEbzhlUWQ5Yms2eVRVcDlUOHM1cUNXcDZyNnl4WFJXMXN0NERidmFGZ3EzUEE5RnJ6RThIa2w2ejZ4SFpVYmhHeE16V2RzNjNuakJQVXRveGtmTS1OUV80VDYzOTM4QWxyQjg3Z01xZGRJV3NCY0cxdVg1bi1pR0p6NFk0emQtMEVpVzN1Nzl3dw",
+      "published": "2027-01-02T14:24:00+00:00"
+    },
+    {
+      "title": "Міністр закордонних справ провів телефонну розмову з іранським колегою",
+      "original_title": "Foreign Minister Receives Phone Call from Iranian Counterpart to Discuss Security Developments in the Region - وزارة الخارجية العراقية",
+      "summary": "Міністр закордонних справ провів телефонну розмову з іранським колегою, щоб обговорити безпекові події в регіоні. Про це повідомило Міністерство закордонних справ Іраку, зазначивши факт дипломатичного контакту між посадовцями двох держав для обговорення поточної ситуації у сфері безпеки.",
+      "source": "Bilateral Meetings",
+      "publisher": "وزارة الخارجية العراقية",
+      "channel": "diplomacy",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9vZ29KT1k4ZmZ1Q2xTX1NRdGd5M2Uybm05SVdyUlRkYW5EZmdfNVhBc1NPWFNUN3FyQ2wwSDZZZmw5NzFZYVE",
+      "published": "2027-01-02T14:45:50+00:00"
+    },
+    {
+      "title": "Мідь: структурний попит проти спекулятивного надлишку",
+      "original_title": "Copper Outlook: Structural Demand Clashes with Speculative Excess - Forex.com",
+      "summary": "Forex.com зазначає, що довгостроковий структурний попит на мідь, зумовлений інфраструктурними та технологічними потребами, стикається зі значним спекулятивним тиском на ринку, що може стримувати зростання цін.",
+      "source": "Китай · макроекономіка та монетарна політика",
+      "publisher": "Forex.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTXVuTmFQbzYyMHNyTG0zR2w1aFl3Undubm4zai1MLWd1OUZRZzVOakdWNUxuRTJtQUJkTlRpWjM5Wko0Rm1kM2U1ZFhPQTdnUG5YRXVCR19Wa3ZfYjJ5WWhmMjlfY25JbC1HVzBYOUowRG1RS0pwTzFlSG1BaDYwanlDcW02T3FwamVtVUpUQWZUcWZJRzlsbmVtYkUtdTRLd1NBNlAyMjdUOXJWUUN4dA",
+      "published": "2027-01-02T15:09:31+00:00"
+    },
+    {
+      "title": "Guolian Minsheng: Deregulation Won’t Trigger Automatic Bond Purchases",
+      "original_title": "Bank Deregulation ≠ Automatic Bond Buying! Guolian Minsheng:… - Longbridge",
+      "summary": "Guolian Minsheng заявив, що розрегулювання банків не призведе до автоматичного купівлі облігацій, підкреслюючи, що зміни у регуляції не обов’язково вплинуть на попит банків до державних цінних паперів.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "Longbridge",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WM2xaQndBd1RGUXhJa29ZLVQ2NnJwNUlyazVENFJGaGhlbUFnSnBiNXkzNlhVUXB5OWZ2TXhQM013c2I1NE1fdFh0eGN2c0F1c0E",
+      "published": "2027-01-02T15:15:12+00:00"
+    },
+    {
       "title": "Українські ракети знищили гальванічний цех заводу «Электродеталь» у Брянську",
       "original_title": "Ракетний удар знищив ключовий цех російського заводу «Электродеталь»",
       "summary": "Сили оборони здійснили комбінований ракетний удар, використовуючи крилаті FP‑5 «Фламінго» і «Нептун», а також балістичні «Сапсан» і FP‑7, що зруйнували гальванічний цех № 306 заводу «Электродеталь». Цей цех постачає електронні компоненти для ракетного комплексу «Іскандер‑К» та винищувачів Су‑34/35, тому його втрати ускладнять виробництво цих озброєнь. Відновлення подібного цеху займе місяці, що тимчасово знизить можливості російської оборонної промисловості.",
@@ -353,6 +371,76 @@
       "channel": "miltech",
       "link": "https://militarnyi.com/uk/news/raketnyy-udar-znyshchyv-kliuchovyy-tsekh-rosiyskoho-zavodu-elektrodetal",
       "published": "2027-01-02T15:22:32+00:00"
+    },
+    {
+      "title": "Японська економіка протистоїть песимізму, а єн не підскочив",
+      "original_title": "Japan's Economy Defies the Bears, but the Yen Refuses to Rally: USD/JPY, EUR/JPY - Forex.com",
+      "summary": "За даними Forex.com, економічні дані Японії виявилися кращими за очікуваннями, проте курс єна залишився незмінним, не піднявшись проти долара та євро (USD/JPY, EUR/JPY). Це свідчить про відсутність миттєвого впливу на валютний ринок.",
+      "source": "Японія · монетарна політика",
+      "publisher": "Forex.com",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVWZORlNoNVJoTXJDemkxSDFCSFVQMFJXZXFwNGxCZWVueU5MVlJJQjNwY1hrOVdrVVVhY1FLbXprenY3dGpqZzJkWTYybU5ud0NFTVQ3cWE0OElqdEFiZnI0V0hmcWUwV1VvbU9obGFuR0RVSGVVRzc0dmtQc0RIOGJxdXY1V0NXSlBDazFKR2pkX0FZX1pubWNQU0dRaWtlVnZpczYyRm80U0tkek43YjhfSklMeVljczdnYTdtZlRYZw",
+      "published": "2027-01-02T16:38:56+00:00"
+    },
+    {
+      "title": "EU забороняє імпорт російського СПГ",
+      "original_title": "EU ban on Russian LNG imports comes into effect - The Daily Star",
+      "summary": "З 1 травня 2024 р. у Європейському Союзі набув чинності заборона на імпорт російського зрідженого природного газу (СПГ). Крок підкреслює продовження енергетичної політики ЄС щодо обмеження постачань енергоносіїв з Росії.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "The Daily Star",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeEtvZ3l3MFA5dUx1aGliblFDNFpIQWs4RjVCa21ub2xxSXdCdVp6RVJqOE9tSUFVZW4zSEZQSEpRRlJlb0FjUzN4MXFidDJGaUZUQmxCQmQ3OTRFNV9IQkdpUEJkSUgta3Y3QkJMQWVNejl5STkzNUxLcWd1ZjFCMkNldmdQM1IwNWs2VE41TWxfeC1WMFAwUVQwVi1kbGpBY1FWckhxdVk",
+      "published": "2027-01-02T17:14:12+00:00"
+    },
+    {
+      "title": "Азербайджан балансує відносини з Іраном і розширює євразійські торгові маршрути",
+      "original_title": "Azerbaijan Balances Iran Ties and Expanding Eurasian Trade Routes - BeritaJejaring.co.id",
+      "summary": "Азербайджан підтримує зв'язки з Іраном, одночасно активізуючи розвиток транзитних торгових коридорів у Євразії. Розширення маршрутів підвищує його роль у регіональній торгівлі та логістиці, зміцнюючи позиції в Середньому та Транскаспійському коридорах.",
+      "source": "Коридори · Середній і Транскаспійський",
+      "publisher": "BeritaJejaring.co.id",
+      "channel": "economy",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2UVVWckpkRlJ6VnpzVVhLNE0zLXlkbVZwUXBZUXQwamt1RXlhazNVN1lBa001Mk9rdm1DeXhUeTcxXzBpaTBIUXN4SDVfNXFHSUJ5d01jSHdvbHh2Q1UyQlVQNEFBd3VCeW9qc3V5Yw",
+      "published": "2027-01-02T17:33:00+00:00"
+    },
+    {
+      "title": "Іран атакував найбільші нафтові заводи Саудівської Аравії та ОАЕ",
+      "original_title": "Іран атакував найбільші НПЗ Саудівської Аравії та ОАЕ",
+      "summary": "Іран розпочав удари по нафтовій інфраструктурі Перської затоки, вражаючи НПЗ Рас-Таннур, Ель-Джубайл та Ер-Рувайс. Ударів застосовували безпілотники та ракетні комплекси, що знизили виробництво нафтохімічної продукції на 7% світу. Це підвищує ризик економічних санкцій і може обмежити світову енергетичну стабільність.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/iran-atakuvav-naybilshi-npz-saudivskoyi-araviyi-ta-oae",
+      "published": "2027-01-02T17:33:07+00:00"
+    },
+    {
+      "title": "Трамп заявив про смерть іранського вищого лідера Мохаммеда Хаменейї",
+      "original_title": "Trump Declares Iran’s Supreme Leader Dead",
+      "summary": "За словами Трампа, під час першої фази нових американсько‑ізраїльських ударів у п’ятницю вночі був знищений аятолла Мохтамед Хаменейї та кілька його генералів. Удар, за повідомленнями, здійснили у місті Мешхед, ймовірно, за допомогою високоточних балістичних чи крилатих ракет, що свідчить про готовність США та Ізраїлю застосовувати стратегічні засоби проти іранської військової інфраструктури. Смерть лідера може дестабілізувати командування Ірану, проте реальна військова вигода залежить від масштабу подальших операцій.",
+      "source": "The War Zone",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://twz.com/news-features/trump-declares-irans-supreme-leader-dead",
+      "published": "2027-01-02T17:59:37+00:00"
+    },
+    {
+      "title": "Перші удари у новій американській кампанії проти Ірану були кібер- та космічними, заявив генерал Кейн",
+      "original_title": "‘First shots fired’ in new U.S. military campaign against Iran were from cyber and space capabilities, Gen. Caine says",
+      "summary": "Перші удари у новій американській кампанії проти Ірану були некинетичними кібер- та космічними атаками, що порушили комунікації, портові операції та інфраструктуру оборони. Після них слідували кине́тичні удари: B‑1 з GBU‑31, F‑16 з JASM, Tomahawk та інші авіаційні системи, що знизили здатність Ірану координувати відповідь.",
+      "source": "DefenseScoop",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://defensescoop.com/2027/01/02/iran-war-cyberattacks-gen-caine",
+      "published": "2027-01-02T18:05:41+00:00"
+    },
+    {
+      "title": "Дуров підтвердив співпрацю Telegram з владою та передачу даних користувачів",
+      "original_title": "Дуров зізнавався у співпраці Telegram з владою різних країн та передачею особистих даних спецслужбам",
+      "summary": "Під час допитів у Франції у 2024 р. Павло Дуров зізнався, що Telegram за перші шість місяців року передав понад 10 тисяч персональних даних користувачів державним органам різних країн, включаючи телефонні номери та IP‑адреси. Це спростовує заяви про 0‑байт передачу даних і показує, що наскрізне шифрування працює лише в секретних чатах, залишаючи інші розмови вразливими. Наслідком може стати втрата довіри користувачів, посилення цензури та можливе використання отриманої інформації у репресивних цілях.",
+      "source": "mil.in.ua",
+      "publisher": "",
+      "channel": "miltech",
+      "link": "https://militarnyi.com/uk/news/durov-ziznavavsia-u-spivpratsi-telegram-z-vladoiu-riznykh-krayin-ta-peredacheiu-osobystykh-danykh-spetssluzbam",
+      "published": "2027-01-02T18:17:47+00:00"
     }
   ]
 }

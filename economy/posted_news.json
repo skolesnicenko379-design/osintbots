@@ -1,12 +1,5 @@
 {
   "links": [
-    "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdGw1S09Uek4xeWhtaTZyYm45M0otTGdCcUJISS1YTklKSWxYZTMwaDh3Q0Q4RkJkNkVOdDU1RkN5NmJ6Sjc4REV5dlZYaUhsekZRMnd6MjAzNlBCRVhKSk5XY1VpVWxSSDBqWmNvZWV2NWpsWVBIU0daeVlUWWt1cm5UQWpzNDdiaE1kWm1qOG45UzVGMFl2OXJXM2tMdlNuc1JKbjhnaVRFc3BiWWtvdTFBek94VlQ2dmJWcnY1b3d1c256aGl1djdLWkdMRTFCTVBFRF9yOUF0RHdqVm9BSGFsNNIB6AFBVV95cUxPcjhCTC1kNXZuaGk3U0xjRDlPb2dEQWVUSnhJSjcwLUd0M0xRUGdWVDA4TEtURkdEOHY5ZzkxT2FXZjlxOGhyVGhRSE5DdjgyX2c0SGpvdEpXTnNibGxYY21wMFE4dzBoRW5mZXY3elREUmVobDdUd2pGYk1MNkNhVjExRk0tdWE2ZkxCb0dYbnp5WVVvQ2dMRnMzN0U0TEswR0NnQlVlZDBFMU1Qa3ZWQ1F3VVpkbFdROXVib1NYLVFfRURNdDRfZkxMc2MxSXRZS0JKYURUc3FtZFNMcUZ2ME9iWVJFbnVf?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb2NIbG9VdUZ2MmxYa1NTajdvU2NvczJWV21RaENCNkhDODRZS2xuT0xiOUFubkEyNEZvZTRhb1N3Sjhyekk1TjBPOThmTXNvZVZCdS1QRTAyOHpaZjVFVktSeWdkN2c2dEd6RUE5QmltdE04eV9ZX04tZ0VkTU1VaVlCbEg?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUGJ0bkN3cDh4bnpsTDQ0RGVYY2ozOU5uT3YzaG8yNnd2dzVnbUZUdGFDcHQxMUh3aEotZTJ3QV9kaXF6eXdoTVJJM0hjZ05xUXFkYmJTWlprSllGUWMzbDhpRnFNS25UUzdSdjVtMHNIRzFkSmdyS2VjMldSbzdxMXZBNVdJcmE4TFZ5SUF5WE5fWVFWSS1OaUNaUTE2TnNWQVE?oc=5",
-    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTFJMbWtyYlBDZGtkM2hkWXJaWHQyZmxoZmpKaVhjMVhYM3BhMXJJU3B6R0dIT3h6RTdCeDM2YjE2cnRLekE5SkVoZ2lNQ2xsMktjS3ZMTE5VMUhWY2xaS0VyV1R2XzZoQ0FhaUNiZWZ2Qk16UjZpNnMzMWxjWkFzY2Z4Wlp0X042SFVtcUJjbnlrbGI3RzRMdU1TSWRxTXcwcGUtNk8yRk80b0dCbmszalFaWjI0N2swYVlPZGZ0aEZtN1VTUzVoejVrM1VoR044Q0ZvUdIB2gFBVV95cUxPUUU3OEhMUXo0T1k2S3RQVGNZYVVmbDZaSnBiMXV0NWtjeWJkaEZrUF9uSTNhUU5fRUd2M3YtXzRRRi11YWhFejh1dFRsdFdIRi1HRk1HZC1lVV9wYlBTZVdWcGt4am8xVFdvb3ZsVWRDYi1GYVZWNzEzUEw1aXZoUWM0Q3ZtODN6SGQyXzh6QjU5S1RpUm96UWdKWjRNWEVsUmE4UERzMG50QVdLTkJQeFl2amdnV1FoMHl6WkhwRVpBcmRSaHVLSW12UlliNnhvWXktWHBCRFAxUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQTFRUnJqaDh4SFdZVXhiS294T2RDdDZES2w4TzRiQll6Z2VwYS11RkFkYTdHQ3dMODhFeWN6TWVtQVIySTk1bVVIblJoS2U4Q0U5WnFSZHJRM2FXU3hPYkFmZ2NLX2lLTVlrdGVHbkpMbERRelVPOUNxMERDcXRrbVVMdGlTVDdhZGREaGlYWnM3dHJIaGh2Z0pWbEFCSjFrRlhucmhSbjh1TnZfQjFtNnRUUFdmX2V5VTVHdEViUVcxbEk?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ2lKR2ZxaUU2WE1Zbm5GcmZINEk5OHd6Q1Vsek1tbk9lbzZ5Q2EyeDBFMXhLNGN5aktlUC1GSjJoWkU0bWJTOTRBOFlFdXhkVzRtMFh4WnpyeFJZWDBvV0tKZGVLQk5qeEVfdXNER1paT09UNnNydVNTOG5NZ2pIdmp2RFMxQklObzRhOENKaDFNSGFWNDc5VFkzTk85ZWs0MWd0djRscE0yRll5SjFhcG5MZmgzT0Jq?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEw1Qzd5dDhkZE1ldUJuQ3JDMVN0eHNPR2JGVU9ZazR1MVN4c0NDOWRCUFFnOXg4d2FNSTZDTVZBYWNsVmRvd191RW55ZTdIZVhvYlY2Rmd2bTNYcTQtckdOWld6R0NlT2Uwa0hWNFdOcmhOek1jZy12SGF4MTZLTTJma0FYdHFRUmdNUHVaMDJaTFJKQzZwYWtGWFVTWjY0bVE?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE02OUM0a05nUGl1RlE2VHBpRW51Y2JSc3hGUGZkcGxGZEFIaDFFTDFjZUdVMmp3akdFSW5vc0pNRG1Qbzg0aHFsVDZfQnVvbVFsVWJIZk51WU9iTzM2ZFFHWlB3M2pSemZGUWRFUTVTUUV3RWtpb1E?oc=5",
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcmc5RzJGM3pfU0dGZ0RUZlBRajVNTUx0Y3hSX09aTlNkNkhvem1TbFJDZXktVnpQdHoyV0UwblVkMmo3U0JDb1ZsTFZoSkJVbnJkMmhqYktkbHFCMHZMX3JVQlR1Q0JMQnJxN0N0OG5CWTlueFU3dHVJUE5QRVIybHdoMTNkUGY3OElfbzMyNHFjTU4ybzdfLW51S2psZWMtdkdVUktMRWtlaVNFZnpxWFQwZEJiaVM3a0IxOHQwcWllM0daRk9z?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOUlPaThzNFplTl9JQ0oxQjlBY1VFT0N4ZnBGY09mTXZRaG9yeko1M1pzXzNfZ0Zla1RpZlNrVUd1dHRDMzY2cGNmUU13VzNmY2RFTW1VTW5kdDI1NEJsZTBxZ2Y0MHcxTTQweThkSUpZbmRyV1pLMEtpcXc3VWxmd3FqWmhmbzYya1lvSnEwa0J3QXQtMllSTjlfMWlIWVlpQV9KZnFBcDVaRkMtM2R1M1hVb2VJejdUYWRR?oc=5",
@@ -1199,51 +1192,16 @@
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ2NUU0NWTUxNTFIxa1ZYd0lkcVRuQ3FlRVpjeGFpZE94MXE0cGxqM19ydUhwd3hoT3dUSXNTcG1NX2VOYWV0emlrTEFodFBQQ1lHQ0U1OUloS3NXYm9QYTNTenNUWmZyT2ZkWTRTTHI1YnhtaVhydXRzZGgxUnZaUGlQR1k5Y1h4NzFuYXBDVEVfRXNON2hHbDhvcFhLQzQ5X0E?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaS1RMGZxcm5fWk1nU2I5YkdGNi01ZjdrWWFQcUlWM1FoQXNlUDNwTXhtV2FySi1lMlQ4NEZRTTJQdHY5ZW5QTVREMlUtb1NycXpXZFB5SXlLRE50VFVUOHdMRzVJSmZQYUJYajBWM2ZkcjBfRVBmNkF5c1p1VVYzMTQ5bFJ6dXVNQnFV?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQkVjNzBHeWpZUkNpUnN3TkppYnRZUUVPMnhFVUVNSmQxbFVZT1c4VFRxU3RYNlZUNXVxTWhad2pRbkZRYkNadVE0MHBMVXc5S2JGSUQyUzNvdjgzbWg3OTBOdS1DWTR2R2VMRU9xa3pQRzdaQ2RGOTV6MDY4WnlleVlmbWI2VDFrMFM2dHBzNGtxRUFIYVEzckYxVzByaWJaYlpCQnM2LUF0Qy1FTEVJMDlFSDJNOW5YYXlJM1JrNVRfQm8?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxONXhOd1F4YTcxRWNXU1BYTjJLQXo5bTZ1cFdHZkxHemQyZ0RKRk5yMFpXUXJ5bngza2dtcmJ4ZXp2YmVNbUdXVTc5c0VPb2Q5RDlFeDVHOURPbjBQTjRKUkdvOG9FVHh2TDVsd2ZDaVhWWWRDUURXRTZFeUhpcDBKa1hWd0VNR0UtZXJDcUUyeV96dlFDeWlPcHZtei1aRnRtczZaQ0k2OUFvTjJKa3lz?oc=5"
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxONXhOd1F4YTcxRWNXU1BYTjJLQXo5bTZ1cFdHZkxHemQyZ0RKRk5yMFpXUXJ5bngza2dtcmJ4ZXp2YmVNbUdXVTc5c0VPb2Q5RDlFeDVHOURPbjBQTjRKUkdvOG9FVHh2TDVsd2ZDaVhWWWRDUURXRTZFeUhpcDBKa1hWd0VNR0UtZXJDcUUyeV96dlFDeWlPcHZtei1aRnRtczZaQ0k2OUFvTjJKa3lz?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTXVuTmFQbzYyMHNyTG0zR2w1aFl3Undubm4zai1MLWd1OUZRZzVOakdWNUxuRTJtQUJkTlRpWjM5Wko0Rm1kM2U1ZFhPQTdnUG5YRXVCR19Wa3ZfYjJ5WWhmMjlfY25JbC1HVzBYOUowRG1RS0pwTzFlSG1BaDYwanlDcW02T3FwamVtVUpUQWZUcWZJRzlsbmVtYkUtdTRLd1NBNlAyMjdUOXJWUUN4dA?oc=5",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeEtvZ3l3MFA5dUx1aGliblFDNFpIQWs4RjVCa21ub2xxSXdCdVp6RVJqOE9tSUFVZW4zSEZQSEpRRlJlb0FjUzN4MXFidDJGaUZUQmxCQmQ3OTRFNV9IQkdpUEJkSUgta3Y3QkJMQWVNejl5STkzNUxLcWd1ZjFCMkNldmdQM1IwNWs2VE41TWxfeC1WMFAwUVQwVi1kbGpBY1FWckhxdVk?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWFBNeTRKcnJjWXFteWtNRXRyOHpGU212Ykg0ck1lUzBHUEhzZTdMNDN3c01NZ2xKUVdyMlh2YnJxcTJLUE1MWHRaNzFTdnlJTTJQSHpUekJnX2RLT0doY05JbDJIbzA1U1pQdThQQzhKTGhlVzBEODZQUmZRNThqdWVLeE11YmFQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WM2xaQndBd1RGUXhJa29ZLVQ2NnJwNUlyazVENFJGaGhlbUFnSnBiNXkzNlhVUXB5OWZ2TXhQM013c2I1NE1fdFh0eGN2c0F1c0E?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFB2UVVWckpkRlJ6VnpzVVhLNE0zLXlkbVZwUXBZUXQwamt1RXlhazNVN1lBa001Mk9rdm1DeXhUeTcxXzBpaTBIUXN4SDVfNXFHSUJ5d01jSHdvbHh2Q1UyQlVQNEFBd3VCeW9qc3V5Yw?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tTFhHQmRxV1NRX21WT3NTNUtFb1NoSGFQX01CdmFtOGpOWHRJMUtGZ1ZxWjFuU3FNeFNoeFg4X3NGT1FwNFNvV2s1aW5iVmNWU004c0NMQmZzQWV1azdaSmtPRWlqaGFfMGR3bDJnMDUzOU1QbHE1U0pfbHpXUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVWZORlNoNVJoTXJDemkxSDFCSFVQMFJXZXFwNGxCZWVueU5MVlJJQjNwY1hrOVdrVVVhY1FLbXprenY3dGpqZzJkWTYybU5ud0NFTVQ3cWE0OElqdEFiZnI0V0hmcWUwV1VvbU9obGFuR0RVSGVVRzc0dmtQc0RIOGJxdXY1V0NXSlBDazFKR2pkX0FZX1pubWNQU0dRaWtlVnZpczYyRm80U0tkek43YjhfSklMeVljczdnYTdtZlRYZw?oc=5"
   ],
   "recent_posts": [
-    {
-      "title": "India запровадила третій транш тарифних поступок за угодою з EFTA",
-      "original_title": "India implements third tranche of tariff concessions under EFTA trade deal - Business Standard",
-      "summary": "Індія реалізувала третій транш тарифних поступок у рамках торгової угоди з Європейською вільною торговою асоціацією (EFTA). Це передбачає подальше зниження мит на певні товари, посилюючи торговельні зв'язки між Індією та країнами‑учасницями EFTA.",
-      "source": "Глобальна торгівля, СОТ і торговельні угоди",
-      "publisher": "Business Standard"
-    },
-    {
-      "title": "Ізраїль розпочне голосування за створення комітету IMEC",
-      "original_title": "Israeli government to vote to establish ministerial committee to advance IMEC initiative - The Week",
-      "summary": "Кабінет Ізраїлю планує проголосувати про створення міністерського комітету, який буде просувати ініціативу IMEC. Цей крок спрямований на інтеграцію Ізраїлю в індо‑європейський торговий коридор, що може розширити торгові зв’язки з Індією та Європою.",
-      "source": "Коридори · IMEC",
-      "publisher": "The Week"
-    },
-    {
-      "title": "Китай досягнув річних економічних цілей, прогнозує зростання 4,6%",
-      "original_title": "China attains year’s major economic goals, expects growth of 4.6%: Xi - Kuwait Times",
-      "summary": "Президент Сі Сіньпін заявив, що Китай виконав головні економічні цілі за поточний рік і очікує темпи ВВП у 4,6 %. Це підтверджує виконання запланованих макроекономічних показників та формує основу для подальшої економічної політики країни.",
-      "source": "Китай · макроекономіка та монетарна політика",
-      "publisher": "Kuwait Times"
-    },
-    {
-      "title": "Ізраїль запускає 120‑денний план індо‑європейського торгового коридору",
-      "original_title": "Israel’s 120-day plan for India-Europe trade corridor opens up major opportunities for Greece and Cyprus - ProtoThema English",
-      "summary": "Ізраїль оголосив про 120‑денний план включення у індо‑європейський торговий коридор, що відкриває великі можливості для Греції та Кіпру. За планом країна має сприяти розвитку транзиту товарів між Індією та Європою, що підвищить роль зазначених середземноморських держав у міжнародній торгівлі.",
-      "source": "Коридори · Північ–Південь (INSTC)",
-      "publisher": "ProtoThema English"
-    },
-    {
-      "title": "India розширює ринки новими торговими угодами у 2026",
-      "original_title": "India Trade Deals 2026: New Agreements and Expanding Markets - IndiaWest",
-      "summary": "India продовжує підписувати нові торгові угоди у 2026 році, розширюючи доступ до зовнішніх ринків. Це свідчить про активізацію зовнішньоекономічної політики країни.",
-      "source": "Глобальна торгівля, СОТ і торговельні угоди",
-      "publisher": "IndiaWest"
-    },
-    {
-      "title": "Beijing запровадив селективний стимул, Goldman Sachs про споживчий перехід",
-      "original_title": "Beijing's Selective Stimulus: Goldman Sachs on China's Great Consumer Rebalancing - The Dark Side Of The Boom",
-      "summary": "Beijing запровадив селективний стимул, спрямований на підтримку споживчого попиту, а Goldman Sachs зазначив, що в Китаї відбувається великий перехід у споживанні. Коментарі підкреслюють зміну структури споживчого ринку в умовах нових політичних заходів.",
-      "source": "Китай · макроекономіка та монетарна політика",
-      "publisher": "The Dark Side Of The Boom"
-    },
     {
       "title": "Russia outlines 2026 diplomatic and economic review",
       "original_title": "Russia’s 2026 Diplomatic & Economic Review: Advancing Multilateral Cooperation, Global Trade & Strategic Partnerships Across Asia, Africa, Latin America, The Arab World & Beyond - russia's pivot to asia",
@@ -1341,6 +1299,48 @@
       "summary": "Акції Critical Metals піднялися на 27 % протягом тижня, що відображає підвищену інвестиційну довіру до компанії.",
       "source": "Китай · торгівля, угоди й обмеження",
       "publisher": "The Motley Fool"
+    },
+    {
+      "title": "Мідь: структурний попит проти спекулятивного надлишку",
+      "original_title": "Copper Outlook: Structural Demand Clashes with Speculative Excess - Forex.com",
+      "summary": "Forex.com зазначає, що довгостроковий структурний попит на мідь, зумовлений інфраструктурними та технологічними потребами, стикається зі значним спекулятивним тиском на ринку, що може стримувати зростання цін.",
+      "source": "Китай · макроекономіка та монетарна політика",
+      "publisher": "Forex.com"
+    },
+    {
+      "title": "EU забороняє імпорт російського СПГ",
+      "original_title": "EU ban on Russian LNG imports comes into effect - The Daily Star",
+      "summary": "З 1 травня 2024 р. у Європейському Союзі набув чинності заборона на імпорт російського зрідженого природного газу (СПГ). Крок підкреслює продовження енергетичної політики ЄС щодо обмеження постачань енергоносіїв з Росії.",
+      "source": "РФ · економіка, бюджет і експорт",
+      "publisher": "The Daily Star"
+    },
+    {
+      "title": "Нове обстрілявання Ірану підриває очікування Європи щодо дешевшої енергії у 2027",
+      "original_title": "Renewed strikes on Iran threaten Europe’s hopes of cheaper energy in 2027 - EU Perspectives",
+      "summary": "За даними EU Perspectives, відновлені удари по Ірану створюють загрозу для планів Європи отримати більш доступну енергію до 2027 року. Це ускладнює очікування щодо зниження енергетичних витрат у регіоні.",
+      "source": "ЄС · економіка, торгівля й промислова політика",
+      "publisher": "EU Perspectives"
+    },
+    {
+      "title": "Guolian Minsheng: Deregulation Won’t Trigger Automatic Bond Purchases",
+      "original_title": "Bank Deregulation ≠ Automatic Bond Buying! Guolian Minsheng:… - Longbridge",
+      "summary": "Guolian Minsheng заявив, що розрегулювання банків не призведе до автоматичного купівлі облігацій, підкреслюючи, що зміни у регуляції не обов’язково вплинуть на попит банків до державних цінних паперів.",
+      "source": "США · макроекономіка та ФРС",
+      "publisher": "Longbridge"
+    },
+    {
+      "title": "Азербайджан балансує відносини з Іраном і розширює євразійські торгові маршрути",
+      "original_title": "Azerbaijan Balances Iran Ties and Expanding Eurasian Trade Routes - BeritaJejaring.co.id",
+      "summary": "Азербайджан підтримує зв'язки з Іраном, одночасно активізуючи розвиток транзитних торгових коридорів у Євразії. Розширення маршрутів підвищує його роль у регіональній торгівлі та логістиці, зміцнюючи позиції в Середньому та Транскаспійському коридорах.",
+      "source": "Коридори · Середній і Транскаспійський",
+      "publisher": "BeritaJejaring.co.id"
+    },
+    {
+      "title": "Японська економіка протистоїть песимізму, а єн не підскочив",
+      "original_title": "Japan's Economy Defies the Bears, but the Yen Refuses to Rally: USD/JPY, EUR/JPY - Forex.com",
+      "summary": "За даними Forex.com, економічні дані Японії виявилися кращими за очікуваннями, проте курс єна залишився незмінним, не піднявшись проти долара та євро (USD/JPY, EUR/JPY). Це свідчить про відсутність миттєвого впливу на валютний ринок.",
+      "source": "Японія · монетарна політика",
+      "publisher": "Forex.com"
     }
   ]
 }
